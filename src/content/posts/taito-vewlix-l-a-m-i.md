@@ -3,7 +3,7 @@ title: Taito Vewlix L a.m.i
 slug: taito-vewlix-l-a-m-i
 date: 2016-10-15
 tags:
-  - creations
+  - bornes
 authors:
   - BudDevil
 featured: false

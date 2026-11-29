@@ -3,7 +3,6 @@ title: GB Backlight MOD
 slug: gb-backlight-mod
 date: 2016-06-21
 tags:
-  - creations
   - consoles
 authors:
   - BudDevil

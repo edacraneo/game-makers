@@ -3,7 +3,7 @@ title: N'Styl
 slug: nstyl
 date: 2016-01-22
 tags:
-  - creations
+  - bornes
 authors:
   - BudDevil
 featured: false

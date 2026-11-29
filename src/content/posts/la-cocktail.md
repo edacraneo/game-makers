@@ -3,7 +3,7 @@ title: La Cocktail
 slug: la-cocktail
 date: 2016-01-15
 tags:
-  - creations
+  - bornes
 authors:
   - BudDevil
 featured: false

@@ -3,7 +3,7 @@ title: La deuxième WDK
 slug: la-deuxieme-wdk
 date: 2015-08-22
 tags:
-  - creations
+  - bornes
 authors:
   - BudDevil
 featured: false

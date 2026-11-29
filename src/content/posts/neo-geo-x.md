@@ -3,7 +3,6 @@ title: Neo Geo X
 slug: neo-geo-x
 date: 2017-05-21
 tags:
-  - creations
   - consoles
 authors:
   - BudDevil

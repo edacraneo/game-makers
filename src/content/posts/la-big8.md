@@ -3,7 +3,6 @@ title: La Big8"
 slug: la-big8
 date: 2017-03-05
 tags:
-  - creations
   - consoles
 authors:
   - BudDevil

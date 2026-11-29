@@ -3,7 +3,6 @@ title: MINI TV Rétro
 slug: mini-tv-retro
 date: 2017-01-21
 tags:
-  - creations
   - consoles
 authors:
   - BudDevil

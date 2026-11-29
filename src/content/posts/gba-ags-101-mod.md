@@ -3,7 +3,6 @@ title: GBA AGS-101 MOD
 slug: gba-ags-101-mod
 date: 2016-05-12
 tags:
-  - creations
   - consoles
 authors:
   - BudDevil

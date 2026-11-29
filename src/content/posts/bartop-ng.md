@@ -3,7 +3,6 @@ title: Bartop NG
 slug: bartop-ng
 date: 2017-05-21
 tags:
-  - creations
   - bartops
 authors:
   - BudDevil

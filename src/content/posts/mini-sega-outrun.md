@@ -3,7 +3,6 @@ title: Mini Sega OutRun
 slug: mini-sega-outrun
 date: 2021-01-25
 tags:
-  - creations
   - bartops
 authors:
   - BudDevil

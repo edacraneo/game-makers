@@ -5,8 +5,12 @@
   },
   "tags": [
     {
-      "name": "Créations",
-      "slug": "creations"
+      "name": "BORNES",
+      "slug": "bornes"
+    },
+    {
+      "name": "SYSTÈMES",
+      "slug": "systemes"
     },
     {
       "name": "Collection",
@@ -109,8 +113,8 @@
       "date": "2021-10-02",
       "tags": [
         {
-          "name": "Créations",
-          "slug": "creations"
+          "name": "SYSTÈMES",
+          "slug": "systemes"
         }
       ],
       "authors": [
@@ -128,10 +132,6 @@
       "kind": "post",
       "date": "2021-09-28",
       "tags": [
-        {
-          "name": "Créations",
-          "slug": "creations"
-        },
         {
           "name": "Offres",
           "slug": "offres"
@@ -214,10 +214,6 @@
       "date": "2021-01-25",
       "tags": [
         {
-          "name": "Créations",
-          "slug": "creations"
-        },
-        {
           "name": "BARTOPS",
           "slug": "bartops"
         }
@@ -241,10 +237,6 @@
       "date": "2020-05-19",
       "tags": [
         {
-          "name": "Créations",
-          "slug": "creations"
-        },
-        {
           "name": "BARTOPS",
           "slug": "bartops"
         }
@@ -265,10 +257,6 @@
       "kind": "post",
       "date": "2019-07-19",
       "tags": [
-        {
-          "name": "Créations",
-          "slug": "creations"
-        },
         {
           "name": "BARTOPS",
           "slug": "bartops"
@@ -291,8 +279,8 @@
       "date": "2019-06-22",
       "tags": [
         {
-          "name": "Créations",
-          "slug": "creations"
+          "name": "MEDIA CENTER",
+          "slug": "media-center"
         }
       ],
       "authors": [
@@ -331,10 +319,6 @@
       "kind": "post",
       "date": "2018-09-21",
       "tags": [
-        {
-          "name": "Créations",
-          "slug": "creations"
-        },
         {
           "name": "BARTOPS",
           "slug": "bartops"
@@ -498,10 +482,6 @@
       "date": "2017-06-21",
       "tags": [
         {
-          "name": "Créations",
-          "slug": "creations"
-        },
-        {
           "name": "CONSOLES",
           "slug": "consoles"
         }
@@ -522,10 +502,6 @@
       "kind": "post",
       "date": "2017-06-21",
       "tags": [
-        {
-          "name": "Créations",
-          "slug": "creations"
-        },
         {
           "name": "BARTOPS",
           "slug": "bartops"
@@ -548,10 +524,6 @@
       "date": "2017-05-21",
       "tags": [
         {
-          "name": "Créations",
-          "slug": "creations"
-        },
-        {
           "name": "BARTOPS",
           "slug": "bartops"
         }
@@ -571,10 +543,6 @@
       "kind": "post",
       "date": "2017-05-21",
       "tags": [
-        {
-          "name": "Créations",
-          "slug": "creations"
-        },
         {
           "name": "CONSOLES",
           "slug": "consoles"
@@ -615,10 +583,6 @@
       "kind": "post",
       "date": "2017-03-05",
       "tags": [
-        {
-          "name": "Créations",
-          "slug": "creations"
-        },
         {
           "name": "CONSOLES",
           "slug": "consoles"
@@ -661,10 +625,6 @@
       "date": "2017-02-08",
       "tags": [
         {
-          "name": "Créations",
-          "slug": "creations"
-        },
-        {
           "name": "CONSOLES",
           "slug": "consoles"
         }
@@ -705,10 +665,6 @@
       "kind": "post",
       "date": "2017-01-21",
       "tags": [
-        {
-          "name": "Créations",
-          "slug": "creations"
-        },
         {
           "name": "CONSOLES",
           "slug": "consoles"
@@ -751,10 +707,6 @@
       "date": "2016-12-15",
       "tags": [
         {
-          "name": "Créations",
-          "slug": "creations"
-        },
-        {
           "name": "BARTOPS",
           "slug": "bartops"
         }
@@ -774,10 +726,6 @@
       "kind": "post",
       "date": "2016-11-03",
       "tags": [
-        {
-          "name": "Créations",
-          "slug": "creations"
-        },
         {
           "name": "BARTOPS",
           "slug": "bartops"
@@ -800,8 +748,8 @@
       "date": "2016-10-15",
       "tags": [
         {
-          "name": "Créations",
-          "slug": "creations"
+          "name": "BORNES",
+          "slug": "bornes"
         }
       ],
       "authors": [
@@ -880,10 +828,6 @@
       "date": "2016-06-21",
       "tags": [
         {
-          "name": "Créations",
-          "slug": "creations"
-        },
-        {
           "name": "CONSOLES",
           "slug": "consoles"
         }
@@ -903,10 +847,6 @@
       "kind": "post",
       "date": "2016-05-12",
       "tags": [
-        {
-          "name": "Créations",
-          "slug": "creations"
-        },
         {
           "name": "CONSOLES",
           "slug": "consoles"
@@ -968,10 +908,6 @@
       "date": "2016-04-15",
       "tags": [
         {
-          "name": "Créations",
-          "slug": "creations"
-        },
-        {
           "name": "CONSOLES",
           "slug": "consoles"
         }
@@ -1013,8 +949,8 @@
       "date": "2016-02-15",
       "tags": [
         {
-          "name": "Créations",
-          "slug": "creations"
+          "name": "BORNES",
+          "slug": "bornes"
         }
       ],
       "authors": [
@@ -1033,8 +969,8 @@
       "date": "2016-01-22",
       "tags": [
         {
-          "name": "Créations",
-          "slug": "creations"
+          "name": "BORNES",
+          "slug": "bornes"
         }
       ],
       "authors": [
@@ -1053,8 +989,8 @@
       "date": "2016-01-15",
       "tags": [
         {
-          "name": "Créations",
-          "slug": "creations"
+          "name": "BORNES",
+          "slug": "bornes"
         }
       ],
       "authors": [
@@ -1073,8 +1009,8 @@
       "date": "2015-12-10",
       "tags": [
         {
-          "name": "Créations",
-          "slug": "creations"
+          "name": "BORNES",
+          "slug": "bornes"
         }
       ],
       "authors": [
@@ -1093,8 +1029,8 @@
       "date": "2015-11-22",
       "tags": [
         {
-          "name": "Créations",
-          "slug": "creations"
+          "name": "BORNES",
+          "slug": "bornes"
         }
       ],
       "authors": [
@@ -1113,8 +1049,8 @@
       "date": "2015-10-22",
       "tags": [
         {
-          "name": "Créations",
-          "slug": "creations"
+          "name": "BORNES",
+          "slug": "bornes"
         }
       ],
       "authors": [
@@ -1133,8 +1069,8 @@
       "date": "2015-08-22",
       "tags": [
         {
-          "name": "Créations",
-          "slug": "creations"
+          "name": "BORNES",
+          "slug": "bornes"
         }
       ],
       "authors": [
@@ -1153,8 +1089,8 @@
       "date": "2015-06-12",
       "tags": [
         {
-          "name": "Créations",
-          "slug": "creations"
+          "name": "BORNES",
+          "slug": "bornes"
         }
       ],
       "authors": [
@@ -1173,8 +1109,8 @@
       "date": "2015-05-01",
       "tags": [
         {
-          "name": "Créations",
-          "slug": "creations"
+          "name": "BORNES",
+          "slug": "bornes"
         }
       ],
       "authors": [

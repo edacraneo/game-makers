@@ -44,7 +44,8 @@ const SITE = join(dirname(fileURLToPath(import.meta.url)), '..');
 const CONTENT_DIR = join(SITE, 'src', 'content');
 
 const TAG_NAMES = {
-  creations: 'Créations',
+  bornes: 'BORNES',
+  systemes: 'SYSTÈMES',
   collection: 'Collection',
   bartops: 'BARTOPS',
   consoles: 'CONSOLES',

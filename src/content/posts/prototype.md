@@ -3,7 +3,7 @@ title: Prototype
 slug: prototype
 date: 2016-02-15
 tags:
-  - creations
+  - bornes
 authors:
   - BudDevil
 featured: false

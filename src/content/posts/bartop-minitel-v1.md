@@ -3,7 +3,6 @@ title: Bartop Minitel (v1)
 slug: bartop-minitel-v1
 date: 2016-11-03
 tags:
-  - creations
   - bartops
 authors:
   - BudDevil

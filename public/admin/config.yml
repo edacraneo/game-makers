@@ -26,7 +26,7 @@ collections:
         name: tags
         widget: list
         field:
-          { label: Tag, name: tag, widget: select, options: [creations, collection, bartops, consoles, media-center, jeux, pcb] }
+          { label: Tag, name: tag, widget: select, options: [bornes, systemes, collection, bartops, consoles, media-center, jeux, pcb] }
       - label: "Auteurs"
         name: authors
         widget: list
