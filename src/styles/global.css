@@ -262,6 +262,12 @@ article > figure img,
   gap: 0.6em;
   margin-bottom: 0.6em;
 }
+@media (max-width: 640px) {
+  .gm-content .gm-gallery > div > div {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
 .gm-content .gm-gallery > div > div > div {
   flex: 1 1 0;
   min-width: 0;
