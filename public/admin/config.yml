@@ -31,7 +31,7 @@ collections:
         name: authors
         widget: list
         field:
-          { label: Auteur, name: author, widget: select, options: [Ian57, eLLuiGi, BudDevil, Frakasss] }
+          { label: Auteur, name: author, widget: select, options: [Ian57, eLLuiGi, BudDevil, Frakasss, Sh4dow.off] }
         default: [Ian57]
       - { label: "Image mise en avant", name: feature, widget: image, required: false }
       - { label: "Extrait", name: excerpt, widget: string, required: false }
