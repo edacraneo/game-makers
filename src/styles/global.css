@@ -312,3 +312,30 @@ article > figure img,
 ::-webkit-scrollbar-track { background: var(--color-ink-950); }
 ::-webkit-scrollbar-thumb { background: var(--color-ink-700); border-radius: 6px; }
 ::-webkit-scrollbar-thumb:hover { background: var(--color-neon-600); }
+
+/* Logo header — animation pixel-art au survol */
+.gm-logo img { image-rendering: pixelated; }
+
+/* Robot : petit saut saccadé + halo jaune */
+.gm-logo:hover .gm-logo-robot {
+  animation: gm-hop .32s steps(2) 1;
+}
+@keyframes gm-hop {
+  0%, 100% { transform: translateY(0); }
+  50% {
+    transform: translateY(-7px);
+    filter: drop-shadow(0 0 7px rgba(255, 235, 0, .95)) drop-shadow(0 0 14px rgba(255, 235, 0, .5));
+  }
+}
+
+/* Texte "Game Makers" : lueur néon rouge + micro glitch rétro */
+.gm-logo:hover .gm-logo-text {
+  animation: gm-glitch .7s steps(2) infinite;
+  filter: drop-shadow(0 0 4px rgba(255, 45, 45, .95)) drop-shadow(0 0 11px rgba(255, 0, 0, .55));
+}
+@keyframes gm-glitch {
+  0%, 100% { transform: translate(0, 0); }
+  25%      { transform: translate(-1.5px, .5px); }
+  50%      { transform: translate(1.5px, -.5px) skewX(-4deg); }
+  75%      { transform: translate(-.5px, 0); }
+}
