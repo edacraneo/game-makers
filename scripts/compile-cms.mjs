@@ -46,7 +46,6 @@ const CONTENT_DIR = join(SITE, 'src', 'content');
 const TAG_NAMES = {
   bornes: 'BORNES',
   systemes: 'SYSTÈMES',
-  collection: 'Collection',
   bartops: 'BARTOPS',
   consoles: 'CONSOLES',
   'media-center': 'MEDIA CENTER',

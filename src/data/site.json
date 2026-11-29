@@ -13,10 +13,6 @@
       "slug": "systemes"
     },
     {
-      "name": "Collection",
-      "slug": "collection"
-    },
-    {
       "name": "BARTOPS",
       "slug": "bartops"
     },
@@ -868,8 +864,8 @@
       "date": "2016-04-22",
       "tags": [
         {
-          "name": "Collection",
-          "slug": "collection"
+          "name": "BORNES",
+          "slug": "bornes"
         }
       ],
       "authors": [
@@ -888,8 +884,8 @@
       "date": "2016-04-15",
       "tags": [
         {
-          "name": "Collection",
-          "slug": "collection"
+          "name": "BORNES",
+          "slug": "bornes"
         }
       ],
       "authors": [
@@ -929,8 +925,8 @@
       "date": "2016-02-15",
       "tags": [
         {
-          "name": "Collection",
-          "slug": "collection"
+          "name": "BORNES",
+          "slug": "bornes"
         }
       ],
       "authors": [

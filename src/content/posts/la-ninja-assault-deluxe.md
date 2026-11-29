@@ -3,7 +3,7 @@ title: La Ninja ASSAULT Deluxe
 slug: la-ninja-assault-deluxe
 date: 2016-02-15
 tags:
-  - collection
+  - bornes
 authors:
   - BudDevil
 featured: false
