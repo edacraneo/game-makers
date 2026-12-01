@@ -6,3 +6,4 @@ public/images/size/
 *.log
 .DS_Store
 .env
+.docx-tmp/
