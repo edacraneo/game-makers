@@ -33,7 +33,7 @@ Notre PONG est un petit projet, qui regroupe un peu l'électronique et la 3D. Po
 <tr><td>Éclairage</td><td>LED verte <strong>5V Ø3mm</strong> + LED rouge <strong>clignotante 5V Ø5mm</strong> — LEDs d'état batterie déportées du PowerBoost</td><td>1 + 1</td><td><a href="https://www.google.com/search?q=led+5mm+clignotante+rouge+%2B+led+3mm+verte" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Éclairage</td><td><strong>Résistances</strong> pour les LEDs (~220-330Ω pour 5V)</td><td>2</td><td><a href="https://www.google.com/search?q=resistance+220+ohm+led" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Interrupteurs</td><td><strong>Mini interrupteur</strong> — sélection secteur / batterie</td><td>1</td><td><a href="https://www.google.com/search?q=mini+interrupteur+glissiere+SPDT" target="_blank" rel="noopener">Rechercher</a></td></tr>
-<tr><td>Visserie</td><td>Vis plastique <strong>6×2mm</strong> et <strong>10×2mm</strong></td><td>—</td><td><a href="https://www.google.com/search?q=vis+plastique+6x2mm+10x2mm" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Visserie</td><td>Vis métal <strong>6×2mm</strong> et <strong>10×2mm</strong></td><td>—</td><td><a href="https://www.google.com/search?q=vis+metal+6x2mm+10x2mm" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Fixation</td><td><strong>Aimants néodyme</strong> Ø10×2mm (×2) + Ø10×5mm (×2) — maintien des manettes sur le socle</td><td>4</td><td><a href="https://www.google.com/search?q=aimant+neodyme+10x2mm+10x5mm" target="_blank" rel="noopener">Rechercher</a></td></tr>
 </tbody>
 </table>
