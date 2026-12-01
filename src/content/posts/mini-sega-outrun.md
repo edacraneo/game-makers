@@ -11,63 +11,54 @@ authors:
   - eLLuiGi
 featured: false
 feature: /images/2021/01/IMG_20210108_215400-1.jpg
-excerpt: Matériel Système - Raspberry Pi 3 - Lot radiateurs pour PI - Carte
-  micro SD - 1 alimentation 12V 3A/5V 3A - Câbles 20 AWG - 1 Module d'entrée -
-  EMI - 1 rallonge micro SD - 5 PCB Ou…
+excerpt: Hommage à la borne de course SEGA OutRun : spinner, pédales,
+  levier de vitesse, compteurs rétroéclairés et moteur vibrant dans une
+  version miniaturisée.
 visible: true
 ---
 ![](/images/2021/01/IMG_20210108_215400.jpg)
 
 ---
 
-> **Matériel Système**
-> \- Raspberry Pi 3
-> \- Lot radiateurs pour PI
-> \- Carte micro SD
-> \- 1 alimentation 12V 3A/5V 3A
-> \- Câbles 20 AWG
-> \- 1 Module d'entrée - EMI
-> \- 1 rallonge micro SD
-> \- 5 PCB OutRun
->
-
-> **Matériel Image**
-> \- 1 LCD 9,7"
-> \- 1 Câble HDMI
->
-
-> **Matériel Son**
-> \- 3 Mini Haut-parleurs 4 ou 8 Ohms
-> \- 1 PAM 8610 avec potentiomètre
-> \- 2 câbles jack 3.5
->
-
-> **Matériel Divers**
-> \- 4 boutons ronds pour micro switch
-> \- 4 boutons larges pour micro switch
-> \- 1 capuchon de potentiomètre rouge et noir
-> \- Vis 2&#42;10mm
-> \- Vis 2&#42;6mm
-> \- 4 Patins
-> \- 1 module relais avec retardateur 5v
-> \-  1 ventilateur 40X40X20, 12v
-> \- 1 ventilateur 40X40X10, 5v
-> \- 1 bande LED 5v RGB
-> \- 1 bande LED 5v blanc
-> \- 2 Leds cylindriques
-> \- 1 résistance 100 Ohms
-> \- 1 rallonge RJ45
-> \- 1 rallonge USB
-> \- 1 Neiman
-> \- 1 Spinner Spin Trak
-> \- Grille de protection de ventilateur 40X40
-> \- 1 levier de vitesse
-> \- 2 pédales
-> \- 3 interrupteurs 10X15mm
-
-&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;
-
-La liste du matériel utilisé est disponible : &lt;&lt;&lt;&lt;-[ici](https://drive.google.com/file/d/1ew_KC_oQn1CoM_X_Y5tTB4uHAvarXkEt/view?usp=sharing)\-&gt;&gt;&gt;&gt;
+<details class="gm-bom"><summary>📋 Voir la liste détaillée du matériel (BOM)</summary>
+<table>
+<tr><th>Catégorie</th><th>Composant &amp; Descriptif précis</th><th>Qté</th><th>Rechercher</th></tr>
+<tr><td>Système</td><td><img src="/images/bom/raspberry-pi-3b.png" alt="Raspberry Pi 3 B+"><strong>Raspberry Pi 3 modèle B+</strong></td><td>1</td><td><a href="https://www.google.com/search?q=raspberry+pi+3+modele+B%2B" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Système</td><td><img src="/images/bom/radiateurs-pi.png" alt="Kit radiateurs Raspberry Pi"><strong>Kit de radiateurs</strong> pour Raspberry Pi</td><td>1 lot</td><td><a href="https://www.google.com/search?q=kit+radiateurs+raspberry+pi" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Système</td><td><strong>Carte microSD classe 10</strong> — système Recalbox</td><td>1</td><td><a href="https://www.google.com/search?q=carte+micro+sd+classe+10+raspberry" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Système</td><td><img src="/images/bom/rallonge-microsd-tf.png" alt="Rallonge microSD TF"><strong>Rallonge microSD</strong> — déporte le slot</td><td>1</td><td><a href="https://www.google.com/search?q=rallonge+extension+micro+sd+TF" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Système</td><td><strong>5 PCB OutRun</strong> — cartes maison Game Makers (D-SUB IN, ampli, etc.)</td><td>5</td><td>—</td></tr>
+<tr><td>Système</td><td><img src="/images/bom/ventilateur-40x40x20.png" alt="Ventilateur 40mm"><strong>Ventilateur 40×40×10mm 5V</strong></td><td>1</td><td><a href="https://www.google.com/search?q=ventilateur+40x40x10mm+5v" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Système</td><td><img src="/images/bom/ventilateur-60x60x25-sunon.png" alt="Ventilateur Sunon 60x60x25 12V"><strong>Ventilateur Sunon MF60251VX-1000U-A99</strong> — 60×60×25mm, 12V DC 1,56W, 5200 tr/min, 45,9 m³/h « Breeze »</td><td>1</td><td><a href="https://www.google.com/search?q=Sunon+MF60251VX+ventilateur+60x60x25+12v" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Système</td><td><strong>Grille de protection</strong> ventilateur 40×40mm</td><td>1</td><td><a href="https://www.google.com/search?q=grille+protection+ventilateur+40mm" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Alimentation</td><td><img src="/images/bom/alim-arcade-5v-12v.png" alt="Alimentation arcade 5V/12V"><strong>Alimentation arcade 5V 3A / 12V 3A</strong> à découpage — entrée 220V, bornier à vis — chez SmallCab</td><td>1</td><td><a href="https://www.google.com/search?q=alimentation+arcade+5v+3a+12v+3a" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Alimentation</td><td><img src="/images/bom/emi-filtre-c14.png" alt="Bloc filtre EMI + C14 + interrupteur"><strong>Bloc filtre EMI secteur</strong> — embase C14 + interrupteur + fusible intégrés, 10A/250V</td><td>1</td><td><a href="https://www.google.com/search?q=filtre+EMI+embase+C14+interrupteur+10a+BSS2C" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Alimentation</td><td><strong>Câbles 20 AWG</strong> — section puissance</td><td>—</td><td><a href="https://www.google.com/search?q=cable+20+AWG" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Interrupteurs</td><td><img src="/images/bom/interrupteur-kcd11.png" alt="Interrupteur KCD11"><strong>Interrupteurs à bascule KCD11</strong> — SPST 2 broches, ON/OFF, 10×15mm, 3A/250V</td><td>3</td><td><a href="https://www.google.com/search?q=interrupteur+bascule+KCD11+10x15mm+SPST" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Interrupteurs</td><td><img src="/images/bom/neiman-contacteur-cle.png" alt="Neiman contacteur à clé"><strong>Neiman</strong> — contacteur à clé 2 positions</td><td>1</td><td><a href="https://www.google.com/search?q=neiman+contacteur+a+cle+arcade" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Interrupteurs</td><td><strong>Micro-switchs</strong> — fin de course</td><td>2</td><td><a href="https://www.google.com/search?q=micro+switch+fin+de+course+arcade" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Image</td><td><img src="/images/bom/lcd-9p7-1024x768.png" alt="Dalle LCD 9,7 pouces + contrôleur"><strong>Dalle LCD 9,7" 1024×768 4/3</strong> (LP097X02-SLAA / LTN097XL01-H01) + carte contrôleur HDMI/VGA + télécommande IR</td><td>1</td><td><a href="https://www.google.com/search?q=dalle+lcd+9.7+1024x768+LP097X02+controleur+hdmi" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Image</td><td><img src="/images/bom/cable-hdmi-plat.png" alt="Câble HDMI plat"><strong>Câble HDMI</strong> — Pi → carte contrôleur</td><td>1</td><td><a href="https://www.google.com/search?q=cable+hdmi+court" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Éclairage</td><td><strong>Bande LED 5V RGB</strong> — chez Action</td><td>1</td><td><a href="https://www.google.com/search?q=bande+led+5v+rgb" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Éclairage</td><td><img src="/images/bom/led-xpe-t6.png" alt="LED XPE T6 sur PCB étoile"><strong>LEDs haute puissance XML XPE T6</strong> 1-3W sur PCB étoile alu Ø20mm, blanc chaud — rétroéclairage des compteurs</td><td>2</td><td><a href="https://www.google.com/search?q=led+XPE+T6+1w+3w+PCB+etoile+20mm+blanc+chaud" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Son</td><td><img src="/images/bom/pam-8610.png" alt="Module ampli PAM 8610">Module ampli <strong>PAM 8610</strong> stéréo 2×15W 12V classe D + potentiomètre de volume</td><td>1</td><td><a href="https://www.google.com/search?q=PAM8610+module+ampli+12v+potentiometre" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Son</td><td><img src="/images/bom/hp-60mm-10w.png" alt="Haut-parleur 60mm 10W"><strong>Haut-parleurs Ø60mm 8Ω 10W</strong> — fixation carrée 4 trous — chez SmallCab</td><td>3</td><td><a href="https://www.google.com/search?q=haut+parleur+60mm+8+ohm+10w" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Son</td><td><strong>Câbles jack 3,5mm</strong> mâle-mâle</td><td>2</td><td><a href="https://www.google.com/search?q=cable+jack+3.5mm+male+male" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Contrôles</td><td><strong>Spinner Spin Trak</strong> — spinner optique arcade (volant) — chez SmallCab</td><td>1</td><td><a href="https://www.google.com/search?q=spinner+spintrak+arcade+smallcab" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Contrôles</td><td><img src="/images/bom/pedale-microswitch.png" alt="Pédale avec microswitch"><strong>Pédales</strong> de commande avec microswitch intégré — accélérateur / frein</td><td>2</td><td><a href="https://www.google.com/search?q=pedale+commande+au+pied+microswitch" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Contrôles</td><td><img src="/images/bom/levier-vitesse.png" alt="Levier de vitesse arcade"><strong>Levier de vitesse</strong> arcade — pommeau 8,5cm, fixation à vis, microswitchs intégrés</td><td>1</td><td><a href="https://www.google.com/search?q=levier+de+vitesse+arcade+microswitch" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Contrôles</td><td><strong>Boutons ronds</strong> pour micro-switch</td><td>4</td><td><a href="https://www.google.com/search?q=bouton+poussoir+rond+micro+switch" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Contrôles</td><td><strong>Boutons rectangulaires noirs</strong> pour micro-switch</td><td>4</td><td><a href="https://www.google.com/search?q=bouton+poussoir+rectangulaire+noir+micro+switch" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Contrôles</td><td><img src="/images/bom/capuchon-potentiometre.png" alt="Capuchon de potentiomètre"><strong>Capuchon de potentiomètre</strong> rouge — volume</td><td>1</td><td><a href="https://www.google.com/search?q=capuchon+potentiometre+rouge" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Électronique</td><td><strong>Module relais temporisé 5V</strong> — retard à l'enclenchement</td><td>1</td><td><a href="https://www.google.com/search?q=module+relais+temporise+5v+retard+enclenchement" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Électronique</td><td><strong>Moteur vibrant 5V</strong> — retour de force (rumble)</td><td>1</td><td><a href="https://www.google.com/search?q=moteur+vibrant+5v+vibration" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Électronique</td><td><strong>Résistance 100Ω</strong> — pour les LEDs</td><td>1</td><td><a href="https://www.google.com/search?q=resistance+100+ohms" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Câblage</td><td><strong>Câble RS-232 droit</strong> — liaison des compteurs</td><td>1</td><td><a href="https://www.google.com/search?q=cable+rs232+droit+male+femelle" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Câblage</td><td><strong>Rallonge USB</strong> + <strong>rallonge RJ45</strong></td><td>1+1</td><td><a href="https://www.google.com/search?q=rallonge+usb+%2B+rallonge+rj45" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Visserie</td><td>Vis métal <strong>2×10mm</strong>, <strong>2×6mm</strong> et <strong>2×(2,5×30mm)</strong> pour le ventilateur 12V</td><td>—</td><td><a href="https://www.google.com/search?q=vis+metal+2x10mm+2x6mm" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Fixation</td><td><strong>Patins Ø11mm</strong></td><td>4</td><td><a href="https://www.google.com/search?q=patins+11mm" target="_blank" rel="noopener">Rechercher</a></td></tr>
+</table>
+</details>
 
 Les fichiers .STL, les stickers, etc sont disponibles :
 
