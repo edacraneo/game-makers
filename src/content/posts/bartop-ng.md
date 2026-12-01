@@ -8,53 +8,45 @@ authors:
   - BudDevil
 featured: false
 feature: /images/2021/01/img44-5-1.JPG
-excerpt: Matériel Système - Raspberry Pi 3 ou 2. - Lot radiateurs pour PI. -
-  Carte SD. - 1 alimentation Meanwell RS-50-5. - Vis 2*6mm. - 1 interrupteur
-  220V. - Câbles 20 AWG. - 1 prise feme…
+excerpt: Notre version XXL de la mini Neo G' officielle avec un écran 8"
+  4/3 !
 visible: true
 ---
 ![](/images/2021/03/img01-54.JPG)
 
 ---
 
-> **Matériel Système**
-> \- Raspberry Pi 3 ou 2.
-> \- Lot radiateurs pour PI.
-> \- Carte SD.
-> \- 1 alimentation Meanwell RS-50-5.
-> \- Vis 2&#42;6mm.
-> \- 1 interrupteur 220V.
-> \- Câbles 20 AWG.
-> \- 1 prise femelle C14.
-> \- 1 rallonge micro SD.
+«Bartop Neo G'»
+Notre version XXL de la mini Neo G' officielle avec un écran 8" 4/3 !
 
----
-
-> **Matériel Image**
-> \- TFT 8" LCD + carte.
-> \- 1 Câble HDMI court.
-
----
-
-> **Matériel Divers**
-> \- Vis 2&#42;6mm.
-> \- Vis 3&#42;25mm.
-> \- 1 Joystick SANWA.
-> \- 4 boutons SANWA diam 24.
-> \- 2 boutons RAFI - 1.10.107.011/0205.
-> \- 1 capuchon de potentiomètre bleu/noir.
-
----
-
->
-> **Matériel Son**
-> \- 1 PAM 8403 avec potentiomètre.
-> \- 1 sortie jack.
-> \- 2 Mini Haut-parleurs 8 Ohms.
-
----
-
-La liste du matériel utilisé est disponible : [ici](https://drive.google.com/file/d/1HfPYQfcxKyMYDBKQFN92w4QxAyZm63ds/view?usp=sharing)
+<details class="gm-bom">
+<summary>📋 Voir la liste détaillée du matériel (BOM)</summary>
+<div>
+<table>
+<thead><tr><th>Catégorie</th><th>Composant &amp; Descriptif</th><th>Qté</th><th>Rechercher</th></tr></thead>
+<tbody>
+<tr><td>Système</td><td><strong>Raspberry Pi 3 modèle B</strong> 1 Go (ou Pi 2)</td><td>1</td><td><a href="https://www.google.com/search?q=raspberry+pi+3+modele+B" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Système</td><td><strong>Kit de radiateurs</strong> aluminium/cuivre pour Raspberry Pi</td><td>1 lot</td><td><a href="https://www.google.com/search?q=kit+radiateurs+raspberry+pi" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Système</td><td><strong>Carte microSD</strong> — système Recalbox</td><td>1</td><td><a href="https://www.google.com/search?q=carte+micro+sd+raspberry+pi" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Système</td><td><strong>Rallonge microSD</strong> — déporte le slot en façade</td><td>1</td><td><a href="https://www.google.com/search?q=rallonge+extension+micro+sd" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Alimentation</td><td><strong>Mean Well RS-50-5</strong> — alimentation à découpage 5V / 10A / 50W</td><td>1</td><td><a href="https://www.google.com/search?q=mean+well+RS-50-5+alimentation+5v" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Alimentation</td><td><strong>Prise IEC C14</strong> mâle à encastrer</td><td>1</td><td><a href="https://www.google.com/search?q=prise+IEC+C14+encastrable" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Alimentation</td><td><strong>Interrupteur à bascule KCD11</strong> — SPST 2 broches, ON/OFF, 10×15mm, 3A/250V</td><td>1</td><td><a href="https://www.google.com/search?q=interrupteur+bascule+KCD11+10x15mm+SPST" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Alimentation</td><td><strong>Câbles 20 AWG</strong> — section puissance</td><td>—</td><td><a href="https://www.google.com/search?q=cable+20+AWG" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Image</td><td><strong>Dalle TFT LCD 8" 4/3</strong> + carte contrôleur (entrées HDMI/VGA/AV)</td><td>1</td><td><a href="https://www.google.com/search?q=ecran+lcd+8+pouces+4%3A3+carte+controleur+hdmi+vga" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Image</td><td><strong>Câble HDMI court</strong> — liaison Pi → carte écran</td><td>1</td><td><a href="https://www.google.com/search?q=cable+hdmi+court+30cm" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Son</td><td>Module ampli <strong>PAM 8403</strong> stéréo 2×3W classe D + potentiomètre de volume</td><td>1</td><td><a href="https://www.google.com/search?q=PAM8403+module+ampli+potentiometre" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Son</td><td><strong>Haut-parleurs Ø40mm 8Ω 5W</strong> double aimant (ép. 18mm)</td><td>2</td><td><a href="https://www.google.com/search?q=haut+parleur+40mm+8+ohm+5w" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Son</td><td><strong>Prise jack 3,5mm stéréo</strong> chassis — sortie casque</td><td>1</td><td><a href="https://www.google.com/search?q=prise+jack+3.5mm+stereo+chassis" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Contrôles</td><td><strong>Joystick Sanwa JLF-TP-8YT</strong></td><td>1</td><td><a href="https://www.google.com/search?q=joystick+sanwa+JLF-TP-8YT" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Contrôles</td><td><strong>Boutons Sanwa Ø24mm</strong> (type OBSF-24)</td><td>4</td><td><a href="https://www.google.com/search?q=sanwa+bouton+OBSF-24" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Contrôles</td><td><strong>Boutons poussoirs RAFI 1.10.107.011/0301</strong> — rouges, 24V 0,1A, IP40</td><td>2</td><td><a href="https://www.google.com/search?q=RAFI+1.10.107.011%2F0301+bouton+poussoir" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Contrôles</td><td><strong>Capuchon de potentiomètre</strong> bleu/noir — bouton de volume</td><td>1</td><td><a href="https://www.google.com/search?q=capuchon+potentiometre+volume" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Visserie</td><td>Vis métal <strong>2×6mm</strong> et <strong>3×25mm</strong></td><td>—</td><td><a href="https://www.google.com/search?q=vis+metal+2x6mm+3x25mm" target="_blank" rel="noopener">Rechercher</a></td></tr>
+</tbody>
+</table>
+</div>
+</details>
 
 ---
 
