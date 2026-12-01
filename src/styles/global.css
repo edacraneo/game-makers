@@ -313,6 +313,32 @@ article > figure img,
   color: var(--color-neon-300);
 }
 
+/* Bloc BOM repliable */
+.gm-content details.gm-bom {
+  border: 1px solid var(--color-ink-700);
+  border-radius: 10px;
+  background: var(--color-ink-900);
+  margin: 1em 0;
+  overflow: hidden;
+}
+.gm-content details.gm-bom summary {
+  cursor: pointer;
+  padding: 0.8em 1.1em;
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+  letter-spacing: 0.04em;
+  color: var(--color-neon-300);
+  background: var(--color-ink-800);
+  user-select: none;
+}
+.gm-content details.gm-bom summary:hover { color: var(--color-neon-400); }
+.gm-content details.gm-bom > div { padding: 0.5em 1.1em 1.1em; overflow-x: auto; }
+.gm-content details.gm-bom td a {
+  color: var(--color-cyanx-300);
+  text-decoration: underline;
+}
+.gm-content details.gm-bom td a:hover { color: var(--color-neon-400); }
+
 /* scrollbar */
 ::-webkit-scrollbar { width: 10px; height: 10px; }
 ::-webkit-scrollbar-track { background: var(--color-ink-950); }

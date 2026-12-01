@@ -9,33 +9,36 @@ authors:
   - Frakasss
 featured: false
 feature: /images/2021/01/img38-3-1.JPG
-excerpt: Matériel Système - Raspberry Pi 3 ou 2. - 1 Kit VELLEMAN MK 191 - 1
-  POWERBOOST 1000 ou 500 - 1 Mini interrupteur - Vis 6x2mm - Vis 10x2mm - 1
-  Batterie LI-ION (6600 mah) - 2 Câble R…
+excerpt: Notre PONG est un petit projet, qui regroupe un peu l'électronique
+  et la 3D. Pour ceux qui veulent réaliser un kit assez simple ne demandant
+  pas de grosses compétences.
 visible: true
 ---
-> **Matériel Système**
-> \- Raspberry Pi 3 ou 2.
-> \- 1 Kit VELLEMAN MK 191
-> \- 1 POWERBOOST 1000 ou 500
-> \- 1 Mini interrupteur
-> \- Vis 6x2mm
-> \- Vis 10x2mm
-> \- 1 Batterie LI-ION (6600 mah)
-> \- 2 Câble RCA (jaune vidéo et rouge audio)
-> \- 1 Regulateur de tension DC DC LM2596S ajustable
-> \- 2 Aimants en néodyme 10x2mm
-> \- 2 Aimants en néodyme 10x5mm
-> \- 2 Câbles type "Mamba"
-> \- 1 LED 5v verte diam 3mm
-> \- 1 LED Clignotante 5v rouge diam 5mm
-> \- 2 résistances pour les Leds
-> \- Des connecteurs rapides
->
+«PONG»
+Notre PONG est un petit projet, qui regroupe un peu l'électronique et la 3D. Pour ceux qui veulent réaliser un kit assez simple ne demandant pas de grosses compétences.
 
----
-
-La liste du matériel utilisé est disponible : [ici](https://drive.google.com/file/d/1TZNy3vlWtxjaFdr3yjYmF9oQA3sucgSy/view?usp=sharing)
+<details class="gm-bom">
+<summary>📋 Voir la liste détaillée du matériel (BOM)</summary>
+<div>
+<table>
+<thead><tr><th>Catégorie</th><th>Composant &amp; Descriptif</th><th>Qté</th><th>Rechercher</th></tr></thead>
+<tbody>
+<tr><td>Électronique</td><td>Kit à souder <strong>Velleman MK191</strong> « Mini Pong » — jeu TV 2 joueurs, manettes à potentiomètre, sortie vidéo composite PAL/NTSC</td><td>1</td><td><a href="https://www.google.com/search?q=velleman+MK191+kit+pong" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Alimentation</td><td><strong>Adafruit PowerBoost 1000C</strong> — chargeur/boost LiPo 3,7V → 5V 1A, recharge micro-USB (ou modèle 500C)</td><td>1</td><td><a href="https://www.google.com/search?q=adafruit+powerboost+1000C" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Alimentation</td><td>Batterie Li-Ion <strong>3,7V 6600 mAh</strong> — pack cylindrique avec connecteur JST-PH 2 broches (Adafruit)</td><td>1</td><td><a href="https://www.google.com/search?q=batterie+lithium+3.7v+6600mah+JST" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Alimentation</td><td>Module abaisseur <strong>DC-DC LM2596S</strong> — réglable 1,25-35V / 3A max, réglé à 3,15V dans le projet</td><td>1</td><td><a href="https://www.google.com/search?q=module+LM2596+DC-DC+abaissable+regulateur" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Vidéo/Audio</td><td><strong>Prises RCA femelles</strong> pour façade — jaune (vidéo composite) + rouge (audio), câblées vers connecteur de la carte vidéo</td><td>2</td><td><a href="https://www.google.com/search?q=prise+RCA+femelle+montage+panneau" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Câblage</td><td><strong>Cordons spiralés</strong> type « Mamba » — câbles des 2 manettes</td><td>2</td><td><a href="https://www.google.com/search?q=cordon+spiral%C3%A9+cable+manette" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Câblage</td><td><strong>Connecteurs JST</strong> — raccordement des éléments déportés</td><td>—</td><td><a href="https://www.google.com/search?q=connecteur+JST" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Éclairage</td><td>LED verte <strong>5V Ø3mm</strong> + LED rouge <strong>clignotante 5V Ø5mm</strong> — LEDs d'état batterie déportées du PowerBoost</td><td>1 + 1</td><td><a href="https://www.google.com/search?q=led+5mm+clignotante+rouge+%2B+led+3mm+verte" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Éclairage</td><td><strong>Résistances</strong> pour les LEDs (~220-330Ω pour 5V)</td><td>2</td><td><a href="https://www.google.com/search?q=resistance+220+ohm+led" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Interrupteurs</td><td><strong>Mini interrupteur</strong> — sélection secteur / batterie</td><td>1</td><td><a href="https://www.google.com/search?q=mini+interrupteur+glissiere+SPDT" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Visserie</td><td>Vis plastique <strong>6×2mm</strong> et <strong>10×2mm</strong></td><td>—</td><td><a href="https://www.google.com/search?q=vis+plastique+6x2mm+10x2mm" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Fixation</td><td><strong>Aimants néodyme</strong> Ø10×2mm (×2) + Ø10×5mm (×2) — maintien des manettes sur le socle</td><td>4</td><td><a href="https://www.google.com/search?q=aimant+neodyme+10x2mm+10x5mm" target="_blank" rel="noopener">Rechercher</a></td></tr>
+</tbody>
+</table>
+</div>
+</details>
 
 ---
 
