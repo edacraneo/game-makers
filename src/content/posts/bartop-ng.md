@@ -41,7 +41,7 @@ Notre version XXL de la mini Neo G' officielle avec un écran 8" 4/3 !
 <tr><td>Contrôles</td><td><strong>Joystick Sanwa JLF-TP-8Y</strong></td><td>1</td><td><a href="https://www.google.com/search?q=joystick+sanwa+JLF-TP-8Y" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Contrôles</td><td><strong>Boutons Sanwa Ø24mm</strong> (type OBSF-24)</td><td>4</td><td><a href="https://www.google.com/search?q=sanwa+bouton+OBSF-24" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Contrôles</td><td><strong>Boutons poussoirs RAFI 1.10.107.011/0301</strong> — rouges, 24V 0,1A, IP40</td><td>2</td><td><a href="https://www.google.com/search?q=RAFI+1.10.107.011%2F0301+bouton+poussoir" target="_blank" rel="noopener">Rechercher</a></td></tr>
-<tr><td>Contrôles</td><td><strong>Capuchon de potentiomètre</strong> bleu/noir — bouton de volume</td><td>1</td><td><a href="https://www.google.com/search?q=capuchon+potentiometre+volume" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Contrôles</td><td><img src="/images/bom/capuchon-potentiometre.png" alt="Capuchon de potentiomètre"><strong>Capuchon de potentiomètre</strong> — bouton de volume, coloris assortis</td><td>1</td><td><a href="https://www.google.com/search?q=capuchon+potentiometre+volume" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Visserie</td><td>Vis métal <strong>2×6mm</strong> et <strong>3×25mm</strong></td><td>—</td><td><a href="https://www.google.com/search?q=vis+metal+2x6mm+3x25mm" target="_blank" rel="noopener">Rechercher</a></td></tr>
 </tbody>
 </table>

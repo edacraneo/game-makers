@@ -9,52 +9,41 @@ authors:
   - BudDevil
 featured: false
 feature: /images/2021/01/img105-1.JPG
-excerpt: Matériel Système - Raspberry Pi 3 - Lot radiateurs pour PI - Carte
-  micro SD - 1 alimentation 12V 3A/5V 3A - Câbles 20 AWG - 1 connecteur C14
-  femelle - 1 rallonge micro SD > Matéri…
+excerpt: C'est au tour de la mythique SEGA New Astro City sortie en 1993
+  au Japon, d'être miniaturisée en version "mini bartop" avec la collaboration
+  de Ian57 !
 visible: true
 ---
 ![](/images/2021/03/img105-2.JPG)
 
 ---
 
-> **Matériel Système**
-> \- Raspberry Pi 3
-> \- Lot radiateurs pour PI
-> \- Carte micro SD
-> \- 1 alimentation 12V 3A/5V 3A
-> \- Câbles 20 AWG
-> \- 1 connecteur C14 femelle
-> \- 1 rallonge micro SD
->
-
-> **Matériel Image**
-> \- 1 Ecran TFT SPI 2,8“
-> \- 1 LCD 9,7"
-> \- 1 Câble HDMI
->
-
-> **Matériel Son**
-> \- 2 Mini Haut-parleurs 4 ou 8 Ohms
-> \- 1 PAM 8403 avec potentiomètre
-> \- 1 sortie jack
->
-
-> **Matériel Divers**
-> \- 1 Joystick SANWA
-> \- 6 boutons SANWA diam 30 verts
-> \- 2 boutons SANWA diam 24 jaunes
-> \- 1 capuchon de potentiomètre noir
-> \- Vis 2&#42;10mm
-> \- Vis 2&#42;6mm
-> \- Patins
-> \- 1 interrupteur 220v
-> \- 1 ventilateur 40X40X20
->
-
----
-
-La liste du matériel utilisé est disponible : [ici](https://drive.google.com/file/d/16DX41xtrvqsEV2-BIlyXebpw_bzl11E8/view?usp=sharing) 
+<details class="gm-bom"><summary>📋 Voir la liste détaillée du matériel (BOM)</summary>
+<table>
+<tr><th>Catégorie</th><th>Composant &amp; Descriptif précis</th><th>Qté</th><th>Rechercher</th></tr>
+<tr><td>Système</td><td><strong>Raspberry Pi 3 modèle B+</strong></td><td>1</td><td><a href="https://www.google.com/search?q=raspberry+pi+3+modele+B%2B" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Système</td><td><strong>Kit de radiateurs</strong> pour Raspberry Pi</td><td>1 lot</td><td><a href="https://www.google.com/search?q=kit+radiateurs+raspberry+pi" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Système</td><td><strong>Carte microSD classe 10</strong> — système Recalbox</td><td>1</td><td><a href="https://www.google.com/search?q=carte+micro+sd+classe+10+raspberry" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Système</td><td><strong>Rallonge microSD TF-to-TF</strong> — déporte le slot</td><td>1</td><td><a href="https://www.google.com/search?q=rallonge+extension+micro+sd+TF" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Système</td><td><strong>Ventilateur 40×40×20mm 5V</strong></td><td>1</td><td><a href="https://www.google.com/search?q=ventilateur+40x40x20mm+5v" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Alimentation</td><td><strong>Alimentation arcade 5V 3A / 12V 3A</strong> à découpage — entrée 220V, bornier à vis</td><td>1</td><td><a href="https://www.google.com/search?q=alimentation+arcade+5v+3a+12v+3a" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Alimentation</td><td><strong>Embase secteur IEC C14</strong> — 3 broches, 10A/250V, fixation panneau 2 trous</td><td>1</td><td><a href="https://www.google.com/search?q=embase+iec+c14+10a+fixation+panneau" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Alimentation</td><td><strong>Câbles 20 AWG</strong> — section puissance</td><td>—</td><td><a href="https://www.google.com/search?q=cable+20+AWG" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Alimentation</td><td><img src="/images/bom/emi-filtre-c14.png" alt="Bloc filtre EMI + C14 + interrupteur"><strong>Bloc filtre EMI secteur</strong> — embase C14 + interrupteur + fusible intégrés, 10A/250V (type BSS2C-10A) — <em>amélioration V2</em></td><td>1</td><td><a href="https://www.google.com/search?q=filtre+EMI+embase+C14+interrupteur+10a+BSS2C" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Interrupteurs</td><td><img src="/images/bom/interrupteur-kcd11.png" alt="Interrupteur KCD11"><strong>Interrupteur à bascule KCD11</strong> — SPST 2 broches, ON/OFF, 10×15mm, 3A/250V — interrupteur général 220V</td><td>1</td><td><a href="https://www.google.com/search?q=interrupteur+bascule+KCD11+10x15mm+SPST" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Image</td><td><img src="/images/bom/lcd-9p7-1024x768.png" alt="Dalle LCD 9,7 pouces + contrôleur"><strong>Dalle LCD 9,7" 1024×768 4/3</strong> (LP097X02-SLAA / LTN097XL01-H01) + carte contrôleur HDMI/VGA + télécommande IR</td><td>1</td><td><a href="https://www.google.com/search?q=dalle+lcd+9.7+1024x768+LP097X02+controleur+hdmi" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Image</td><td><strong>Câble HDMI</strong> — Pi → carte contrôleur</td><td>1</td><td><a href="https://www.google.com/search?q=cable+hdmi+court" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Image</td><td><img src="/images/bom/tft-28-ili9341.png" alt="Module TFT SPI 2,8 pouces"><strong>Module TFT SPI 2,8" 240×320 tactile</strong> — contrôleur ILI9341/ST7789V, port série SPI — écran marquee</td><td>1</td><td><a href="https://www.google.com/search?q=module+tft+2.8+240x320+SPI+ILI9341+ST7789" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Son</td><td>Module ampli <strong>PAM 8403</strong> stéréo 2×3W classe D + potentiomètre de volume</td><td>1</td><td><a href="https://www.google.com/search?q=PAM8403+module+ampli+potentiometre" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Son</td><td><img src="/images/bom/hp-60mm-10w.png" alt="Haut-parleur 60mm 10W"><strong>Haut-parleurs Ø60mm 8Ω 10W</strong> — fixation carrée 4 trous — chez SmallCab</td><td>2</td><td><a href="https://www.google.com/search?q=haut+parleur+60mm+8+ohm+10w" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Contrôles</td><td><strong>Joystick Sanwa JLF-TP-8Y</strong></td><td>1</td><td><a href="https://www.google.com/search?q=joystick+sanwa+JLF-TP-8Y" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Contrôles</td><td><img src="/images/bom/bouton-sanwa-obsf30-vert.png" alt="Bouton Sanwa OBSF-30 vert"><strong>Boutons Sanwa OBSF-30</strong> verts Ø30mm</td><td>6</td><td><a href="https://www.google.com/search?q=sanwa+OBSF-30+vert" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Contrôles</td><td><strong>Boutons Seimitsu Ø24mm</strong> jaunes</td><td>2</td><td><a href="https://www.google.com/search?q=seimitsu+bouton+24mm+jaune" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Contrôles</td><td><img src="/images/bom/capuchon-potentiometre.png" alt="Capuchon de potentiomètre"><strong>Capuchon de potentiomètre</strong> noir — volume</td><td>1</td><td><a href="https://www.google.com/search?q=capuchon+potentiometre+volume+noir" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Visserie</td><td>Vis métal <strong>2×10mm</strong> et <strong>2×6mm</strong></td><td>—</td><td><a href="https://www.google.com/search?q=vis+metal+2x10mm+2x6mm" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Fixation</td><td><strong>Patins</strong> antidérapants</td><td>4</td><td><a href="https://www.google.com/search?q=patins+antiderapants" target="_blank" rel="noopener">Rechercher</a></td></tr>
+</table>
+</details>
 
 ---
 
