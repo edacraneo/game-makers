@@ -338,6 +338,14 @@ article > figure img,
   text-decoration: underline;
 }
 .gm-content details.gm-bom td a:hover { color: var(--color-neon-400); }
+.gm-content details.gm-bom td img {
+  display: inline-block;
+  height: 52px;
+  width: auto;
+  border-radius: 6px;
+  vertical-align: middle;
+  margin-right: 0.6em;
+}
 
 /* scrollbar */
 ::-webkit-scrollbar { width: 10px; height: 10px; }
