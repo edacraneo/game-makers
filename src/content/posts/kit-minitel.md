@@ -49,7 +49,7 @@ Vous pourrez trouver l'alim que nous utilisons [ici](/Dispatcher002.php).
 Ce module vous permettra de fixer ce que vous voulez à l'aide de colliers de serrage.
 ex: Splitter HDMI différent du notre, Alim plus grande, ...
 
-![](/images/2021/01/img03-1.PNG) ![](/images/2021/01/img04-1.png)
+![](/images/2021/01/img03-1_1.png) ![](/images/2021/01/img04-1.png)
 
 ---
 
@@ -66,7 +66,7 @@ _Comme le nom l'indique..._
 Ce module vous permettra de fixer ce que vous voulez à l'aide de colliers de serrage.
 _ex: Splitter HDMI différent du notre, Alim plus grande, ..._
 
-![](/images/2021/01/img05.PNG) ![](/images/2021/01/img06.PNG) ![](/images/2021/01/img07.PNG)
+![](/images/2021/01/img05_1.png) ![](/images/2021/01/img06_1.png) ![](/images/2021/01/img07_1.png)
 
 ---
 
@@ -82,7 +82,7 @@ _Une aération est prévue pour optimiser le refroidissement du système._
 Ce Module permet de fixer l'écran plat tout en respectant parfaitement l'aspect bombé d'origine du minitel.
 _Cette pièce a été conceptualisée par **Glook**._
 
-![](/images/2021/01/img09.PNG)
+![](/images/2021/01/img09_1.png)
 
 ---
 
@@ -100,7 +100,7 @@ _Cette pièce a été conceptualisée par **Glook**._
    \- 6 trous ø 30mm
    \- 2 trous ø 16mm pour les boutons "start" et "select"
 
-![](/images/2021/01/img10.PNG) ![](/images/2021/01/img11.PNG) ![](/images/2021/01/img12.png)
+![](/images/2021/01/img10_1.png) ![](/images/2021/01/img11_1.png) ![](/images/2021/01/img12.png)
 
 ---
 
@@ -154,8 +154,8 @@ _Les trous pour Rallonge carte SD et Prise C14 sont inclus systématiquement_
    \- Un emplacement Neutrik
 _Les trous pour Rallonge carte SD et Prise C14 sont inclus systématiquement_
 
-![](/images/2021/01/img13.PNG) ![](/images/2021/01/img14.png) ![](/images/2021/01/img15.PNG)
-![](/images/2021/01/img16.PNG) ![](/images/2021/01/img17.png) ![](/images/2021/01/img18.PNG)
+![](/images/2021/01/img13_1.png) ![](/images/2021/01/img14.png) ![](/images/2021/01/img15_1.png)
+![](/images/2021/01/img16_1.png) ![](/images/2021/01/img17.png) ![](/images/2021/01/img18_1.png)
 ![](/images/2021/01/img19.png) ![](/images/2021/01/img20.png) ![](/images/2021/01/img21.png)
 
 ---

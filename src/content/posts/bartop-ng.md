@@ -66,7 +66,7 @@ Nous attendons de pied ferme le mini Bartop Neo Geo annoncé par SNK, nous avons
 
 Nous avons voulu respecter au maximum la forme que les designers de chez SNK ont choisie, nous nous sommes aussi inspirés d'autres projets comme le design réalisé par Max7th, puis nous avons ajouté notre grain de sel.
 
-![](/images/2021/01/img02-2.png)
+![](/images/2021/01/img02-2_1.PNG)
 
 ---
 

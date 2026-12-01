@@ -34,7 +34,7 @@ La Game Boy DMG-001, dite FAT, est une console mythique : elle est robuste, mass
 Jouer la nuit, c'était un calvaire ! J'avais bien la loupe éclairante, mais son poids additionné à celui de la GB pesait sur mes poignets! Et quand je finissais par être bien installé pour encaisser quelques heures de jeu clandestin, ma mère débarquait et me confisquait la loupiotte!
 
 
-![](/images/2021/01/img02-11.JPG) ![](/images/2021/01/img03-9.JPG) ![](/images/2021/01/img04.JPG)
+![](/images/2021/01/img02-11.JPG) ![](/images/2021/01/img03-9.JPG) ![](/images/2021/01/Img04_1.JPG)
 
 AHHHH insupportable!!! Je réclame justice! Il est temps de remédier à ça grâce au site [Hand-Held Legend](https://handheldlegend.com/), où Kyle nous propose le Game Boy Backlight qui permet à la FAT d'avoir son écran rétroéclairé !
 
@@ -125,7 +125,7 @@ Muni de mon fer à souder, je dépose ensuite un peu d'étain sur trois pistes (
 Je place correctement mon _Game Boy DMG Bivert/Hex_ sur la PCB de la GameBoy pour que les broches relevées du connecteur soient positionnées en face des pistes du _Game Boy DMG Bivert/Hex_. Je dépose de l'étain dans les trois trous, puis je soude les deux broches en veillant à ce qu'il n'y ait pas de contact entre elles.
 Et pour finir, je soude le fil rouge fourni en faisant attention à ne pas déposer d’étain sur les broches qui se trouvent sous le GND.
 
-![](/images/2021/01/img26.png) ![](/images/2021/01/img27.PNG) ![](/images/2021/01/img28.PNG)
+![](/images/2021/01/img26_1.PNG) ![](/images/2021/01/img27.PNG) ![](/images/2021/01/img28.PNG)
 ![](/images/2021/01/img29.PNG) ![](/images/2021/01/img30-6.JPG) ![](/images/2021/01/img31-6.JPG)
 
 #### _Tests et remontage_

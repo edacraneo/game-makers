@@ -155,7 +155,7 @@ En jaune le bloc central qui contient toute l’électronique.
 
 #### Aperçu :
 
-![](/images/2021/01/img03-2.png) ![](/images/2021/01/img04-2.PNG) ![](/images/2021/01/img05-2.PNG)
+![](/images/2021/01/img03-2_1.PNG) ![](/images/2021/01/img04-2.PNG) ![](/images/2021/01/img05-2.PNG)
 ![](/images/2021/01/img06-3.PNG) ![](/images/2021/01/img07-3.PNG) ![](/images/2021/01/img08-3.PNG)
 
 ---
@@ -225,7 +225,7 @@ Et pour une finition parfaite, j'ajoute les bezels imprimés en bois, et une ant
 J’ai placé aussi deux pieds, en dessous, qui permettent le réglage en hauteur vers l’avant à l'aide d’un pas de vis. Il suffit de les faire tourner pour monter ou descendre
 
 ![](/images/2021/01/img21-1.PNG) ![](/images/2021/01/img22-1.PNG)
-![](/images/2021/01/img23.png) ![](/images/2021/01/img24.png)
+![](/images/2021/01/img23_1.PNG) ![](/images/2021/01/img24_1.PNG)
 
 ---
 

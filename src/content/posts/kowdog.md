@@ -29,7 +29,7 @@ Je complète ces éléments par les personnages que je dessine moi-même.
 
 ![](/images/2021/01/img01.PNG) ![](/images/2021/01/img02.PNG) ![](/images/2021/01/img03-1.PNG)
 
-![](/images/2021/01/img04-1.png)
+![](/images/2021/01/img04-1_1.PNG)
 
 ---
 

@@ -22,11 +22,11 @@ visible: true
 Dans la collection actuelle de jeux GAMEBUINO, il n'y a pas, ou peu de jeux de combat. Il n'y a pas beaucoup de jeux 2 joueurs non plus (uniquement PONG, à ma connaissance, qui a été développé par Rodot, le créateur de la console, et qui sert de base aux tutos d'apprentissage).
 Je me lance donc dans ce petit projet dont le principal atout sera de jouer à deux sur la même console!
 
-![](/images/2021/01/img08.png) ![](/images/2021/01/img03.PNG) ![](/images/2021/01/img04.PNG)
+![](/images/2021/01/img08_1.PNG) ![](/images/2021/01/img03.PNG) ![](/images/2021/01/img04.PNG)
 ![](/images/2021/01/img05.PNG) ![](/images/2021/01/img06.PNG) ![](/images/2021/01/img07.PNG)
 
-![](/images/2021/01/img14.png) ![](/images/2021/01/img09.PNG) ![](/images/2021/01/img10.PNG)
-![](/images/2021/01/img11.PNG) ![](/images/2021/01/img12.png) ![](/images/2021/01/img13.PNG)
+![](/images/2021/01/img14_1.PNG) ![](/images/2021/01/img09.PNG) ![](/images/2021/01/img10.PNG)
+![](/images/2021/01/img11.PNG) ![](/images/2021/01/img12_1.PNG) ![](/images/2021/01/img13.PNG)
 
 ---
 
@@ -36,9 +36,9 @@ Comme toujours, je commence avec les sprites, l'écran titre, les personnages. A
 Mais je fais le choix de rester sur la version simple du jeu, tout en préparant mon code à accepter ces autres options. Je crée deux modes de jeu: 1 et 2 joueurs, avec une petite IA pour le mode 1 joueur.
 Le Gameplay est simple (pas trop le choix, je n'ai que deux boutons pour le joueur 2, en mode deux joueurs): soit on attaque, soit on se protège, soit on ne fait rien. C'est souvent avec des Gameplay simples que les jeux sont les plus fun!
 
-![](/images/2021/01/img16.PNG) ![](/images/2021/01/img17.png) ![](/images/2021/01/img18.PNG)
+![](/images/2021/01/img16.PNG) ![](/images/2021/01/img17_1.PNG) ![](/images/2021/01/img18.PNG)
 
-![](/images/2021/01/img21.png) ![](/images/2021/01/img19.png) ![](/images/2021/01/img20.png)
+![](/images/2021/01/img21_1.PNG) ![](/images/2021/01/img19_1.PNG) ![](/images/2021/01/img20_1.PNG)
 
 ![](/images/2021/01/img15-1.PNG)
 
