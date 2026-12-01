@@ -30,6 +30,12 @@ Contenu éditable via le CMS (Sveltia) sur `/admin`.
 - La 1re image du corps identique à l'image à la une (`feature`) est dédupliquée à l'affichage (`EntryArticle.astro`) — `miniNN`/`imgNN` et suffixes `-N` Ghost reconnus comme même photo.
 - Fichiers sans `visible: false` sont publiés ; `featured: true` épingle sur l'accueil.
 
+## BOM (listes de matériel)
+
+- Les `.docx` de `../documents/` servent à reconstruire la liste de matériel de chaque article correspondant, un par un, **uniquement après validation explicite de l'utilisateur**.
+- Format : `<details class="gm-bom"><summary>📋 Voir la liste détaillée du matériel (BOM)</summary><table>` — 4 colonnes : Catégorie | Composant & Descriptif précis | Qté | Rechercher (lien de recherche Google pré-rempli, jamais de lien marchand).
+- Photos de composants : `public/images/bom/`, référencées par `<img src="/images/bom/xxx.png">` dans la cellule du composant (vignette 52px, zoomable). **Réutiliser systématiquement une photo existante quand le même composant apparaît dans un autre article.**
+
 ## Environnement
 
 Node.js n'est pas dans le PATH par défaut sous Git Bash : `export PATH="/c/Program Files/nodejs:$PATH"`.

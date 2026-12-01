@@ -9,55 +9,44 @@ authors:
   - BudDevil
 featured: false
 feature: /images/2021/01/img01.JPG
-excerpt: Matériel Système - Raspberry Pi 3 - Lot radiateurs pour PI - Carte
-  micro SD - 1 alimentation 12V 3A/5V 3A - Câbles 20 AWG - 1 connecteur C14
-  femelle - 1 rallonge micro SD > Matéri…
+excerpt: Nous réalisons cette fois un hommage à la mythique SEGA Aero City
+  sortie en juillet 1988 au Japon, en la transformant en version "mini
+  bartop".
 visible: true
 ---
 ![](/images/2021/03/img01-61.JPG)
 
 ---
 
-> **Matériel Système**
-> \- Raspberry Pi 3
-> \- Lot radiateurs pour PI
-> \- Carte micro SD
-> \- 1 alimentation 12V 3A/5V 3A
-> \- Câbles 20 AWG
-> \- 1 connecteur C14 femelle
-> \- 1 rallonge micro SD
->
-
-> **Matériel Image**
-> \- 1 LCD I2C
-> \- 1 LCD 9,7"
-> \- 1 Câble HDMI
->
-
-> **Matériel Son**
-> \- 2 Mini Haut-parleurs 4 ou 8 Ohms
-> \- 1 PAM 8403 avec potentiomètre
-> \- 1 sortie jack
->
-
-> **Matériel Divers**
-> \- 1 Joystick SANWA
-> \- 6 boutons SANWA diam 30
-> \- 1 capuchon de potentiomètre bleu/noir
-> \- Vis 2&#42;10mm
-> \- Vis 2&#42;6mm
-> \- Patins
-> \- 1 BAM Board
-> \- 1 interrupteur lumineux 5v
-> \- 2 interrupteurs métal
-> \- 2 Leds bleues
-> \- 1 ventilateur 40X40
-> \- 1 plexi sur mesure fumé
->
-
----
-
-La liste du matériel utilisé est disponible : [ici](https://drive.google.com/file/d/1QZ5vFzIVutqlJvgIRpkarysDOp05bQpu/view?usp=sharing)
+<details class="gm-bom"><summary>📋 Voir la liste détaillée du matériel (BOM)</summary>
+<table>
+<tr><th>Catégorie</th><th>Composant &amp; Descriptif précis</th><th>Qté</th><th>Rechercher</th></tr>
+<tr><td>Système</td><td><strong>Raspberry Pi 3 modèle B</strong></td><td>1</td><td><a href="https://www.google.com/search?q=raspberry+pi+3+modele+B" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Système</td><td><strong>Kit de radiateurs</strong> pour Raspberry Pi</td><td>1 lot</td><td><a href="https://www.google.com/search?q=kit+radiateurs+raspberry+pi" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Système</td><td><strong>Carte microSD</strong> — système Recalbox</td><td>1</td><td><a href="https://www.google.com/search?q=carte+micro+sd+raspberry+pi" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Système</td><td><strong>Rallonge microSD</strong> — déporte le slot</td><td>1</td><td><a href="https://www.google.com/search?q=rallonge+extension+micro+sd" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Système</td><td><strong>BAM! Board</strong> — carte de câblage rapide maison Game Makers</td><td>1</td><td>—</td></tr>
+<tr><td>Système</td><td><strong>Ventilateur 40×40mm</strong></td><td>1</td><td><a href="https://www.google.com/search?q=ventilateur+40x40mm+5v" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Alimentation</td><td><strong>Alimentation arcade 5V 3A / 12V 3A</strong> à découpage — entrée 220V, bornier à vis</td><td>1</td><td><a href="https://www.google.com/search?q=alimentation+arcade+5v+3a+12v+3a" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Alimentation</td><td><strong>Embase secteur IEC C14</strong> — 3 broches, 10A/250V, fixation panneau 2 trous</td><td>1</td><td><a href="https://www.google.com/search?q=embase+iec+c14+10a+fixation+panneau" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Alimentation</td><td><strong>Câbles 20 AWG</strong> — section puissance</td><td>—</td><td><a href="https://www.google.com/search?q=cable+20+AWG" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Interrupteurs</td><td><img src="/images/bom/bouton-power-metal-led.png" alt="Bouton power métal lumineux"><strong>Bouton-poussoir métal lumineux</strong> — symbole power, anneau LED bleu 5V — bouton Power du panel</td><td>1</td><td><a href="https://www.google.com/search?q=bouton+poussoir+metal+lumineux+led+bleu+symbole+power" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Interrupteurs</td><td><img src="/images/bom/boutons-metal-select-start.png" alt="Boutons métal SELECT START"><strong>Petits boutons-poussoirs métal</strong> (dôme argenté) — SELECT et START</td><td>2</td><td><a href="https://www.google.com/search?q=petit+bouton+poussoir+metal+dome" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Image</td><td><img src="/images/bom/lcd-9p7-1024x768.png" alt="Dalle LCD 9,7 pouces + contrôleur"><strong>Dalle LCD 9,7" 1024×768 4/3</strong> (LP097X02-SLAA / LTN097XL01-H01) + carte contrôleur HDMI/VGA + télécommande IR</td><td>1</td><td><a href="https://www.google.com/search?q=dalle+lcd+9.7+1024x768+LP097X02+controleur+hdmi" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Image</td><td><strong>Câble HDMI</strong> — Pi → carte contrôleur</td><td>1</td><td><a href="https://www.google.com/search?q=cable+hdmi+court" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Image</td><td><img src="/images/bom/lcd-1602-i2c.png" alt="LCD 16x2 I2C"><strong>Afficheur LCD 16×2 I2C</strong> — HD44780 + backpack PCF8574, rétroéclairage bleu — marquee infos jeux</td><td>1</td><td><a href="https://www.google.com/search?q=lcd+1602+16x2+i2c+PCF8574+bleu" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Image</td><td><strong>Plaque plexi fumée</strong> sur mesure — cache écran + mini LCD</td><td>1</td><td><a href="https://www.google.com/search?q=plaque+plexi+fume+decoupe+sur+mesure" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Son</td><td>Module ampli <strong>PAM 8403</strong> stéréo 2×3W classe D + potentiomètre de volume</td><td>1</td><td><a href="https://www.google.com/search?q=PAM8403+module+ampli+potentiometre" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Son</td><td><img src="/images/bom/hp-60mm-10w.png" alt="Haut-parleur 60mm 10W"><strong>Haut-parleurs Ø60mm 8Ω 10W</strong> — fixation carrée 4 trous</td><td>2</td><td><a href="https://www.google.com/search?q=haut+parleur+60mm+8+ohm+10w" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Son</td><td><img src="/images/bom/prise-jack-35.png" alt="Prise jack 3,5mm chassis"><strong>Prise jack 3,5mm stéréo</strong> chassis à écrou — sortie casque façade</td><td>1</td><td><a href="https://www.google.com/search?q=prise+jack+3.5mm+stereo+chassis" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Contrôles</td><td><strong>Joystick Sanwa JLF-TP-8Y</strong></td><td>1</td><td><a href="https://www.google.com/search?q=joystick+sanwa+JLF-TP-8Y" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Contrôles</td><td><strong>Boutons Sanwa OBSFS-30</strong> silencieux Ø30mm</td><td>6</td><td><a href="https://www.google.com/search?q=sanwa+OBSFS-30+bouton+30mm" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Contrôles</td><td><strong>Capuchon de potentiomètre</strong> bleu/noir — volume</td><td>1</td><td><a href="https://www.google.com/search?q=capuchon+potentiometre+volume" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Visserie</td><td>Vis métal <strong>2×10mm</strong> et <strong>2×6mm</strong></td><td>—</td><td><a href="https://www.google.com/search?q=vis+metal+2x10mm+2x6mm" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Fixation</td><td><strong>Patins</strong> antidérapants</td><td>4</td><td><a href="https://www.google.com/search?q=patins+antiderapants" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Fixation</td><td><strong>Aimants</strong> — maintien du carter</td><td>—</td><td><a href="https://www.google.com/search?q=aimant+neodyme" target="_blank" rel="noopener">Rechercher</a></td></tr>
+</table>
+</details>
 
 ---
 
