@@ -9,49 +9,44 @@ authors:
   - Frakasss
 featured: false
 feature: /images/2021/01/mini01-15.JPG
-excerpt: Matériel Système - Raspberry Pi 3 ou 2. - Lot radiateurs pour PI -
-  Carte SD - 1 Power Bank - 1 Ventilateur 20*20*10 5v - Vis 2*6mm - 1 Bouton 4
-  dpst - 3 câbles High speed USB 20 AW…
+excerpt: Le projet Big8" a vu le jour en coopération avec mon pote Frakasss;
+  de discussion en discussion, on a monté le projet ensemble.
 visible: true
 ---
 ![](/images/2021/03/img01-59.JPG)
 
 ---
 
-> **Matériel Système**
-> \- Raspberry Pi 3 ou 2.
-> \- Lot radiateurs pour PI
-> \- Carte SD
-> \- 1 Power Bank
-> \- 1 Ventilateur 20&#42;20&#42;10 5v
-> \- Vis 2&#42;6mm
-> \- 1 Bouton 4 dpst
-> \- 3 câbles High speed USB 20 AWG
-> \- Connecteur DC mâle + femelle
->
+«Big 8"»
+Le projet Big8" a vu le jour en coopération avec mon pote Frakasss; de discussion en discussion, on a monté le projet ensemble. Moi, en concepteur, ingénieur, chef de projet et technicien et lui en designer (comme les vrais, avec des idées irréalisables et tout!).
 
-> **Matériel Image**
-> \- TFT 8" LCD + carte
-> \- 1 Câble HDMI court
->
-
-> **Matériel Divers**
-> \- Vis 2&#42;6mm.
-> \- 1 Manette SNES usb mod 1
-> \- 1 Manette SNES usb mod 2
->
-
-> **Matériel Son**
-> \- 1 PAM 8403 avec potentiomètre
-> \- 3.5mm Mini Stereo Jack
-> \- Chassis Panel Mount Headphone
-> \- 1 Câble Jack 3.5
-> \- 2 Mini Haut-parleurs 8 Ohms
->
-
----
-
-La liste du matériel utilisé est disponible : [ici](https://drive.google.com/file/d/1sQz4Z-AQ6wk2CU3UldW5kQF1QjPcG4_H/view?usp=sharing)
+<details class="gm-bom">
+<summary>📋 Voir la liste détaillée du matériel (BOM)</summary>
+<div>
+<table>
+<thead><tr><th>Catégorie</th><th>Composant &amp; Descriptif</th><th>Qté</th><th>Rechercher</th></tr></thead>
+<tbody>
+<tr><td>Système</td><td><strong>Raspberry Pi 3 modèle B</strong> 1 Go (ou Pi 2)</td><td>1</td><td><a href="https://www.google.com/search?q=raspberry+pi+3+modele+B" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Système</td><td><strong>Kit de radiateurs</strong> pour Raspberry Pi</td><td>1 lot</td><td><a href="https://www.google.com/search?q=kit+radiateurs+raspberry+pi" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Système</td><td><strong>Carte microSD</strong> — système Recalbox</td><td>1</td><td><a href="https://www.google.com/search?q=carte+micro+sd+raspberry+pi" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Système</td><td><strong>Rallonge microSD</strong> — déporte le slot</td><td>1</td><td><a href="https://www.google.com/search?q=rallonge+extension+micro+sd" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Système</td><td><img src="/images/bom/ventilateur-20x20x10.png" alt="Ventilateur 20x20x10mm 5V"><strong>Ventilateur 20×20×10mm 5V</strong> — brushless 0,10A, connecteur 2 broches</td><td>1</td><td><a href="https://www.google.com/search?q=ventilateur+20x20x10mm+5v" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Alimentation</td><td><strong>Power bank iMuto X6 Pro</strong> ~30 000 mAh — sorties USB</td><td>1</td><td><a href="https://www.google.com/search?q=imuto+X6+pro+power+bank+30000mah" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Alimentation</td><td><strong>Câbles USB 20 AWG</strong> courts — section puissance</td><td>3</td><td><a href="https://www.google.com/search?q=cable+usb+20+awg+court" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Alimentation</td><td><img src="/images/bom/prise-dc-5521.png" alt="Embase DC femelle montage panneau"><strong>Embase DC femelle à écrou</strong> — jack 5,5×2,1mm montage panneau (+ fiche mâle)</td><td>1 paire</td><td><a href="https://www.google.com/search?q=embase+DC+5.5x2.1+montage+panneau+ecrou" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Interrupteurs</td><td><img src="/images/bom/interrupteur-4dpst.png" alt="Interrupteur bascule 4 broches DPST"><strong>Interrupteur à bascule DPST 4 broches</strong> — corps 19×13mm, cadre 21×15mm, ~6A/250V</td><td>1</td><td><a href="https://www.google.com/search?q=interrupteur+bascule+4+broches+DPST+19x13mm" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Image</td><td><img src="/images/bom/lcd-8p-4-3-controleur.png" alt="Dalle LCD 8 pouces 4/3 avec carte contrôleur et télécommande"><strong>Dalle TFT LCD 8" 4/3</strong> + carte contrôleur (entrées HDMI/VGA/AV) + télécommande IR</td><td>1</td><td><a href="https://www.google.com/search?q=ecran+lcd+8+pouces+4%3A3+carte+controleur+hdmi+vga" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Image</td><td><strong>Câble HDMI court</strong> — liaison Pi → carte écran</td><td>1</td><td><a href="https://www.google.com/search?q=cable+hdmi+court+30cm" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Son</td><td>Module ampli <strong>PAM 8403</strong> stéréo 2×3W classe D + potentiomètre</td><td>1</td><td><a href="https://www.google.com/search?q=PAM8403+module+ampli+potentiometre" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Son</td><td><img src="/images/bom/hp-8ohm-05w.png" alt="Mini haut-parleurs 8 ohms 0.5W"><strong>Mini haut-parleurs 8Ω 0,5W</strong> — membrane fine, câblés JST</td><td>2</td><td><a href="https://www.google.com/search?q=mini+haut+parleur+8+ohm+0.5w+jst" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Son</td><td><strong>Prise jack 3,5mm stéréo</strong> chassis — sortie casque</td><td>1</td><td><a href="https://www.google.com/search?q=prise+jack+3.5mm+stereo+chassis" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Son</td><td><strong>Câble jack 3,5mm</strong> mâle/mâle</td><td>1</td><td><a href="https://www.google.com/search?q=cable+jack+3.5mm+male+male" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Contrôles</td><td><strong>Manettes USB type SNES</strong> (modèles originaux, mod 1 et mod 2)</td><td>2</td><td><a href="https://www.google.com/search?q=manette+usb+snes+originale" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Visserie</td><td>Vis métal <strong>2×6mm</strong></td><td>—</td><td><a href="https://www.google.com/search?q=vis+metal+2x6mm" target="_blank" rel="noopener">Rechercher</a></td></tr>
+</tbody>
+</table>
+</div>
+</details>
 
 ---
 
