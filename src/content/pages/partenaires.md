@@ -9,7 +9,7 @@ excerpt: Un grand Merci à nos partenaires qui soutiennent nos différents proje
 Un **grand "Merci"** à nos partenaires qui soutiennent nos différents projets !
 Sans eux, nous ne serions pas là :
 
-<figure>
+<figure id="artcab">
 <a href="https://www.artcab.fr/">
 <div>
 <div>Hommage à Art'Cab (2015-2025)</div>

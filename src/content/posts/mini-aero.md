@@ -63,7 +63,7 @@ Les fichiers .STL, les stickers, etc  sont disponibles :
 
 Nous réalisons cette fois un hommage à la mythique **SEGA Aero City** sortie en juillet 1988 au Japon, en la transformant en version "mini bartop".
 
-Nous tenons à remercier [**Art'Cab**](https://www.artcab.fr/) pour nous avoir fourni le matériel "arcade" et bien plus encore, ainsi qu' [**Atomic City**](https://www.facebook.com/Atomic.City/) pour les fichiers d'excellente qualité qui nous ont permis de faire nos stickers.
+Nous tenons à remercier [**Art'Cab**](/partenaires#artcab) pour nous avoir fourni le matériel "arcade" et bien plus encore, ainsi qu' [**Atomic City**](https://www.facebook.com/Atomic.City/) pour les fichiers d'excellente qualité qui nous ont permis de faire nos stickers.
 
 ---
 

@@ -74,7 +74,7 @@ Ce jeu mythique nous a toujours passionné et reste indémodable ! C'était donc
 
 ![](/images/2021/01/The-proposed-OutRun-cabinet-car.png)
 
-Nous tenons à remercier **[Art'Cab](https://www.artcab.fr/)** pour nous avoir fourni une partie du matériel "arcade".
+Nous tenons à remercier **[Art'Cab](/partenaires#artcab)** pour nous avoir fourni une partie du matériel "arcade".
 
 ***
 
