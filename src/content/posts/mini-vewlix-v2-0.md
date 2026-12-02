@@ -9,54 +9,41 @@ authors:
   - BudDevil
 featured: false
 feature: /images/2021/01/img01-7.JPG
-excerpt: Matériel Système - Raspberry Pi 3 - Lot radiateurs pour PI - Lot
-  radiateurs pour PI - Carte micro SD - 1 alimentation 12V 3A/5V 3A - Câbles 20
-  AWG - 1 connecteur C14 femelle - 1 r…
+excerpt: "Mini Vewlix v2.0 : écran 9,7\", mini LCD I2C sur le fronton, sides
+  lumineuses bleues et relais SSR pour une alimentation 5V/12V unique — la
+  version aboutie de notre mini Vewlix."
 visible: true
 ---
-> **Matériel Système**
-> \- Raspberry Pi 3
-> \- Lot radiateurs pour PI
-> \- Carte micro SD
-> \- 1 alimentation 12V 3A/5V 3A
-> \- Câbles 20 AWG
-> \- 1 connecteur C14 femelle
-> \- 1 rallonge micro SD
->
+![](/images/2021/01/img01-7.JPG)
 
 ---
 
-> **Matériel Image**
-> \- 1 LCD I2C
-> \- LCD 9,7"
-> \- 1 Câble HDMI
->
-
----
-
-> **Matériel Son**
-> \- 2 Mini Haut-parleurs 4 ou 8 Ohms
-> \- 1 PAM 8403 avec potentiomètre
-> \- 1 sortie jack
-
----
-
-> Matériel Divers
-> \- 1 Joystick SANWA
-> \- 6 boutons SANWA diam 30
-> \- 1 capuchon de potentiomètre bleu/noir
-> \- Vis 2&#42;10mm
-> \- Vis 2&#42;6mm
-> \- Patins
-> \- 1 interrupteur lumineux 5v
-> \- 2 interrupteurs métal
-> \- 2 Leds bleues
-> \- 1 SSR 25 DD
-> \- 1 ventilateur 40X40
-
----
-
-
+<details class="gm-bom"><summary>📋 Voir la liste détaillée du matériel (BOM)</summary>
+<table>
+<tr><th>Catégorie</th><th>Composant &amp; Descriptif précis</th><th>Qté</th><th>Rechercher</th></tr>
+<tr><td>Système</td><td><img src="/images/bom/raspberry-pi-3b.png" alt="Raspberry Pi 3 B+"><strong>Raspberry Pi 3 modèle B+</strong> — alim et audio soudés sur les points de test (PP2/PP5, PP6/PP25/PP26)</td><td>1</td><td><a href="https://www.google.com/search?q=raspberry+pi+3+modele+B%2B" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Système</td><td><img src="/images/bom/radiateurs-pi.png" alt="Kit radiateurs"><strong>Kit de radiateurs</strong> pour Raspberry Pi</td><td>1 lot</td><td><a href="https://www.google.com/search?q=kit+radiateurs+raspberry+pi" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Système</td><td><img src="/images/bom/microsd-recalbox.png" alt="Carte microSD"><strong>Carte microSD</strong> — Recalbox (custom GPIO pour le LCD I2C)</td><td>1</td><td><a href="https://www.google.com/search?q=carte+micro+sd+raspberry+pi" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Système</td><td><img src="/images/bom/rallonge-microsd-tf.png" alt="Rallonge microSD"><strong>Rallonge microSD</strong> — accès à l'OS sans démontage</td><td>1</td><td><a href="https://www.google.com/search?q=rallonge+micro+sd+extension" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Système</td><td><img src="/images/bom/ventilateur-40x40x20.png" alt="Ventilateur 40mm"><strong>Ventilateur 40×40×7mm 5V</strong></td><td>1</td><td><a href="https://www.google.com/search?q=ventilateur+40x40x7mm+5v" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Alimentation</td><td><img src="/images/bom/alim-arcade-5v-12v.png" alt="Alimentation arcade 5V 12V"><strong>Alimentation arcade 5V/3A + 12V/3A</strong> « chez SmallCab » — réglée sur 5,15V, le 12V alimente l'écran via le SSR</td><td>1</td><td><a href="https://www.google.com/search?q=alimentation+arcade+5v+3a+12v+3a" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Alimentation</td><td><img src="/images/bom/embase-iec-c14.png" alt="Embase IEC C14"><strong>Embase secteur IEC C14</strong> — connecteur C14 femelle</td><td>1</td><td><a href="https://www.google.com/search?q=embase+secteur+iec+c14+femelle" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Alimentation</td><td><img src="/images/bom/ssr-25dd.png" alt="Relais SSR"><strong>Relais statique SSR-25 DD</strong> — commute le 12V de l'écran dès que le 5V passe (bouton power)</td><td>1</td><td><a href="https://www.google.com/search?q=relais+statique+ssr-25+dd" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Câblage</td><td><img src="/images/bom/fil-20awg.png" alt="Fil 20 AWG"><strong>Fil 20 AWG</strong> + connecteurs Dupont (GPIO) + colliers de serrage</td><td>—</td><td><a href="https://www.google.com/search?q=fil+20+awg+connecteurs+dupont" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Image</td><td><img src="/images/bom/lcd-9p7-1024x768.png" alt="Dalle LCD 9,7 pouces + contrôleur"><strong>Dalle LCD 9,7" 1024×768 4/3</strong> (LP097X02-SLAA / LTN097XL01-H01) + carte contrôleur HDMI/VGA + télécommande IR</td><td>1</td><td><a href="https://www.google.com/search?q=dalle+lcd+9.7+1024x768+LP097X02+controleur+hdmi" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Image</td><td><img src="/images/bom/cable-hdmi-plat.png" alt="Câble HDMI"><strong>Câble HDMI</strong> — Pi → carte contrôleur</td><td>1</td><td><a href="https://www.google.com/search?q=cable+hdmi+court" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Image</td><td><img src="/images/bom/lcd-1602-i2c.png" alt="Mini LCD I2C"><strong>Mini LCD I2C 1602</strong> — fronton : logo Game Makers animé + infos jeux (pins 2/3/5/6)</td><td>1</td><td><a href="https://www.google.com/search?q=ecran+lcd+1602+i2c+raspberry" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Son</td><td><img src="/images/bom/pam-8403.png" alt="Ampli PAM 8403"><img src="/images/bom/capuchon-potentiometre.png" alt="Capuchon potentiomètre"><strong>Module ampli PAM 8403</strong> + potentiomètre + <strong>capuchon bleu/noir</strong></td><td>1</td><td><a href="https://www.google.com/search?q=module+ampli+pam+8403+potentiometre" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Son</td><td><img src="/images/bom/prise-jack-35.png" alt="Prise jack 3,5 stéréo à écrou"><strong>Prise jack 3,5mm stéréo chassis à écrou</strong> — sortie casque</td><td>1</td><td><a href="https://www.google.com/search?q=prise+jack+3.5mm+stereo+chassis+ecrou" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Son</td><td><img src="/images/bom/hp-60mm-10w.png" alt="Haut-parleur 60mm 10W"><strong>Haut-parleurs Ø60mm 8Ω 10W</strong> — fixation carrée 4 trous — chez SmallCab</td><td>2</td><td><a href="https://www.google.com/search?q=haut+parleur+60mm+8+ohm+10w" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Contrôles</td><td><img src="/images/bom/joystick-sanwa-jlf-tp-8y.png" alt="Joystick Sanwa JLF-TP-8Y"><strong>Joystick Sanwa JLF-TP-8Y</strong> « chez SmallCab »</td><td>1</td><td><a href="https://www.google.com/search?q=joystick+sanwa+JLF-TP-8Y" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Contrôles</td><td><strong>6 boutons Seimitsu Ø30mm</strong> gris clair pourtour noir « chez SmallCab »</td><td>6</td><td><a href="https://www.google.com/search?q=bouton+seimitsu+30mm+gris+pourtour+noir" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Contrôles</td><td><img src="/images/bom/bouton-power-metal-led.png" alt="Bouton power lumineux"><strong>Interrupteur lumineux 5V</strong> — bouton power métal, LED 5V intégrée (sans résistance)</td><td>1</td><td><a href="https://www.google.com/search?q=interrupteur+lumineux+5v+bouton+metal+led" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Contrôles</td><td><img src="/images/bom/boutons-metal-select-start.png" alt="Boutons métal"><strong>2 interrupteurs métal</strong> — boutons Start + Select</td><td>2</td><td><a href="https://www.google.com/search?q=bouton+poussoir+metal+start+select+arcade" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Éclairage</td><td><strong>2 LEDs bleues 5V</strong> + résistance 180Ω — sides lumineuses, reliées aux GPIO du Pi</td><td>2</td><td><a href="https://www.google.com/search?q=led+bleue+5v+resistance+180+ohm" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Visserie</td><td><img src="/images/bom/vis-metal.png" alt="Vis métal"><img src="/images/bom/patins.png" alt="Patins"><strong>Vis métal 2×10mm + 2×6mm</strong> + <strong>patins</strong> + colle forte</td><td>—</td><td><a href="https://www.google.com/search?q=vis+metal+2x10mm+2x6mm+patins" target="_blank" rel="noopener">Rechercher</a></td></tr>
+</table>
+</details>
 
 **Présentation du projet :**
 
