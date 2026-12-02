@@ -36,9 +36,8 @@ visible: true
 <tr><td>Visserie</td><td><img src="/images/bom/vis-metal.png" alt="Vis métal">Vis métal <strong>6×2mm</strong> (fixation Pi) + vis courtes (ventilateur) + colle forte</td><td>—</td><td><a href="https://www.google.com/search?q=vis+metal+6x2mm" target="_blank" rel="noopener">Rechercher</a></td></tr>
 </table>
 </details>
----
 
-#### Présentation
+---
 
 La Neo Geo....c'est LA console mythique que tout le monde a rêvé un jour d'avoir dans son salon ! Une réédition plutôt ratée a été réalisée il y a quelques années avec un concept plutôt sympa : Une console portable que l'on peut insérer dans un boitier quasiment identique à celui d'origine, pour jouer sur sa TV avec des sticks !
 Malheureusement, les fans ont été déçus par l'émulation qui est loin d'être réussie et la qualité générale du produit plutôt basse.
