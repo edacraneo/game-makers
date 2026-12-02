@@ -9,58 +9,38 @@ authors:
   - Frakasss
 featured: false
 feature: /images/2021/01/mini01-9.JPG
-excerpt: Matériel Système - Raspberry Pi 3 ou 2. - Lot radiateurs pour PI. -
-  Carte micro SD. - 1 alimentation Meanwell RS-25-5. - Câbles 20 AWG. - Power
-  Bank IMUTO 30 000 mah. - 1 connecteu…
+excerpt: "Mini bartop Star Wars autonome : Raspberry Pi 3, écran tactile 5\" et
+  batterie iMuto 30 000mAh pour 8h de jeu — un design sobre façon Stormtrooper."
 visible: true
 ---
 ![](/images/2021/03/img01-53.JPG)
 
 ---
 
-> **Matériel Système**
-> \- Raspberry Pi 3 ou 2.
-> \- Lot radiateurs pour PI.
-> \- Carte micro SD.
-> \- 1 alimentation Meanwell RS-25-5.
-> \- Câbles 20 AWG.
-> \- Power Bank IMUTO 30 000 mah.
-> \- 1 connecteur DC femelle.
-> \- 1 rallonge micro SD.
-> \- 1 ventilateur 5v.
-
----
-
-> **Matériel Image**
-> \- TFT 5" 800X480.
-> \- 1 Câble HDMI fpv souple
-
----
-
->  **Matériel Son**
-> \- 1 PAM 8403 avec potentiomètre
-> \- 1 sortie jack
-> \- 2 Mini Haut-parleurs 4 ou 8 Ohms
-
----
-
-> **Matériel Divers**
-> \- 1 Joystick SANWA
-> \- 1 Tige noire pour Joystick
-> \- 6 boutons SANWA diam 24
-> \- 2 boutons RAFI - 1.10.107.011/0205
-> \- 1 capuchon de potentiomètre blanc/noir
-> \- Vis 2&#42;10mm
-> \- Vis 2&#42;6mm
-> \- Patins
-> \- 1 interrupteur 220V
-> \- 1 interrupteur 3 positions 220V
-
----
-
-La liste du matériel utilisé est disponible : [ici](https://drive.google.com/file/d/1sks0IMkqF04G4YpOY9d3xgPqhGFUaR8b/view?usp=sharing)
-
----
+<details class="gm-bom"><summary>📋 Voir la liste détaillée du matériel (BOM)</summary>
+<table>
+<tr><th>Catégorie</th><th>Composant &amp; Descriptif précis</th><th>Qté</th><th>Rechercher</th></tr>
+<tr><td>Système</td><td><img src="/images/bom/raspberry-pi-3b.png" alt="Raspberry Pi 3 B+"><strong>Raspberry Pi 3 modèle B+</strong> — alim et audio soudés directement (PP2/PP5, PP6/PP25/PP26)</td><td>1</td><td><a href="https://www.google.com/search?q=raspberry+pi+3+modele+B%2B" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Système</td><td><img src="/images/bom/radiateurs-pi.png" alt="Kit radiateurs"><strong>Kit de radiateurs</strong> pour Raspberry Pi</td><td>1 lot</td><td><a href="https://www.google.com/search?q=kit+radiateurs+raspberry+pi" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Système</td><td><img src="/images/bom/microsd-recalbox.png" alt="Carte microSD"><strong>Carte microSD</strong> — Recalbox</td><td>1</td><td><a href="https://www.google.com/search?q=carte+micro+sd+raspberry+pi" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Système</td><td><img src="/images/bom/rallonge-microsd-tf.png" alt="Rallonge microSD"><strong>Rallonge microSD</strong> — lecteur de carte accessible sans démontage</td><td>1</td><td><a href="https://www.google.com/search?q=rallonge+micro+sd+extension" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Système</td><td><img src="/images/bom/ventilateur-40x40x20.png" alt="Ventilateur 40mm"><strong>Ventilateur 40×40×7mm 5V</strong></td><td>1</td><td><a href="https://www.google.com/search?q=ventilateur+40x40x7mm+5v" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Alimentation</td><td><img src="/images/bom/alim-meanwell-rs25.png" alt="Mean Well RS-25-5"><strong>Alimentation Mean Well RS-25-5</strong> — 5V / 5A : fonctionnement secteur + recharge de la batterie</td><td>1</td><td><a href="https://www.google.com/search?q=mean+well+rs-25-5+alimentation+5v" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Alimentation</td><td><img src="/images/bom/powerbank-imuto.png" alt="Power bank iMuto"><strong>Power bank iMuto X6 Pro 30 000mAh</strong> — 2 sorties USB 3,5A/2,5A — démontée : batteries + carte de gestion d'énergie + mini LCD</td><td>1</td><td><a href="https://www.google.com/search?q=power+bank+imuto+x6+pro+30000mah" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Alimentation</td><td><img src="/images/bom/prise-dc-5521.png" alt="Connecteur DC femelle"><strong>Connecteur DC femelle 5,5/2,1mm</strong> — prise d'alimentation externe</td><td>1</td><td><a href="https://www.google.com/search?q=connecteur+dc+femelle+5.5x2.1+panel+mount" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Interrupteurs</td><td><img src="/images/bom/interrupteur-onoffon.png" alt="Interrupteur ON-OFF-ON"><strong>Interrupteur à bascule ON-OFF-ON</strong> ×2 — 6 broches DPDT ~21,5×15mm 10A : sélecteur Batterie/Off/Secteur + interrupteur batterie</td><td>2</td><td><a href="https://www.google.com/search?q=interrupteur+bascule+on+off+on+6+broches+dpdt+10a" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Câblage</td><td><img src="/images/bom/fil-20awg.png" alt="Fil 20 AWG"><strong>Fil 20 AWG</strong> + connecteurs Dupont (GPIO) + colliers de serrage</td><td>—</td><td><a href="https://www.google.com/search?q=fil+20+awg+connecteurs+dupont" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Image</td><td><img src="/images/bom/ecran-5-geeekpi.png" alt="Écran GeeekPi 5 pouces"><strong>Écran TFT 5" tactile 800×480</strong> — GeeekPi, alimenté via le câble HDMI</td><td>1</td><td><a href="https://www.google.com/search?q=geeekpi+ecran+5+pouces+hdmi+800x480+tactile" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Image</td><td><img src="/images/bom/flat-hdmi-fpv.png" alt="Câble HDMI FPV plat"><strong>Câble HDMI FPV plat</strong> — connecteurs A2 + A1</td><td>1</td><td><a href="https://www.google.com/search?q=cable+hdmi+fpv+plat+a2+a1" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Son</td><td><img src="/images/bom/pam-8403.png" alt="Ampli PAM 8403"><img src="/images/bom/capuchon-potentiometre.png" alt="Capuchon potentiomètre"><strong>Module ampli PAM 8403</strong> + potentiomètre + <strong>capuchon blanc/noir</strong></td><td>1</td><td><a href="https://www.google.com/search?q=module+ampli+pam+8403+potentiometre" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Son</td><td><img src="/images/bom/jack-3-5-chassis.png" alt="Prise jack 3,5 chassis"><strong>Prise jack 3,5mm chassis</strong> — sortie casque</td><td>1</td><td><a href="https://www.google.com/search?q=prise+jack+3.5mm+chassis+panel+mount" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Son</td><td><img src="/images/bom/hp-3w-8ohm.png" alt="Mini haut-parleurs 3W 8 ohms"><strong>2 mini haut-parleurs 3W 8Ω</strong> — 28×31×15mm</td><td>2</td><td><a href="https://www.google.com/search?q=mini+haut+parleur+3w+8+ohm+28x31mm" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Contrôles</td><td><img src="/images/bom/joystick-sanwa-jlf-tp-8y.png" alt="Joystick Sanwa JLF-TP-8Y"><img src="/images/bom/tige-sanwa.png" alt="Tige joystick"><strong>Joystick Sanwa JLF-TP-8Y</strong> « chez SmallCab » + <strong>tige allongée</strong> (à peindre en noir)</td><td>1</td><td><a href="https://www.google.com/search?q=joystick+sanwa+jlf-tp-8y+tige+allongee" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Contrôles</td><td><img src="/images/bom/seimitsu-24-blanc.png" alt="Boutons Seimitsu 24mm blanc"><strong>6 boutons Seimitsu Ø24mm blancs pourtour noir</strong> « chez SmallCab »</td><td>6</td><td><a href="https://www.google.com/search?q=bouton+seimitsu+24mm+blanc+pourtour+noir" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Contrôles</td><td><strong>2 boutons RAFI 1.10.107.011/0205</strong> — blancs, placés dans le bezel</td><td>2</td><td><a href="https://www.google.com/search?q=RAFI+1.10.107.011%2F0205+bouton+poussoir+blanc" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Visserie</td><td><img src="/images/bom/vis-metal.png" alt="Vis métal"><img src="/images/bom/patins.png" alt="Patins"><strong>Vis métal 2×10mm + 2×6mm</strong> + <strong>patins</strong> + colle forte</td><td>—</td><td><a href="https://www.google.com/search?q=vis+metal+2x10mm+2x6mm+patins" target="_blank" rel="noopener">Rechercher</a></td></tr>
+</table>
+</details>
 
 Les fichiers .STL, les stickers, etc sont disponibles :
 
