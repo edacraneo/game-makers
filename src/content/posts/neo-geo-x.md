@@ -37,7 +37,7 @@ visible: true
 </table>
 </details>
 
----
+**Présentation**
 
 La Neo Geo....c'est LA console mythique que tout le monde a rêvé un jour d'avoir dans son salon ! Une réédition plutôt ratée a été réalisée il y a quelques années avec un concept plutôt sympa : Une console portable que l'on peut insérer dans un boitier quasiment identique à celui d'origine, pour jouer sur sa TV avec des sticks !
 Malheureusement, les fans ont été déçus par l'émulation qui est loin d'être réussie et la qualité générale du produit plutôt basse.
