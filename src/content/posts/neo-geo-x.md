@@ -8,9 +8,9 @@ authors:
   - BudDevil
 featured: false
 feature: /images/2021/01/img01-5.JPG
-excerpt: Matériel Prérequis - 1 Extension RJ45 - 1 Raspberry pi3 B+ - 1
-  Ventilateur 40x40x7mm - 1 Micro switch 12mm - 1 Lot de radiateurs - 1 Slot
-  micro SD femelle - 1 Connecteur DC 4mmX1.7…
+excerpt: Une Neo Geo X, la console mythique, modernisée avec un Raspberry Pi 3 B+
+  - ventilation, alimentation dédiée, port RJ45 et connectique d'origine exploitée
+  au maximum.
 visible: true
 ---
 ![](/images/2021/01/img01-5.JPG)
