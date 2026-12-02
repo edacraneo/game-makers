@@ -57,9 +57,7 @@ Les fichiers .STL, les stickers, etc  sont disponibles :
 
 ![](https://files.cults3d.com/uploaders/13841606/illustration-file/91d42c01-578b-4dbb-9eb7-3c2612000847/0_large.JPG)
 
----
 
-## Présentation du projet :
 
 Nous réalisons cette fois un hommage à la mythique **SEGA Aero City** sortie en juillet 1988 au Japon, en la transformant en version "mini bartop".
 

@@ -47,9 +47,7 @@ Les fichiers .STL , les stickers , etc sont disponibles :
 
 ![](https://files.cults3d.com/uploaders/13841606/illustration-file/e7efe582-495a-42bd-8594-c0f4d3d1bc56/img38_large.JPG)
 
----
 
-#### Présentation du projet :
 
 Des jeux ? Ce n'est pas ce qui manque à la maison ! Je remarque tout de même que les enfants s'éclatent particulièrement bien sur le PONG, mais jouer avec des manettes Xbox ou autre c'est pas le top pour ne pas dire un sacrilège !
 

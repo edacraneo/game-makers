@@ -67,7 +67,6 @@ Les fichiers .STL, les stickers, etc sont disponibles :
 
 &lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;
 
-## Présentation du projet :
 
 La borne originale OutRun a fait un véritable carton à sa sortie en 1986 au japon !
 Ce jeu mythique nous a toujours passionné et reste indémodable ! C'était donc normal de lui rendre un hommage digne de ce nom en réalisant une version "mini" équipée de quelques gadgets plutôt sympa !

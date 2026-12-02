@@ -30,9 +30,7 @@ Nous nous sommes focalisés sur les différentes phases qui entourent le Raspber
 
 Nous avons ensuite cherché un moyen de simplifier au maximum toutes ces étapes, une solution nous est alors parue évidente...
 
----
 
-#### Présentation du projet :
 
 **"PCB"** signifie Printed Circuit Board, en Français un circuit imprimé ! C'est le meilleur choix selon nous pour simplifier un peu plus la fabrication de nos bartops.
 Pour ça nous avons réfléchi et posé nos idées, nous en avons gardé certaines, jeté d'autres.... puis nous avons rédigé un cahier des charges en respectant ces maîtres mots : **simple, pratique, rapide**.

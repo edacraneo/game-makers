@@ -27,9 +27,7 @@ visible: true
 > \- Pistolet à colle
 >
 
----
 
-#### Présentation
 
 La Game Boy Advance est la meilleure de la série grâce à son ergonomie exemplaire! Sa prise en main est naturelle et sa croix multidirectionnelle est fantastique.
 Maiiisss ! Son écran est loin d'être aussi top que celui des GBA SP équipées du fameux écran AGS-101...Heureusement, Il existe un mod pour perfectionner la console et la rendre "PERFECT"

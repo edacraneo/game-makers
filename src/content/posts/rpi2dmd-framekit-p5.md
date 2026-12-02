@@ -43,9 +43,7 @@ Les fichiers .STL, les stickers, etc  sont disponibles :
 
 ![](https://files.cults3d.com/uploaders/13841606/illustration-file/015b73fb-68cf-4b16-b76d-cf726b446673/youtube-video-gif_large.gif)
 
----
 
-#### Présentation du projet :
 
 La **RpiTe@m** est très active dans le milieu de "l'arcade", elle réalise des projets incroyables et hors du commun !
 

@@ -53,9 +53,7 @@ Les fichiers .STL, les stickers, etc  sont disponibles :
 
 ![](https://files.cults3d.com/uploaders/13841606/illustration-file/b21e1055-15e8-4310-bea8-8f5508437e48/4j2sul_large.gif)
 
----
 
-## Présentation du projet :
 
 
 C'est au tour de la mythique **SEGA New Astro City** sortie en 1993 au Japon, d'être miniaturisée en version "mini bartop" avec la collaboration de **Ian57** !

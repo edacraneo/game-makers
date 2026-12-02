@@ -61,9 +61,7 @@ Les fichiers .STL, les stickers, etc sont disponibles :
 
 ![](https://files.cults3d.com/uploaders/13841606/illustration-file/634e121a-570e-44dc-907b-f7eb5aaaa659/0_large.JPG)
 
----
 
-## Présentation du projet
 
 La miniaturisation est de rigueur en cette « rétro-période », je pense à la mini NES, la mini Atari, la mini Mégadrive et la future miniSNES ! Il manquait donc un truc…quelque chose qui nous démangeait depuis un moment et qui finalement se révèle complémentaire ! Une mini TV, Rétroooo ! Évidemment …
 

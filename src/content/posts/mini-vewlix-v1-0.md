@@ -56,9 +56,7 @@ visible: true
 > \- 2 interrupteurs métal
 >
 
----
 
-#### Présentation du projet :
 
 Réalisation d'une Vewlix en version mini bartop.
 Nous étions tombés sur des photos d'un modèle coréen qui nous en a mis plein les yeux ! Malheureusement pour nous, ces modèles sont indisponibles pour l'EU, impossible de les commander ! Tant pis, nous allons le réaliser nous-mêmes !

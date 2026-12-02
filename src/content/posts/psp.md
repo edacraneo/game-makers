@@ -31,9 +31,7 @@ visible: true
 <tr><td>Divers</td><td><img src="/images/bom/vis-metal.png" alt="Vis métal">Vis métal <strong>6×2mm</strong> (carter) + <strong>colliers de serrage</strong> + colle chaude</td><td>—</td><td><a href="https://www.google.com/search?q=vis+metal+6x2mm+colliers+serrage" target="_blank" rel="noopener">Rechercher</a></td></tr>
 </table>
 </details>
----
 
-#### Présentation
 
 Lors d'une expédition à la déchèterie, je suis tombé sur l'un des premiers modèles de Playstation (SCPH-1001) dans un sale état. Triste fin pour cette console...?
 Je ne crois pas, il est temps de lui donner une seconde vie.
