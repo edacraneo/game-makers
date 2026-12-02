@@ -33,6 +33,8 @@ visible: true
 </details>
 
 
+**Présentation**
+
 Lors d'une expédition à la déchèterie, je suis tombé sur l'un des premiers modèles de Playstation (SCPH-1001) dans un sale état. Triste fin pour cette console...?
 Je ne crois pas, il est temps de lui donner une seconde vie.
 

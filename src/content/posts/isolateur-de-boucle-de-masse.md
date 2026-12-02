@@ -17,6 +17,8 @@ visible: true
 
 
 
+**Présentation du projet :**
+
 Le son analogique des raspberry Pi n'a pas très bonne réputation, des parasites perturbent la qualité du signal et on se retrouve souvent avec un bourdonnement désagréable. Certains de ces parasites sont dus à l'effet boucle de masse qui se produit lorsque l'on branche le Raspberry Pi et l'amplificateur sur la même alimentation.
 
 Fatalité ? mais non !

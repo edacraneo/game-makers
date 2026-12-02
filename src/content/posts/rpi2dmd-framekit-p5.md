@@ -45,6 +45,8 @@ Les fichiers .STL, les stickers, etc  sont disponibles :
 
 
 
+**Présentation du projet :**
+
 La **RpiTe@m** est très active dans le milieu de "l'arcade", elle réalise des projets incroyables et hors du commun !
 
 Cette fois, c'est avec leur [**rpi2DMD**](http://www.neo-arcadia.com/forum/viewtopic.php?f=14&t=66819) qu'on en a pris plein les yeux ...La question ne s'est même pas posée...il nous en fallait absolument un !

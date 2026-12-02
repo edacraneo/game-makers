@@ -58,6 +58,8 @@ visible: true
 
 
 
+**Présentation du projet :**
+
 Nous n'étions pas complètement satisfaits de la première version de notre mini Vewlix. Nous avons donc révisé notre concept initial et échangé quelques nouvelles idées pour aboutir à une nouvelle version : la 2.0.
 Je vous laisse découvrir les améliorations que nous lui avons apportées....!
 

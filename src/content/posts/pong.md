@@ -49,6 +49,8 @@ Les fichiers .STL , les stickers , etc sont disponibles :
 
 
 
+**Présentation du projet :**
+
 Des jeux ? Ce n'est pas ce qui manque à la maison ! Je remarque tout de même que les enfants s'éclatent particulièrement bien sur le PONG, mais jouer avec des manettes Xbox ou autre c'est pas le top pour ne pas dire un sacrilège !
 
 Il est donc temps de rendre un hommage à la première console sur laquelle j'ai pu découvrir ce type de jeux, une console PONG! En fouillant sur le net, j'ai découvert qu'il existait des kits électroniques DIY de TENNIS.
