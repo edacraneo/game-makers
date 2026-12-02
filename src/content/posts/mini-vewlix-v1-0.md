@@ -9,54 +9,36 @@ authors:
   - Frakasss
 featured: false
 feature: /images/2021/01/img01-6.JPG
-excerpt: Matériel Système - Raspberry Pi 3 ou 2. - Lot radiateurs pour PI -
-  Carte micro SD - 1 alimentation Meanwell RS-25-5 - Câbles 20 AWG - 1
-  connecteur DC femelle - 1 rallonge micro SD…
+excerpt: "Notre première mini Vewlix en version bartop : Raspberry Pi 3, écran
+  LCD 8\" et design fidèle à la borne Taito — le projet qui a lancé la v2.0."
 visible: true
 ---
 ![](/images/2021/03/img01-50.JPG)
 
 ---
 
-> **Matériel Système**
-> \- Raspberry Pi 3 ou 2.
-> \- Lot radiateurs pour PI
-> \- Carte micro SD
-> \- 1 alimentation Meanwell RS-25-5
-> \- Câbles 20 AWG
-> \- 1 connecteur DC femelle
-> \- 1 rallonge micro SD
->
-
----
-
-> **Matériel Image**
-> \- LCD 8"
-> \- 1 Câble HDMI
->
-
----
-
-> **Matériel Son**
-> \- 1 PAM 8403 avec potentiomètre
-> \- 1 sortie jack
-> \- 2 Mini Haut-parleurs 4 ou 8 Ohms 
->
-
----
-
-> **Matériel Divers**
-> \- 1 Joystick SANWA
-> \- 6 boutons SANWA diam 24
-> \- 1 capuchon de potentiomètre blanc/noir
-> \- Vis 2&#42;10mm
-> \- Vis 2&#42;6mm
-> \- Patins
-> \- 1 interrupteur lumineux 5v
-> \- 2 interrupteurs métal
->
-
-
+<details class="gm-bom"><summary>📋 Voir la liste détaillée du matériel (BOM)</summary>
+<table>
+<tr><th>Catégorie</th><th>Composant &amp; Descriptif précis</th><th>Qté</th><th>Rechercher</th></tr>
+<tr><td>Système</td><td><img src="/images/bom/raspberry-pi-3b.png" alt="Raspberry Pi 3"><strong>Raspberry Pi 3 modèle B</strong> — alim et audio soudés sur les points de test (PP2/PP5, PP6/PP25/PP26)</td><td>1</td><td><a href="https://www.google.com/search?q=raspberry+pi+3+modele+B" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Système</td><td><img src="/images/bom/radiateurs-pi.png" alt="Kit radiateurs"><strong>Kit de radiateurs</strong> pour Raspberry Pi</td><td>1 lot</td><td><a href="https://www.google.com/search?q=kit+radiateurs+raspberry+pi" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Système</td><td><img src="/images/bom/microsd-recalbox.png" alt="Carte microSD"><strong>Carte microSD</strong> — Recalbox</td><td>1</td><td><a href="https://www.google.com/search?q=carte+micro+sd+raspberry+pi" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Système</td><td><img src="/images/bom/rallonge-microsd-tf.png" alt="Rallonge microSD"><strong>Rallonge microSD</strong> — accès à l'OS sans démontage</td><td>1</td><td><a href="https://www.google.com/search?q=rallonge+micro+sd+extension" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Alimentation</td><td><img src="/images/bom/alim-meanwell-rs25.png" alt="Mean Well RS-25-5"><strong>Alimentation Mean Well RS-25-5</strong> — 5V / 5A</td><td>1</td><td><a href="https://www.google.com/search?q=mean+well+rs-25-5+alimentation+5v" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Alimentation</td><td><img src="/images/bom/connecteur-dc-5521-femelle.png" alt="Connecteur DC femelle 5,5/2,1"><strong>Connecteur DC femelle 5,5/2,1mm</strong> — prise d'alimentation externe</td><td>1</td><td><a href="https://www.google.com/search?q=connecteur+dc+femelle+5.5x2.1+panel+mount" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Câblage</td><td><img src="/images/bom/fil-20awg.png" alt="Fil 20 AWG"><strong>Fil 20 AWG</strong> + connecteurs Dupont (GPIO) + colliers de serrage</td><td>—</td><td><a href="https://www.google.com/search?q=fil+20+awg+connecteurs+dupont" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Image</td><td><img src="/images/bom/lcd-8p-4-3-controleur.png" alt="Dalle LCD 8 pouces + contrôleur"><strong>Dalle LCD 8" 4/3</strong> + carte contrôleur HDMI</td><td>1</td><td><a href="https://www.google.com/search?q=dalle+lcd+8+pouces+4+3+controleur+hdmi" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Image</td><td><img src="/images/bom/cable-hdmi-plat.png" alt="Câble HDMI"><strong>Câble HDMI</strong> — Pi → carte contrôleur</td><td>1</td><td><a href="https://www.google.com/search?q=cable+hdmi+court" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Son</td><td><img src="/images/bom/pam-8403.png" alt="Ampli PAM 8403"><img src="/images/bom/capuchon-potentiometre.png" alt="Capuchon potentiomètre"><strong>Module ampli PAM 8403</strong> + potentiomètre + <strong>capuchon blanc/noir</strong></td><td>1</td><td><a href="https://www.google.com/search?q=module+ampli+pam+8403+potentiometre" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Son</td><td><img src="/images/bom/socle-jack-35-coupure.png" alt="Socle jack 3,5 stéréo à coupure"><strong>Socle jack 3,5mm stéréo avec coupure (CA017)</strong> — sortie casque, coupe les haut-parleurs à l'insertion</td><td>1</td><td><a href="https://www.google.com/search?q=socle+jack+3.5mm+stereo+coupure+CA017" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Son</td><td><img src="/images/bom/hp-60mm-10w.png" alt="Haut-parleur 60mm 10W"><strong>Mini haut-parleurs 4/8Ω</strong> « chez SmallCab »</td><td>2</td><td><a href="https://www.google.com/search?q=haut+parleur+60mm+8+ohm+10w" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Contrôles</td><td><img src="/images/bom/joystick-sanwa-jlf-tp-8y.png" alt="Joystick Sanwa JLF-TP-8Y"><strong>Joystick Sanwa JLF-TP-8Y</strong> « chez SmallCab »</td><td>1</td><td><a href="https://www.google.com/search?q=joystick+sanwa+JLF-TP-8Y" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Contrôles</td><td><img src="/images/bom/bouton-sanwa-obsf24.png" alt="Bouton Sanwa OBSF-24"><strong>6 boutons Sanwa Ø24mm</strong> (type OBSF-24) « chez SmallCab »</td><td>6</td><td><a href="https://www.google.com/search?q=sanwa+bouton+OBSF-24" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Contrôles</td><td><img src="/images/bom/bouton-power-metal-led.png" alt="Bouton power métal lumineux"><strong>Bouton-poussoir métal lumineux</strong> — symbole power, anneau LED bleu 5V — bouton Power du panel Ø16mm</td><td>1</td><td><a href="https://www.google.com/search?q=bouton+poussoir+metal+lumineux+led+bleu+symbole+power+16mm" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Contrôles</td><td><img src="/images/bom/interrupteur-metal-16.png" alt="Interrupteur métal 16mm"><strong>2 interrupteurs métal Ø16mm</strong> — boutons Start + Select</td><td>2</td><td><a href="https://www.google.com/search?q=bouton+poussoir+metal+start+select+arcade" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Visserie</td><td><img src="/images/bom/vis-metal.png" alt="Vis métal"><img src="/images/bom/patins.png" alt="Patins"><strong>Vis métal 2×10mm + 2×6mm</strong> + <strong>patins</strong> + colle forte</td><td>—</td><td><a href="https://www.google.com/search?q=vis+metal+2x10mm+2x6mm+patins" target="_blank" rel="noopener">Rechercher</a></td></tr>
+</table>
+</details>
 
 **Présentation du projet :**
 
