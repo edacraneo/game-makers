@@ -41,7 +41,7 @@ visible: true
 <tr><td>Contrôles</td><td><img src="/images/bom/bouton-seimitsu-24.png" alt="Bouton Seimitsu 24mm jaune"><strong>Boutons Seimitsu Ø24mm</strong> jaunes</td><td>2</td><td><a href="https://www.google.com/search?q=seimitsu+bouton+24mm+jaune" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Contrôles</td><td><img src="/images/bom/capuchon-potentiometre.png" alt="Capuchon de potentiomètre"><strong>Capuchon de potentiomètre</strong> noir — volume</td><td>1</td><td><a href="https://www.google.com/search?q=capuchon+potentiometre+volume+noir" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Visserie</td><td><img src="/images/bom/vis-metal.png" alt="Vis métal">Vis métal <strong>2×10mm</strong> et <strong>2×6mm</strong></td><td>—</td><td><a href="https://www.google.com/search?q=vis+metal+2x10mm+2x6mm" target="_blank" rel="noopener">Rechercher</a></td></tr>
-<tr><td>Fixation</td><td><strong>Patins</strong> antidérapants</td><td>4</td><td><a href="https://www.google.com/search?q=patins+antiderapants" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Fixation</td><td><img src="/images/bom/patins.png" alt="Patins antidérapants"><strong>Patins</strong> antidérapants</td><td>4</td><td><a href="https://www.google.com/search?q=patins+antiderapants" target="_blank" rel="noopener">Rechercher</a></td></tr>
 </table>
 </details>
 
