@@ -80,7 +80,7 @@ Nous tenons à remercier **[Art'Cab](https://www.artcab.fr/)** pour nous avoir f
 
 ## Le Design :
 
-Inspiré d’une création antérieure signée [CircuitBeard](https://circuitbeard.co.uk/2017/08/28/tomy-turnin-turbo-dashboard-outrun-arcade/) gardons les traits spécifiques de la borne en la réduisant au maximum.
+Inspiré d’une création antérieure signée [CircuitBeard](https://circuitbeard.co.uk/2017/08/28/tomy-turnin-turbo-dashboard-outrun-arcade/), nous avons décidé de garder les traits spécifiques de la borne en la réduisant au maximum.
 Le but est de conserver une bonne ergonomie avec de bonnes proportions !
 Pas facile à réaliser en conservant un bon angle de vision mais nous pensons avoir trouvé le bon compromis !
 
