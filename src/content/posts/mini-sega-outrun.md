@@ -198,18 +198,6 @@ C'est la PCB principale, la Master Board est alimentée par du 5V à travers le 
 
 ***
 
-**&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;**
-
-**[Attention] - Corrections à apporter sur deux PCB  :**
-
-Sur les photos ci-dessus les connecteurs JST (blancs et rectangulaires) des PCB nommées : "D\~SUB-Inside" et "Controls" sont dans le mauvais sens. Il est donc impératif de les positionner dans l'autre sens comme sur les photos ci-dessous.
-
-![](/images/2021/07/erreur.jpg) ![](/images/2021/07/eazeza.png)
-
-**&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;**
-
-***
-
 ## Les Stickers :
 
 Nous avons réalisé et reproduit des stickers sur adobe Illustrator, avec l'aide de Ian57, nous avons réussi à sortir des planches de grande qualité voici quelques exemples et tests que nous avons réalisé :
