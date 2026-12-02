@@ -42,7 +42,7 @@ Le projet Big8" a vu le jour en coopération avec mon pote Frakasss; de discussi
 <tr><td>Son</td><td><img src="/images/bom/prise-jack-35.png" alt="Prise jack 3,5mm chassis"><strong>Prise jack 3,5mm stéréo</strong> chassis à écrou — sortie casque</td><td>1</td><td><a href="https://www.google.com/search?q=prise+jack+3.5mm+stereo+chassis" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Son</td><td><strong>Câble jack 3,5mm</strong> mâle/mâle</td><td>1</td><td><a href="https://www.google.com/search?q=cable+jack+3.5mm+male+male" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Contrôles</td><td><strong>Manettes USB type SNES</strong> (modèles originaux, mod 1 et mod 2)</td><td>2</td><td><a href="https://www.google.com/search?q=manette+usb+snes+originale" target="_blank" rel="noopener">Rechercher</a></td></tr>
-<tr><td>Visserie</td><td>Vis métal <strong>2×6mm</strong></td><td>—</td><td><a href="https://www.google.com/search?q=vis+metal+2x6mm" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Visserie</td><td><img src="/images/bom/vis-metal.png" alt="Vis métal">Vis métal <strong>2×6mm</strong></td><td>—</td><td><a href="https://www.google.com/search?q=vis+metal+2x6mm" target="_blank" rel="noopener">Rechercher</a></td></tr>
 </tbody>
 </table>
 </div>

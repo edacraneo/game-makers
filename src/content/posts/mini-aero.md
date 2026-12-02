@@ -43,7 +43,7 @@ visible: true
 <tr><td>Contrôles</td><td><img src="/images/bom/joystick-sanwa-jlf-tp-8y.png" alt="Joystick Sanwa JLF-TP-8Y"><strong>Joystick Sanwa JLF-TP-8Y</strong></td><td>1</td><td><a href="https://www.google.com/search?q=joystick+sanwa+JLF-TP-8Y" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Contrôles</td><td><strong>Boutons Sanwa OBSFS-30</strong> silencieux Ø30mm</td><td>6</td><td><a href="https://www.google.com/search?q=sanwa+OBSFS-30+bouton+30mm" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Contrôles</td><td><img src="/images/bom/capuchon-potentiometre.png" alt="Capuchon de potentiomètre"><strong>Capuchon de potentiomètre</strong> — volume, coloris assortis</td><td>1</td><td><a href="https://www.google.com/search?q=capuchon+potentiometre+volume" target="_blank" rel="noopener">Rechercher</a></td></tr>
-<tr><td>Visserie</td><td>Vis métal <strong>2×10mm</strong> et <strong>2×6mm</strong></td><td>—</td><td><a href="https://www.google.com/search?q=vis+metal+2x10mm+2x6mm" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Visserie</td><td><img src="/images/bom/vis-metal.png" alt="Vis métal">Vis métal <strong>2×10mm</strong> et <strong>2×6mm</strong></td><td>—</td><td><a href="https://www.google.com/search?q=vis+metal+2x10mm+2x6mm" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Fixation</td><td><strong>Patins</strong> antidérapants</td><td>4</td><td><a href="https://www.google.com/search?q=patins+antiderapants" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Fixation</td><td><strong>Aimants</strong> — maintien du carter</td><td>—</td><td><a href="https://www.google.com/search?q=aimant+neodyme" target="_blank" rel="noopener">Rechercher</a></td></tr>
 </table>

@@ -49,7 +49,7 @@ visible: true
 <tr><td>Connectique</td><td><img src="/images/bom/rallonge-usb-double.png" alt="Rallonge double USB panel mount"><strong>Rallonge double USB type mount</strong> — 2 ports façade</td><td>1</td><td><a href="https://www.google.com/search?q=rallonge+double+usb+panel+mount" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Connectique</td><td><img src="/images/bom/rallonge-usb-mount.png" alt="Rallonge USB panel mount"><strong>Rallonges USB</strong> type mount, fixation par vis</td><td>2</td><td><a href="https://www.google.com/search?q=rallonge+usb+male+femelle" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Connectique</td><td><img src="/images/bom/rallonge-rj45.png" alt="Rallonge RJ45 panel mount"><strong>Rallonge RJ45 type mount</strong> CAT5, fixation par vis</td><td>1</td><td><a href="https://www.google.com/search?q=rallonge+rj45+panel+mount" target="_blank" rel="noopener">Rechercher</a></td></tr>
-<tr><td>Visserie</td><td>Vis métal <strong>2×10mm</strong> et <strong>2×6mm</strong> + connecteurs rapides + colle sans solvant</td><td>—</td><td><a href="https://www.google.com/search?q=vis+metal+2x10mm+2x6mm" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Visserie</td><td><img src="/images/bom/vis-metal.png" alt="Vis métal">Vis métal <strong>2×10mm</strong> et <strong>2×6mm</strong> + connecteurs rapides + colle sans solvant</td><td>—</td><td><a href="https://www.google.com/search?q=vis+metal+2x10mm+2x6mm" target="_blank" rel="noopener">Rechercher</a></td></tr>
 </table>
 </details>
 
