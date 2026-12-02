@@ -85,7 +85,7 @@ Le câblage du joystick et des boutons sera réalisé avec des connecteurs AMP :
 #### Le bezel
 
 Le Bezel permettra d'adapter le TFT tout en respectant l'aspect Bombé du minitel, qui était équipé d'un écran cathodique à l'origine.
-Même principe, j'ai récupéré le [Bezel](/projets/bartop-minitel-v1/) créé par Glook. Je l'ai imprimé en deux étapes pour assurer le coup, et ai réussi à le faire en un seul bloc.
+Même principe, j'ai récupéré le Bezel créé par Glook. Je l'ai imprimé en deux étapes pour assurer le coup, et ai réussi à le faire en un seul bloc.
 
 Je teste la mise en place sur le minitel, et tout est parfait !
 
