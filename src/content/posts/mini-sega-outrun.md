@@ -9,16 +9,15 @@ authors:
   - Frakasss
   - Ian57
   - eLLuiGi
-featured: false
 feature: /images/2021/01/IMG_20210108_215400-1.jpg
-excerpt: Hommage à la borne de course SEGA OutRun — spinner, pédales,
-  levier de vitesse, compteurs rétroéclairés et moteur vibrant dans une
-  version miniaturisée.
+excerpt: Hommage à la borne de course SEGA OutRun — spinner, pédales, levier de vitesse, compteurs rétroéclairés et moteur vibrant dans une version miniaturisée.
+featured: false
 visible: true
 ---
+
 ![](/images/2021/01/IMG_20210108_215400.jpg)
 
----
+***
 
 <details class="gm-bom"><summary>📋 Voir la liste détaillée du matériel (BOM)</summary>
 <table>
@@ -62,7 +61,7 @@ visible: true
 
 Les fichiers .STL, les stickers, etc sont disponibles :
 
-[**Mini Sega OutRun**](https://cults3d.com/fr/mod%C3%A8le-3d/jeu/mini-sega-outrun)
+**[Mini Sega OutRun](https://cults3d.com/fr/mod%C3%A8le-3d/jeu/mini-sega-outrun)**
 
 ![](https://video.cults3d.com/o8Qck1kWJVKhqP_4_2OdzRBASjM&#x3D;/516x516/https://files.cults3d.com/uploaders/13841606/illustration-file/01396ace-97e0-4f0f-b930-d106d45fea1e/1.gif)
 
@@ -70,20 +69,18 @@ Les fichiers .STL, les stickers, etc sont disponibles :
 
 ## Présentation du projet :
 
-
 La borne originale OutRun a fait un véritable carton à sa sortie en 1986 au japon !
 Ce jeu mythique nous a toujours passionné et reste indémodable ! C'était donc normal de lui rendre un hommage digne de ce nom en réalisant une version "mini" équipée de quelques gadgets plutôt sympa !
 
 ![](/images/2021/01/The-proposed-OutRun-cabinet-car.png)
 
-Nous tenons à remercier [**Art'Cab**](https://www.artcab.fr/) pour nous avoir fourni une partie du matériel "arcade".
+Nous tenons à remercier **[Art'Cab](https://www.artcab.fr/)** pour nous avoir fourni une partie du matériel "arcade".
 
----
+***
 
 ## Le Design :
 
-
-Nous gardons les traits spécifiques de la borne en la réduisant au maximum.
+Inspiré d’une création antérieure signée [CircuitBeard](https://circuitbeard.co.uk/2017/08/28/tomy-turnin-turbo-dashboard-outrun-arcade/) gardons les traits spécifiques de la borne en la réduisant au maximum.
 Le but est de conserver une bonne ergonomie avec de bonnes proportions !
 Pas facile à réaliser en conservant un bon angle de vision mais nous pensons avoir trouvé le bon compromis !
 
@@ -94,12 +91,11 @@ _Quelques esquisses lors de la conception :_
 ![](/images/2021/01/118891950_316996536392085_5271924129227419090_n.png) ![](/images/2021/01/118989134_316996636392075_2446723675487059411_n.png) ![](/images/2021/01/uhwn.png)
 ![](/images/2021/01/118901595_316996873058718_4816131958026644737_o.jpg) ![](/images/2021/01/118875857_316996773058728_4587502347773123324_o.jpg) ![](/images/2021/01/118915855_316996963058709_7082512252174723488_o.jpg)
 
----
+***
 
 Nous avons quelques idées pour améliorer l'expérience en jeu comme :
 
 ## La Breeze :
-
 
 Une des nouveautés que nous avons voulu absolument ajouter ! Mais c'est quoi la Breeze au fait ?
 
@@ -109,7 +105,7 @@ Une des nouveautés que nous avons voulu absolument ajouter ! Mais c'est quoi la
 ![](/images/2021/01/118936239_316996699725402_7463597922935286672_o-1.png) ![](/images/2021/01/118889114_316996593058746_2392723968081668172_o-1.png)
 ![](/images/2021/01/51T8mKkhrwL._AC_.jpg) ![](/images/2021/01/41pzLLPoN-L._AC_.jpg)
 
----
+***
 
 ## Vibrations au freinage :
 
@@ -117,10 +113,9 @@ Une des nouveautés que nous avons voulu absolument ajouter ! Mais c'est quoi la
 
 ![](/images/2021/01/51Cuv-YWenL._SL1001_.jpg)
 
----
+***
 
 ## La structure :
-
 
 \- Elle se compose de plusieurs parties dont le "corps" est la principale pièce, la plus grosse et la plus longue à imprimer. Il aura fallu 5 jours en 0,2 mm avec un taux de remplissage à 30% !
 
@@ -133,10 +128,9 @@ _Le Corps ci-dessous :_
 ![](/images/2021/01/IMG_20201108_220829.jpg) ![](/images/2021/01/IMG_20201108_220842.jpg)
 ![](/images/2021/01/IMG_20201108_220858_1.jpg) ![](/images/2021/01/IMG_20201108_220906.jpg)
 
----
+***
 
 ## L'impression des différentes pièces :
-
 
 \- J'utilise du PLA noir de qualité avec un remplissage de 30%, 2 épaisseurs de coque.
 
@@ -146,20 +140,19 @@ _Le Corps ci-dessous :_
 ![](/images/2021/01/20201111_144249.jpg) ![](/images/2021/01/20201111_144310.jpg)
 ![](/images/2021/01/20201111_144333.jpg) ![](/images/2021/01/20201111_144412.jpg)
 
----
+***
 
 **&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;**
 
 ## Assemblage des pièces 3D:
 
-**Un petit guide de montage a été réalisé** &gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;**[ici](/montage-global-borne-outrun/)&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;**
+**Un petit guide de montage a été réalisé** &gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;[**ici**](/montage-global-borne-outrun/)**&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;**
 
 **&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;**
 
----
+***
 
 ## Conception de 5 PCB :
-
 
 Afin de faciliter la fabrication de notre mini OutRun, nous avons réalisé 5 PCB :
 
@@ -171,22 +164,20 @@ Afin de faciliter la fabrication de notre mini OutRun, nous avons réalisé 5 PC
 
 ![](/images/2021/03/IMG_20201023_173702.jpg) ![](/images/2021/01/IMG_20201023_173712-1.jpg)
 
----
+***
 
 **Principe de fonctionnement :**
 
 La simplicité même ! Il suffit de plug les nappes de câbles JST sur les différentes PCB jusqu'à la Master Board qui est elle-même pluggée sur les ports GPIO du Raspberry Pi.
 
-
 On active ensuite l'option GPIO=1 dans le Recalbox.conf et le tour est joué !
-
 
 ![](/images/2021/01/IMG_20201023_174308.jpg) ![](/images/2021/01/IMG_20201023_174310.jpg)
 ![](/images/2021/01/IMG_20201023_174314.jpg) ![](/images/2021/01/IMG_20201023_174318.jpg)
 
 ![](/images/2021/01/IMG_20201023_174926-1.jpg) ![](/images/2021/01/IMG_20201023_174943-1.jpg) ![](/images/2021/01/IMG_20201023_174949-1.jpg)
 
----
+***
 
 **OutRun Master Board  (OMB) :**
 
@@ -204,22 +195,21 @@ C'est la PCB principale, la Master Board est alimentée par du 5V à travers le 
 
 ![](/images/2021/01/IMG_20201023_173841-2.jpg) ![](/images/2021/01/IMG_20201023_173846-2.jpg)
 
----
+***
 
 **&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;**
 
-**\[Attention\] - Corrections à apporter sur deux PCB  :**
+**[Attention] - Corrections à apporter sur deux PCB  :**
 
-Sur les photos ci-dessus les connecteurs JST (blancs et rectangulaires) des PCB nommées : "D~SUB-Inside" et "Controls" sont dans le mauvais sens. Il est donc impératif de les positionner dans l'autre sens comme sur les photos ci-dessous.
+Sur les photos ci-dessus les connecteurs JST (blancs et rectangulaires) des PCB nommées : "D\~SUB-Inside" et "Controls" sont dans le mauvais sens. Il est donc impératif de les positionner dans l'autre sens comme sur les photos ci-dessous.
 
 ![](/images/2021/07/erreur.jpg) ![](/images/2021/07/eazeza.png)
 
 **&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;**
 
----
+***
 
 ## Les Stickers :
-
 
 Nous avons réalisé et reproduit des stickers sur adobe Illustrator, avec l'aide de Ian57, nous avons réussi à sortir des planches de grande qualité voici quelques exemples et tests que nous avons réalisé :
 
@@ -233,10 +223,9 @@ Nous avons réalisé et reproduit des stickers sur adobe Illustrator, avec l'aid
 Le but est de couvrir intégralement la borne sur les faces visibles.
 Certains stickers sont laminés afin d'être encore plus résistant.
 
----
+***
 
 ## Montage à blanc :
-
 
  Avant d'aller plus loin, je dois m'assurer que tout s'emboîte parfaitement, détecter les problèmes liés aux erreurs de conception et améliorer ce qui peut l'être encore...En l'occurrence tout va bien !
 
@@ -246,10 +235,9 @@ Certains stickers sont laminés afin d'être encore plus résistant.
 ![](/images/2021/01/IMG_20201213_141745_1.jpg) ![](/images/2021/01/IMG_20201213_141807.jpg) ![](/images/2021/01/IMG_20201213_141810.jpg)
 ![](/images/2021/01/IMG_20201213_141822.jpg) ![](/images/2021/01/IMG_20201213_141831.jpg)
 
----
+***
 
 ## Ponçage et préparation :
-
 
 _La seule pièce concernée par cette étape est le "Corps", les autres pièces sont suffisamment propres pour recevoir les stickers directement._
 
@@ -266,10 +254,9 @@ _La seule pièce concernée par cette étape est le "Corps", les autres pièces 
 ![](/images/2021/01/20201117_202401.jpg) ![](/images/2021/01/IMG_20201118_151104.jpg) ![](/images/2021/01/IMG_20201118_151110.jpg)
 ![](/images/2021/01/IMG_20201118_151114.jpg) ![](/images/2021/01/IMG_20201118_174459.jpg) ![](/images/2021/01/IMG_20201118_174503.jpg)
 
----
+***
 
 ## Peinture :
-
 
 Après une séance de ponçage intensive, un coup d'apprêt, ponçage de nouveau, on passe les pièces à la peinture.
 
@@ -281,7 +268,7 @@ Après une séance de ponçage intensive, un coup d'apprêt, ponçage de nouveau
 
 ![](/images/2021/01/20201129_171751-1.jpg) ![](/images/2021/01/20201129_171846-1.jpg) ![](/images/2021/01/20201129_171920-1.jpg)
 
----
+***
 
 ## Pose des stickers :
 
@@ -292,25 +279,23 @@ On pose les différents stickers sur le corps de la borne **uniquement**, certai
 
 Les stickers des Sides sont à mettre à la fin, lorsque la borne sera terminée afin de cacher les trous.
 
----
+***
 
 ## Schéma électrique simplifié de la borne:
-
 
 Ne pas oublier que le Raspberry Pi est alimenté par la pcb OMB !
 
 ![](/images/2021/07/Breeze-1.png)
 
----
+***
 
 ## Schéma électrique simplifié du pédalier :
 
 ![](/images/2021/07/P-dalier.png)
 
----
+***
 
 ## Montage des PCB et divers éléments :
-
 
 Le montage commence en fixant les différentes PCB à l'intérieur de la borne :
 
@@ -320,31 +305,29 @@ Le montage commence en fixant les différentes PCB à l'intérieur de la borne :
 \- J'utilise des vis 2x6mm,  je place et visse la PCB de contrôle sur la face de la borne en ayant pris soin avant de mettre en place les boutons cylindriques.
 
 \- Je visse ensuite la PCB D-SUB IN à l'arrière et enfin la PCB de l'amplificateur PAM 8610.
- 
+
 \- J'en profite aussi pour visser mon ventilateur 12v dédié à la Breeze avec les deux orifices du haut prévus avec des vis de 2.5x30mm.
 
----
+***
 
 \- Je fixe ma rallonge SD dans l'orifice prévu à l'arrière avec un peu de colle.
 \- Je place ensuite mon Raspberry Pi, mon ventilateur 40X40X10 avec sa grille qui assurera la ventilation dans la borne.
 
 ![](/images/2021/01/IMG_20201221_210856-1.jpg) ![](/images/2021/01/IMG_20201221_210900-1.jpg) ![](/images/2021/01/IMG_20201222_145900-1.jpg)
 
----
+***
 
 \- Je plug maintenant ma PCB OutRun Master Board (OMB) sur les GPIO de mon Raspberry PI.
 \- Je branche mon ventilateur sur le bornier de l'OMB.
 \- Je branche mon câble HDMI.
 \- Je branche 1 câble Jack du PI à l'OMB puis un autre qui repart de la sortie de mon OMB jusqu'à la prise jack de l'amplificateur.
 
-
 ![](/images/2021/01/IMG_20201222_153227.jpg) ![](/images/2021/01/IMG_20201222_154449.jpg) ![](/images/2021/01/IMG_20201222_153353.jpg)
 ![](/images/2021/01/IMG_20201222_153802-1.jpg) ![](/images/2021/01/IMG_20201222_154524-1.jpg) ![](/images/2021/01/IMG_20201222_154530-1.jpg)
 
----
+***
 
 ## Montage et réglage du relais pour la Breeze :
-
 
 La première étape consiste à brancher le relais sur une alimentation 5v afin de régler le timer ! Mais quel Timer ?
 
@@ -363,14 +346,13 @@ La première étape consiste à brancher le relais sur une alimentation 5v afin 
 ![](/images/2021/01/IMG_20201222_145842.jpg) ![](/images/2021/01/IMG_20201222_145845.jpg) ![](/images/2021/01/IMG_20201222_160945.jpg)
 ![](/images/2021/01/IMG_20201222_161004.jpg) ![](/images/2021/01/IMG_20201222_161009.jpg)
 
- 
 \- Brancher ensuite la phase du ventilateur (fil rouge) sur le deuxième slot du bornier du relais côté ventilateur breeze (connecteur 3 pins).
 \- Brancher un fil (rouge)  sur le premier slot du bornier (juste à côté de l'autre) qui sera relié au +12v de l'alimentation.
 \- Le fil noir du ventilateur sera directement relié au neutre de l'alimentation.
 \- Sur l'autre extrémité du relais tempo, là où se trouve le petit bornier (2 pins) bleu foncé, brancher un fil rouge qui sera relié au + de la pcb D-SUB IN.
 \- Brancher ensuite un fil noir qui sera relié au - de la pcb D-SUB IN comme dans les photos ci-dessus.
 
----
+***
 
 ## L'alimentation :
 
@@ -390,7 +372,7 @@ La première étape consiste à brancher le relais sur une alimentation 5v afin 
 ![](/images/2021/01/IMG_20201226_231148.jpg) ![](/images/2021/01/IMG_20201226_231156.jpg)
 ![](/images/2021/01/IMG_20201226_232600.jpg) ![](/images/2021/01/IMG_20201226_232611.jpg)
 
----
+***
 
 ## Tests et réglage de l'alimentation :
 
@@ -403,7 +385,7 @@ La première étape consiste à brancher le relais sur une alimentation 5v afin 
 
 \- Le 12V est prédéfinie, pas de réglage à faire mais ça ne vous empêche pas de contrôler la valeur de celle-ci.
 
----
+***
 
 ## Amplificateur audio 12v PAM 8610 :
 
@@ -414,7 +396,7 @@ La première étape consiste à brancher le relais sur une alimentation 5v afin 
 
 ![](/images/2021/01/IMG_20201227_183340-3.jpg)
 
----
+***
 
 ## Neiman :
 
@@ -427,7 +409,7 @@ Le - de la pcb OMB va directement au 5 v de l'alimentation.
 ![](/images/2021/01/IMG_20201221_210010.jpg) ![](/images/2021/01/IMG_20201221_210015.jpg) ![](/images/2021/01/IMG_20201221_210101.jpg)
 ![](/images/2021/01/IMG_20201221_210116.jpg) ![](/images/2021/01/IMG_20201221_210120-1.jpg)
 
----
+***
 
 ## Les haut-parleurs :
 
@@ -440,7 +422,7 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 ![](/images/2021/01/IMG_20201227_183329.jpg) ![](/images/2021/01/IMG_20201227_183335.jpg)
 ![](/images/2021/01/IMG_20201227_184916.jpg) ![](/images/2021/01/IMG_20201227_184922.jpg)
 
----
+***
 
 ## Rétro-éclairage des compteurs :
 
@@ -458,7 +440,7 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 ![](/images/2021/01/IMG_20201226_164645-1.jpg) ![](/images/2021/01/IMG_20201226_164652-1.jpg) ![](/images/2021/01/IMG_20201226_164901-1.jpg)
 ![](/images/2021/01/IMG_20201226_164947-2.jpg) ![](/images/2021/01/IMG_20201226_165417.jpg)
 
----
+***
 
 ## Tableau de bord :
 
@@ -467,7 +449,6 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 \- Fixer la PCB D-pad sur le panel.
 
 \- Fixer le Cover ( le truc qui ressemble à des lunettes Zarby !) sur les compteurs et le panel avec 4 vis 2x6mm et 2 vis 11x6mm.
-
 
 ![](/images/2021/01/IMG_20201226_134653.jpg) ![](/images/2021/01/IMG_20201226_134646.jpg) ![](/images/2021/01/IMG_20201226_134650.jpg)
 ![](/images/2021/01/IMG_20201226_134935.jpg) ![](/images/2021/01/IMG_20201226_134640.jpg) ![](/images/2021/01/IMG_20201226_134657.jpg)
@@ -497,7 +478,7 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 ![](/images/2021/01/IMG_20201226_233435.jpg) ![](/images/2021/01/IMG_20201226_233439.jpg) ![](/images/2021/01/IMG_20201226_233548.jpg)
 ![](/images/2021/01/IMG_20201226_233552.jpg) ![](/images/2021/01/IMG_20201226_233603.jpg)
 
----
+***
 
 ## Bezel :
 
@@ -523,7 +504,7 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 
 ![](/images/2021/01/IMG_20201228_213116.jpg)
 
----
+***
 
 ## Topper :
 
@@ -554,7 +535,7 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 ![](/images/2021/01/IMG_20201228_213120.jpg) ![](/images/2021/01/IMG_20201228_213147-1.jpg) ![](/images/2021/01/IMG_20201228_213251.jpg)
 ![](/images/2021/01/IMG_20201228_213259.jpg) ![](/images/2021/01/IMG_20201228_213440.jpg) ![](/images/2021/01/IMG_20201228_213618.jpg)
 
----
+***
 
 ## Pédalier :
 
@@ -626,7 +607,7 @@ Une fois les tests concluants, vous pouvez fermer le boîtier avec des vis 2x6mm
 
 ![](/images/2021/01/IMG_20210101_175609-1.jpg) ![](/images/2021/01/IMG_20210101_175614-1.jpg) ![](/images/2021/01/IMG_20210101_175605-1.jpg)
 
----
+***
 
 ## ! Attention ! au câble RS 232 que vous utilisez !
 
@@ -643,7 +624,7 @@ Câble croisé : NON !
 
 ![](/images/2021/01/image.jpg)
 
----
+***
 
 ## Résultat :
 
@@ -667,10 +648,10 @@ Cette petite borne est une réussite, elle est toute aussi jolie qu'agréable à
 ![](/images/2021/01/IMG_20210108_215928.jpg) ![](/images/2021/01/IMG_20210108_215618_1.jpg) ![](/images/2021/01/IMG_20210108_215629.jpg)
 ![](/images/2021/01/IMG_20210108_215634.jpg) ![](/images/2021/01/IMG_20210108_215637.jpg)
 
----
+***
 
 ## Vidéo réalisée lors de nos essais :
 
 <figure class="gm-embed"><iframe width="356" height="200" src="https://www.youtube.com/embed/5enJmUk8rP4?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></figure>
 
----
+***
