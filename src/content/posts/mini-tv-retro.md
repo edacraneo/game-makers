@@ -13,6 +13,10 @@ excerpt: La Mini TV Rétro est un projet ambitieux, qui regroupe tout ce que j'a
   déjà pu faire sur d'autres projets.
 visible: true
 ---
+![](/images/2021/01/img66-2-1.JPG)
+
+---
+
 <details class="gm-bom"><summary>📋 Voir la liste détaillée du matériel (BOM)</summary>
 <table>
 <tr><th>Catégorie</th><th>Composant &amp; Descriptif précis</th><th>Qté</th><th>Rechercher</th></tr>
