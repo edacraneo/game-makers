@@ -9,33 +9,28 @@ authors:
   - BudDevil
 featured: false
 feature: /images/2021/01/img01-8.JPG
-excerpt: "Matériel utilisé : - 2 dalles RGB Led Matrix de 64x32 P5. - Un
-  Raspberry pi 3B+. - Une alimentation de : 5V-10A-50W
-  [https://www.amazon.fr/gp/product/B07DQKM9P7/ref=ppx_yo_dt_b_asi…"
+excerpt: "Une DMD-Clock — horloge évoluée affichant des animations de jeux
+  vidéo, la date, l'heure et la météo sur 2 dalles RGB LED Matrix 64×32 P5,
+  dans un framekit maison imprimé en 3D."
 visible: true
 ---
 ![](/images/2021/03/img01-48.JPG)
 
----
-
-> **Matériel utilisé :**
-> \- 2 dalles RGB Led Matrix de 64x32 P5.
-> \- Un Raspberry pi 3B+.
-> \- [Une alimentation de : 5V-10A-50W](https://www.amazon.fr/gp/product/B07DQKM9P7/ref=ppx_yo_dt_b_asin_title_o03_s00?ie=UTF8&psc=1)
-> \- Carte d’interface RGB Led Matrix
-> \- Une carte micro sd de 8 Go
-> \- 1 pile CR1220
-> \- Un cordon d’alimentation 220v
-> \- Câbles électriques
-> \- 1 rallonge micro SD
-> \- [Une plaque acrylique](https://www.plaqueplexiglass.com/?) transparente fumée sur mesure.
->
-
----
-
-La liste du matériel utilisé est disponible : [ici](https://drive.google.com/file/d/1OrRHc991mU_mFLAuLvvbYPmVappN5t_8/view?usp=sharing)
-
----
+<details class="gm-bom"><summary>📋 Voir la liste détaillée du matériel (BOM)</summary>
+<table>
+<tr><th>Catégorie</th><th>Composant &amp; Descriptif précis</th><th>Qté</th><th>Rechercher</th></tr>
+<tr><td>Système</td><td><img src="/images/bom/raspberry-pi-3b.png" alt="Raspberry Pi 3 B+"><strong>Raspberry Pi 3 modèle B+</strong> — 1 Go RAM</td><td>1</td><td><a href="https://www.google.com/search?q=raspberry+pi+3+modele+B%2B" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Système</td><td><img src="/images/bom/carte-rgb-matrix.png" alt="Carte interface RGB Led Matrix"><strong>Carte d'interface RGB Led Matrix</strong> — pilote les dalles, inclut la <strong>pile CR1220</strong> (RTC)</td><td>1</td><td><a href="https://www.google.com/search?q=carte+interface+rgb+led+matrix+raspberry+pi" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Système</td><td><img src="/images/bom/microsd-sandisk.png" alt="Carte microSD"><strong>Carte microSD 8 Go</strong> — OS rpi2DMD</td><td>1</td><td><a href="https://www.google.com/search?q=carte+micro+sd+8go" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Système</td><td><img src="/images/bom/rallonge-microsd-tf.png" alt="Rallonge microSD"><strong>Rallonge microSD</strong> — accès à l'OS sans démontage</td><td>1</td><td><a href="https://www.google.com/search?q=rallonge+micro+sd+extension" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Affichage</td><td><strong>2 dalles RGB LED Matrix 64×32 P5</strong> — affichage de l'horloge</td><td>2</td><td><a href="https://www.google.com/search?q=dalle+rgb+led+matrix+64x32+p5" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Alimentation</td><td><img src="/images/bom/alim-meanwell-rs50.png" alt="Alimentation Mean Well 5V 50W"><strong>Alimentation Mean Well 5V / 10A / 50W</strong> — dans un boîtier externe déporté</td><td>1</td><td><a href="https://www.google.com/search?q=alimentation+5v+10a+50w" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Alimentation</td><td><img src="/images/bom/cordon-secteur-eu.png" alt="Cordon secteur 220V EU"><strong>Cordon d'alimentation secteur 220V</strong> (prise EU) + câbles électriques</td><td>1</td><td><a href="https://www.google.com/search?q=cordon+alimentation+secteur+220v+eu" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Réseau</td><td><img src="/images/bom/rallonge-rj45.png" alt="Rallonge RJ45"><strong>Rallonge RJ45</strong> panel mount — accès réseau / interface web sans démontage</td><td>1</td><td><a href="https://www.google.com/search?q=rallonge+rj45+panel+mount" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Habillage</td><td><img src="/images/bom/plaque-acrylique-fumee.png" alt="Plaque acrylique fumée"><strong>Plaque acrylique transparente fumée</strong> 675×190mm — sur mesure, orifices Ø4mm</td><td>1</td><td><a href="https://www.google.com/search?q=plaque+acrylique+transparente+fumee+sur+mesure" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Visserie</td><td><img src="/images/bom/vis-m3.png" alt="Vis M3"><strong>6 vis M3 + 6 entretoises</strong> — fixation de la plaque acrylique</td><td>6</td><td><a href="https://www.google.com/search?q=vis+m3+entretoises" target="_blank" rel="noopener">Rechercher</a></td></tr>
+</table>
+</details>
 
 Les fichiers .STL, les stickers, etc  sont disponibles :
 
