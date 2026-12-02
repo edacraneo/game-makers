@@ -9,68 +9,45 @@ authors:
   - Frakasss
 featured: false
 feature: /images/2021/01/img66-2-1.JPG
-excerpt: Matériel Système - Raspberry Pi 3 ou 2. - Lot radiateurs pour PI -
-  Carte SD - 1 Power Bank - 1 Ventilateur 20*20*10 5v - 1 Clef USB Nano 128 giga
-  - 1 power bank 30 000 mah - 3 câbl…
+excerpt: La Mini TV Rétro est un projet ambitieux, qui regroupe tout ce que j'ai
+  déjà pu faire sur d'autres projets.
 visible: true
 ---
-> **Matériel Système**
-> \- Raspberry Pi 3 ou 2.
-> \- Lot radiateurs pour PI
-> \- Carte SD
-> \- 1 Power Bank
-> \- 1 Ventilateur 20&#42;20&#42;10 5v
-> \- 1 Clef USB Nano 128 giga
-> \- 1 power bank 30 000 mah
-> \- 3 câbles High speed USB 20 AWG
-> \- 1 alimentation 50 w 5v 10 ampères
-
----
-
-> **Matériel Image**
-> \- 1 écran LCD 8 pouces + Télécommande IR
-> \- 4 rallonges HDMI courtes avec un côté à 90°
-> \- 1 rallonge VGA mâle/mâle
-> \- 1 rallonge RCA
-> \- 1 rallonge HDMI type mount mâle/femelle
-> \- 1 entrée VGA
-> \- 1 prise RCA femelle jaune
-
----
-
-> **Matériel Divers**
-> \- 1 rallonge 2 ports USB type mount
-> \- 1 module 220V
-> \- 1 rallonge SD
-> \- 2 rallonges USB
-> \- 1 bouton 3 positions type SPDT 10A
-> \- 1 ventilateur 40x40
-> \- 5 micro switch à souder
-> \- 2 mini interrupteurs 6A
-> \- 1 rallonge RJ45 type  mount
-> \- Vis 2X10 mm
-> \- Vis 2X6 mm
-> \- Du fil de qualité 20 awg
-> \- De la gaine thermo rétractable
-> \- Des connecteurs rapides
-> \- De la colle sans solvant
-
----
-
-> **Matériel Son**
-> \- 1 ampli Son PAM 8403
-> \- 1 prise casque jack 3.5
-> \- 2 enceintes 10w diam 6mm
-> \- 1 splitter son numérique vers analogique
-> \- 4 rallonges jacks mâle/mâle
-> \- 2 filtres Ground ( son sans grésillements.)
-> \- 1 rallonge RCA
-> \- 1 prise RCA femelle rouge
->
-
----
-
-La liste du matériel utilisé est disponible : [ici](https://drive.google.com/file/d/1cQhEg8Nedpo2bWqW1rMmc84Gn1ZIcY8h/view?usp=sharing)
+<details class="gm-bom"><summary>📋 Voir la liste détaillée du matériel (BOM)</summary>
+<table>
+<tr><th>Catégorie</th><th>Composant &amp; Descriptif précis</th><th>Qté</th><th>Rechercher</th></tr>
+<tr><td>Système</td><td><img src="/images/bom/raspberry-pi-3b.png" alt="Raspberry Pi 3"><strong>Raspberry Pi 3 modèle B</strong> 1 Go (ou Pi 2)</td><td>1</td><td><a href="https://www.google.com/search?q=raspberry+pi+3+modele+B" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Système</td><td><img src="/images/bom/radiateurs-pi.png" alt="Kit radiateurs Raspberry Pi"><strong>Kit de radiateurs</strong> pour Raspberry Pi</td><td>1 lot</td><td><a href="https://www.google.com/search?q=kit+radiateurs+raspberry+pi" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Système</td><td><strong>Carte SD</strong> — système Recalbox</td><td>1</td><td><a href="https://www.google.com/search?q=carte+sd+raspberry+pi" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Système</td><td><strong>Clef USB Nano 128 Go</strong> — stockage des ROMs</td><td>1</td><td><a href="https://www.google.com/search?q=clef+usb+nano+128+go" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Système</td><td><img src="/images/bom/rallonge-microsd-tf.png" alt="Rallonge microSD TF"><strong>Rallonge microSD</strong> — déporte le slot</td><td>1</td><td><a href="https://www.google.com/search?q=rallonge+extension+micro+sd+TF" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Système</td><td><img src="/images/bom/ventilateur-20x20x10.png" alt="Ventilateur 20x20x10 5V"><strong>Ventilateur 20×20×10mm 5V</strong> — sur le Raspberry Pi</td><td>1</td><td><a href="https://www.google.com/search?q=ventilateur+20x20x10mm+5v" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Alimentation</td><td><strong>Mean Well RS-50-5</strong> — alimentation à découpage 5V / 10A / 50W</td><td>1</td><td><a href="https://www.google.com/search?q=mean+well+RS-50-5+alimentation+5v" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Alimentation</td><td><strong>Power bank iMuto X6 Pro</strong> ~30 000 mAh — sorties USB</td><td>1</td><td><a href="https://www.google.com/search?q=imuto+X6+pro+power+bank+30000mah" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Alimentation</td><td><img src="/images/bom/embase-iec-c14.png" alt="Embase secteur IEC C14"><strong>Embase secteur IEC C14</strong> — 3 broches, 10A/250V, fixation panneau 2 trous</td><td>1</td><td><a href="https://www.google.com/search?q=embase+IEC+C14+fixation+panneau+10A" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Alimentation</td><td><strong>Câbles USB 20 AWG</strong> + fil 20 AWG + gaine thermo rétractable</td><td>—</td><td><a href="https://www.google.com/search?q=cable+usb+20+awg" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Interrupteurs</td><td><img src="/images/bom/interrupteur-kcd11.png" alt="Interrupteur KCD11"><strong>Mini interrupteurs à bascule KCD11</strong> — SPST, ON/OFF, 10×15mm, 6A</td><td>2</td><td><a href="https://www.google.com/search?q=interrupteur+bascule+KCD11+10x15mm+SPST" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Interrupteurs</td><td><img src="/images/bom/interrupteur-3pos.png" alt="Interrupteur 3 positions"><strong>Interrupteur à bascule 3 positions ON-OFF-ON</strong> — 6 broches DPDT, ~21,5×15mm, 10A</td><td>1</td><td><a href="https://www.google.com/search?q=interrupteur+bascule+3+positions+on-off-on+6+broches" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Interrupteurs</td><td><strong>Micro-switchs</strong> à souder</td><td>5</td><td><a href="https://www.google.com/search?q=micro+switch+a+souder" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Image</td><td><img src="/images/bom/lcd-8p-4-3-controleur.png" alt="Dalle LCD 8 pouces 4/3 + contrôleur"><strong>Dalle TFT LCD 8" 4/3</strong> + carte contrôleur (HDMI/VGA/AV) + télécommande IR</td><td>1</td><td><a href="https://www.google.com/search?q=ecran+lcd+8+pouces+4%3A3+carte+controleur+hdmi+vga" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Image</td><td><strong>Rallonges HDMI courtes coudées 90°</strong></td><td>4</td><td><a href="https://www.google.com/search?q=rallonge+hdmi+courte+coudee+90" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Image</td><td><strong>Embase HDMI Neutrik NAHDMI-W</strong> — traversante format D, montage panneau</td><td>1</td><td><a href="https://www.google.com/search?q=neutrik+NAHDMI-W+embase+hdmi" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Image</td><td><strong>Rallonge HDMI</strong> mâle/femelle type mount</td><td>1</td><td><a href="https://www.google.com/search?q=rallonge+hdmi+male+femelle+panel+mount" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Image</td><td><strong>Prise DB15 VGA femelle-femelle</strong> panneau + <strong>rallonge SVGA mâle/mâle</strong></td><td>1+1</td><td><a href="https://www.google.com/search?q=prise+DB15+femelle+femelle+panneau+vga" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Image</td><td><strong>Prise RCA femelle jaune</strong> + rallonge RCA — entrée vidéo composite</td><td>1</td><td><a href="https://www.google.com/search?q=prise+rca+femelle+jaune+panneau" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Son</td><td><img src="/images/bom/pam-8403.png" alt="Module ampli PAM 8403">Module ampli <strong>PAM 8403</strong> stéréo 2×3W classe D + potentiomètre de volume</td><td>1</td><td><a href="https://www.google.com/search?q=PAM8403+module+ampli+potentiometre" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Son</td><td><img src="/images/bom/hp-60mm-10w.png" alt="Haut-parleur 60mm 10W"><strong>Enceintes Ø60mm 8Ω 10W</strong> — fixation carrée 4 trous — chez SmallCab</td><td>2</td><td><a href="https://www.google.com/search?q=haut+parleur+60mm+8+ohm+10w" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Son</td><td><img src="/images/bom/prise-jack-35.png" alt="Prise jack 3,5mm chassis"><strong>Prise jack 3,5mm stéréo</strong> chassis à écrou — sortie casque</td><td>1</td><td><a href="https://www.google.com/search?q=prise+jack+3.5mm+stereo+chassis" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Son</td><td><strong>Extracteur audio HDMI</strong> — HDMI → HDMI + sortie audio analogique</td><td>1</td><td><a href="https://www.google.com/search?q=extracteur+audio+hdmi+splitter+jack" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Son</td><td><strong>Isolateurs de boucle de masse audio</strong> — supprime les grésillements (ground loop isolator)</td><td>2</td><td><a href="https://www.google.com/search?q=isolateur+boucle+masse+audio+ground+loop" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Son</td><td><strong>Prise RCA femelle rouge</strong> + rallonge — entrée audio</td><td>1</td><td><a href="https://www.google.com/search?q=prise+rca+femelle+rouge+panneau" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Son</td><td><strong>Rallonges jack 3,5mm</strong> mâle/mâle</td><td>4</td><td><a href="https://www.google.com/search?q=rallonge+jack+3.5mm+male+male" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Connectique</td><td><strong>Rallonge double USB type mount</strong> — 2 ports façade</td><td>1</td><td><a href="https://www.google.com/search?q=rallonge+double+usb+panel+mount" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Connectique</td><td><strong>Rallonges USB</strong></td><td>2</td><td><a href="https://www.google.com/search?q=rallonge+usb+male+femelle" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Connectique</td><td><strong>Rallonge RJ45 type mount</strong></td><td>1</td><td><a href="https://www.google.com/search?q=rallonge+rj45+panel+mount" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Visserie</td><td>Vis métal <strong>2×10mm</strong> et <strong>2×6mm</strong> + connecteurs rapides + colle sans solvant</td><td>—</td><td><a href="https://www.google.com/search?q=vis+metal+2x10mm+2x6mm" target="_blank" rel="noopener">Rechercher</a></td></tr>
+</table>
+</details>
 
 ---
 
@@ -294,3 +271,37 @@ Pour mieux visualiser la taille 'mini' de la TV, elle a à peu près les mêmes 
 <figure class="gm-embed"><iframe width="560" height="315" src="https://www.youtube.com/embed/ugCcweT--FA" frameborder="0" allowfullscreen=""></iframe></figure>
 
 ---
+<details class="gm-bom"><summary>📋 Voir la liste détaillée du matériel (BOM)</summary>
+<table>
+<tr><th>Catégorie</th><th>Composant &amp; Descriptif précis</th><th>Qté</th><th>Rechercher</th></tr>
+<tr><td>Système</td><td><img src="/images/bom/raspberry-pi-3b.png" alt="Raspberry Pi 3"><strong>Raspberry Pi 3 modèle B</strong> 1 Go (ou Pi 2)</td><td>1</td><td><a href="https://www.google.com/search?q=raspberry+pi+3+modele+B" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Système</td><td><img src="/images/bom/radiateurs-pi.png" alt="Kit radiateurs Raspberry Pi"><strong>Kit de radiateurs</strong> pour Raspberry Pi</td><td>1 lot</td><td><a href="https://www.google.com/search?q=kit+radiateurs+raspberry+pi" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Système</td><td><strong>Carte SD</strong> — système</td><td>1</td><td><a href="https://www.google.com/search?q=carte+sd+raspberry+pi" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Système</td><td><strong>Clef USB Nano 128 Go</strong> — stockage des ROMs</td><td>1</td><td><a href="https://www.google.com/search?q=clef+usb+nano+128+go" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Système</td><td><img src="/images/bom/rallonge-microsd-tf.png" alt="Rallonge microSD TF"><strong>Rallonge microSD</strong> — déporte le slot</td><td>1</td><td><a href="https://www.google.com/search?q=rallonge+extension+micro+sd+TF" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Système</td><td><img src="/images/bom/ventilateur-20x20x10.png" alt="Ventilateur 20x20x10 5V"><strong>Ventilateur 20×20×10mm 5V</strong></td><td>1</td><td><a href="https://www.google.com/search?q=ventilateur+20x20x10mm+5v" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Alimentation</td><td><strong>Mean Well RS-50-5</strong> — alimentation à découpage 5V / 10A / 50W</td><td>1</td><td><a href="https://www.google.com/search?q=mean+well+RS-50-5+alimentation+5v" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Alimentation</td><td><strong>Power bank iMuto X6 Pro</strong> ~30 000 mAh — sorties USB</td><td>1</td><td><a href="https://www.google.com/search?q=imuto+X6+pro+power+bank+30000mah" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Alimentation</td><td><img src="/images/bom/embase-iec-c14.png" alt="Embase secteur IEC C14"><strong>Embase secteur IEC C14</strong> — 3 broches, 10A/250V, fixation panneau 2 trous</td><td>1</td><td><a href="https://www.google.com/search?q=embase+IEC+C14+fixation+panneau+10A" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Alimentation</td><td><strong>Câbles USB 20 AWG</strong> + fil 20 AWG + gaine thermo-rétractable</td><td>—</td><td><a href="https://www.google.com/search?q=cable+usb+20+awg" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Interrupteurs</td><td><img src="/images/bom/interrupteur-kcd11.png" alt="Interrupteur KCD11"><strong>Mini interrupteurs KCD11</strong> — SPST, ON/OFF, 10×15mm, 3A/250V</td><td>2</td><td><a href="https://www.google.com/search?q=interrupteur+bascule+KCD11+10x15mm+SPST" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Interrupteurs</td><td><img src="/images/bom/interrupteur-onoffon.png" alt="Interrupteur 3 positions ON-OFF-ON"><strong>Interrupteur à bascule 3 positions I-O-II</strong> — 6 broches, 21,2×15,3mm, 10A</td><td>1</td><td><a href="https://www.google.com/search?q=interrupteur+bascule+3+positions+on-off-on+6+broches+10a" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Interrupteurs</td><td><strong>Micro-switchs</strong> à souder</td><td>5</td><td><a href="https://www.google.com/search?q=micro+switch+a+souder" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Image</td><td><img src="/images/bom/lcd-8p-4-3-controleur.png" alt="Dalle LCD 8 pouces + contrôleur"><strong>Dalle TFT LCD 8" 4/3</strong> + carte contrôleur (HDMI/VGA/AV) + <strong>télécommande IR</strong></td><td>1</td><td><a href="https://www.google.com/search?q=ecran+lcd+8+pouces+4%3A3+carte+controleur+hdmi+vga" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Image</td><td><strong>Rallonges HDMI courtes coudées 90°</strong></td><td>4</td><td><a href="https://www.google.com/search?q=rallonge+hdmi+courte+coudee+90+degres" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Image</td><td><strong>Embase HDMI Neutrik NAHDMI-W</strong> — traversante format D panneau</td><td>1</td><td><a href="https://www.google.com/search?q=neutrik+NAHDMI-W+embase+hdmi+panneau" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Image</td><td><strong>Rallonge HDMI</strong> mâle/femelle type mount</td><td>1</td><td><a href="https://www.google.com/search?q=rallonge+hdmi+male+femelle+panel+mount" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Image</td><td><strong>Prise DB15 VGA femelle-femelle</strong> panneau + <strong>rallonge SVGA mâle/mâle</strong></td><td>1+1</td><td><a href="https://www.google.com/search?q=prise+DB15+femelle+femelle+panneau+vga" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Image</td><td><strong>Prise RCA femelle jaune</strong> + rallonge RCA — entrée vidéo composite</td><td>1</td><td><a href="https://www.google.com/search?q=prise+rca+femelle+jaune+panneau" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Son</td><td><img src="/images/bom/pam-8403.png" alt="Module ampli PAM 8403">Module ampli <strong>PAM 8403</strong> stéréo 2×3W classe D + potentiomètre de volume</td><td>1</td><td><a href="https://www.google.com/search?q=PAM8403+module+ampli+potentiometre" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Son</td><td><img src="/images/bom/hp-60mm-10w.png" alt="Haut-parleur 60mm 10W"><strong>Enceintes Ø60mm 8Ω 10W</strong> — fixation carrée 4 trous — chez SmallCab</td><td>2</td><td><a href="https://www.google.com/search?q=haut+parleur+60mm+8+ohm+10w" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Son</td><td><img src="/images/bom/prise-jack-35.png" alt="Prise jack 3,5mm chassis"><strong>Prise jack 3,5mm stéréo</strong> chassis à écrou — sortie casque</td><td>1</td><td><a href="https://www.google.com/search?q=prise+jack+3.5mm+stereo+chassis" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Son</td><td><strong>Extracteur audio HDMI</strong> — sépare le son HDMI vers sortie analogique jack/RCA</td><td>1</td><td><a href="https://www.google.com/search?q=extracteur+audio+hdmi+splitter+sortie+jack" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Son</td><td><strong>Isolateurs de boucle de masse audio</strong> — supprime les grésillements (ground loop)</td><td>2</td><td><a href="https://www.google.com/search?q=isolateur+boucle+masse+audio+ground+loop+isolator" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Son</td><td><strong>Prise RCA femelle rouge</strong> + rallonge RCA + <strong>4 rallonges jack 3,5mm</strong> mâle/mâle</td><td>—</td><td><a href="https://www.google.com/search?q=prise+rca+femelle+rouge+rallonge+jack+3.5" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Connectique</td><td><strong>Rallonge double USB type mount</strong> + <strong>2 rallonges USB</strong></td><td>1+2</td><td><a href="https://www.google.com/search?q=rallonge+double+usb+panel+mount" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Connectique</td><td><strong>Rallonge RJ45 type mount</strong> — Ethernet en façade</td><td>1</td><td><a href="https://www.google.com/search?q=rallonge+rj45+panel+mount" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Visserie</td><td>Vis métal <strong>2×10mm</strong> et <strong>2×6mm</strong></td><td>—</td><td><a href="https://www.google.com/search?q=vis+metal+2x10mm+2x6mm" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Fixation</td><td><strong>Connecteurs rapides</strong> + colle sans solvant</td><td>—</td><td><a href="https://www.google.com/search?q=connecteur+rapide+fil" target="_blank" rel="noopener">Rechercher</a></td></tr>
+</table>
+</details>
