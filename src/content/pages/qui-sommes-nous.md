@@ -12,7 +12,7 @@ Ici, pas d'entreprise ni de boutique commerciale : **Game Makers**, c’est le t
 
 ### Mais l'impression 3D n'est que la partie visible de l'iceberg !
 
-Nos compétences de **GeeK** nous poussent à aller beaucoup plus loin sous le capot :
+Nos compétences de **GeeK** nous poussent à aller beaucoup plus loin :
 
 - **Conception de PCB sur mesure :** À force d'assembler des machines complexes, on s'est mis à dessiner nos propres circuits imprimés (comme la _Bam! Board_ ou nos kits de contrôle) pour rendre le câblage plus propre, plus fiable et plus accessible à tous.
 - **Bidouilles électroniques & Media Centers :** Du Raspberry Pi à l'Odroid N2+, on aime aussi détourner le matériel pour créer des systèmes Ambilight (_Hyperion_), du son numérique SPDIF ou des solutions _Netboot_ pour systèmes arcade Naomi.
