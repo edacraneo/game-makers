@@ -3,7 +3,7 @@ title: Isolateur de boucle de masse
 slug: isolateur-de-boucle-de-masse
 date: 2018-02-22
 tags:
-  - pcb
+  - CIRCUITS IMPRIMÉS
 authors:
   - BudDevil
 featured: false

@@ -3,7 +3,7 @@ title: Copter Strike
 slug: copter-strike
 date: 2017-04-15
 tags:
-  - jeux
+  - JEUX
 authors:
   - Frakasss
 featured: false

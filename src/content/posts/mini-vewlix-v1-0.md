@@ -3,7 +3,7 @@ title: Mini Vewlix v1.0
 slug: mini-vewlix-v1-0
 date: 2018-08-21
 tags:
-  - bartops
+  - BARTOPS
 authors:
   - BudDevil
   - Frakasss

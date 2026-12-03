@@ -6,39 +6,39 @@
   "tags": [
     {
       "name": "BORNES",
-      "slug": "bornes"
+      "slug": "BORNES"
     },
     {
       "name": "SYSTÈMES",
-      "slug": "systemes"
+      "slug": "SYSTÈMES"
     },
     {
       "name": "BARTOPS",
-      "slug": "bartops"
+      "slug": "BARTOPS"
     },
     {
       "name": "CONSOLES",
-      "slug": "consoles"
+      "slug": "CONSOLES"
     },
     {
       "name": "MEDIA CENTER",
-      "slug": "media-center"
+      "slug": "MEDIA CENTER"
     },
     {
-      "name": "Jeux",
-      "slug": "jeux"
+      "name": "JEUX",
+      "slug": "JEUX"
     },
     {
-      "name": "Circuits imprimés",
-      "slug": "pcb"
+      "name": "CIRCUITS IMPRIMÉS",
+      "slug": "CIRCUITS IMPRIMÉS"
     },
     {
-      "name": "Projets",
-      "slug": "projets"
+      "name": "PROJETS",
+      "slug": "PROJETS"
     },
     {
-      "name": "Offres",
-      "slug": "offres"
+      "name": "OFFRES",
+      "slug": "OFFRES"
     }
   ],
   "posts": [
@@ -50,7 +50,7 @@
       "tags": [
         {
           "name": "MEDIA CENTER",
-          "slug": "media-center"
+          "slug": "MEDIA CENTER"
         }
       ],
       "authors": [
@@ -70,7 +70,7 @@
       "tags": [
         {
           "name": "MEDIA CENTER",
-          "slug": "media-center"
+          "slug": "MEDIA CENTER"
         }
       ],
       "authors": [
@@ -90,7 +90,7 @@
       "tags": [
         {
           "name": "CONSOLES",
-          "slug": "consoles"
+          "slug": "CONSOLES"
         }
       ],
       "authors": [
@@ -110,7 +110,7 @@
       "tags": [
         {
           "name": "SYSTÈMES",
-          "slug": "systemes"
+          "slug": "SYSTÈMES"
         }
       ],
       "authors": [
@@ -129,8 +129,8 @@
       "date": "2021-09-28",
       "tags": [
         {
-          "name": "Offres",
-          "slug": "offres"
+          "name": "OFFRES",
+          "slug": "OFFRES"
         }
       ],
       "authors": [
@@ -150,8 +150,8 @@
       "date": "2021-03-23",
       "tags": [
         {
-          "name": "Projets",
-          "slug": "projets"
+          "name": "PROJETS",
+          "slug": "PROJETS"
         }
       ],
       "authors": [
@@ -170,8 +170,8 @@
       "date": "2021-03-23",
       "tags": [
         {
-          "name": "Projets",
-          "slug": "projets"
+          "name": "PROJETS",
+          "slug": "PROJETS"
         }
       ],
       "authors": [
@@ -190,8 +190,8 @@
       "date": "2021-01-25",
       "tags": [
         {
-          "name": "Circuits imprimés",
-          "slug": "pcb"
+          "name": "CIRCUITS IMPRIMÉS",
+          "slug": "CIRCUITS IMPRIMÉS"
         }
       ],
       "authors": [
@@ -211,7 +211,7 @@
       "tags": [
         {
           "name": "BARTOPS",
-          "slug": "bartops"
+          "slug": "BARTOPS"
         }
       ],
       "authors": [
@@ -234,7 +234,7 @@
       "tags": [
         {
           "name": "BARTOPS",
-          "slug": "bartops"
+          "slug": "BARTOPS"
         }
       ],
       "authors": [
@@ -255,7 +255,7 @@
       "tags": [
         {
           "name": "BARTOPS",
-          "slug": "bartops"
+          "slug": "BARTOPS"
         }
       ],
       "authors": [
@@ -276,7 +276,7 @@
       "tags": [
         {
           "name": "MEDIA CENTER",
-          "slug": "media-center"
+          "slug": "MEDIA CENTER"
         }
       ],
       "authors": [
@@ -296,8 +296,8 @@
       "date": "2019-04-09",
       "tags": [
         {
-          "name": "Circuits imprimés",
-          "slug": "pcb"
+          "name": "CIRCUITS IMPRIMÉS",
+          "slug": "CIRCUITS IMPRIMÉS"
         }
       ],
       "authors": [
@@ -317,7 +317,7 @@
       "tags": [
         {
           "name": "BARTOPS",
-          "slug": "bartops"
+          "slug": "BARTOPS"
         }
       ],
       "authors": [
@@ -338,7 +338,7 @@
       "tags": [
         {
           "name": "BARTOPS",
-          "slug": "bartops"
+          "slug": "BARTOPS"
         }
       ],
       "authors": [
@@ -358,8 +358,8 @@
       "date": "2018-02-22",
       "tags": [
         {
-          "name": "Circuits imprimés",
-          "slug": "pcb"
+          "name": "CIRCUITS IMPRIMÉS",
+          "slug": "CIRCUITS IMPRIMÉS"
         }
       ],
       "authors": [
@@ -378,8 +378,8 @@
       "date": "2018-01-22",
       "tags": [
         {
-          "name": "Circuits imprimés",
-          "slug": "pcb"
+          "name": "CIRCUITS IMPRIMÉS",
+          "slug": "CIRCUITS IMPRIMÉS"
         }
       ],
       "authors": [
@@ -398,8 +398,8 @@
       "date": "2017-11-22",
       "tags": [
         {
-          "name": "Jeux",
-          "slug": "jeux"
+          "name": "JEUX",
+          "slug": "JEUX"
         }
       ],
       "authors": [
@@ -418,8 +418,8 @@
       "date": "2017-10-21",
       "tags": [
         {
-          "name": "Jeux",
-          "slug": "jeux"
+          "name": "JEUX",
+          "slug": "JEUX"
         }
       ],
       "authors": [
@@ -438,8 +438,8 @@
       "date": "2017-08-21",
       "tags": [
         {
-          "name": "Jeux",
-          "slug": "jeux"
+          "name": "JEUX",
+          "slug": "JEUX"
         }
       ],
       "authors": [
@@ -458,8 +458,8 @@
       "date": "2017-07-21",
       "tags": [
         {
-          "name": "Jeux",
-          "slug": "jeux"
+          "name": "JEUX",
+          "slug": "JEUX"
         }
       ],
       "authors": [
@@ -479,7 +479,7 @@
       "tags": [
         {
           "name": "CONSOLES",
-          "slug": "consoles"
+          "slug": "CONSOLES"
         }
       ],
       "authors": [
@@ -500,7 +500,7 @@
       "tags": [
         {
           "name": "BARTOPS",
-          "slug": "bartops"
+          "slug": "BARTOPS"
         }
       ],
       "authors": [
@@ -521,7 +521,7 @@
       "tags": [
         {
           "name": "BARTOPS",
-          "slug": "bartops"
+          "slug": "BARTOPS"
         }
       ],
       "authors": [
@@ -541,7 +541,7 @@
       "tags": [
         {
           "name": "CONSOLES",
-          "slug": "consoles"
+          "slug": "CONSOLES"
         }
       ],
       "authors": [
@@ -560,8 +560,8 @@
       "date": "2017-04-15",
       "tags": [
         {
-          "name": "Jeux",
-          "slug": "jeux"
+          "name": "JEUX",
+          "slug": "JEUX"
         }
       ],
       "authors": [
@@ -581,7 +581,7 @@
       "tags": [
         {
           "name": "CONSOLES",
-          "slug": "consoles"
+          "slug": "CONSOLES"
         }
       ],
       "authors": [
@@ -601,8 +601,8 @@
       "date": "2017-02-20",
       "tags": [
         {
-          "name": "Jeux",
-          "slug": "jeux"
+          "name": "JEUX",
+          "slug": "JEUX"
         }
       ],
       "authors": [
@@ -622,7 +622,7 @@
       "tags": [
         {
           "name": "CONSOLES",
-          "slug": "consoles"
+          "slug": "CONSOLES"
         }
       ],
       "authors": [
@@ -642,8 +642,8 @@
       "date": "2017-01-28",
       "tags": [
         {
-          "name": "Offres",
-          "slug": "offres"
+          "name": "OFFRES",
+          "slug": "OFFRES"
         }
       ],
       "authors": [
@@ -663,7 +663,7 @@
       "tags": [
         {
           "name": "CONSOLES",
-          "slug": "consoles"
+          "slug": "CONSOLES"
         }
       ],
       "authors": [
@@ -683,8 +683,8 @@
       "date": "2017-01-20",
       "tags": [
         {
-          "name": "Jeux",
-          "slug": "jeux"
+          "name": "JEUX",
+          "slug": "JEUX"
         }
       ],
       "authors": [
@@ -704,7 +704,7 @@
       "tags": [
         {
           "name": "BARTOPS",
-          "slug": "bartops"
+          "slug": "BARTOPS"
         }
       ],
       "authors": [
@@ -724,7 +724,7 @@
       "tags": [
         {
           "name": "BARTOPS",
-          "slug": "bartops"
+          "slug": "BARTOPS"
         }
       ],
       "authors": [
@@ -745,7 +745,7 @@
       "tags": [
         {
           "name": "BORNES",
-          "slug": "bornes"
+          "slug": "BORNES"
         }
       ],
       "authors": [
@@ -764,8 +764,8 @@
       "date": "2016-09-28",
       "tags": [
         {
-          "name": "Jeux",
-          "slug": "jeux"
+          "name": "JEUX",
+          "slug": "JEUX"
         }
       ],
       "authors": [
@@ -784,8 +784,8 @@
       "date": "2016-07-22",
       "tags": [
         {
-          "name": "Jeux",
-          "slug": "jeux"
+          "name": "JEUX",
+          "slug": "JEUX"
         }
       ],
       "authors": [
@@ -804,8 +804,8 @@
       "date": "2016-07-20",
       "tags": [
         {
-          "name": "Offres",
-          "slug": "offres"
+          "name": "OFFRES",
+          "slug": "OFFRES"
         }
       ],
       "authors": [
@@ -825,7 +825,7 @@
       "tags": [
         {
           "name": "CONSOLES",
-          "slug": "consoles"
+          "slug": "CONSOLES"
         }
       ],
       "authors": [
@@ -845,7 +845,7 @@
       "tags": [
         {
           "name": "CONSOLES",
-          "slug": "consoles"
+          "slug": "CONSOLES"
         }
       ],
       "authors": [
@@ -865,7 +865,7 @@
       "tags": [
         {
           "name": "BORNES",
-          "slug": "bornes"
+          "slug": "BORNES"
         }
       ],
       "authors": [
@@ -885,7 +885,7 @@
       "tags": [
         {
           "name": "BORNES",
-          "slug": "bornes"
+          "slug": "BORNES"
         }
       ],
       "authors": [
@@ -905,7 +905,7 @@
       "tags": [
         {
           "name": "CONSOLES",
-          "slug": "consoles"
+          "slug": "CONSOLES"
         }
       ],
       "authors": [
@@ -926,7 +926,7 @@
       "tags": [
         {
           "name": "BORNES",
-          "slug": "bornes"
+          "slug": "BORNES"
         }
       ],
       "authors": [
@@ -946,7 +946,7 @@
       "tags": [
         {
           "name": "BORNES",
-          "slug": "bornes"
+          "slug": "BORNES"
         }
       ],
       "authors": [
@@ -966,7 +966,7 @@
       "tags": [
         {
           "name": "BORNES",
-          "slug": "bornes"
+          "slug": "BORNES"
         }
       ],
       "authors": [
@@ -986,7 +986,7 @@
       "tags": [
         {
           "name": "BORNES",
-          "slug": "bornes"
+          "slug": "BORNES"
         }
       ],
       "authors": [
@@ -1006,7 +1006,7 @@
       "tags": [
         {
           "name": "BORNES",
-          "slug": "bornes"
+          "slug": "BORNES"
         }
       ],
       "authors": [
@@ -1026,7 +1026,7 @@
       "tags": [
         {
           "name": "BORNES",
-          "slug": "bornes"
+          "slug": "BORNES"
         }
       ],
       "authors": [
@@ -1046,7 +1046,7 @@
       "tags": [
         {
           "name": "BORNES",
-          "slug": "bornes"
+          "slug": "BORNES"
         }
       ],
       "authors": [
@@ -1066,7 +1066,7 @@
       "tags": [
         {
           "name": "BORNES",
-          "slug": "bornes"
+          "slug": "BORNES"
         }
       ],
       "authors": [
@@ -1086,7 +1086,7 @@
       "tags": [
         {
           "name": "BORNES",
-          "slug": "bornes"
+          "slug": "BORNES"
         }
       ],
       "authors": [
@@ -1106,7 +1106,7 @@
       "tags": [
         {
           "name": "BORNES",
-          "slug": "bornes"
+          "slug": "BORNES"
         }
       ],
       "authors": [

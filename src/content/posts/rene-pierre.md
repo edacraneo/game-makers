@@ -3,7 +3,7 @@ title: René PIERRE
 slug: rene-pierre
 date: 2015-12-10
 tags:
-  - bornes
+  - BORNES
 authors:
   - BudDevil
 featured: false

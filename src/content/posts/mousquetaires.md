@@ -3,7 +3,7 @@ title: Mousquetaires
 slug: mousquetaires
 date: 2017-10-21
 tags:
-  - jeux
+  - JEUX
 authors:
   - Frakasss
 featured: false

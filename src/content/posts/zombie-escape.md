@@ -3,7 +3,7 @@ title: Zombie Escape
 slug: zombie-escape
 date: 2016-07-22
 tags:
-  - jeux
+  - JEUX
 authors:
   - Frakasss
 featured: false

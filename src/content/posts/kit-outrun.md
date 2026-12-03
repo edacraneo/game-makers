@@ -3,7 +3,7 @@ title: Kit OutRun
 slug: kit-outrun
 date: 2021-01-25
 tags:
-  - pcb
+  - CIRCUITS IMPRIMÉS
 authors:
   - BudDevil
 featured: false

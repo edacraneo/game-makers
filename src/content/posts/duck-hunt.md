@@ -3,7 +3,7 @@ title: Duck Hunt
 slug: duck-hunt
 date: 2016-09-28
 tags:
-  - jeux
+  - JEUX
 authors:
   - Frakasss
 featured: false

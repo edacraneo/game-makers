@@ -3,7 +3,7 @@ title: Zombie Escape META
 slug: zombie-escape-meta
 date: 2017-07-21
 tags:
-  - jeux
+  - JEUX
 authors:
   - Frakasss
 featured: false

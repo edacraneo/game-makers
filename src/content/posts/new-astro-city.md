@@ -3,7 +3,7 @@ title: New Astro City
 slug: new-astro-city
 date: 2016-04-15
 tags:
-  - bornes
+  - BORNES
 authors:
   - BudDevil
 featured: false

@@ -3,7 +3,7 @@ title: Sega Blast City
 slug: sega-blast-city
 date: 2016-04-22
 tags:
-  - bornes
+  - BORNES
 authors:
   - BudDevil
 featured: false

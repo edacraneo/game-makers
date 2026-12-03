@@ -3,7 +3,7 @@ title: PONG
 slug: pong
 date: 2017-02-08
 tags:
-  - consoles
+  - CONSOLES
 authors:
   - BudDevil
   - Frakasss

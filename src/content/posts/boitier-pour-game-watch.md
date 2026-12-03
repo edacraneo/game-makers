@@ -3,7 +3,7 @@ title: Boitier de protection pour Game & Watch Mario 35th anniversary
 slug: boitier-pour-game-watch
 date: 2021-09-28
 tags:
-  - offres
+  - OFFRES
 authors:
   - Ian57
   - eLLuiGi

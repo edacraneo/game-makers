@@ -3,7 +3,7 @@ title: PSπ
 slug: psp
 date: 2017-06-21
 tags:
-  - consoles
+  - CONSOLES
 authors:
   - BudDevil
   - Frakasss

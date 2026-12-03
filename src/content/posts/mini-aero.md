@@ -3,7 +3,7 @@ title: Mini Aero City
 slug: mini-aero
 date: 2019-07-19
 tags:
-  - bartops
+  - BARTOPS
 authors:
   - Frakasss
   - BudDevil

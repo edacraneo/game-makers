@@ -3,7 +3,7 @@ title: WDK, la première
 slug: wdk-la-premiere
 date: 2015-06-12
 tags:
-  - bornes
+  - BORNES
 authors:
   - BudDevil
 featured: false

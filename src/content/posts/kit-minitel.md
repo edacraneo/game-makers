@@ -3,7 +3,7 @@ title: Kit Minitel !
 slug: kit-minitel
 date: 2017-01-28
 tags:
-  - offres
+  - OFFRES
 authors:
   - BudDevil
 featured: false

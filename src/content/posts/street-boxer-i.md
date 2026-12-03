@@ -3,7 +3,7 @@ title: Street Boxer I
 slug: street-boxer-i
 date: 2017-01-20
 tags:
-  - jeux
+  - JEUX
 authors:
   - Frakasss
 featured: false

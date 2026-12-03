@@ -44,15 +44,15 @@ const SITE = join(dirname(fileURLToPath(import.meta.url)), '..');
 const CONTENT_DIR = join(SITE, 'src', 'content');
 
 const TAG_NAMES = {
-  bornes: 'BORNES',
-  systemes: 'SYSTÈMES',
-  bartops: 'BARTOPS',
-  consoles: 'CONSOLES',
-  'media-center': 'MEDIA CENTER',
-  jeux: 'Jeux',
-  pcb: 'Circuits imprimés',
-  projets: 'Projets',
-  offres: 'Offres',
+  'BORNES': 'BORNES',
+  'SYSTÈMES': 'SYSTÈMES',
+  'BARTOPS': 'BARTOPS',
+  'CONSOLES': 'CONSOLES',
+  'MEDIA CENTER': 'MEDIA CENTER',
+  'JEUX': 'JEUX',
+  'CIRCUITS IMPRIMÉS': 'CIRCUITS IMPRIMÉS',
+  'PROJETS': 'PROJETS',
+  'OFFRES': 'OFFRES',
 };
 
 function readDir(dir) {

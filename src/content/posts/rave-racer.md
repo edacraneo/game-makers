@@ -3,7 +3,7 @@ title: Rave Racer
 slug: rave-racer
 date: 2015-11-22
 tags:
-  - bornes
+  - BORNES
 authors:
   - BudDevil
 featured: false

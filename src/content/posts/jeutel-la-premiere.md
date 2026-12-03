@@ -3,7 +3,7 @@ title: JEUTEL, la première
 slug: jeutel-la-premiere
 date: 2015-05-01
 tags:
-  - bornes
+  - BORNES
 authors:
   - BudDevil
 featured: false

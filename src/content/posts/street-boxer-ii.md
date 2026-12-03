@@ -3,7 +3,7 @@ title: Street Boxer II
 slug: street-boxer-ii
 date: 2017-08-21
 tags:
-  - jeux
+  - JEUX
 authors:
   - Frakasss
 featured: false

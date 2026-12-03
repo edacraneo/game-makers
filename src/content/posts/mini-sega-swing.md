@@ -3,7 +3,7 @@ title: Mini Sega Swing
 slug: mini-sega-swing
 date: 2021-03-23
 tags:
-  - projets
+  - PROJETS
 authors:
   - BudDevil
 featured: false

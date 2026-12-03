@@ -3,7 +3,7 @@ title: Le Mini PC Zotac
 slug: pc-zotac
 date: 2016-04-15
 tags:
-  - consoles
+  - CONSOLES
 authors:
   - BudDevil
   - Frakasss

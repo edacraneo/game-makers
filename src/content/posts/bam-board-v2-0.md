@@ -3,7 +3,7 @@ title: BAM! Board V2.0
 slug: bam-board-v2-0
 date: 2018-01-22
 tags:
-  - pcb
+  - CIRCUITS IMPRIMÉS
 authors:
   - BudDevil
 feature: /images/2021/01/img01-9.JPG

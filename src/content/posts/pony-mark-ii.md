@@ -3,7 +3,7 @@ title: Mini Jaleco Pony Mark II
 slug: pony-mark-ii
 date: 2021-03-23
 tags:
-  - projets
+  - PROJETS
 authors:
   - BudDevil
 featured: false

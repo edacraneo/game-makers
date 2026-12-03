@@ -3,7 +3,7 @@ title: KowDog
 slug: kowdog
 date: 2017-02-20
 tags:
-  - jeux
+  - JEUX
 authors:
   - Frakasss
 featured: false

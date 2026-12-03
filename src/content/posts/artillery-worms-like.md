@@ -3,7 +3,7 @@ title: Artillery (Worms like)
 slug: artillery-worms-like
 date: 2017-11-22
 tags:
-  - jeux
+  - JEUX
 authors:
   - Frakasss
 featured: false
