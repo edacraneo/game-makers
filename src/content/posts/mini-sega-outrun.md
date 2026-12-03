@@ -1,5 +1,5 @@
 ---
-title: Mini Sega OutRun
+title: Mini OutRun
 slug: mini-sega-outrun
 date: 2021-01-25
 tags:
