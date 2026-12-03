@@ -6,7 +6,7 @@ excerpt: Passionnés par l’univers du jeux vidéo “Old SchooL” et l’impr
   nous réalisons de nouveaux concepts de consoles et Bartops.....mais pas
   seulement ! Nos compétences de GeeK …
 ---
-Passionnés par l’univers du jeu vidéo **“Old SchooL”** et l’impression 3D, nous sommes avant tout une bande de potes et de bidouilleurs réunis autour d'une même envie : donner vie à nos propres concepts de consoles, de mini-bornes et de Bartops depuis notre atelier.
+Passionnés par l’univers du jeu vidéo **“Old SchooL”** et l’impression 3D, nous sommes avant tout une bande de potes et de bidouilleurs réunis autour d'une même envie : donner vie à nos propres concepts de consoles, de mini-bornes et de Bartops.
 
 Ici, pas d'entreprise ni de boutique commerciale : **Game Makers**, c’est le terrain de jeu de **BudDevil, Ian57, Frakasss et eLLuiGi** depuis 2015. On part d'une idée, d'une borne mythique qui nous a fait rêver dans les salles d'arcade (comme la _Sega OutRun_, la _New Astro City_, la _Vewlix_) ou d'un accessoire qui manque à nos consoles portables (_Game & Watch_, _Neo Geo X_), et on la redessine pièce par pièce pour l'imprimer en 3D.
 
