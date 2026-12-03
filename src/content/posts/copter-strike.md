@@ -8,9 +8,7 @@ authors:
   - Frakasss
 featured: false
 feature: /images/2021/01/img01-26.JPG
-excerpt: Histoire du jeu J'ai passé beaucoup d'heures sur Choplifter II sur
-  GameBoy. Mais ce jeu en particulier avait déjà été fait par un autre membre de
-  la communauté (Clément).‌‌Alors po…
+excerpt: "Un shoot d'hélico façon Choplifter pour Gamebuino : sauvez les otages !"
 visible: true
 ---
 ![](/images/2021/01/img01-28.JPG)

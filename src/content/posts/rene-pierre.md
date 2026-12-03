@@ -8,9 +8,7 @@ authors:
   - BudDevil
 featured: false
 feature: /images/2021/01/img01-22.JPG
-excerpt: René PIERRE A force de côtoyer le milieu, mon cher beau-père a
-  succombé. Je ne pouvais donc pas le laisser sans borne. Et c'est une René
-  PIERRE en bon état qui allait renaître de s…
+excerpt: "René Pierre : une borne française vintage remise en état de A à Z."
 visible: true
 ---
 ![](/images/2021/03/img01-23.JPG)

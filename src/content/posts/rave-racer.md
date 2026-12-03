@@ -8,10 +8,7 @@ authors:
   - BudDevil
 featured: false
 feature: /images/2021/01/img01-25.JPG
-excerpt: "Specs Techniques Année : 1995 Ecran : SONY TRINITRON de 76 CM
-  Plateforme : NAMCO sur SYSTEM 22
-  -----------------------------------------------------------------------------\
-  --- Une …"
+excerpt: "Restauration d'une Rave Racer : écran Sony Trinitron 76 cm et PCB d'époque."
 visible: true
 ---
 ![](/images/2021/03/img01-24.JPG)

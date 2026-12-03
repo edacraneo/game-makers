@@ -9,9 +9,7 @@ authors:
   - Frakasss
 featured: false
 feature: /images/2021/01/img34-4-1.JPG
-excerpt: "Le Projet Nouveau projet: réaliser une mini borne (Bartop) à parti
-  d'un minitel. Le concept n'est pas de moi, mais je trouve l'idée vraiment
-  sympa, la forme du minitel rappelant le…"
+excerpt: "Un Minitel détourné en borne d'arcade : écran N&B d'origine, Recalbox et Sanwa."
 visible: true
 ---
 ![](/images/2021/03/img01-63-1.JPG)

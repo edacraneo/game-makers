@@ -8,9 +8,7 @@ authors:
   - BudDevil
 featured: false
 feature: /images/2021/01/img01-18.JPG
-excerpt: "WDK, la deuxième Soirée arcade pour montrer la bestiole à mon meilleur
-  pote. Et quelques minutes après : - Alors ça te plaît? - Ben j'en veux une? -
-  Ok! On va donc la chercher un s…"
+excerpt: "WDK, la deuxième : nouvelle borne pour la soirée arcade."
 visible: true
 ---
 ![](/images/2021/03/img01-19.JPG)

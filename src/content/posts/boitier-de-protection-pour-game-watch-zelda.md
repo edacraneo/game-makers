@@ -8,9 +8,7 @@ authors:
   - Ian57
 featured: false
 feature: /images/2021/12/zeldahead.png
-excerpt: Nous vous proposons ce boitier de protection et son stand pour la
-  nouvelle console Game & Watch Zelda. Il permet d'emporter votre console
-  partout tout en protégeant l'écran. Le col…
+excerpt: "Boitier de protection imprimé en 3D et son stand pour la Game & Watch Zelda."
 visible: true
 ---
 Nous vous proposons ce boitier de protection et son stand pour la nouvelle console  Game & Watch Zelda.

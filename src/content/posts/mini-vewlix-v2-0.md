@@ -9,9 +9,7 @@ authors:
   - BudDevil
 featured: false
 feature: /images/2021/01/img01-7.JPG
-excerpt: "Mini Vewlix v2.0 : écran 9,7\", mini LCD I2C sur le fronton, sides
-  lumineuses bleues et relais SSR pour une alimentation 5V/12V unique — la
-  version aboutie de notre mini Vewlix."
+excerpt: "La mini Vewlix v2.0 : écran 9,7 pouces, mini LCD au fronton et sides lumineuses."
 visible: true
 ---
 ![](/images/2021/01/img01-7.JPG)

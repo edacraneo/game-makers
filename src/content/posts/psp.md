@@ -9,9 +9,7 @@ authors:
   - Frakasss
 featured: false
 feature: /images/2021/01/img59-4-1.JPG
-excerpt: Une PlayStation SCPH-1001 sauvée de la déchetterie et modernisée avec
-  un Raspberry Pi 3 B+ et un kit Retro-Emulation - capot fonctionnel, bouton
-  Reset actif, ports USB cachés.
+excerpt: "Une PlayStation SCPH-1001 sauvée de la déchetterie et modernisée au Raspberry Pi."
 visible: true
 ---
 ![](/images/2021/01/img59-4-1.JPG)

@@ -9,9 +9,7 @@ authors:
   - BudDevil
 featured: false
 feature: /images/2021/01/img01-8.JPG
-excerpt: "Une DMD-Clock — horloge évoluée affichant des animations de jeux
-  vidéo, la date, l'heure et la météo sur 2 dalles RGB LED Matrix 64×32 P5,
-  dans un framekit maison imprimé en 3D."
+excerpt: "Une DMD-Clock : horloge évoluée affichant des animations rétro sur panneau P5."
 visible: true
 ---
 ![](/images/2021/03/img01-48.JPG)

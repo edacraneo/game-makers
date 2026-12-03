@@ -8,9 +8,7 @@ authors:
   - BudDevil
 featured: false
 feature: /images/2021/01/img01-10.JPG
-excerpt: "Présentation du projet : Le son analogique des raspberry Pi n'a pas
-  très bonne réputation, des parasites perturbent la qualité du signal et on se
-  retrouve souvent avec un bourdonne…"
+excerpt: "Un isolateur DIY pour éliminer les parasites du son analogique du Pi."
 visible: true
 ---
 ![](/images/2021/03/img01-11.JPG)

@@ -8,9 +8,7 @@ authors:
   - BudDevil
 featured: false
 feature: /images/2021/01/img01-16.JPG
-excerpt: "J'ai récupéré une Vewlix en bon état général, mais avec un écran LCD
-  en fin de vie, en vue de la retaper. Je ne me suis fixé qu'une règle: ne rien
-  modifier sur la structure de la b…"
+excerpt: "Une Vewlix L a.m.i récupérée en bon état et restaurée : la borne japonaise moderne."
 visible: true
 ---
 ![](/images/2021/03/img01-17.JPG)

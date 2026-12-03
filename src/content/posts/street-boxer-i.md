@@ -8,9 +8,7 @@ authors:
   - Frakasss
 featured: false
 feature: /images/2021/01/mini02-3.PNG
-excerpt: Histoire du jeu Dans la collection actuelle de jeux GAMEBUINO, il n'y a
-  pas, ou peu de jeux de combat. Il n'y a pas beaucoup de jeux 2 joueurs non
-  plus (uniquement PONG, à ma conna…
+excerpt: "Street Boxer : notre jeu de boxe pour Gamebuino — crochet, esquive, KO."
 visible: true
 ---
 ![](/images/2021/01/img02-7.PNG)

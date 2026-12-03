@@ -9,9 +9,7 @@ authors:
   - Frakasss
 featured: false
 feature: /images/2021/01/img01-4.JPG
-excerpt: L'objectif de ce projet est de créer l'équivalent système de la borne,
-  mais en transportable, à l'image des consoles de salon. J'ai donc sélectionné
-  un Mini PC dont les dimensions …
+excerpt: "Un mini PC Zotac comme cœur de borne : compact, silencieux et puissant."
 visible: true
 ---
 ![](/images/2021/03/img01-3.JPG)

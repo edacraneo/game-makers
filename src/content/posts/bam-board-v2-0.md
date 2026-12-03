@@ -7,9 +7,7 @@ tags:
 authors:
   - BudDevil
 feature: /images/2021/01/img01-9.JPG
-excerpt: "Genèse : Après avoir mené à terme différents projets longs et
-  ambitieux, nous avons constaté lors du montage, que certaines étapes étaient
-  coûteuses en temps et pouvaient être simp..."
+excerpt: "La BAM! Board V2.0 : notre carte maison pour câbler boutons et joysticks en USB."
 featured: false
 visible: true
 ---

@@ -8,9 +8,7 @@ authors:
   - Frakasss
 featured: false
 feature: /images/2021/01/mini02-2.PNG
-excerpt: Histoire du jeu Je dois vous avouer un truc... Street Boxer II est en
-  fait le premier des Street Boxer. J'ai créé Street Boxer I en supprimant tout
-  un tas d'options de Street Boxer…
+excerpt: "Street Boxer II : la suite de notre jeu de boxe Gamebuino, plus technique."
 visible: true
 ---
 ![](/images/2021/03/img02-5.PNG)

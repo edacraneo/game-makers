@@ -9,9 +9,7 @@ authors:
   - Ian57
 featured: false
 feature: /images/2022/02/IMG_20220225_162852.jpg
-excerpt: Cet article va vous permettre de construire votre propre "multimedia
-  center" connecté, fournissant l'Ambilight sur votre TV et aussi une sortie son
-  SPDIF numérique pour utiliser vo…
+excerpt: "Le multimedia center version Odroid N2+ : impression 3D, son SPDIF et Ambilight."
 visible: true
 ---
 Cet article va vous permettre de construire votre propre "multimedia center" connecté, fournissant l'Ambilight sur votre TV et aussi une sortie son SPDIF numérique pour utiliser votre Home cinéma (en coaxial ou fibre optique). Il sera basé sur un Hardkernel Odroid N2+ et utilisera la distribution Coreelec (basée sur le très bon Kodi).

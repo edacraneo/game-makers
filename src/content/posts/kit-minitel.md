@@ -8,9 +8,7 @@ authors:
   - BudDevil
 featured: false
 feature: /images/2021/01/img01-2.PNG
-excerpt: "PRÉ-REQUIS : Avoir un Minitel type La Radiotechnique Pas évident à
-  trouver et à des prix parfois exorbitants... Être un peu bricoleur : Les
-  pièces que nous fournissons ne sont pas …"
+excerpt: "Le kit complet pour transformer votre Minitel en borne d'arcade."
 visible: false
 ---
 ### PRÉ-REQUIS :

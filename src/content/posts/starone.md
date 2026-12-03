@@ -9,8 +9,7 @@ authors:
   - Frakasss
 featured: false
 feature: /images/2021/01/mini01-9.JPG
-excerpt: "Mini bartop Star Wars autonome : Raspberry Pi 3, écran tactile 5\" et
-  batterie iMuto 30 000mAh pour 8h de jeu — un design sobre façon Stormtrooper."
+excerpt: "Mini bartop Star Wars autonome : Raspberry Pi 3, écran tactile 5 pouces et Recalbox."
 visible: true
 ---
 ![](/images/2021/03/img01-53.JPG)

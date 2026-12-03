@@ -8,9 +8,7 @@ authors:
   - BudDevil
 featured: false
 feature: /images/2021/01/img01-31.JPG
-excerpt: 'Specs Techniques Ecran : Toshiba 29" Platine : NANAO Carte Mère : slot
-  MVS et 161-en-1 La Reine des Japonaises Étant entièrement satisfait par ma
-  Blast City.. je décide donc de goû…'
+excerpt: "Restauration d'une vraie New Astro City : écran Toshiba 29 pouces et slot MVS."
 visible: true
 ---
 ![](/images/2021/03/img01-32.JPG)

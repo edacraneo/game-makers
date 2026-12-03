@@ -8,9 +8,7 @@ authors:
   - BudDevil
 featured: false
 feature: /images/2021/01/img01-45.JPG
-excerpt: "PRINCIPE : Un de nos projets vous intéresse et vous souhaitez qu'on
-  vous imprime les pièces 3D pour le réaliser ? Vous êtes au bon endroit ! Vous
-  trouverez les détails ci-dessous, …"
+excerpt: "Un de nos projets vous intéresse ? On vous imprime les pièces 3D sur demande."
 visible: false
 ---
 ![](/images/2021/03/img01-46.JPG)

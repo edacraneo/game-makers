@@ -9,9 +9,7 @@ authors:
   - BudDevil
 featured: false
 feature: /images/2021/01/img105-1.JPG
-excerpt: C'est au tour de la mythique SEGA New Astro City sortie en 1993
-  au Japon, d'être miniaturisée en version "mini bartop" avec la collaboration
-  de Ian57 !
+excerpt: "La mythique SEGA New Astro City de 1993 miniaturisée en bartop imprimé en 3D."
 visible: true
 ---
 ![](/images/2021/03/img105-2.JPG)

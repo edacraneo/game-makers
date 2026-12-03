@@ -9,9 +9,7 @@ authors:
   - BudDevil
 featured: false
 feature: /images/2021/01/img01.JPG
-excerpt: Nous réalisons cette fois un hommage à la mythique SEGA Aero City
-  sortie en juillet 1988 au Japon, en la transformant en version "mini
-  bartop".
+excerpt: "Hommage à la mythique SEGA Aero City en version mini bartop."
 visible: true
 ---
 ![](/images/2021/03/img01-61.JPG)

@@ -8,9 +8,7 @@ authors:
   - Frakasss
 featured: false
 feature: /images/2021/01/mini00.JPG
-excerpt: Je me lance dans un autre petit jeu WEB. Mon but étant de travailler le
-  code lié aux déplacements. Encore une fois, je me suis arrêté avant de finir
-  complètement le jeu... Mais la …
+excerpt: "Un petit jeu web maison pour travailler le code et le fun."
 visible: true
 ---
 ![](/images/2021/01/img00-2.JPG)

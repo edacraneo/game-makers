@@ -8,9 +8,7 @@ authors:
   - Frakasss
 featured: false
 feature: /images/2021/01/mini02.PNG
-excerpt: Histoire du jeu Je voulais faire un autre jeu jouable à deux sur une
-  seule GAMEBUINO. Ce jeu serait vu de côté, et basé sur Pierre-Feuille-Ciseaux.
-  Et c'est facile à gérer avec deu…
+excerpt: "Un duel de mousquetaires jouable à deux sur Gamebuino : épée, esquive et panache."
 visible: true
 ---
 ![](/images/2021/03/img02-6.PNG)

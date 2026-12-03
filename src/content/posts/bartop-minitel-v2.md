@@ -8,9 +8,7 @@ authors:
   - BudDevil
 featured: false
 feature: /images/2021/01/mini01-16.JPG
-excerpt: Specs Techniques - SANWA JLF-TPRG-8AYT, super silencieux - Seimitsu
-  PS-15, pour leur petite profondeur super silencieux
-  ------------------------------------------------------------…
+excerpt: "Le Bartop Minitel version 2 : écran 4/3, joystick Sanwa et Recalbox."
 visible: true
 ---
 ![](/images/2021/03/img01-63.JPG)

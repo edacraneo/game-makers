@@ -8,9 +8,7 @@ authors:
   - Frakasss
 featured: false
 feature: /images/2021/01/mini02-4.PNG
-excerpt: Histoire du jeu Zombie Escape a été le premier jeu que j'ai développé
-  sur la GAMEBUINO. Et avec la sortie de la GAMEBUINO META (la version "color"
-  de la GAMEBUINO), je me suis dit …
+excerpt: "Zombie Escape META : notre beat'em all de zombies pour la console META."
 visible: true
 ---
 ![](/images/2021/03/img02-4.PNG)

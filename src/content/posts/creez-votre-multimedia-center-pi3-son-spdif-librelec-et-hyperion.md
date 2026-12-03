@@ -9,9 +9,7 @@ authors:
   - Ian57
 featured: false
 feature: /images/2022/02/IMG_9772.JPG
-excerpt: Cet article va vous permettre de construire votre propre "multimedia
-  center" connecté, fournissant l'Ambilight sur votre TV et aussi une sortie son
-  SPDIF numérique pour utiliser vo…
+excerpt: "Le multimedia center complet : Pi 3, son SPDIF, LibreElec et Hyperion."
 visible: true
 ---
 Cet article va vous permettre de construire votre propre "multimedia center" connecté, fournissant l'Ambilight sur votre TV et aussi une sortie son SPDIF numérique pour utiliser votre Home cinéma (en coaxial ou fibre optique). Il sera basé sur un Raspberry Pi 3 et utilisera la distribution LibreElec (basée sur le très bon Kodi).

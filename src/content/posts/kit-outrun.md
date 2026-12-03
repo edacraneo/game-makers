@@ -8,9 +8,7 @@ authors:
   - BudDevil
 featured: false
 feature: /images/2021/01/IMG_20201023_173712.jpg
-excerpt: "Afin de faciliter la fabrication de notre mini OutRun, nous avons
-  réalisé 5 PCB : * D-Pad : pour la navigation dans les menus, elle se trouve
-  sur le tableau de bord * PCB de Contrô…"
+excerpt: "Le kit de fabrication de la Mini OutRun : PCB maison et pièces pour monter la vôtre."
 visible: true
 ---
 Afin de faciliter la fabrication de notre mini OutRun, nous avons réalisé 5 PCB :

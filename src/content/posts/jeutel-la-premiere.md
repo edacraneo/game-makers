@@ -8,9 +8,7 @@ authors:
   - BudDevil
 featured: false
 feature: /images/2021/01/img01-2.JPG
-excerpt: La naissance d'une passion Tout commence lorsqu'un pote me raconte
-  qu'il possède depuis tout petit... une borne d'arcade! Elle est chez ses
-  parents par manque de place... Et probab…
+excerpt: "Notre première restauration de cocktail Jeutel : la borne qui a lancé la passion."
 visible: true
 ---
 ![](/images/2021/03/img01-1.JPG)

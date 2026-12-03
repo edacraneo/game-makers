@@ -8,9 +8,7 @@ authors:
   - BudDevil
 featured: false
 feature: /images/2021/01/img01-41.JPG
-excerpt: Je veux quelque chose de top ! Je dispose d'un budget plus conséquent,
-  je veux quelque chose de top ! Je récupère une carcasse de JEUTEL, et me mets
-  au travail... Elle est bien abi…
+excerpt: "Une seconde cocktail Jeutel restaurée, avec un budget plus conséquent."
 visible: true
 ---
 ![](/images/2021/03/img01-42.JPG)

@@ -8,9 +8,7 @@ authors:
   - BudDevil
 featured: false
 feature: /images/2021/01/img01-14.JPG
-excerpt: "J'ai un peu fait le tour de la question 'rénovation'. Maintenant j'ai
-  envie de créer! Le projet démarre sur une vision un peu futuriste inspirée des
-  bornes : www.arcadefromscratch.…"
+excerpt: "La restauration complète d'une borne cocktail : électronique, déco et finitions."
 visible: true
 ---
 ![](/images/2021/03/img01-15.JPG)

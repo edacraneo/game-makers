@@ -8,9 +8,7 @@ authors:
   - Frakasss
 featured: false
 feature: /images/2021/01/img01-33.JPG
-excerpt: Histoire du jeu A l'origine, je ne souhaitais faire qu'un petit jeu
-  d'artillerie. Vous savez, ce petit jeu où l'on a chacun un canon d'un côté de
-  la carte, et où l'on doit choisir …
+excerpt: "Un jeu d'artillerie au tour par tour façon Worms, pour s'affronter entre potes."
 visible: true
 ---
 ![](/images/2021/03/img01-34.JPG)

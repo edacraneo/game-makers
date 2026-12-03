@@ -8,8 +8,7 @@ authors:
   - BudDevil
 featured: false
 feature: /images/2021/03/13412105_1187286101311320_3711012942373326460_o-2.jpg
-excerpt: "Projet 1 : Une version \"mini bartop\" d'après le modèle original avec
-  un Écran rotatif Tate Yoko ? Conception en cours !"
+excerpt: "La Jaleco Pony Mark II revisitée en mini bartop d'après le modèle original."
 visible: true
 ---
 ## \# Projet 1 :

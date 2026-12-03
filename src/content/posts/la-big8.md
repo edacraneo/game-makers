@@ -9,8 +9,7 @@ authors:
   - Frakasss
 featured: false
 feature: /images/2021/01/mini01-15.JPG
-excerpt: Le projet Big8" a vu le jour en coopération avec mon pote Frakasss;
-  de discussion en discussion, on a monté le projet ensemble.
+excerpt: "La Big 8 : notre bartop à écran 8 pouces né d'une collaboration avec Frakasss."
 visible: true
 ---
 ![](/images/2021/03/img01-59.JPG)

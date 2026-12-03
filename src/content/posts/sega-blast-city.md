@@ -8,9 +8,7 @@ authors:
   - BudDevil
 featured: false
 feature: /images/2021/01/img01-35.JPG
-excerpt: 'Specs Techniques Ecran : Toshiba 29" Platine : NANAO, (graphismes en
-  15, 24 ou 31 Khz) Carte Mère : Naomi Lecteur : Compact flash, (qui me permet
-  de jouer à tous les jeux Naomi) --…'
+excerpt: "Restauration d'une Sega Blast City : écran Toshiba 29 pouces et tri-sync."
 visible: true
 ---
 ![](/images/2021/03/img01-36.JPG)

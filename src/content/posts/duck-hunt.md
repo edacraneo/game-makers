@@ -8,9 +8,7 @@ authors:
   - Frakasss
 featured: false
 feature: /images/2021/01/img00.JPG
-excerpt: Avec l'expérience acquise sur les jeux Gamebuino d'un côté, et sur le
-  développement des fonctions javascript du site GameMakers de l'autre, je me
-  pense à la hauteur du développemen…
+excerpt: "Le classique du pistolet Nintendo réinventé en jeu Gamebuino."
 visible: true
 ---
 ![](/images/2021/03/img00-1.JPG)

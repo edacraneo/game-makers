@@ -9,8 +9,7 @@ authors:
   - Frakasss
 featured: false
 feature: /images/2021/01/img66-2-1.JPG
-excerpt: La Mini TV Rétro est un projet ambitieux, qui regroupe tout ce que j'ai
-  déjà pu faire sur d'autres projets.
+excerpt: "Une mini TV rétro pleine de surprises : jeux, LEDs et multimédia."
 visible: true
 ---
 ![](/images/2021/01/img66-2-1.JPG)

@@ -8,9 +8,7 @@ authors:
   - BudDevil
 featured: false
 feature: /images/2021/01/mini01-11.JPG
-excerpt: Matériel Prérequis - Un bon fer à souder - De l'étain - Un tournevis
-  cruciforme - Un tournevis de type tri-wing - Dremel - Lame de cutter ou
-  scalpel - Pistolet à colle ------------…
+excerpt: "Le fameux mod écran AGS-101 : un Game Boy Advance enfin rétroéclairé."
 visible: true
 ---
 ![](/images/2021/03/img01-55.JPG)

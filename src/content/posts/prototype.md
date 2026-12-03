@@ -8,8 +8,7 @@ authors:
   - BudDevil
 featured: false
 feature: /images/2021/01/img01-12.JPG
-excerpt: "Specs Techniques Je réalise un prototype un peu différent : pas de
-  marquee, les HP seront placés dans la partie basse de la borne sous le panel."
+excerpt: "Un prototype de bartop un peu différent : le laboratoire de nos futurs projets."
 visible: true
 ---
 ![](/images/2021/03/img01-13.JPG)

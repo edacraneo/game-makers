@@ -8,9 +8,7 @@ authors:
   - BudDevil
 featured: false
 feature: /images/2021/01/img01-29.JPG
-excerpt: 'Specs Techniques Année : 2000 Ecran : rétroprojecteur de 50",
-  (tri-fréquence 15, 24 ou 31 Khz) Carte Mère : Naomi Câblage : JVS Une borne
-  avec des guns! Borne Namco des années 2000…'
+excerpt: "Une Ninja Assault Deluxe restaurée : rétroprojecteur 50 pouces et gun Namco."
 visible: true
 ---
 ![](/images/2021/03/img01-30.JPG)

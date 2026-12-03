@@ -8,9 +8,7 @@ authors:
   - BudDevil
 featured: false
 feature: /images/2021/01/img33-5-1.JPG
-excerpt: Matériel Prérequis - Un tournevis de type tri-wing - - Un bon fer à
-  souder - Un tournevis cruciforme - De l'étain - De l’Alcool (pas pour
-  picoler!) - Lame de cutter ou scalpel ----…
+excerpt: "Mod rétroéclairage pour Game Boy : redonnez de la lisibilité à l'écran d'origine."
 visible: true
 ---
 ![](/images/2021/03/img01-56-1.JPG)

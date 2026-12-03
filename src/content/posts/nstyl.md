@@ -8,9 +8,7 @@ authors:
   - BudDevil
 featured: false
 feature: /images/2021/01/img01-37.JPG
-excerpt: "Specs Techniques Constructeur : N'Styl France (Av.Automatic) Année :
-  1993 Dimensions : Hauteur : 1.40m Largeur :64cm Profondeur :85cm Poids : ~
-  90 kilos Standard : Jamma Taille d'éc…"
+excerpt: "Restauration d'une N'Styl, la borne cocktail française d'Automatic."
 visible: true
 ---
 ![](/images/2021/03/img01-38.JPG)

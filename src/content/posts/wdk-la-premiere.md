@@ -8,9 +8,7 @@ authors:
   - BudDevil
 featured: false
 feature: /images/2021/01/img01-20.JPG
-excerpt: WDK, la première Évidemment, mon frère ne se doutant de rien, fait
-  irruption à la maison....Totalement, sous le charme, il s’exclame "J'en veux
-  une! Je reçois donc une commande avec…
+excerpt: "WDK, la première : la borne surprise offerte à mon frère."
 visible: true
 ---
 ![](/images/2021/03/img01-21.JPG)

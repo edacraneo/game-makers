@@ -8,9 +8,7 @@ authors:
   - Frakasss
 featured: false
 feature: /images/2021/01/img01-39.JPG
-excerpt: Histoire du jeu Ce petit Beat'em all est mon premier développement sur
-  Gamebuino. Je suis parti d'un jeu on ne peut plus simple d'un autre membre de
-  la communauté (Sauve la Princes…
+excerpt: "Zombie Escape : notre premier beat'em all développé sur Gamebuino."
 visible: true
 ---
 ![](/images/2021/01/img01-40.JPG)

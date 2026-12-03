@@ -9,8 +9,7 @@ authors:
   - Frakasss
 featured: false
 feature: /images/2021/01/img01-6.JPG
-excerpt: "Notre première mini Vewlix en version bartop : Raspberry Pi 3, écran
-  LCD 8\" et design fidèle à la borne Taito — le projet qui a lancé la v2.0."
+excerpt: "Notre première mini Vewlix en version bartop : Pi 3, écran 8 pouces et Sanwa."
 visible: true
 ---
 ![](/images/2021/03/img01-50.JPG)

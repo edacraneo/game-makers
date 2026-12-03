@@ -8,9 +8,7 @@ authors:
   - BudDevil
 featured: false
 feature: /images/2021/01/img01-5.JPG
-excerpt: Une Neo Geo X, la console mythique, modernisée avec un Raspberry Pi 3 B+
-  - ventilation, alimentation dédiée, port RJ45 et connectique d'origine exploitée
-  au maximum.
+excerpt: "Une Neo Geo X, la console mythique, modernisée avec un Raspberry Pi 3 B+."
 visible: true
 ---
 ![](/images/2021/01/img01-5.JPG)

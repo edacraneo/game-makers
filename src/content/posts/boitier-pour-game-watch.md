@@ -9,9 +9,7 @@ authors:
   - eLLuiGi
 featured: false
 feature: /images/2021/09/GnWs.jpg
-excerpt: Nous vous proposons ce boitier de protection et son stand pour les
-  consoles Game & Watch Mario 35ème anniversaire et originale. Il permet
-  d'emporter votre console partout tout en p…
+excerpt: "Boitier de protection imprimé en 3D et son stand pour les Game & Watch 35th."
 visible: true
 ---
 Nous vous proposons ce boitier de protection et son stand pour les consoles Game & Watch Mario 35ème anniversaire et originale.

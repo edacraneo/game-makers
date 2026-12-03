@@ -10,7 +10,7 @@ authors:
   - Ian57
   - eLLuiGi
 feature: /images/2021/01/IMG_20210108_215400-1.jpg
-excerpt: Hommage à la borne de course SEGA OutRun — spinner, pédales, levier de vitesse, compteurs rétroéclairés et moteur vibrant dans une version miniaturisée.
+excerpt: "Hommage à la borne SEGA OutRun : spinner, pédales, levier de vitesse et compteurs."
 featured: false
 visible: true
 ---

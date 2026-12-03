@@ -8,9 +8,7 @@ authors:
   - BudDevil
 featured: false
 feature: /images/2021/01/img06-3.JPG
-excerpt: "Genèse : Après avoir mené à terme différents projets longs et
-  ambitieux, nous avons constaté lors du montage, que certaines étapes étaient
-  coûteuses en temps et pouvaient être simp…"
+excerpt: "La BAM! Board V3.1 : notre carte de câblage rapide maison, sans soudure."
 visible: true
 ---
 ![](/images/2021/03/img01-62.JPG)
