@@ -12,8 +12,6 @@ excerpt: Notre version XXL de la mini Neo G' officielle avec un écran 8"
   4/3 !
 visible: true
 ---
-![](/images/2021/03/img01-54.JPG)
-
 ---
 
 «Bartop Neo G'»
