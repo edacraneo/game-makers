@@ -7,11 +7,13 @@ tags:
 authors:
   - BudDevil
 featured: false
-feature: /images/2021/01/img44-5-1.JPG
+feature: /images/2021/01/img45-5.JPG
 excerpt: Notre version XXL de la mini Neo G' officielle avec un écran 8"
   4/3 !
 visible: true
 ---
+![](/images/2021/03/img01-54.JPG)
+
 ---
 
 «Bartop Neo G'»
@@ -175,8 +177,6 @@ Bien s'assurer avant que les fils de la prise casque et des 2 boutons de la faç
 Placez le panel dans son logement puis soudez les boutons et la prise casque sur les fils, vous pouvez maintenant enfoncer ceux-ci dans leur logement, ils vont servir de fixation entre le panel et le châssis.
 
 Fixez 2 vis sous l'avant du bartop qui serviront à maintenir aussi le panel en place.
-
-![](/images/2021/01/img44-5.JPG)
 
 ---
 
