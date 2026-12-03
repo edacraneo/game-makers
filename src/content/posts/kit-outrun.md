@@ -54,18 +54,6 @@ C'est la PCB principale, la Master Board est alimentée par du 5V à travers les
 
 ---
 
-**&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;**
-
-**\[Attention\] - Corrections à apporter sur deux PCB  :**
-
-Sur les photos ci-dessus les connecteurs JST (blancs et rectangulaires) des PCB nommées : "D~SUB-Inside" et "Controls" sont dans le mauvais sens. Il est donc impératif de les positionner dans l'autre sens comme sur les photos ci-dessous.
-
-![](/images/2021/07/erreur.jpg) ![](/images/2021/07/eazeza.png)
-
-**&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;**
-
----
-
 **Quelques photos supplémentaires :**
 
 ![](/images/2021/01/IMG_20210111_122635.jpg) ![](/images/2021/01/IMG_20210111_122544.jpg)
