@@ -122,4 +122,4 @@ Voici quelques exemples de montages réalisés avec :
 #### Où se la procurer ? :
 
 Cette fois, nous avons voulu rendre ce projet accessible à tous en passant par des professionnels de l'Arcade.
-Notre nouvelle **BAM! Board** est disponible chez [**Art'Cab**](https://www.artcab.fr/interface-usb/369-bam-board-v3.html).
+Notre nouvelle **BAM! Board** est disponible chez [**Art'Cab**](/partenaires#artcab).
