@@ -18,14 +18,25 @@ Cet article va vous permettre de construire votre propre "multimedia center" con
 
 # Liste de matériel
 
-- 1 odroid N2+
-- 1 alimentation 3A
-- 1 carte SD 8Go minimum
-- 1 carte d'extension pour sortie SPDIF (l'odroid N2+ possède déjà la carte son et la sortie SPDIF mais cette dernière n'a pas la connectique [https://fr.aliexpress.com/item/4000237199660.html?gatewayAdapt=glo2fra&spm=a2g0o.9042311.0.0.6ef06c37H90aO9](https://fr.aliexpress.com/item/4000237199660.html?gatewayAdapt=glo2fra&spm=a2g0o.9042311.0.0.6ef06c37H90aO9)
-- 1 bande de LEDs RGB APA201 de 5m avec une densité de 30 LEDS au mètre [https://fr.aliexpress.com/item/32322326979.html?spm=a2g0o.productlist.0.0.2aa57a6cERK05v&algo\_pvid=d8ecad15-ba9b-4950-8840-549a42935e2e&algo\_exp\_id=d8ecad15-ba9b-4950-8840-549a42935e2e-0&pdp\_ext\_f={"sku\_id"%3A"67111131794"}&pdp\_pi=-1%3B46.32%3B-1%3B-1%40salePrice%3BEUR%3Bsearch-mainSearch](https://fr.aliexpress.com/item/32322326979.html?spm=a2g0o.productlist.0.0.2aa57a6cERK05v&algo_pvid=d8ecad15-ba9b-4950-8840-549a42935e2e&algo_exp_id=d8ecad15-ba9b-4950-8840-549a42935e2e-0&pdp_ext_f=%7B%22sku_id%22%3A%2267111131794%22%7D&pdp_pi=-1%3B46.32%3B-1%3B-1%40salePrice%3BEUR%3Bsearch-mainSearch)
-- 1 alimentation 5V 10A pour la bande de LEDs (pour 102 Leds -&gt; 6.7 A) ([https://fr.aliexpress.com/item/32810906485.html?spm=a2g0o.productlist.0.0.6462f9c2ho6SEk&algo\_pvid=20dbc81e-991d-449d-a950-08bcf1128537&algo\_exp\_id=20dbc81e-991d-449d-a950-08bcf1128537-1&pdp\_ext\_f={"sku\_id"%3A"10000004015605428"}&pdp\_pi=-1%3B18.64%3B-1%3B-1%40salePrice%3BEUR%3Bsearch-mainSearch](https://fr.aliexpress.com/item/32810906485.html?spm=a2g0o.productlist.0.0.6462f9c2ho6SEk&algo_pvid=20dbc81e-991d-449d-a950-08bcf1128537&algo_exp_id=20dbc81e-991d-449d-a950-08bcf1128537-1&pdp_ext_f=%7B%22sku_id%22%3A%2210000004015605428%22%7D&pdp_pi=-1%3B18.64%3B-1%3B-1%40salePrice%3BEUR%3Bsearch-mainSearch)
-- des fils avec connecteur dupont male et femelle
-- 1 télécommande IR pour piloter l'application Kodi [https://fr.aliexpress.com/item/32829833568.html?spm=a2g0o.productlist.0.0.3c55432bHotNsE&algo\_pvid=39007215-c876-41a3-9d1d-96d6f3cccbbf&algo\_exp\_id=39007215-c876-41a3-9d1d-96d6f3cccbbf-16&pdp\_ext\_f={"sku\_id"%3A"64971523679"}&pdp\_pi=-1%3B4.96%3B-1%3B-1%40salePrice%3BEUR%3Bsearch-mainSearch](https://fr.aliexpress.com/item/32829833568.html?spm=a2g0o.productlist.0.0.3c55432bHotNsE&algo_pvid=39007215-c876-41a3-9d1d-96d6f3cccbbf&algo_exp_id=39007215-c876-41a3-9d1d-96d6f3cccbbf-16&pdp_ext_f=%7B%22sku_id%22%3A%2264971523679%22%7D&pdp_pi=-1%3B4.96%3B-1%3B-1%40salePrice%3BEUR%3Bsearch-mainSearch)
+<details class="gm-bom">
+<summary>📋 Voir la liste détaillée du matériel (BOM)</summary>
+<div>
+<table>
+<thead><tr><th>Catégorie</th><th>Composant &amp; Descriptif</th><th>Qté</th><th>Rechercher</th></tr></thead>
+<tbody>
+<tr><td>Système</td><td><img src="/images/bom/odroid-n2.png" alt="Odroid N2+"><strong>Odroid N2+</strong> — Amlogic S922X, radiateur passif intégré, OS CoreElec / Kodi</td><td>1</td><td><a href="https://www.google.com/search?q=odroid+n2%2B+hardkernel" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Système</td><td><img src="/images/bom/microsd-sandisk.png" alt="Carte microSD"><strong>Carte microSD 8 Go minimum</strong> — stocke CoreElec et les données (ou module eMMC)</td><td>1</td><td><a href="https://www.google.com/search?q=carte+micro+sd+8go" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Alimentation</td><td><strong>Alimentation 12V</strong> — jack DC 5,5×2,1mm, alimentation officielle du N2+</td><td>1</td><td><a href="https://www.google.com/search?q=alimentation+12v+odroid+n2+5.5x2.1" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Son</td><td><img src="/images/bom/spdif-odroid.png" alt="Carte extension SPDIF"><strong>Carte d'extension SPDIF</strong> — sortie coaxiale RCA + optique sur équerre, raccordée aux pins 7 (SPDIF), 4 (+5V) et 6 (GND)</td><td>1</td><td><a href="https://www.google.com/search?q=odroid+n2+carte+extension+spdif" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Ambilight</td><td><img src="/images/bom/bande-led-rgb.png" alt="Bande de LEDs RGB"><img src="/images/bom/bande-led-ws2812b.png" alt="Densités de bandes LEDs"><strong>Bande de LEDs RGB APA102 « SuperLED »</strong> — 5m, densité 30 LED/m, 4 connecteurs (+5V/GND/DATA/CLOCK), pilotée en SPI par HyperionNG</td><td>1</td><td><a href="https://www.google.com/search?q=bande+led+APA102+5m+30+leds+metre" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Alimentation</td><td><img src="/images/bom/alim-meanwell-rs50.png" alt="Alimentation 5V 10A"><strong>Alimentation 5V 10A</strong> — dédiée à la bande de LEDs (102 LEDs ≈ 6,7A)</td><td>1</td><td><a href="https://www.google.com/search?q=alimentation+5v+10a+bande+led" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Contrôle</td><td><img src="/images/bom/telecommande-ir.png" alt="Télécommande infrarouge"><strong>Télécommande infrarouge USB</strong> — pilotage de Kodi</td><td>1</td><td><a href="https://www.google.com/search?q=telecommande+infrarouge+USB+kodi" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Câblage</td><td><strong>Fils Dupont</strong> mâle et femelle — carte SPDIF et bande de LEDs sur le GPIO</td><td>—</td><td><a href="https://www.google.com/search?q=fils+dupont+male+femelle+nappe" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Visserie</td><td><strong>Vis Teflon / nylon</strong> — fixation des pieds du N2+ sur le radiateur, sans contact électrique</td><td>—</td><td><a href="https://www.google.com/search?q=vis+teflon+nylon+carte+mere" target="_blank" rel="noopener">Rechercher</a></td></tr>
+</tbody>
+</table>
+</div>
+</details>
 
 # Design et impression du boitier
 
