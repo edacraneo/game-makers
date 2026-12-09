@@ -13,7 +13,7 @@ interface Props {
 const { slug, title, date, tags: rawTags, feature, excerpt, authors = [] } = Astro.props;
 const tags = rawTags.filter((t) => t.slug && t.name?.trim());
 const d = date ? new Date(date + 'T00:00:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'short', year: 'numeric' }) : '';
-const tagSlugs = tags.map((t) => t.slug).join(' ');
+const tagSlugs = tags.map((t) => t.slug).join('|');
 ---
 <article
   class="card-corner group relative flex flex-col overflow-hidden rounded-xl border border-ink-700/70 bg-ink-850 hover:border-neon-500/60 transition-colors duration-300"
