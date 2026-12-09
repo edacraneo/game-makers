@@ -85,6 +85,23 @@ Vous aurez besoin des éléments suivants pour utiliser Naomi Netboot :
 - Un système d'arcade Naomi, Triforce, ou Chihiro. Une Netdimm avec un Zero Key Chip installé. Je ne peux pas fournir de liens pour cela, mais une simple recherche Google vous permettra d'obtenir ce dont vous avez besoin.  Le Netdimm devra être configuré.
 - Un câble croisé RJ45 see ([https://en.wikipedia.org/wiki/Ethernet\_crossover\_cable](https://en.wikipedia.org/wiki/Ethernet_crossover_cable)). Il est impératif qu'il soit croisé.
 
+<details class="gm-bom">
+<summary>📋 Voir la liste détaillée du matériel (BOM)</summary>
+<div>
+<table>
+<thead><tr><th>Catégorie</th><th>Composant &amp; Descriptif</th><th>Qté</th><th>Rechercher</th></tr></thead>
+<tbody>
+<tr><td>Système</td><td><img src="/images/bom/raspberry-pi-3b.png" alt="Raspberry Pi 3B+"><strong>Raspberry Pi 3</strong> — pas de Pi4 (l'écran TFT ne fonctionne pas sans Xorg)</td><td>1</td><td><a href="https://www.google.com/search?q=raspberry+pi+3" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Système</td><td><img src="/images/bom/microsd-sandisk.png" alt="Carte microSD"><strong>Carte microSD 8 Go</strong> — 64 Go recommandée pour un full-set de roms</td><td>1</td><td><a href="https://www.google.com/search?q=carte+micro+sd+8go" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Affichage</td><td><strong>Écran tactile résistif 3,5" 480×320</strong> — clone Waveshare/geekcreit, overlay waveshare35a, bus SPI</td><td>1</td><td><a href="https://www.google.com/search?q=ecran+tactile+3.5+480x320+raspberry+pi+waveshare35a" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Arcade</td><td><strong>Cartouche Netdimm + Zero Key Chip</strong> — pour Naomi 1/2, Triforce ou Chihiro</td><td>1</td><td><a href="https://www.google.com/search?q=sega+netdimm+zero+key+chip+naomi" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Câblage</td><td><strong>Câble Ethernet RJ45 croisé</strong> — liaison directe Pi ↔ Netdimm, croisé impératif</td><td>1</td><td><a href="https://www.google.com/search?q=cable+ethernet+rj45+croise" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Alimentation</td><td><img src="/images/bom/alim-aukru-5v3a.png" alt="Alimentation 5V"><strong>Alimentation 5V micro-USB</strong> — pour le Raspberry Pi</td><td>1</td><td><a href="https://www.google.com/search?q=alimentation+5v+raspberry+pi+micro+usb" target="_blank" rel="noopener">Rechercher</a></td></tr>
+</tbody>
+</table>
+</div>
+</details>
+
 ![](/images/2021/10/naomieeprompic.jpg) ![](/images/2021/10/naomieeprom4.02.jpg) ![](/images/2021/10/naomizerokey.jpg)
 ![](/images/2021/10/naomiCheck.jpg) ![](/images/2021/10/netdimm.jpg)
 
