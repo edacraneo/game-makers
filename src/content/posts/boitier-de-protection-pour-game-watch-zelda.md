@@ -3,7 +3,7 @@ title: Boitier de protection pour Game & Watch Zelda
 slug: boitier-de-protection-pour-game-watch-zelda
 date: 2021-12-29
 tags:
-  - CONSOLES
+  - OFFRES
 authors:
   - Ian57
 featured: false
