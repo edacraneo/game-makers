@@ -95,14 +95,9 @@ Vidéos montrant les fonctionnalités principales (avec l'ancienne interface) :
 ## Mise en route
 
 
-Vous aurez besoin des éléments suivants pour utiliser Naomi Netboot :
+Vous aurez besoin des éléments détaillés dans la liste de matériel (BOM) ci-dessus.
 
-- Un Raspberry Pi 3 - [http://www.raspberrypi.org/](http://www.raspberrypi.org/) (n'utilisez pas le Pi4, il est en fait impossible de faire tourner l'écran sans Xorg !)
-- Une carte SD (Minimum 4GB, mais je recommande 8GB ou 64GB pour les jeux full-set)Un écran tactile LCD résistif 320x480 - (exemples : [https://fr.banggood.com/3\_5-Inch-320-X-480-TFT-LCD-Display-Touch-Board-For-Raspberry-Pi-2-Model-B-RPI-B-p-1023432.html](https://fr.banggood.com/3_5-Inch-320-X-480-TFT-LCD-Display-Touch-Board-For-Raspberry-Pi-2-Model-B-RPI-B-p-1023432.html) [https://www.amazon.fr/gp/product/B07NTH1JWH/ref=ppx\_yo\_dt\_b\_asin\_image\_o00\_s00?ie=UTF8&psc=1](https://www.amazon.fr/gp/product/B07NTH1JWH/ref=ppx_yo_dt_b_asin_image_o00_s00?ie=UTF8&psc=1), un autre qui est moins cher est ici [https://fr.aliexpress.com/item/4001248404892.html](https://fr.aliexpress.com/item/4001248404892.html). Je vais donner la configuration dans la suite.
-- Un système d'arcade Naomi, Triforce, ou Chihiro. Une Netdimm avec un Zero Key Chip installé. Je ne peux pas fournir de liens pour cela, mais une simple recherche Google vous permettra d'obtenir ce dont vous avez besoin.  Le Netdimm devra être configuré.
-- Un câble croisé RJ45 see ([https://en.wikipedia.org/wiki/Ethernet\_crossover\_cable](https://en.wikipedia.org/wiki/Ethernet_crossover_cable)). Il est impératif qu'il soit croisé.
-
-
+Notez que la Netdimm devra être configurée et que l'écran tactile fera l'objet d'un paragraphe de configuration dédié plus bas.
 
 ![](/images/2021/10/naomieeprompic.jpg) ![](/images/2021/10/naomieeprom4.02.jpg) ![](/images/2021/10/naomizerokey.jpg)
 ![](/images/2021/10/naomiCheck.jpg) ![](/images/2021/10/netdimm.jpg)
