@@ -5,20 +5,16 @@
   },
   "tags": [
     {
-      "name": "BORNES",
-      "slug": "BORNES"
-    },
-    {
-      "name": "TECH & MULTIMÉDIA",
-      "slug": "TECH MULTIMÉDIA"
-    },
-    {
       "name": "BARTOPS",
       "slug": "BARTOPS"
     },
     {
       "name": "CONSOLES",
       "slug": "CONSOLES"
+    },
+    {
+      "name": "TECH & MULTIMÉDIA",
+      "slug": "TECH MULTIMÉDIA"
     },
     {
       "name": "JEUX",
@@ -29,12 +25,16 @@
       "slug": "CIRCUITS IMPRIMÉS"
     },
     {
-      "name": "PROJETS",
-      "slug": "PROJETS"
+      "name": "BORNES",
+      "slug": "BORNES"
     },
     {
       "name": "OFFRES",
       "slug": "OFFRES"
+    },
+    {
+      "name": "PROJETS",
+      "slug": "PROJETS"
     }
   ],
   "posts": [
