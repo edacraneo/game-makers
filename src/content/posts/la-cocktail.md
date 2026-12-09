@@ -49,4 +49,3 @@ Tout fonctionne, il ne reste qu'à la personnaliser en lui appliquant les sticke
 
 <figure class="gm-embed"><iframe src="https://www.youtube.com/embed/BjGkdEijRXw" allowfullscreen="" width="560" height="315" frameborder="0"></iframe></figure>
 
-#### 

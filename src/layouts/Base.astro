@@ -7,9 +7,11 @@ import RetroBg from '../components/RetroBg.astro';
 interface Props {
   title?: string;
   description?: string;
+  image?: string;
 }
-const { title = 'Game Makers — Bornes d’arcade, consoles et PCB sur mesure', description = 'Game Makers : une équipe de passionnés qui crée des bornes d’arcade, consoles et circuits imprimés en impression 3D.' } = Astro.props;
+const { title = 'Game Makers — Bornes d’arcade, consoles et PCB sur mesure', description = 'Game Makers : une équipe de passionnés qui crée des bornes d’arcade, consoles et circuits imprimés en impression 3D.', image } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
+const ogImage = new URL(image || '/LogoImg.png', Astro.site);
 ---
 <!doctype html>
 <html lang="fr">
@@ -30,6 +32,11 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
     <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
   </head>
   <body class="scanlines bg-ink-950 min-h-screen flex flex-col">
     <RetroBg />

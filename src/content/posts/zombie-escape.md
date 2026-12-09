@@ -67,4 +67,3 @@ Voici quelques conseils en image pour bien commencer :
 ![](/images/2021/01/img08-22.JPG) ![](/images/2021/01/img09-23.JPG)
 ![](/images/2021/01/img10-22.JPG) ![](/images/2021/01/img13-20.JPG)
 
-#### 

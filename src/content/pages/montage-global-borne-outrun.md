@@ -5,8 +5,6 @@ date: 2021-02-02
 feature: "/images/2021/02/IMG_20210201_090631-1.jpg"
 excerpt: "Matériel requis : * Tournevis cruciforme * Clef BTR * Vis de 2x6mm * Vis de 2x11mm * Vis de 2x20mm à têtes hexagonales * Vis de 2.5x20mm avec rondelles et écrous. -----------------…"
 ---
-### 
-
 ### Matériel requis :
 
 - Tournevis cruciforme

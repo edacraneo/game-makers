@@ -79,4 +79,3 @@ Voici quelques conseils en image pour bien commencer :
 
 ![](/images/2021/01/img30-14.JPG) ![](/images/2021/01/img31-14.JPG)
 
-#### 

@@ -22,4 +22,3 @@ Je réalise un prototype un peu différent : pas de marquee, les HP seront plac�
 ![](/images/2021/01/img02-21.JPG) ![](/images/2021/01/img03-19.JPG)
 ![](/images/2021/01/img04-17.JPG) ![](/images/2021/01/img05-17.JPG)
 
-#### 

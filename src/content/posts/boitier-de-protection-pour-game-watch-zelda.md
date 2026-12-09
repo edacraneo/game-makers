@@ -14,7 +14,7 @@ visible: true
 Nous vous proposons ce boitier de protection et son stand pour la nouvelle console  Game & Watch Zelda.
 Il permet d'emporter votre console partout tout en protégeant l'écran. Le coloris principal est le vert mais vous pouvez choisir autre chose: Blanc, Noir, Bordeaux, Rouge, Vert, Bleu pour l'instant. Coulissement doux grâce à la feutrine (cf. Photos).
 
-# Modification du boitier GnW pour la console Zelda
+## Modification du boitier GnW pour la console Zelda
 
 ![](/images/2021/12/support4.png) ![](/images/2021/12/support3.png) ![](/images/2021/12/support2.png)
 ![](/images/2021/12/support.png) ![](/images/2021/12/unknown.png) ![](/images/2021/12/Capture_decran_2021-12-20_180013.png)

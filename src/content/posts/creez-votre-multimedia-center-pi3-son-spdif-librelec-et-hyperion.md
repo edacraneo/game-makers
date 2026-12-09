@@ -16,7 +16,7 @@ Cet article va vous permettre de construire votre propre "multimedia center" con
 
 <figure ><div ><iframe src="https://www.youtube.com/embed/MMUp8Uuw6pI" frameborder="0" allowfullscreen></iframe><div ><button ><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M23.14 10.608 2.253.164A1.559 1.559 0 0 0 0 1.557v20.887a1.558 1.558 0 0 0 2.253 1.392L23.14 13.393a1.557 1.557 0 0 0 0-2.785Z"/></svg></button></div><div ><div ><button ><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M23.14 10.608 2.253.164A1.559 1.559 0 0 0 0 1.557v20.887a1.558 1.558 0 0 0 2.253 1.392L23.14 13.393a1.557 1.557 0 0 0 0-2.785Z"/></svg></button><button ><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><rect x="3" y="1" width="7" height="22" rx="1.5" ry="1.5"/><rect x="14" y="1" width="7" height="22" rx="1.5" ry="1.5"/></svg></button><span >0:00</span><div >/<span ></span></div><input type="range"  max="100" value="0"><button >1&#215;</button><button ><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M15.189 2.021a9.728 9.728 0 0 0-7.924 4.85.249.249 0 0 1-.221.133H5.25a3 3 0 0 0-3 3v2a3 3 0 0 0 3 3h1.794a.249.249 0 0 1 .221.133 9.73 9.73 0 0 0 7.924 4.85h.06a1 1 0 0 0 1-1V3.02a1 1 0 0 0-1.06-.998Z"/></svg></button><button ><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M16.177 4.3a.248.248 0 0 0 .073-.176v-1.1a1 1 0 0 0-1.061-1 9.728 9.728 0 0 0-7.924 4.85.249.249 0 0 1-.221.133H5.25a3 3 0 0 0-3 3v2a3 3 0 0 0 3 3h.114a.251.251 0 0 0 .177-.073ZM23.707 1.706A1 1 0 0 0 22.293.292l-22 22a1 1 0 0 0 0 1.414l.009.009a1 1 0 0 0 1.405-.009l6.63-6.631A.251.251 0 0 1 8.515 17a.245.245 0 0 1 .177.075 10.081 10.081 0 0 0 6.5 2.92 1 1 0 0 0 1.061-1V9.266a.247.247 0 0 1 .073-.176Z"/></svg></button><input type="range"  max="100" value="100"></div></div></div></figure>
 
-# Liste de matériel
+### Liste de matériel
 
 <details class="gm-bom">
 <summary>📋 Voir la liste détaillée du matériel (BOM)</summary>
@@ -39,7 +39,7 @@ Cet article va vous permettre de construire votre propre "multimedia center" con
 </div>
 </details>
 
-# Design et impression du boitier
+## Design et impression du boitier
 
 Le boitier est un remix de [https://www.thingiverse.com/thing:4073281](https://www.thingiverse.com/thing:4073281) et est disponible à l'adresse : [https://www.thingiverse.com/thing:5229262](https://www.thingiverse.com/thing:5229262)
 
@@ -49,7 +49,7 @@ La conception a été réalisée sous Fusion 360 en modifiant les STL du projet 
 ![](/images/2022/02/Capture_d--cran_2022-01-30_211805.jpg) ![](/images/2022/02/Capture_d--cran_2022-01-30_122617.jpg) ![](/images/2022/02/IMG_20220116_123013_1024.jpg)
 ![](/images/2022/02/IMG_20220130_211524_1024.jpg) ![](/images/2022/02/IMG_20220130_211547_1024.jpg) ![](/images/2022/02/IMG_20220202_162712_1024.jpg)
 
-# Montage des composants dans le boitier
+## Montage des composants dans le boitier
 
 Installation et fixation du Raspberry Pi dans le boitier
 
@@ -85,9 +85,9 @@ On peut ensuite positionner le ou les ventilateurs...
 
 ![](/images/2022/02/IMG_20220202_172453_1024.jpg)
 
-# Installation et configuration de LibreElec
+## Installation et configuration de LibreElec
 
-## Création SD et premier boot
+### Création SD et premier boot
 
 LibreELEC est une distribution Linux légère conçue pour Kodi pour tout type de matériel  actuel et populaire : PC, raspberry pi et clone etc...
 
@@ -121,7 +121,7 @@ Dans un premier temps on passe on passe l'interface de Kodi en mode "Expert" afi
 
 Normalement, le résolution graphique s'est ajustée automatiquement à votre matériel et vous n'avez rien à configurer.
 
-## Configuration de la carte PiFi
+### Configuration de la carte PiFi
 
 On va s'interesser à la partie audio. Par défaut la carte PiFi n'est pas reconnue par le système, il faut ajouter un "overlay" spécifique pour que lors du démarrage du Raspberry, les pilotes de la carte son soient chargés. Pour cela il faut modifier le fichier config.txt de la distribution Libreelec. On va le faire à travers le réseau et une connexion SSH. Si votre Raspberry n'est pas connecté au réseau de votre maison, il faudra retirer la carte SD et éditer le fichier depuis un autre ordinateur.
 
@@ -172,7 +172,7 @@ Après un reboot, la carte son Pifi devrait apparaitre dans la liste des possibl
 
 Voilà vous pouvez maintenant utiliser votre sortie numérique coaxiale ou optique et profiter des multiples canaux audio proposés par votre home cinéma.
 
-## Overclocking
+### Overclocking
 
 Il est possible d'overclocker un peu le Raspberry Pi 3 afin de gagner un peu de puissance. Attention, il faudra mettre en place un radiateur sur le CPU et une ventilation afin de refroidir votre système.
 
@@ -206,7 +206,7 @@ On peut alors rebooter et profiter de la puissance supplémentaire :
 
 Votre système est maintenant fonctionnel , nous allons maintenant ajouter l'Ambilight à votre télévision.
 
-# Ambilight avec Hyperion
+## Ambilight avec Hyperion
 
 L'Ambilight (pour « ambient lighting » éclairage d’ambiance) est une technologie spécifique à Philips qui consiste à entourer le cadre du téléviseur d'un halo lumineux dynamique reprenant les codes couleurs de l'image affichée. Elle a été inventée en 2002 mais est apparue pour la première fois sur la gamme 2004 du constructeur. On retrouve 2 types d'Ambilight : Ambilight Spectra 2, les LEDs sont positionnées à gauche et à droite du téléviseur sur la face arrière et Ambilight Spectra 3, les LEDs sont positionnées à gauche, à droite et au-dessus du téléviseur sur la face arrière.
 
@@ -227,7 +227,7 @@ Le projet Hyperion est une implémentation opensource de la technologie Ambiligh
 - Un moteur d'effets scriptable;
 - De nombreux matériels compatibles avec Hyperion: PhilipsHue, AtmoOrb, etc.
 
-## Matériel requis
+### Matériel requis
 
 Il nous faut une bande de LEDs qui soit compatible avec le logiciel Hyperion. Une simple bande de LEDs RGB ne convient pas, il faut qu’elles soient pilotables par intermédiaire soit d’une PWM (Pulse Width Modulation) soit du bus SPI (Serial Peripheral Interface) disponibles sur le port GPIO du Raspberry PI. Sur ce type de bande de LEDs, chaque LEDs possède son circuit intégré de contrôle. Pour faire simple vous pouvez utiliser des bandes de LEDs à 3 connecteurs ou 4 connecteurs. Je présente ici les 2 types de bandes les plus utilisées dans les projets Ambilight.
 
@@ -251,7 +251,7 @@ Même si les LEDs ne consomment pas beaucoup, il vous faudra une alimentation ex
 
 Dernière chose, suivant la taille de votre téléviseur, il vous faudra un nombre suffisant de LEDs pour faire le tour complet et obtenir un éclairage suffisant. Pour cela les bandes de LEDs sont vendues avec différentes densités au mètre allant de 30 à 144 LEDs. A titre d’exemple, pour une TV de 50 pouces, il faut un peu plus de 3m de bandes avec une densité de 30 LEDs au mètre. On approche alors la centaine de LEDs et vous devrez utiliser une alimentation plus puissante pour alimenter la bande (4-5A).
 
-## Mise en oeuvre matérielle
+### Mise en oeuvre matérielle
 
 Le câblage est décrit dans la figure suivante. La broche 19 du GPIO est reliée à la broche **DataIn**(DI) de la bande de LEDs et la broche 23 du GPIO reliée à la broche **ClockIn**(CI). Les masses de l’alimentation externe pour les LEDS et celle du Raspberry Pi sont reliées.
 
@@ -261,7 +261,7 @@ C'est ici que nos soudures sur le port GPIO de la carte PiFI nous permettent de 
 
 ![](/images/2022/02/IMG_20220129_112944.jpg)
 
-## Hypercon pour la configuration
+### Hypercon pour la configuration
 
 Avant de passer à l’installation d’Hyperion dans Kodi sur notre Raspberry Pi, nous allons configurer notre future installation Ambilight à l’aide du logiciel dédié Hypercon.
 
@@ -326,7 +326,7 @@ On peut alors enregistrer nos paramètres à l’aide du bouton « save » (le f
 
 ![](/images/2022/02/hypercon2.png)
 
-## Mise en oeuvre dans LibreElec
+### Mise en oeuvre dans LibreElec
 
 Dans un premier temps on va activer le bus SPI du Raspberry Pi afin de pouvoir piloter la bande de LEDs. Pour cela il faut de nouveau éditer le fichier config.txt :
 

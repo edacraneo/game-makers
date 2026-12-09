@@ -607,7 +607,7 @@ Vous devez absolument utiliser un Câble DB9 (RS232) type **"DROIT"** sous peine
 
 Câble droit : OK !
 
-![](/images/2021/01/câble.gif)
+![](/images/2021/01/cable.gif)
 
 Câble croisé : NON !
 

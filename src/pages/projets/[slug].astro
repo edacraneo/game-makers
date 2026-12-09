@@ -13,7 +13,7 @@ const prev = posts[idx + 1]; // plus ancien
 const next = posts[idx - 1]; // plus récent
 const related = posts.filter((p) => p.slug !== post.slug && p.tags?.some((t: any) => post.tags?.some((pt: any) => pt.slug === t.slug))).slice(0, 3);
 ---
-<Base title={`${post.title} — Game Makers`} description={post.meta_description || post.excerpt}>
+<Base title={`${post.title} — Game Makers`} description={post.meta_description || post.excerpt} image={post.feature || undefined}>
   <EntryArticle entry={post} />
 
   {(prev || next) && (

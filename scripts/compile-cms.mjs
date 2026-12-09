@@ -115,4 +115,18 @@ const site = {
 };
 
 writeFileSync(join(SITE, 'src', 'data', 'site.json'), JSON.stringify(site, null, 2), 'utf8');
+
+// Sitemap : routes statiques + articles visibles
+const BASE = 'https://game-makers-xyz.pages.dev';
+const staticRoutes = ['', 'projets/', 'a-propos/', 'contact/', 'partenaires/', 'montage-global-borne-outrun/'];
+const urls = [
+  ...staticRoutes.map((r) => `${BASE}/${r}`),
+  ...posts.filter((p) => p.visible !== false).map((p) => `${BASE}/projets/${p.slug}/`),
+];
+writeFileSync(
+  join(SITE, 'public', 'sitemap.xml'),
+  `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${u}</loc></url>`).join('\n')}\n</urlset>\n`,
+  'utf8',
+);
+
 console.log(`Compilation CMS : ${posts.length} posts, ${pages.length} pages`);
