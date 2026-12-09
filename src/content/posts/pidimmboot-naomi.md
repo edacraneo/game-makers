@@ -33,6 +33,8 @@ Merci pas de business, pas d'argent pour cette application, c'est seulement GRAT
 </div>
 </details>
 
+---
+
 ## Quoi de neuf ?
 
 Ce fork utilise le dernier Raspbian OS Lite (Raspbian GNU/Linux 10) pour éviter les logiciels inutiles (comme xorg), et faire une image plus légère (1.6 GB sans roms).
