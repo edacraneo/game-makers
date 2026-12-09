@@ -4,7 +4,7 @@ title: "Votre \"multimedia center\" à base d'Odroid N2+ : Impression 3D, Son
 slug: votre-multimedia-center-a-base-dodroid-n2
 date: 2022-02-27
 tags:
-  - MEDIA CENTER
+  - TECH MULTIMÉDIA
 authors:
   - Ian57
 featured: false

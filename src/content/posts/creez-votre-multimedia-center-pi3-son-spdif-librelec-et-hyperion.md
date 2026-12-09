@@ -4,7 +4,7 @@ title: 'Créez votre "multimedia center" : Impression 3D, Pi3, Son SPDIF,
 slug: creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion
 date: 2022-02-03
 tags:
-  - MEDIA CENTER
+  - TECH MULTIMÉDIA
 authors:
   - Ian57
 featured: false

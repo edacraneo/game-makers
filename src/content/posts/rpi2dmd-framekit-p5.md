@@ -3,7 +3,7 @@ title: Rpi2DMD Framekit P5
 slug: rpi2dmd-framekit-p5
 date: 2019-06-22
 tags:
-  - MEDIA CENTER
+  - TECH MULTIMÉDIA
 authors:
   - eLLuiGi
   - BudDevil

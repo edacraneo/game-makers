@@ -9,8 +9,8 @@
       "slug": "BORNES"
     },
     {
-      "name": "SYSTÈMES",
-      "slug": "SYSTÈMES"
+      "name": "TECH & MULTIMÉDIA",
+      "slug": "TECH MULTIMÉDIA"
     },
     {
       "name": "BARTOPS",
@@ -19,10 +19,6 @@
     {
       "name": "CONSOLES",
       "slug": "CONSOLES"
-    },
-    {
-      "name": "MEDIA CENTER",
-      "slug": "MEDIA CENTER"
     },
     {
       "name": "JEUX",
@@ -49,8 +45,8 @@
       "date": "2022-02-27",
       "tags": [
         {
-          "name": "MEDIA CENTER",
-          "slug": "MEDIA CENTER"
+          "name": "TECH & MULTIMÉDIA",
+          "slug": "TECH MULTIMÉDIA"
         }
       ],
       "authors": [
@@ -69,8 +65,8 @@
       "date": "2022-02-03",
       "tags": [
         {
-          "name": "MEDIA CENTER",
-          "slug": "MEDIA CENTER"
+          "name": "TECH & MULTIMÉDIA",
+          "slug": "TECH MULTIMÉDIA"
         }
       ],
       "authors": [
@@ -109,8 +105,8 @@
       "date": "2021-10-02",
       "tags": [
         {
-          "name": "SYSTÈMES",
-          "slug": "SYSTÈMES"
+          "name": "TECH & MULTIMÉDIA",
+          "slug": "TECH MULTIMÉDIA"
         }
       ],
       "authors": [
@@ -275,8 +271,8 @@
       "date": "2019-06-22",
       "tags": [
         {
-          "name": "MEDIA CENTER",
-          "slug": "MEDIA CENTER"
+          "name": "TECH & MULTIMÉDIA",
+          "slug": "TECH MULTIMÉDIA"
         }
       ],
       "authors": [
