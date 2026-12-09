@@ -9,7 +9,7 @@ authors:
 feature: /images/2021/03/13412105_1187286101311320_3711012942373326460_o-2.jpg
 excerpt: La Jaleco Pony Mark II revisitée en mini bartop d'après le modèle original.
 featured: false
-visible: true
+visible: false
 ---
 
 ## \# Projet 1 :
