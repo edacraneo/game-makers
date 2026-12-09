@@ -1,9 +1,9 @@
 const AUTHORS: Record<string, { icon: string; bio: string }> = {
-  ian57: { icon: '/logo/ian57.jpg', bio: 'MacGyver Hawkin !' },
-  elluigi: { icon: '/logo/elluigi.jpg', bio: 'Créateur fou !' },
-  buddevil: { icon: '/logo/buddevil.jpg', bio: "Echappé de l'asile !" },
-  frakasss: { icon: '/logo/frakasss.jpg', bio: 'Taper ! Programmer ! Taper !' },
-  'sh4dow.off': { icon: '/logo/sh4dow.jpg', bio: "Dev de l'horreur !" },
+  ian57: { icon: '/logo/ian57.jpg', bio: 'MacGyver Hawkin' },
+  elluigi: { icon: '/logo/elluigi.jpg', bio: 'Créateur tout puissant' },
+  buddevil: { icon: '/logo/buddevil.jpg', bio: 'stuck in the 90s' },
+  frakasss: { icon: '/logo/frakasss.jpg', bio: 'Programmer ! Taper ! Plus marcher !' },
+  'sh4dow.off': { icon: '/logo/sh4dow.jpg', bio: 'Dev Artic' },
 };
 
 export function authorIcon(name: string): string | null {
