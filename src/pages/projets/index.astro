@@ -4,7 +4,8 @@ import PostCard from '../../components/PostCard.astro';
 import data from '../../data/site.json';
 
 const posts = data.posts.filter((p: any) => p.visible !== false) as any[];
-const tags = data.tags as any[];
+const usedSlugs = new Set(posts.flatMap((p: any) => (p.tags || []).map((t: any) => t.slug)));
+const tags = (data.tags as any[]).filter((t) => usedSlugs.has(t.slug));
 ---
 <Base title="Projets — Game Makers" description="Galerie de tous nos projets : bornes d'arcade, consoles, bartops et circuits imprimés en impression 3D.">
   <section class="mx-auto max-w-7xl px-5 sm:px-8 pt-28 pb-8">
@@ -17,7 +18,7 @@ const tags = data.tags as any[];
 
     <div id="filters" class="mt-8 flex flex-wrap gap-2">
       <button data-filter="all" class="filter-btn font-mono text-xs uppercase tracking-wider px-4 py-2 rounded-full border border-neon-500 bg-neon-500/10 text-neon-300 transition-colors">Tous</button>
-      {tags.filter(t => ['BORNES','TECH MULTIMÉDIA','BARTOPS','CONSOLES','JEUX','CIRCUITS IMPRIMÉS','PROJETS','OFFRES'].includes(t.slug)).map((t) => (
+      {tags.map((t) => (
         <button data-filter={t.slug} class="filter-btn font-mono text-xs uppercase tracking-wider px-4 py-2 rounded-full border border-ink-700 text-ink-300 hover:border-neon-500 hover:text-neon-400 transition-colors">
           {t.name}
         </button>

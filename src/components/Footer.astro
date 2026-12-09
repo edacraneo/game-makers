@@ -1,15 +1,13 @@
 ---
+import data from '../data/site.json';
+
 const year = new Date().getFullYear();
-const tags = [
-  { name: 'BORNES', slug: 'BORNES' },
-  { name: 'TECH & MULTIMÉDIA', slug: 'TECH MULTIMÉDIA' },
-  { name: 'BARTOPS', slug: 'BARTOPS' },
-  { name: 'CONSOLES', slug: 'CONSOLES' },
-  { name: 'JEUX', slug: 'JEUX' },
-  { name: 'CIRCUITS IMPRIMÉS', slug: 'CIRCUITS IMPRIMÉS' },
-  { name: 'PROJETS', slug: 'PROJETS' },
-  { name: 'OFFRES', slug: 'OFFRES' },
-];
+const usedSlugs = new Set(
+  (data.posts as any[])
+    .filter((p) => p.visible !== false)
+    .flatMap((p) => (p.tags || []).map((t: any) => t.slug)),
+);
+const tags = (data.tags as any[]).filter((t) => usedSlugs.has(t.slug));
 ---
 <footer class="border-t border-ink-800 bg-ink-900/60 mt-24">
   <div class="mx-auto max-w-7xl px-5 sm:px-8 py-14 grid gap-10 md:grid-cols-3">
