@@ -70,4 +70,4 @@ Le suivi se fera sur le site de la Poste.
 
 #### ALORS, DEAL ?
 
-Si ces conditions vous conviennent, contactez-nous par e-mail (edacraneo@gmail.com) en précisant le projet que vous souhaitez réaliser. On vous recontactera pour les modalités.
+Si ces conditions vous conviennent, contactez-nous via le [formulaire de contact](/contact/) en précisant le projet que vous souhaitez réaliser. On vous recontactera pour les modalités.
