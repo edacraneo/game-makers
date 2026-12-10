@@ -165,6 +165,8 @@ Je fabrique aussi une fixation pour qu'on ne voit pas les vis à l’extérieur.
 
 ---
 
+<a id="alim"></a>
+
 #### L'alim
 
 Pour suivre de près l'état de la batterie, j'ajoute 4 LEDs sur le côté. Toutes allumées, la batterie est full. Eteintes, il est temps de recharger!

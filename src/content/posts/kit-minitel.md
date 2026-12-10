@@ -43,7 +43,7 @@ Ce support vous permettra de fixer divers éléments:
 **MODULE1 fixé sous le support Raspberry (côté gauche)**
 \- <u>Option 1 : Module Alim</u> \[#MODULE1\_ALIM\]
 Ce module permet de fixer le bloc Alimentation
-Vous pourrez trouver l'alim que nous utilisons [ici](/Dispatcher002.php).
+Vous pourrez trouver l'alim que nous utilisons [ici](/projets/bartop-minitel-v2/#alim).
  
 \- <u>Option 2 : Module Universel</u> \[#MODULE1\_UNIV\]
 Ce module vous permettra de fixer ce que vous voulez à l'aide de colliers de serrage.
@@ -56,7 +56,7 @@ ex: Splitter HDMI différent du notre, Alim plus grande, ...
 **MODULE2 fixé sous le support de la carte vidéo (côté droit)**
 \- <u>Option 1 : Module Alim</u> \[#MODULE2\_ALIM\]
 Ce module permet de fixer le bloc Alimentation
-_Vous pourrez trouver l'alim que nous utilisons [ici](/Dispatcher002.php)._
+_Vous pourrez trouver l'alim que nous utilisons [ici](/projets/bartop-minitel-v2/#alim)._
 
 \- <u>Option 2 : Module Splitter</u> \[#MODULE2\_SPLITTER\]
 Ce module vous permettra de fixer le Splitter.
