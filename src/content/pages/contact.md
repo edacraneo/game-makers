@@ -2,10 +2,8 @@
 title: "Contact"
 slug: "contact"
 date: 2021-01-25
-excerpt: "You can contact us at any time on this email address : edacraneo@gmail.com"
+excerpt: "Contactez-nous via le formulaire de contact du site."
 ---
 ---
 
-You can contact us at any time on this email address :
-
-edacraneo@gmail.com
+Contactez-nous via le [formulaire de contact](/contact/) du site.

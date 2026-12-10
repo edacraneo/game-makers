@@ -208,5 +208,5 @@ Le suivi se fera sur le site de la Poste.
 
 ### ALORS, DEAL ?
 
-Si ces conditions vous conviennent, merci de bien vouloir télécharger ce **&gt;&gt;&gt;&gt;&gt;**<a href="/files/Game-Makers-Commande.pdf" download><strong>formulaire</strong></a>**&lt;&lt;&lt;&lt;&lt;**, sélectionner les pièces que vous souhaitez puis le renvoyer à cette adresse (_<u>edacraneo@gmail.com</u>_). 
+Si ces conditions vous conviennent, merci de bien vouloir télécharger ce **&gt;&gt;&gt;&gt;&gt;**<a href="/files/Game-Makers-Commande.pdf" download><strong>formulaire</strong></a>**&lt;&lt;&lt;&lt;&lt;**, sélectionner les pièces que vous souhaitez puis nous le transmettre via le [formulaire de contact](/contact/). 
 **Game-Makers** vous recontactera pour tout valider.
