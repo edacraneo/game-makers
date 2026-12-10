@@ -10,7 +10,7 @@ authors:
 feature: /images/2021/01/img01-45.JPG
 excerpt: Un de nos projets vous intéresse ? On vous imprime les pièces 3D sur demande.
 featured: false
-visible: true
+visible: false
 ---
 
 ![](/images/2021/03/img01-46.JPG)

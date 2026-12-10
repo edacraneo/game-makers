@@ -10,7 +10,7 @@ authors:
 feature: /images/2021/01/img01-2.PNG
 excerpt: Le kit complet pour transformer votre Minitel en borne d'arcade.
 featured: false
-visible: true
+visible: false
 ---
 
 ### PRÉ-REQUIS :
