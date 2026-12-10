@@ -6,11 +6,12 @@ tags:
   - OFFRES
 authors:
   - BudDevil
-featured: false
 feature: /images/2021/01/img01-2.PNG
-excerpt: "Le kit complet pour transformer votre Minitel en borne d'arcade."
-visible: false
+excerpt: Le kit complet pour transformer votre Minitel en borne d'arcade.
+featured: false
+visible: true
 ---
+
 ### PRÉ-REQUIS :
 
 **Avoir un Minitel type La Radiotechnique**
