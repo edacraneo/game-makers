@@ -118,7 +118,7 @@ writeFileSync(join(SITE, 'src', 'data', 'site.json'), JSON.stringify(site, null,
 
 // Sitemap : routes statiques + articles visibles
 const BASE = 'https://game-makers-xyz.pages.dev';
-const staticRoutes = ['', 'projets/', 'a-propos/', 'contact/', 'partenaires/', 'montage-global-borne-outrun/'];
+const staticRoutes = ['', 'projets/', 'a-propos/', 'contact/', 'partenaires/', 'montage-global-borne-outrun/', 'mentions-legales/'];
 const urls = [
   ...staticRoutes.map((r) => `${BASE}/${r}`),
   ...posts.filter((p) => p.visible !== false).map((p) => `${BASE}/projets/${p.slug}/`),
