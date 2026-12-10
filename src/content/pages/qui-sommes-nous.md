@@ -22,4 +22,4 @@ Nos compétences de **GeeK** nous poussent à aller beaucoup plus loin :
 
 Chaque projet publié sur ce site est documenté comme un carnet de bord : listes de matériel, étapes de montage, astuces de finition, fichiers 3D et schémas. Que vous soyez débutant en impression 3D ou vétéran du fer à souder, tout est là pour vous donner envie de fabriquer vos propres machines.
 
-**Bienvenue dans l'atelier !**
+**Bienvenue chez Game Makers !**
