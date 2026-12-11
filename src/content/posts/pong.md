@@ -8,7 +8,7 @@ authors:
   - BudDevil
   - Frakasss
 featured: false
-feature: /images/2021/01/img38-3-1.JPG
+feature: /images/2021/01/pong-atari-resultat.jpg
 excerpt: "Notre PONG : électronique, impression 3D et code réunis en hommage au premier jeu vidéo."
 visible: true
 ---
@@ -166,7 +166,7 @@ Il ne reste plus qu'à brancher les connecteurs du support batterie/secteur au s
 
 Je pense avoir réussi mon pari.. je trouve l'ensemble parfaitement harmonieux et fonctionel. L'alliage du bois, du noir et du blanc font un mélange plutôt sympathique.
 
-![](/images/2021/01/img38-3.JPG)
+![](/images/2021/01/pong-atari-resultat.jpg)
 
 ![](/images/2021/01/img39-3.JPG) ![](/images/2021/01/img40-3.JPG) ![](/images/2021/01/img41-3.JPG)
 ![](/images/2021/01/img42-4.JPG) ![](/images/2021/01/img43-4.JPG) ![](/images/2021/01/img44-4.JPG)
