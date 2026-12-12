@@ -82,10 +82,10 @@ Vous l'aurez compris, notre **BAM! Board** est avant tout pratique, permet un c�
 
 #### Caractéristiques :
 
-Carte complète et assemblée, spécifique à **Recalbox©**, qui se branche sur les ports GPIO d'un Raspberry Pi modèle (1,2,3,4), vous devez activer l'option GPIO=1 dans le fichier .conf disponible dans **Recalbox©**.
+Carte spécifique à **Recalbox©**, qui se branche sur les ports GPIO d'un Raspberry Pi modèle (1,2,3,4), vous devez activer l'option GPIO=1 dans le fichier .conf disponible dans **Recalbox©**.
 
 \- 18 câbles doubles avec connecteurs rapides type JST pour les boutons (**non fournis**).
-\- Livrée avec 2 jumpers. (**Ne pas laisser les jumpers sur la carte si vous n'utilisez pas les sorties LED et FAN**).
+\- 2 jumpers (**non fournis**). (**Ne pas laisser les jumpers sur la carte si vous n'utilisez pas les sorties LED et FAN**).
 **\- Isolateur de boucle de masse intégré**.
 
 **Bam! Board n'est pas compatible avec les autres modèles de Raspberry Pi.**
@@ -119,8 +119,8 @@ Voici quelques exemples de montages réalisés avec :
 
 ---
 
-#### Où se la procurer ? :
+#### Où la faire fabriquer ? :
 
-Cette fois, nous avons voulu rendre ce projet accessible à tous en passant par des professionnels de la fabrication de circuits imprimés.
+La **BAM! Board** sera présentée sur **JLCPCB** : vous pourrez la faire fabriquer vous-même en passant commande directement auprès de leur service de fabrication — aucun composant n'est fourni (câbles JST, jumpers…).
 
 <p class="gm-makerworld">BIENTÔT DISPONIBLE SUR JLCPCB !</p>

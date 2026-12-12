@@ -39,15 +39,15 @@ Vous pouvez aussi le brancher directement entre le Raspberry Pi (ou n'importe qu
 
 #### Caractéristiques :
 
-Carte complète et assemblée qui se branche sur la sortie analogique (Jack) d'un Raspberry Pi ou tout autre appareil disposant de ce type de sortie vers un amplificateur.
+Carte qui se branche sur la sortie analogique (Jack) d'un Raspberry Pi ou tout autre appareil disposant de ce type de sortie vers un amplificateur.
 
 ![](/images/2021/01/img05-16.JPG) ![](/images/2021/01/img06-16.JPG)
 
 ---
 
-#### Où se la procurer ? :
+#### Où la faire fabriquer ? :
 
-Cette fois, nous avons voulu rendre ce projet accessible à tous en passant par des professionnels de la fabrication de circuits imprimés.
+Nos cartes seront présentées sur **JLCPCB** : vous pourrez les faire fabriquer vous-même en passant commande directement auprès de leur service de fabrication — aucun composant n'est fourni.
 
 <p class="gm-makerworld">BIENTÔT DISPONIBLE SUR JLCPCB !</p>
 

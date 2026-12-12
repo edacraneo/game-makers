@@ -73,12 +73,12 @@ Vous l'aurez compris, notre **BAM! Board** est avant tout pratique, permet un c�
 
 #### Caractéristiques :
 
-Carte complète et assemblée, spécifique à **Recalbox©**, qui se branche sur les ports GPIO d'un Raspberry Pi modèle (1,2,3,4), vous devez activer l'option GPIO=1 dans le fichier .conf disponible dans **Recalbox©**.
+Carte spécifique à **Recalbox©**, qui se branche sur les ports GPIO d'un Raspberry Pi modèle (1,2,3,4), vous devez activer l'option GPIO=1 dans le fichier .conf disponible dans **Recalbox©**.
 
-\- Livrée avec 18 câbles (longueur 30 cm) doubles avec connecteur rapide type JST pour les boutons.
-\- Livrée avec 2 jumpers. (**Ne pas laisser les jumpers sur la carte si vous n'utilisez pas les sorties LED et FAN**).
+\- 18 câbles (longueur 30 cm) doubles avec connecteur rapide type JST pour les boutons (**non fournis**).
+\- 2 jumpers (**non fournis**). (**Ne pas laisser les jumpers sur la carte si vous n'utilisez pas les sorties LED et FAN**).
 
-\-**1 Isolateur de boucle de masse (GLI) inclus**.
+\-**1 Isolateur de boucle de masse (GLI) nécessaire (non fourni)**.
 
 **Bam! Board n'est pas compatible avec les autres modèles de Raspberry Pi.**
 
@@ -88,7 +88,7 @@ Carte complète et assemblée, spécifique à **Recalbox©**, qui se branche sur
 
 ---
 
-#### Isolateur de boucle de masse (GLI) (fourni avec la BAM! Board) :
+#### Isolateur de boucle de masse (GLI) (en complément de la BAM! Board) :
 
 Le son analogique des raspberry Pi n'a pas très bonne réputation, des parasites perturbent la qualité du signal et on se retrouve souvent avec un bourdonnement désagréable. Certains de ces parasites sont dus à l'effet boucle de masse qui prend effet lorsque l'on branche le Raspberry Pi et l'amplificateur sur la même alimentation.
 
@@ -100,6 +100,8 @@ Vous pouvez aussi le brancher directement entre le Raspberry Pi et l'amplificate
 
 ---
 
-#### Où se la procurer ? :
+#### Où la faire fabriquer ? :
+
+La **BAM! Board** et l'**Isolateur de boucle de masse (GLI)** seront présentés sur **JLCPCB** : vous pourrez les faire fabriquer vous-même en passant commande directement auprès de leur service de fabrication — aucun composant n'est fourni (câbles JST, jumpers…).
 
 <p class="gm-makerworld">BIENTÔT DISPONIBLE SUR JLCPCB !</p>

@@ -71,6 +71,8 @@ C'est la PCB principale, la Master Board est alimentée par du 5V à travers les
 
 ---
 
-#### Où se le procurer ? :
+#### Où les faire fabriquer ? :
+
+Les PCB du kit seront présentés sur **JLCPCB** : vous pourrez les faire fabriquer vous-même en passant commande directement auprès de leur service de fabrication — aucun composant n'est fourni.
 
 <p class="gm-makerworld">BIENTÔT DISPONIBLE SUR JLCPCB !</p>
