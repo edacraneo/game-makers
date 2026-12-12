@@ -504,7 +504,7 @@ Si toutes les étapes ont été respectées et que vous êtes sûr de vous, il e
 
 ## Paramétrage du mini TFT marquee et des customs GPIO
 
-\- Vous pouvez télécharger le guide complet réalisé par Ian57 :  [ici](https://drive.google.com/file/d/1puGZ6nShOqCVGokk1sZ6r9yrHXsJVVqF/view?usp=sharing) ^^
+\- Vous pouvez télécharger le guide complet réalisé par Ian57 : <a href="/files/MiniMarqueeTFTNewAstroCityV2.pdf" download><strong>ici</strong></a> ^^
 
 Il faut maintenant réaliser un test de fonctionnement pour vérifier que le mini TFT marquee fonctionne correctement.
 
