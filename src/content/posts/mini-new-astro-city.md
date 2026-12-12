@@ -51,7 +51,7 @@ Les fichiers .STL, les stickers, etc :
 
 **Présentation du projet :**
 
-C'est au tour de la mythique **SEGA New Astro City** sortie en 1993 au Japon, d'être miniaturisée en version "mini bartop" avec la collaboration de **Ian57** !
+C'est au tour de la mythique **SEGA New Astro City**, sortie en 1993 au Japon, d'être miniaturisée en version "mini bartop" avec la collaboration de **Ian57** !
 
 <figure class="gm-embed"><iframe width="560" height="315" src="https://www.youtube.com/embed/BFae_eSILB8" frameborder="0" allowfullscreen></iframe></figure>
 
@@ -61,7 +61,7 @@ Nous tenons à remercier [**Art'Cab**](/partenaires#artcab) pour nous avoir four
 
 ## Le Design :
 
-Nous gardons les traits spécifiques de notre Candy préférée en y ajoutant un peu de modernité : Un mini TFT marquee qui affichera vidéos et photos des jeux et systèmes. Big merci **Ian57** qui a développé cette partie du projet et donc cette fonctionnalité géniale, qui sera incluse à recalbox 7.0 !
+Nous gardons les traits spécifiques de notre Candy préférée en y ajoutant un peu de modernité : un mini TFT marquee qui affichera vidéos et photos des jeux et systèmes. Big merci à **Ian57** qui a développé cette partie du projet et donc cette fonctionnalité géniale, qui sera incluse dans Recalbox 7.0 !
 
 Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'original.
 
@@ -90,7 +90,7 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 ## Montage à blanc
 
-\- Avant d'aller plus loin, je dois m'assurer que tout s'emboîte parfaitement, détecter les problèmes liés aux erreurs de conception et améliorer ce qui peut l'être encore...En l'occurrence tout va bien !
+\- Avant d'aller plus loin, je dois m'assurer que tout s'emboîte parfaitement, détecter les problèmes liés aux erreurs de conception et améliorer ce qui peut l'être encore... En l'occurrence tout va bien !
 
 \- Pas de décalages disgracieux ou d'anomalies visibles.
 
@@ -126,7 +126,7 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- Prenez votre temps ! Cette étape est primordiale !
 
-\- Je m'en suis pas trop mal sorti nan ?
+\- Je ne m'en suis pas trop mal sorti, nan ?
 
 ![](/images/2021/01/img22.JPG) ![](/images/2021/01/img23.JPG) ![](/images/2021/01/img24.JPG)
 ![](/images/2021/01/img25.JPG) ![](/images/2021/01/img26.JPG)
@@ -136,7 +136,7 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 ## Extension carte SD
 
-\- Première étape le montage de l'extension carte SD dans le corps de la borne.
+\- Première étape : le montage de l'extension carte SD dans le corps de la borne.
 
 \- Il faut utiliser de la colle, ou un pistolet à colle chaude pour fixer la pièce dans son logement.
 
@@ -150,7 +150,7 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- Pour fixer l'alimentation au châssis, vous devez utiliser deux vis de diam 2,5 mm et de 10 mm de longueur environ, que vous passerez par l'arrière de la borne.
 
-\- Positionner l'alimentation dans son logement et visser raisonnablement
+\- Positionner l'alimentation dans son logement et visser raisonnablement.
 
 ![](/images/2021/01/img31.JPG) ![](/images/2021/01/img32.JPG)
 ![](/images/2021/01/img33.JPG) ![](/images/2021/01/img34.JPG)
@@ -214,16 +214,16 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 ---
 
-## Tests et reglage de l'alimentation
+## Tests et réglage de l'alimentation
 
 >
 > **ATTENTION au 220v !!**
 
-\- A l'aide d'un multimètre, contrôler la tension de la sortie 5V pour atteindre au maximum 5,20v.
+\- À l'aide d'un multimètre, contrôler la tension de la sortie 5V afin d'atteindre au maximum 5,20v.
 
-\- L'alimentation possède une petite vis permettant d'affiner le réglage. A l'aide d'un tournevis, vous pouvez changer la tension.
+\- L'alimentation possède une petite vis permettant d'affiner le réglage. À l'aide d'un tournevis, vous pouvez changer la tension.
 
-\- Le 12V est prédéfini, pas de reglage à faire mais ça ne vous empêche pas de contrôler la valeur de celle-ci.
+\- Le 12V est prédéfini, pas de réglage à faire mais ça ne vous empêche pas de contrôler la valeur de celle-ci.
 
 ![](/images/2021/01/img48.JPG) ![](/images/2021/01/img49.JPG)
 
@@ -248,19 +248,19 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- Prendre le panel et visser le joystick en orientant les pins de la prise vers l'intérieur du panel. Sans ça vous risquez de ne plus pouvoir le brancher.
 
-\- Nettoyer la surface du panel et vaporiser un peu d'eau (legèrement et uniformement sur la surface).
+\- Nettoyer la surface du panel et vaporiser un peu d'eau (légèrement et uniformément sur la surface).
 
-\- Prendre le sticker et découper le trou pour le joystick, collez-le ensuite de façon bien centré et parfaitement aligné sur les contours, il cachera les 4 vis du joystick.
+\- Prendre le sticker et découper le trou pour le joystick, collez-le ensuite de façon bien centrée et parfaitement alignée sur les contours, il cachera les 4 vis du joystick.
 
 \- Faire la découpe des trous puis insérer les boutons Sanwa verts.
 
-\- Réaliser le cablâge en soudant les fils avec à l'extrémité des connecteurs Dupont femelles qui permettront un montage rapide sur les pins du Raspberry PI.
+\- Réaliser le cablâge en soudant les fils avec des connecteurs Dupont femelles à l'extrémité qui permettront un montage rapide sur les pins du Raspberry PI.
 
 \- Une fois le cablâge réalisé et testé, utiliser des colliers de serrage pour faire une nappe de fils uniforme, un beau faisceau bien propre quoi !
 
-\- Fabriquer 4 câbles de plus pour les boutons **Start et Select** et les glisser dans les trous en façade jusqu'à l'intérieur de la borne en passant comme pour le faisceau de fils dans les orifices prévus.
+\- Fabriquer 4 câbles de plus pour les boutons **Start et Select** et les glisser dans les trous en façade jusqu'à l'intérieur de la borne en passant dans les orifices prévus comme pour le faisceau de fils.
 
-\- Passez ensuite le faisceau de fils dans les orifices prévues du châssis et mettre le panel en place.
+\- Passez ensuite le faisceau de fils dans les orifices prévus du châssis et mettre le panel en place.
 
 \- Mettre les 2 vis de maintien sous la borne afin de fixer le panel.
 
@@ -274,7 +274,7 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- Pour aller plus vite et pour me passer de câbles spécifiques, je soude directement les fils sur le Raspberry Pi comme suit :
 
-\- 3 soudures à faire sur PP6 (ground), PP26 (right) ET P25 (left), comme sur les photos
+\- 3 soudures à faire sur PP6 (ground), PP26 (right) ET PP25 (left), comme sur les photos.
 
 \- Souder ensuite les 3 fils sur notre ampli PAM8403 sur les emplacements prévus.
 
@@ -282,15 +282,15 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- Souder ensuite 4 fils assez longs aux emplacements prévus sur l'ampli destinés aux HP puis souder les extrémités directement sur les HP, vous pouvez aussi utiliser des cosses.
 
-\- Souder 2 fils (+ et - de préférence rouge et noir) qui vont servir à alimenter le Raspberry PI sur les points PP2 et PP5. comme sur la photo.
+\- Souder 2 fils (+ et - de préférence rouge et noir) qui vont servir à alimenter le Raspberry PI sur les points PP2 et PP5, comme sur la photo.
 
-\- Vous pouvez utiliser des câbles (jack, micro usb, etc..) si vous n'avez pas envie de souder sur le Raspberry Pi.
+\- Vous pouvez utiliser des câbles (jack, micro usb, etc.) si vous n'avez pas envie de souder sur le Raspberry Pi.
 
-\- Quelques fois, au niveau du potentiomètre de l'ampli, il y a une petite extension métallique qui peut empècher que celui-ci repose parfaitement à plat sur la surface d'appuie, il faut donc la couper ou la limer.
+\- Quelques fois, au niveau du potentiomètre de l'ampli, il y a une petite extension métallique qui peut empêcher que celui-ci repose parfaitement à plat sur la surface d'appui, il faut donc la couper ou la limer.
 
 \- Mettre en place l'ampli dans le trou prévu sur la borne, mettre l'écrou et serrer à l'aide d'une pince.
 
-\- Placer ensuite le raspberry Pi sur son emplacement puis vissez le à l'aide de 4 vis M2&#42;6MM.
+\- Placer ensuite le Raspberry Pi sur son emplacement puis vissez-le à l'aide de 4 vis M2&#42;6MM.
 
 ![](/images/2021/01/img58.JPG) ![](/images/2021/01/img59.JPG) ![](/images/2021/01/img60.JPG)
 ![](/images/2021/01/img61.JPG) ![](/images/2021/01/img61a.JPG)
@@ -312,7 +312,7 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 ## Topper
 
-\- Prendre le mini TFT, les plots et le topper, le but étant de fixer le petit TfT sur celui-ci.
+\- Prendre le mini TFT, les plots et le topper, le but étant de fixer le petit TFT sur celui-ci.
 
 \- Mettre 4 points de colle Cyano dans les trous.
 
@@ -329,11 +329,11 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 ## Raspberry Pi3 B+
 
-\- Inserrer l'extrémité de l'extension carte SD dans le slot micro USB du Pi.
+\- Insérer l'extrémité de l'extension carte SD dans le slot micro USB du Pi.
 
 \- Brancher les 2 fils + et - (rouge et noir) qui vont alimenter le PI sur les **borniers 5v** de l'alimentation.
 
-\- Brancher le câble HDMI sur le PI et La carte vidéo.
+\- Brancher le câble HDMI sur le Pi et la carte vidéo.
 
 ![](/images/2021/01/img68.JPG) ![](/images/2021/01/img69.JPG) ![](/images/2021/01/img70.JPG)
 ![](/images/2021/01/img71.JPG) ![](/images/2021/01/img72.JPG)
@@ -353,9 +353,9 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- J'ai fabriqué un câble avec des connecteurs Dupont pour relier le Pi au mini TFT.
 
-\- J'ai ensuite soudé les câbles Dupont mâles sur les pins du mini TFT mais pas de panique vous n'êtes pas obligé de faire comme moi, il y a plus simple et c'est expliqué juste en dessous.
+\- J'ai ensuite soudé les câbles Dupont mâles sur les pins du mini TFT mais pas de panique, vous n'êtes pas obligé de faire comme moi, il y a plus simple et c'est expliqué juste en dessous.
 
-\- Vous pouvez utiliser 2 nappes de câbles Dupont de 15 cm MAX chacune **soit 30-35CM max de longeur en tout**, il en faut une de type Male/Femelle et une de type Femelle/Femelle.
+\- Vous pouvez utiliser 2 nappes de câbles Dupont de 15 cm MAX chacune **soit 30-35CM max de longueur en tout**, il en faut une de type Male/Femelle et une de type Femelle/Femelle.
 
 \- Une fois le faisceau de câbles prêt, le relier aux GPIO du Raspberry Pi en suivant le schéma de câblage.
 
@@ -372,7 +372,7 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 ## Support HP
 
-\- Visser les Haut Parleurs sur le support HP comme sur la photo.
+\- Visser les haut-parleurs sur le support HP comme sur la photo.
 
 \- Poser ensuite le support HP à côté de la borne.
 
@@ -384,11 +384,11 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- Prendre les grilles HP et le Topper.
 
-\- Vérifier que ceux-ci entrent parfaitement dans les orifices sans forcer, il faut les posistionner parfaitement sinon ça ne rentre pas !
+\- Vérifier que ceux-ci entrent parfaitement dans les orifices sans forcer, il faut les positionner parfaitement sinon ça ne rentre pas !
 
 **\- Il y a une grille de protection spécifique pour la gauche et pour la droite**, il suffit de lire sur les pièces, les lettres D et G sont inscrites.
 
-\- Mettre un point de colle sur les pattes de fixations et mettre en place les Grilles dans le topper.
+\- Mettre un point de colle sur les pattes de fixation et mettre en place les Grilles dans le topper.
 
 \- Laisser sécher.
 
@@ -427,43 +427,43 @@ Il existe 2 versions du bezel (fichiers .stl nommés « Bezel » et « Bezel no 
 
 \- Mettre une carte SD avec Recalbox dans la rallonge SD qui se trouve derrière la borne.
 
-\- Brancher une manette (PS3 ou XBOX filaire) sur le raspberry Pi.
+\- Brancher une manette (PS3 ou XBOX filaire) sur le Raspberry Pi.
 
-Si toutes les étapes ont été respectés et que vous êtes sûr de vous ? il est temps de brancher la borne et d'allumer l'interrupteur général!
+Si toutes les étapes ont été respectées et que vous êtes sûr de vous, il est temps de brancher la borne et d'allumer l'interrupteur général !
 
-\- Le ventilateur et le Pi doivent fonctionner..
+\- Le ventilateur et le Pi doivent fonctionner.
 
 \- L'écran va s'illuminer en bleu et afficher "VGA" à l'envers puis va s'éteindre au bout de quelques secondes, c'est tout à fait normal.
 
-\- Saisir la télécommande filaire de l'écran et appuyer sur le bouton microswitch afin de l'allumer de nouveau (voir mode d'emploi de l'écran).
+\- Saisir la télécommande filaire de l'écran et appuyer sur le bouton microswitch afin de l'allumer de nouveau (voir le mode d'emploi de l'écran).
 
-\- Aller dans le menu de l'écran à l'aide de la télécommande filaire et monter la luminosité à 80%, mettre ensuite le menu sur "Français". Vous pouvez aussi effectuer d'autres réglages et à votre convenance.
+\- Aller dans le menu de l'écran à l'aide de la télécommande filaire et monter la luminosité à 80%, mettre ensuite le menu sur "Français". Vous pouvez aussi effectuer d'autres réglages à votre convenance.
 
 \- L'image est toujours à l'envers pour le moment, c'est toujours normal, pas d’inquiétude !
 
 \- Allumer l'amplificateur en tournant le potentiomètre au minimum à la moitié.
 
-\- À l'aide de la manette branchée sur le Pi, aller dans le menu et chosir dans le menu son : "sortie JACK", le son devrait alors fonctionner et sortir sur les haut-parleurs lorsque vous aurez validé ce choix.
+\- À l'aide de la manette branchée sur le Pi, aller dans le menu et choisir dans le menu son : "sortie JACK", le son devrait alors fonctionner et sortir sur les haut-parleurs lorsque vous aurez validé ce choix.
 
 \- Le ventilateur, le Pi, l'ampli et le LCD sont fonctionnels ? C'est parfait on continue ! L'image est toujours inversée à cette étape, c'est normal : si vous avez choisi le « Bezel no rotate », c'est lui qui corrigera l'affichage en pivotant physiquement l'écran de 180° ; avec le « Bezel », la rotation se fera dans les réglages de Recalbox.
 
-\- Dans la cas contraire, revérifier toutes les étapes précédentes.
+\- Dans le cas contraire, revérifier toutes les étapes précédentes.
 
-\- Débrancher la télécommande filaire de la carte vidéo et gardez la précieusement chez vous, vous pouvez aussi la laisser dedans en vous assurant qu'elle ne touche rien et ne bouge pas.
+\- Débrancher la télécommande filaire de la carte vidéo et gardez-la précieusement chez vous, vous pouvez aussi la laisser dedans en vous assurant qu'elle ne touche rien et ne bouge pas.
 
 ---
 
 ## Assemblage du Bezel & Support HP
 
-\- Le bezel et le support HP s'insérent dans leur logement d'une manière précise, il est très important de respecter la méthode afin de ne rien détèriorer.
+\- Le bezel et le support HP s'insèrent dans leur logement d'une manière précise, il est très important de respecter la méthode afin de ne rien détériorer.
 
 \- Je vous invite à regarder la petite vidéo de montage ci-dessous.
 
-\- Avant de mettre en place le support HP, il faut tenir le faisceau de câbles déstiné à être branché sur mini TFT en fixant autour de celui-ci un collier de serrage avec un fil par exemple qui vous permettra de guider et tirer l'ensemble à travers l'orifice du support HP, comme sur la photo.
+\- Avant de mettre en place le support HP, il faut tenir le faisceau de câbles destiné à être branché sur le mini TFT en fixant autour de celui-ci un collier de serrage avec un fil par exemple qui vous permettra de guider et tirer l'ensemble à travers l'orifice du support HP, comme sur la photo.
 
-\- Placer et visser les 4 vis dans le support HP M2X6mm pour solidifier l'ensemble.
+\- Placer et visser les 4 vis M2X6mm dans le support HP pour solidifier l'ensemble.
 
-\- Attention à ce que le faisceau de câble reste bien en place et ne retombe pas à l'intérieur de la borne
+\- Attention à ce que le faisceau de câble reste bien en place et ne retombe pas à l'intérieur de la borne.
 
 ---
 
@@ -488,7 +488,7 @@ Si toutes les étapes ont été respectés et que vous êtes sûr de vous ? il e
 
 \- Prendre ensuite la dernière pièce et la poser délicatement sur la borne, en prenant soin de positionner correctement le Topper afin qu'il prenne sa place à l'intérieur de celui-ci, dans la fente.
 
-\- Mettre en place les 4 vis à l'arrière qui fixeront la tête du bartop puis enfoncer les deux tiges métalliques de chaques côté, à l'intérieur de la tête de la borne.
+\- Mettre en place les 4 vis à l'arrière qui fixeront la tête du bartop puis enfoncer les deux tiges métalliques de chaque côté, à l'intérieur de la tête de la borne.
 
 ![](/images/2021/01/img91.JPG) ![](/images/2021/01/img92.JPG) ![](/images/2021/01/img93.JPG)
 ![](/images/2021/01/img94.JPG) ![](/images/2021/01/img95.JPG)
@@ -500,7 +500,7 @@ Si toutes les étapes ont été respectés et que vous êtes sûr de vous ? il e
 
 \- Vous pouvez télécharger le guide complet réalisé par Ian57 :  [ici](https://drive.google.com/file/d/1puGZ6nShOqCVGokk1sZ6r9yrHXsJVVqF/view?usp=sharing) ^^
 
-Il faut maintenant réaliser un test de fonctionnement pour vérifier que le mini TfT marquee fonctionne correctement
+Il faut maintenant réaliser un test de fonctionnement pour vérifier que le mini TFT marquee fonctionne correctement.
 
 ---
 
