@@ -75,6 +75,8 @@ C'est la plus grosse pièce de la borne, elle est imprimée sur une S5 d'un seul
 
 Il aura fallu plus de 72h en 0,12 mm, mais le résultat est plutôt satisfaisant !.
 
+Il existe 2 versions du châssis : une version **séparée panel/châssis** (comme sur la Mini New Astro City, le panel est une pièce à part) et une version **intégrée** où le panel est directement intégré au châssis, imprimé en une seule pièce.
+
 ![](/images/2021/01/img05-1.JPG) ![](/images/2021/01/img06-1.JPG) ![](/images/2021/01/img07-1.JPG)
 
 ---
@@ -148,8 +150,11 @@ Nous avons déjà réalisé cette étape sur notre mini Vewlix 2.0.
 
 ## Carte vidéo
 
-Pour alimenter la carte vidéo, souder directement les fils dessus : +5v en rouge, neutre en noir.  
-Brancher ensuite les 2 fils sur le bornier 12V de l'alimentation.
+\- Souder directement 2 fils sur la carte vidéo pour l'alimenter comme sur la photo ou utiliser un connecteur DC.
+
+\- Placer ensuite la carte sur son support.
+
+\- Brancher les fils (+ en rouge, neutre en noir) sur l'alimentation dans les **borniers 12V**.
 
 ![](/images/2021/01/aero-img31.JPG)
 
