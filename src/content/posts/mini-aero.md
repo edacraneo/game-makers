@@ -37,7 +37,7 @@ visible: true
 <tr><td>Image</td><td><img src="/images/bom/plaque-plexi-fumee.png" alt="Plaque plexi fumée"><strong>Plaque plexi fumée</strong> sur mesure <strong>235 × 209 mm, ép. 3mm</strong> — cache écran + mini LCD</td><td>1</td><td><a href="https://www.google.com/search?q=plaque+plexi+fume+decoupe+sur+mesure" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Son</td><td><img src="/images/bom/pam-8403.png" alt="Module ampli PAM 8403 + potentiomètre">Module ampli <strong>PAM 8403</strong> stéréo 2×3W classe D + potentiomètre de volume</td><td>1</td><td><a href="https://www.google.com/search?q=PAM8403+module+ampli+potentiometre" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Son</td><td><img src="/images/bom/hp-60mm-10w.png" alt="Haut-parleur 60mm 10W"><img src="/images/bom/hp-60mm-8ohm-schema.png" alt="Schéma haut-parleur Ø60mm"><strong>Haut-parleurs Ø60mm 8Ω 10W</strong> — fixation carrée 4 trous — chez SmallCab</td><td>2</td><td><a href="https://www.google.com/search?q=haut+parleur+60mm+8+ohm+10w" target="_blank" rel="noopener">Rechercher</a></td></tr>
-<tr><td>Son</td><td><img src="/images/bom/prise-jack-35.png" alt="Prise jack 3,5mm chassis"><strong>Prise jack 3,5mm stéréo</strong> chassis à écrou — sortie casque façade</td><td>1</td><td><a href="https://www.google.com/search?q=prise+jack+3.5mm+stereo+chassis" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Son</td><td><img src="/images/bom/prise-jack-35.png" alt="Prise jack 3,5mm châssis"><strong>Prise jack 3,5mm stéréo</strong> châssis à écrou — sortie casque façade</td><td>1</td><td><a href="https://www.google.com/search?q=prise+jack+3.5mm+stereo+chassis" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Contrôles</td><td><img src="/images/bom/joystick-sanwa-jlf-tp-8y.png" alt="Joystick Sanwa JLF-TP-8Y"><strong>Joystick Sanwa JLF-TP-8Y</strong></td><td>1</td><td><a href="https://www.google.com/search?q=joystick+sanwa+JLF-TP-8Y" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Contrôles</td><td><img src="/images/bom/bouton-sanwa-obsfs30-rouge.png" alt="Bouton Sanwa OBSFS-30 rouge"><strong>Boutons Sanwa OBSFS-30</strong> silencieux Ø30mm</td><td>6</td><td><a href="https://www.google.com/search?q=sanwa+OBSFS-30+bouton+30mm" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Contrôles</td><td><img src="/images/bom/capuchon-potentiometre.png" alt="Capuchon de potentiomètre"><strong>Capuchon de potentiomètre</strong> — volume, coloris assortis</td><td>1</td><td><a href="https://www.google.com/search?q=capuchon+potentiometre+volume" target="_blank" rel="noopener">Rechercher</a></td></tr>
@@ -63,7 +63,7 @@ Nous tenons à remercier [**Art'Cab**](/partenaires#artcab) pour nous avoir four
 
 ## Le Design :
 
-Nous y avons mis tout notre coeur, notre but étant de la rendre la plus fidèle possible à l'originale
+Nous y avons mis tout notre cœur, notre but étant de la rendre la plus fidèle possible à l'originale.
 
 ![](/images/2021/01/img02-1.JPG) ![](/images/2021/01/img03-1.JPG) ![](/images/2021/01/img04-1.JPG)
 
@@ -73,7 +73,7 @@ Nous y avons mis tout notre coeur, notre but étant de la rendre la plus fidèle
 
 C'est la plus grosse pièce de la borne, elle est imprimée sur une S5 d'un seul tenant ce qui permet d'avoir une plus jolie finition, sans raccords.
 
-Il aura fallu plus de 72h en 0,12 mm, mais le résultat est plutôt satisfaisant !.
+Il aura fallu plus de 72h en 0,12 mm, mais le résultat est plutôt satisfaisant !
 
 Il existe 2 versions du châssis : une version **séparée panel/châssis** (comme sur la Mini New Astro City, le panel est une pièce à part) et une version **intégrée** où le panel est directement intégré au châssis, imprimé en une seule pièce.
 
@@ -120,7 +120,7 @@ Installation de la BAM! Board, elle permet le câblage rapide de tous les élém
 
 ## L'amplificateur PAM 8403
 
-Souder les fils directement sur la PCB du PAM 8403, placez le ensuite dans son logement. Les fils seront reliés dans les prochaines étapes.  
+Souder les fils directement sur la PCB du PAM 8403, le placer ensuite dans son logement. Les fils seront reliés dans les prochaines étapes.  
 Fixer ensuite le petit ampli à la structure avec l'écrou.
 
 ![](/images/2021/01/aero-img20.JPG) ![](/images/2021/01/aero-img21.JPG) ![](/images/2021/01/aero-img22.JPG) ![](/images/2021/01/aero-img23.JPG) ![](/images/2021/01/aero-img24.JPG)
@@ -130,7 +130,7 @@ Fixer ensuite le petit ampli à la structure avec l'écrou.
 ## La sortie Jack
 
 3 fils (audio) partent de la BAM! Board (L.G.R) pour rejoindre le connecteur jack femelle 3,5 mm placé en façade de la console.  
-Repartir ensuite du connecteur avec les 3 fils audio que l'on a soudé sur l'ampli au préalable.
+Repartir ensuite du connecteur avec les 3 fils audio que l'on a soudés sur l'ampli au préalable.
 
 ![](/images/2021/01/aero-img25.JPG) ![](/images/2021/01/aero-img26.JPG) ![](/images/2021/01/aero-img27.JPG) ![](/images/2021/01/aero-img28.JPG) ![](/images/2021/01/aero-img29.JPG)
 
@@ -174,11 +174,11 @@ J'ai suivi cette procédure afin d'installer et faire fonctionner celui-ci : [>>
 
 ## Custom GPIO Recalbox
 
-Pour faire fonctionner le mini LCD I2C en mode GPIO=1, il est nécessaire de faire quelques modifications dans recalbox. En effet, les PINs utilisées par le mini LCD sont en conflit avec les Hot Keys... Aie, c'est un Big Trouble !
+Pour faire fonctionner le mini LCD I2C en mode GPIO=1, il est nécessaire de faire quelques modifications dans recalbox. En effet, les PINs utilisés par le mini LCD sont en conflit avec les Hot Keys... Aïe, c'est un Big Trouble !
 
-Pour résoudre ce problème, la team RB ont ajouté la possibilité de customiser les GPIO pour nos joysticks et boutons.
+Pour résoudre ce problème, la team RB a ajouté la possibilité de customiser les GPIO pour nos joysticks et boutons.
 
-Cette nouvelle fonctionnalité me permet de libérer les 2 pins indispensables au fonctionnement du mini LCD.... Elle est décrite sur le forum et est disponible sur la R6 **"DragonBlaze"**.
+Cette nouvelle fonctionnalité me permet de libérer les 2 pins indispensables au fonctionnement du mini LCD... Elle est décrite sur le forum et est disponible sur la R6 **"DragonBlaze"**.
 
 Voici le post en question — mk_arcade_customGPIO : [>>>>>>ici<<<<<<](https://wiki.recalbox.com/fr/tutorials/controllers/gpio/gpio-controllers)
 
@@ -216,7 +216,7 @@ Pose du sticker, montage des boutons puis pour finir : le câblage.
 
 - Relier les différents câbles du panel jusqu'à la BAM! Board et plugger ceux-ci aux emplacements prévus.
 - Mettre le câble HDMI entre le PI et la carte vidéo.
-- Installer le bouton "Power" et la prise C14 femelle sur face arrière de la borne.
+- Installer le bouton "Power" et la prise C14 femelle sur la face arrière de la borne.
 
 ***Il faut maintenant :***  
 - Réaliser les divers branchements comme la carte vidéo à l'alimentation 12v, le Raspberry Pi au bouton Power sur le panel ainsi que l'amplificateur jusqu'à l'alimentation 5V.
@@ -228,7 +228,7 @@ Pose du sticker, montage des boutons puis pour finir : le câblage.
 - Si ok, on insère l'alimentation dans le logement prévu et on la fixe avec 4 vis 6X2mm.
 - Assembler les diverses pièces qui composent le "support HP".
 - Fixer les haut-parleurs, sous le support HP et les 4 fils +- -+ soudés préalablement sur l'ampli aux HP.
-- Coller le support HP sur les 2 points de fixations prévus pour.
+- Coller le support HP sur les 2 points de fixation prévus à cet effet.
 - Coller les aimants dans les points prévus sur le carter et sur les points prévus sur le corps de la borne.
 - Coller le marquee sur le Header de la borne avec le sticker posé dessus au préalable.
 
