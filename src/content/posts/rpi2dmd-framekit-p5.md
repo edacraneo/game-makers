@@ -30,11 +30,11 @@ visible: true
 </table>
 </details>
 
-Les fichiers .STL, les stickers, etc  sont disponibles :
+Les fichiers .STL, les stickers, etc :
 
-[**FrameKit P5 for ~Rpi2DMD~**](https://cults3d.com/fr/mod%C3%A8le-3d/jeu/framekit-p5-for-rpi2dmd)
+**BIENTÔT DISPONIBLE SUR MAKERWORLD !**
 
-![](https://files.cults3d.com/uploaders/13841606/illustration-file/015b73fb-68cf-4b16-b76d-cf726b446673/youtube-video-gif_large.gif)
+![](/images/2021/01/img01-7.JPG)
 
 
 
