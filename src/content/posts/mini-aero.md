@@ -141,8 +141,10 @@ Fixer ensuite le petit ampli à la structure avec l'écrou.
 
 ## La sortie Jack
 
-3 fils (audio) partent de la BAM! Board (L.G.R) pour rejoindre le connecteur jack femelle 3,5 mm placé en façade de la console.  
-Repartir ensuite du connecteur avec les 3 fils audio que l'on a soudés sur l'ampli au préalable.
+**Principe de fonctionnement :** le signal audio part du Raspberry Pi, passe par le connecteur jack à coupure placé en façade (qui bascule automatiquement le son dans le casque et coupe les haut-parleurs dès qu'on branche une prise), puis repart vers l'amplificateur **PAM 8403**.
+
+- **Avec la [BAM! Board](/projets/bam-board/) :** 3 fils audio (Left, Ground, Right) partent directement du bornier audio filtré de la BAM! Board (qui intègre un isolateur de boucle de masse) pour rejoindre le socle jack femelle 3,5 mm à coupure (réf. **CA017**) en façade, puis 3 autres fils repartent de ce connecteur vers l'entrée de l'amplificateur PAM 8403.
+- **Sans la BAM! Board (câblage direct) :** cette carte n'est pas obligatoire. Il suffit de récupérer le signal audio directement sur les points de test du Raspberry Pi (**PP6** pour la masse/Ground, **PP25** pour Left, **PP26** pour Right) ou via sa sortie jack, d'aller vers le socle jack 3,5 mm à coupure (**CA017**), puis de repartir vers l'ampli PAM 8403. Vous pouvez retrouver le détail de ce branchement sur notre article dédié à la [Mini Vewlix v2.0](/projets/mini-vewlix-v2-0/).
 
 ![](/images/2021/01/aero-img25.JPG) ![](/images/2021/01/aero-img26.JPG) ![](/images/2021/01/aero-img27.JPG) ![](/images/2021/01/aero-img28.JPG) ![](/images/2021/01/aero-img29.JPG)
 
