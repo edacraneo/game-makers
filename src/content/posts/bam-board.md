@@ -84,7 +84,7 @@ Vous l'aurez compris, notre **BAM! Board** est avant tout pratique, permet un c�
 
 Carte complète et assemblée, spécifique à **Recalbox©**, qui se branche sur les ports GPIO d'un Raspberry Pi modèle (1,2,3,4), vous devez activer l'option GPIO=1 dans le fichier .conf disponible dans **Recalbox©**.
 
-\- Livrée avec 18 câbles doubles avec connecteurs rapides type JST pour les boutons (**Fournis par Art'Cab**).
+\- 18 câbles doubles avec connecteurs rapides type JST pour les boutons (**non fournis**).
 \- Livrée avec 2 jumpers. (**Ne pas laisser les jumpers sur la carte si vous n'utilisez pas les sorties LED et FAN**).
 **\- Isolateur de boucle de masse intégré**.
 
