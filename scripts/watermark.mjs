@@ -12,9 +12,10 @@ const TEXT = 'game-makers.fr';
 const EXTS = new Set(['.jpg', '.jpeg', '.png', '.webp']);
 const SKIP_NAME = /logo|favicon|icon/i;
 const CONCURRENCY = 8;
-const SOLO_AUTHORS_NO_WM = /^ian57$/i; // articles signés uniquement par cet auteur → pas de filigrane
+const WM_AUTHORS = /^(buddevil|frakasss)$/i; // filigrane uniquement si l'un de ces auteurs co-signe l'article
+const isExempt = p => !(p.authors || []).some(a => WM_AUTHORS.test(a));
 
-// Images utilisées par les articles solo-Ian57, sauf si partagées avec d'autres contenus
+// Images des articles exemptés (ni BudDevil ni Frakasss), sauf si partagées avec d'autres contenus
 function collectImages(entry) {
   const set = new Set();
   const add = u => { if (u && u.startsWith('/images/')) set.add(decodeURIComponent(u)); };
@@ -23,24 +24,26 @@ function collectImages(entry) {
   return set;
 }
 
-const soloImgs = new Set(), otherImgs = new Set();
-try {
-  const site = JSON.parse(readFileSync('src/data/site.json', 'utf8'));
-  for (const p of [...site.posts, ...(site.pages || [])]) {
-    if (p.visible === false) continue;
-    const solo = (p.authors || []).length === 1 && SOLO_AUTHORS_NO_WM.test(p.authors[0]);
-    for (const u of collectImages(p)) (solo ? soloImgs : otherImgs).add(u);
-  }
-} catch { /* site.json absent → aucune exclusion */ }
-const NO_WM = new Set([...soloImgs].filter(u => !otherImgs.has(u)));
-
-// Pages solo-Ian57 : réécrit les images filigranées (partagées) vers des copies intactes /images-nw/
-let nwCopies = 0;
+const exemptImgs = new Set(), otherImgs = new Set();
 try {
   const site = JSON.parse(readFileSync('src/data/site.json', 'utf8'));
   for (const p of site.posts) {
     if (p.visible === false) continue;
-    if (!((p.authors || []).length === 1 && SOLO_AUTHORS_NO_WM.test(p.authors[0]))) continue;
+    for (const u of collectImages(p)) (isExempt(p) ? exemptImgs : otherImgs).add(u);
+  }
+  for (const p of site.pages || []) {
+    if (p.visible === false) continue;
+    for (const u of collectImages(p)) otherImgs.add(u);
+  }
+} catch { /* site.json absent → aucune exclusion */ }
+const NO_WM = new Set([...exemptImgs].filter(u => !otherImgs.has(u)));
+
+// Pages exemptées : réécrit les images filigranées (partagées) vers des copies intactes /images-nw/
+let nwCopies = 0;
+try {
+  const site = JSON.parse(readFileSync('src/data/site.json', 'utf8'));
+  for (const p of site.posts) {
+    if (p.visible === false || !isExempt(p)) continue;
     const htmlPath = `dist/projets/${p.slug}/index.html`;
     let html;
     try { html = readFileSync(htmlPath, 'utf8'); } catch { continue; }
@@ -106,4 +109,4 @@ for (let i = 0; i < files.length; i += CONCURRENCY) {
     }
   }));
 }
-console.log(`watermark: ${done} traitées, ${skipped} ignorées (<${MIN_W}px), ${NO_WM.size} exclues (Ian57 seul), ${nwCopies} copies /images-nw/, ${failed} erreurs`);
+console.log(`watermark: ${done} traitées, ${skipped} ignorées (<${MIN_W}px), ${NO_WM.size} exclues (sans BudDevil/Frakasss), ${nwCopies} copies /images-nw/, ${failed} erreurs`);
