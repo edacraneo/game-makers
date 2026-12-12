@@ -232,13 +232,13 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 ## Le panel
 
-\- Prendre le panel et visser le joystick en orientant les pins de la prise vers l'intérrieur du panel. Sans ça vous risquez de ne plus pouvoir le brancher.
+\- Prendre le panel et visser le joystick en orientant les pins de la prise vers l'intérieur du panel. Sans ça vous risquez de ne plus pouvoir le brancher.
 
 \- Nettoyer la surface du panel et vaporiser un peu d'eau (legèrement et uniformement sur la surface).
 
 \- Prendre le sticker et découper le trou pour le joystick, collez-le ensuite de façon bien centré et parfaitement aligné sur les contours, il cachera les 4 vis du joystick.
 
-\- Faire la découpe des trous puis insérrer les boutons Sanwa verts.
+\- Faire la découpe des trous puis insérer les boutons Sanwa verts.
 
 \- Réaliser le cablâge en soudant les fils avec à l'extrémité des connecteurs Dupont femelles qui permettront un montage rapide sur les pins du Raspberry PI.
 
@@ -425,7 +425,7 @@ Si toutes les étapes ont été respectés et que vous êtes sûr de vous ? il e
 
 \- Aller dans le menu de l'écran à l'aide de la télécommande filaire et monter la luminosité à 80%, mettre ensuite le menu sur "Français". Vous pouvez aussi effectuer d'autres réglages et à votre convenance.
 
-\- L'image est toujours à l'envers pour le moment, c'est toujours norrmal, pas d’inquiétude !
+\- L'image est toujours à l'envers pour le moment, c'est toujours normal, pas d’inquiétude !
 
 \- Allumer l'amplificateur en tournant le potentiomètre au minimum à la moitié.
 
@@ -472,7 +472,7 @@ Si toutes les étapes ont été respectés et que vous êtes sûr de vous ? il e
 
 \- Positionner le topper comme sur la photo et brancher les câbles du faisceau que vous avez préalablement préparé sur le mini TFT.
 
-\- Prendre ensuite la dernière pièce et la poser déilcatement sur la borne, en prenant soin de positionner correctement le Topper afin qu'il prenne sa place à l'intérrieur de celui-ci, dans la fente.
+\- Prendre ensuite la dernière pièce et la poser délicatement sur la borne, en prenant soin de positionner correctement le Topper afin qu'il prenne sa place à l'intérieur de celui-ci, dans la fente.
 
 \- Mettre en place les 4 vis à l'arrière qui fixeront la tête du bartop puis enfoncer les deux tiges métalliques de chaques côté, à l'intérieur de la tête de la borne.
 
