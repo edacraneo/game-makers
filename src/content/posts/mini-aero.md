@@ -236,6 +236,8 @@ Pose du sticker, montage des boutons puis pour finir : le câblage.
 > **Câblage du bouton Power lumineux (4 broches) :**
 > - **Anneau LED 5V :** relier la borne `+` de la LED au **5V** (via la BAM! Board ou le bornier 5V de l'alimentation) et la borne `-` à la **masse (GND)**.
 > - **Contact d'allumage/extinction :** relier les deux broches du contact (`NO` et `COM`) aux broches dédiées de la BAM! Board (ou directement sur le GPIO du Raspberry Pi configuré pour l'extinction propre sous Recalbox).
+> **⚠️ ATTENTION : L'alimentation ne doit en aucun cas être reliée au secteur durant ces opérations — du 220v circule sur les borniers et les manipulations peuvent s'avérer mortelles !**
+
 - Câbler de la prise C14 : "la phase" au bouton POWER général (celui derrière la borne), puis de ce bouton jusqu'à l'alimentation sur le bornier 220v.
 - Le neutre lui va directement de la prise C14 à la borne "-" de l'alimentation.
 - Une fois que tout est branché, on teste **"prudemment"** le fonctionnement, l'alimentation reste hors de la borne pour le moment "ATTENTION AU 220v et aux manipulations" qui pourraient s'avérer mortelles.
