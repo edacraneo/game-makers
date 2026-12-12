@@ -78,6 +78,8 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- **Version V2 :** j'ai réalisé une seconde version du châssis dans laquelle l'embase secteur C14 et l'interrupteur KCD11 sont remplacés par un **bloc filtre EMI secteur** (embase C14 + interrupteur + fusible intégrés), afin de garantir une meilleure conformité électrique et éviter les parasites.
 
+\- Il existe aussi une version du châssis avec le **panel directement intégré**, imprimé en une seule pièce.
+
 ![](/images/2021/01/img07.JPG) ![](/images/2021/01/img08.JPG)
 ![](/images/2021/01/img09.JPG) ![](/images/2021/01/img10.JPG)
 
