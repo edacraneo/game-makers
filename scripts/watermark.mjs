@@ -2,8 +2,8 @@
 // Tourne après `astro build` — les sources public/images/ restent intactes.
 // Exclusions : bom/ (vignettes composants), GIF (animation), logos, images < 300px.
 import sharp from 'sharp';
-import { readdirSync, statSync, readFileSync, writeFileSync } from 'node:fs';
-import { join, extname, basename } from 'node:path';
+import { readdirSync, statSync, readFileSync, writeFileSync, mkdirSync, copyFileSync } from 'node:fs';
+import { join, extname, basename, dirname } from 'node:path';
 
 const ROOT = 'dist/images';
 const MIN_W = 300;
@@ -17,7 +17,7 @@ const SOLO_AUTHORS_NO_WM = /^ian57$/i; // articles signés uniquement par cet au
 // Images utilisées par les articles solo-Ian57, sauf si partagées avec d'autres contenus
 function collectImages(entry) {
   const set = new Set();
-  const add = u => { if (u && u.startsWith('/images/')) set.add(u); };
+  const add = u => { if (u && u.startsWith('/images/')) set.add(decodeURIComponent(u)); };
   add(entry.feature);
   for (const m of (entry.html || '').matchAll(/src="([^"]+)"/g)) add(m[1]);
   return set;
@@ -33,6 +33,33 @@ try {
   }
 } catch { /* site.json absent → aucune exclusion */ }
 const NO_WM = new Set([...soloImgs].filter(u => !otherImgs.has(u)));
+
+// Pages solo-Ian57 : réécrit les images filigranées (partagées) vers des copies intactes /images-nw/
+let nwCopies = 0;
+try {
+  const site = JSON.parse(readFileSync('src/data/site.json', 'utf8'));
+  for (const p of site.posts) {
+    if (p.visible === false) continue;
+    if (!((p.authors || []).length === 1 && SOLO_AUTHORS_NO_WM.test(p.authors[0]))) continue;
+    const htmlPath = `dist/projets/${p.slug}/index.html`;
+    let html;
+    try { html = readFileSync(htmlPath, 'utf8'); } catch { continue; }
+    const urls = new Set();
+    for (const m of html.matchAll(/(?:https:\/\/game-makers\.fr)?(\/images\/[^"'()\s>]+)/g)) urls.add(m[1]);
+    for (const url of urls) {
+      if (url.startsWith('/images/bom/') || url.startsWith('/images-nw/') || NO_WM.has(decodeURIComponent(url))) continue;
+      const rawRel = url.slice('/images/'.length);
+      const rel = decodeURIComponent(rawRel);
+      try {
+        mkdirSync(dirname(`dist/images-nw/${rel}`), { recursive: true });
+        copyFileSync(`public/images/${rel}`, `dist/images-nw/${rel}`);
+        html = html.replaceAll(url, `/images-nw/${rawRel}`);
+        nwCopies++;
+      } catch { /* source absente */ }
+    }
+    writeFileSync(htmlPath, html);
+  }
+} catch { /* site.json absent */ }
 
 function* walk(dir) {
   for (const f of readdirSync(dir)) {
@@ -79,4 +106,4 @@ for (let i = 0; i < files.length; i += CONCURRENCY) {
     }
   }));
 }
-console.log(`watermark: ${done} traitées, ${skipped} ignorées (<${MIN_W}px), ${NO_WM.size} exclues (Ian57 seul), ${failed} erreurs`);
+console.log(`watermark: ${done} traitées, ${skipped} ignorées (<${MIN_W}px), ${NO_WM.size} exclues (Ian57 seul), ${nwCopies} copies /images-nw/, ${failed} erreurs`);
