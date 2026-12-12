@@ -42,6 +42,15 @@ visible: true
 > **À noter :** ce projet a été réalisé et testé avec un Raspberry Pi 2 ou 3 — les versions supérieures (Pi 4, Pi 5…) n'ont pas été testées.
 
 
+---
+
+Les fichiers .STL, les stickers, etc :
+
+<p class="gm-makerworld">BIENTÔT DISPONIBLE SUR MAKERWORLD !</p>
+
+---
+
+
 **Présentation du projet :**
 
 Réalisation d'une Vewlix en version mini bartop.
