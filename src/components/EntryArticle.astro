@@ -17,6 +17,9 @@ if (entry.feature) {
   const src = m?.[0].match(/src="([^"]+)"/)?.[1];
   if (m && src && base(src) === base(entry.feature)) body = body.slice(m[0].length);
 }
+// Bandeau licence uniquement si l'article partage des fichiers de fabrication (3D, PCB…)
+const HAS_FAB = /\.stl|\.gcode|makerworld|thingiverse|printables|\bcults?\b|gerber|jlcpcb|imprimante\s*3d|imprim[ée]e?s?\s+(?:en|par|avec)\s+3d|pi[eè]ces?\s+3d|impression\s*3d|3d\s*print/i;
+const showLicense = HAS_FAB.test(entry.html);
 ---
 <article class="mx-auto max-w-3xl px-5 sm:px-8 pt-28 pb-16">
   <header class="mb-10">
@@ -53,9 +56,11 @@ if (entry.feature) {
     </div>
   </header>
 
-  <p class="mb-8 rounded-lg border border-ink-700/60 bg-ink-900/60 px-4 py-2 font-mono text-[11px] leading-snug text-ink-400">
-    <strong class="text-neon-400">⚖️ Licence CC BY-NC-SA 4.0 :</strong> Fichiers 3D, PCB et visuels partagés gratuitement pour un usage <strong class="text-ink-200">strictement personnel et non commercial</strong> — revente interdite.
-  </p>
+  {showLicense && (
+    <p class="mb-8 rounded-lg border border-ink-700/60 bg-ink-900/60 px-4 py-2 font-mono text-[11px] leading-snug text-ink-400">
+      <strong class="text-neon-400">⚖️ Licence CC BY-NC-SA 4.0 :</strong> Fichiers 3D, PCB et visuels partagés gratuitement pour un usage <strong class="text-ink-200">strictement personnel et non commercial</strong> — revente interdite.
+    </p>
+  )}
 
   {entry.feature && (
     <figure class="mb-10 -mx-2">
