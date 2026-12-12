@@ -53,9 +53,9 @@ const tagSlugs = tags.map((t) => t.slug).join('|');
     </h3>
     <p class="text-sm text-ink-400 leading-relaxed line-clamp-2 flex-1">{excerpt}</p>
     <div class="mt-2 flex items-center justify-between gap-2">
-      <span class="font-mono text-xs text-neon-500 group-hover:text-neon-400 transition-colors">
+      <a href={`/projets/${slug}/`} class="font-mono text-xs text-neon-500 group-hover:text-neon-400 hover:underline transition-colors">
         Lire le projet →
-      </span>
+      </a>
       {authors.length > 0 && (
         <span class="flex items-center gap-1.5">
           {authors.map((a) => {
