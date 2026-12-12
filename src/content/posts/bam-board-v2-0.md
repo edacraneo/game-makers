@@ -13,6 +13,8 @@ visible: true
 ---
 ![](/images/2021/03/img01-47.JPG)
 
+> **Version obsolète :** cette V2.0 est remplacée par la [**BAM! Board V3.1**](/projets/bam-board/) — elle ne sera pas disponible sur JLCPCB.
+
 ---
 
 #### Genèse :
@@ -97,11 +99,3 @@ Vous pouvez aussi le brancher directement entre le Raspberry Pi et l'amplificate
 
 ![](/images/2021/01/img17-15.JPG) ![](/images/2021/01/img18-15.JPG) ![](/images/2021/01/img19-14.JPG)
 ![](/images/2021/01/img20-15.JPG) ![](/images/2021/01/img21-14.JPG) ![](/images/2021/01/img22-14.JPG)
-
----
-
-#### Où la faire fabriquer ? :
-
-La **BAM! Board** et l'**Isolateur de boucle de masse (GLI)** seront présentés sur **JLCPCB** : vous pourrez les faire fabriquer vous-même en passant commande directement auprès de leur service de fabrication — aucun composant n'est fourni (câbles JST, jumpers…).
-
-<p class="gm-makerworld">BIENTÔT DISPONIBLE SUR JLCPCB !</p>
