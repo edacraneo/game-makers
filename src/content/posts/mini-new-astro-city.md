@@ -169,6 +169,8 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 ## La prise C14
 
+> **Version V2 :** dans la seconde version du châssis, l'embase secteur C14 et l'interrupteur KCD11 sont remplacés par un **bloc filtre EMI secteur** (embase C14 + interrupteur + fusible intégrés), afin de garantir une meilleure conformité électrique et éviter les parasites. Les étapes qui suivent concernent la version d'origine.
+
 \- Souder la phase, le neutre et la masse sur la prise C14, puis mettre de la gaine thermo rétractable pour isoler et rendre sécuritaire cette partie.
 
 \- Faire glisser la prise dans son logement et passer les vis de 3mm dans les trous, ne pas hésiter à repercer si les trous sont trop petits.
