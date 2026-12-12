@@ -47,7 +47,8 @@ Carte complète et assemblée qui se branche sur la sortie analogique (Jack) d'u
 
 #### Où se la procurer ? :
 
-Cette fois, nous avons voulu rendre ce projet accessible à tous en passant par des professionnels de la vente.
-Vous trouverez donc notre **BAM! Board** ainsi que notre **Isolateur de boucle de masse** chez [**Art'Cab**](/partenaires#artcab).
+Cette fois, nous avons voulu rendre ce projet accessible à tous en passant par des professionnels de la fabrication de circuits imprimés.
+
+<p class="gm-makerworld">BIENTÔT DISPONIBLE SUR JLCPCB !</p>
 
 ![](/images/2021/01/img07-16.JPG)

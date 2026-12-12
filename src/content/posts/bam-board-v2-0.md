@@ -97,3 +97,9 @@ Vous pouvez aussi le brancher directement entre le Raspberry Pi et l'amplificate
 
 ![](/images/2021/01/img17-15.JPG) ![](/images/2021/01/img18-15.JPG) ![](/images/2021/01/img19-14.JPG)
 ![](/images/2021/01/img20-15.JPG) ![](/images/2021/01/img21-14.JPG) ![](/images/2021/01/img22-14.JPG)
+
+---
+
+#### Où se la procurer ? :
+
+<p class="gm-makerworld">BIENTÔT DISPONIBLE SUR JLCPCB !</p>

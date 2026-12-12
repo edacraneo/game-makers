@@ -70,3 +70,7 @@ C'est la PCB principale, la Master Board est alimentée par du 5V à travers les
 ![](/images/2021/01/IMG_20201226_135134.jpg) ![](/images/2021/01/IMG_20201226_135138.jpg)
 
 ---
+
+#### Où se le procurer ? :
+
+<p class="gm-makerworld">BIENTÔT DISPONIBLE SUR JLCPCB !</p>
