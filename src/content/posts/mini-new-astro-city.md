@@ -375,6 +375,12 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 ## Bezel
 
+Il existe 2 versions du bezel (fichiers .stl nommés « Bezel » et « Bezel no rotate »), à choisir selon votre préférence :
+
+\- **« Bezel »** : fait pivoter l'écran de 180° — l'affichage de cet écran étant inversé d'origine, la rotation se fait physiquement et aucune rotation n'est à configurer dans l'OS Recalbox.
+
+\- **« Bezel no rotate »** : l'écran est monté dans son orientation d'origine — la rotation de l'affichage devra alors être faite dans les réglages de Recalbox.
+
 \- Insérer l'écran LCD 9.7" dans le bezel.
 
 \- Insérer les vis M2x6mm dans les plots de serrage, il faut ensuite les visser à travers les trous des pattes de fixation métalliques de l'écran dans le bezel.
@@ -415,7 +421,7 @@ Si toutes les étapes ont été respectés et que vous êtes sûr de vous ? il e
 
 \- À l'aide de la manette branchée sur le Pi, aller dans le menu et chosir dans le menu son : "sortie JACK", le son devrait alors fonctionner et sortir sur les haut-parleurs lorsque vous aurez validé ce choix.
 
-\- Le ventilateur, le Pi, l'ampli et le LCD sont fonctionnels ? C'est parfait on continue ! L'image est toujours inversée à cette étape, c'est normal.
+\- Le ventilateur, le Pi, l'ampli et le LCD sont fonctionnels ? C'est parfait on continue ! L'image est toujours inversée à cette étape, c'est normal : si vous avez choisi le « Bezel », c'est lui qui corrigera l'affichage en pivotant physiquement l'écran de 180° ; avec le « Bezel no rotate », la rotation se fera dans les réglages de Recalbox.
 
 \- Dans la cas contraire, revérifier toutes les étapes précédentes.
 
