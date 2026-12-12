@@ -12,6 +12,27 @@ const TEXT = 'game-makers.fr';
 const EXTS = new Set(['.jpg', '.jpeg', '.png', '.webp']);
 const SKIP_NAME = /logo|favicon|icon/i;
 const CONCURRENCY = 8;
+const SOLO_AUTHORS_NO_WM = /^ian57$/i; // articles signés uniquement par cet auteur → pas de filigrane
+
+// Images utilisées par les articles solo-Ian57, sauf si partagées avec d'autres contenus
+function collectImages(entry) {
+  const set = new Set();
+  const add = u => { if (u && u.startsWith('/images/')) set.add(u); };
+  add(entry.feature);
+  for (const m of (entry.html || '').matchAll(/src="([^"]+)"/g)) add(m[1]);
+  return set;
+}
+
+const soloImgs = new Set(), otherImgs = new Set();
+try {
+  const site = JSON.parse(readFileSync('src/data/site.json', 'utf8'));
+  for (const p of [...site.posts, ...(site.pages || [])]) {
+    if (p.visible === false) continue;
+    const solo = (p.authors || []).length === 1 && SOLO_AUTHORS_NO_WM.test(p.authors[0]);
+    for (const u of collectImages(p)) (solo ? soloImgs : otherImgs).add(u);
+  }
+} catch { /* site.json absent → aucune exclusion */ }
+const NO_WM = new Set([...soloImgs].filter(u => !otherImgs.has(u)));
 
 function* walk(dir) {
   for (const f of readdirSync(dir)) {
@@ -40,9 +61,10 @@ async function watermark(p) {
   return 'done';
 }
 
+const urlOf = p => '/' + p.slice(ROOT.length - 'images'.length).replaceAll('\\', '/');
 const files = [...walk(ROOT)].filter(p => {
   const ext = extname(p).toLowerCase();
-  return EXTS.has(ext) && !SKIP_NAME.test(basename(p));
+  return EXTS.has(ext) && !SKIP_NAME.test(basename(p)) && !NO_WM.has(decodeURIComponent(urlOf(p)));
 });
 
 let done = 0, skipped = 0, failed = 0;
@@ -57,4 +79,4 @@ for (let i = 0; i < files.length; i += CONCURRENCY) {
     }
   }));
 }
-console.log(`watermark: ${done} traitées, ${skipped} ignorées (<${MIN_W}px), ${failed} erreurs`);
+console.log(`watermark: ${done} traitées, ${skipped} ignorées (<${MIN_W}px), ${NO_WM.size} exclues (Ian57 seul), ${failed} erreurs`);
