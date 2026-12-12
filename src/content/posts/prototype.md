@@ -10,6 +10,8 @@ featured: false
 feature: /images/2021/01/img01-12.JPG
 excerpt: "Un prototype de bartop un peu différent : le laboratoire de nos futurs projets."
 visible: true
+license: false
+watermark: true
 ---
 ![](/images/2021/03/img01-13.JPG)
 

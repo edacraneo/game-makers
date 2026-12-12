@@ -10,6 +10,8 @@ featured: false
 feature: /images/2021/01/img01-5.JPG
 excerpt: "Une Neo Geo X, la console mythique, modernisée avec un Raspberry Pi 3 B+."
 visible: true
+license: true
+watermark: true
 ---
 ![](/images/2021/01/img01-5.JPG)
 

@@ -10,6 +10,8 @@ featured: false
 feature: /images/2021/01/img01-20.JPG
 excerpt: "WDK, la première : la borne surprise offerte à mon frère."
 visible: true
+license: false
+watermark: true
 ---
 ![](/images/2021/03/img01-21.JPG)
 

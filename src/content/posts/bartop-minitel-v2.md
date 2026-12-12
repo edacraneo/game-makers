@@ -10,6 +10,8 @@ featured: false
 feature: /images/2021/01/mini01-16.JPG
 excerpt: "Le Bartop Minitel version 2 : écran 4/3, joystick Sanwa et Recalbox."
 visible: true
+license: true
+watermark: true
 ---
 ![](/images/2021/03/img01-63.JPG)
 

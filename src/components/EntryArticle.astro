@@ -4,6 +4,7 @@ interface Entry {
   slug: string; title: string; date: string | null;
   tags: Tag[]; authors: string[]; feature: string | null;
   html: string; excerpt: string;
+  license?: boolean;
 }
 interface Props { entry: Entry; basePath?: string }
 import { authorIcon } from '../lib/authors';
@@ -17,9 +18,8 @@ if (entry.feature) {
   const src = m?.[0].match(/src="([^"]+)"/)?.[1];
   if (m && src && base(src) === base(entry.feature)) body = body.slice(m[0].length);
 }
-// Bandeau licence uniquement si l'article partage des fichiers de fabrication (3D, PCB…)
-const HAS_FAB = /\.stl|\.gcode|makerworld|thingiverse|printables|\bcults?\b|gerber|jlcpcb|imprimante\s*3d|imprim[ée]e?s?\s+(?:en|par|avec)\s+3d|pi[eè]ces?\s+3d|impression\s*3d|3d\s*print/i;
-const showLicense = HAS_FAB.test(entry.html);
+// Bandeau licence : case « license » de l'article (CMS)
+const showLicense = entry.license === true;
 ---
 <article class="mx-auto max-w-3xl px-5 sm:px-8 pt-28 pb-16">
   <header class="mb-10">

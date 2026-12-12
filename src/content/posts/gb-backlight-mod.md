@@ -10,6 +10,8 @@ featured: false
 feature: /images/2021/01/img33-5-1.JPG
 excerpt: "Mod rétroéclairage pour Game Boy : redonnez de la lisibilité à l'écran d'origine."
 visible: true
+license: false
+watermark: true
 ---
 ![](/images/2021/03/img01-56-1.JPG)
 

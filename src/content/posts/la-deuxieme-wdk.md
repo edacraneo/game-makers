@@ -10,6 +10,8 @@ featured: false
 feature: /images/2021/01/img01-18.JPG
 excerpt: "WDK, la deuxième : nouvelle borne pour la soirée arcade."
 visible: true
+license: false
+watermark: true
 ---
 ![](/images/2021/03/img01-19.JPG)
 

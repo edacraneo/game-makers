@@ -11,6 +11,8 @@ featured: false
 feature: /images/2021/01/img01.JPG
 excerpt: "Hommage à la mythique SEGA Aero City en version mini bartop."
 visible: true
+license: true
+watermark: true
 ---
 ![](/images/2021/03/img01-61.JPG)
 

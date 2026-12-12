@@ -11,6 +11,8 @@ featured: false
 feature: /images/2021/01/img105-1.JPG
 excerpt: "La mythique SEGA New Astro City de 1993 miniaturisée en bartop imprimé en 3D."
 visible: true
+license: true
+watermark: true
 ---
 ![](/images/2021/03/img105-2.JPG)
 

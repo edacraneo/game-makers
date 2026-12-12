@@ -10,6 +10,8 @@ feature: /images/2021/03/30589312337_401f1b7c8b_b.jpg
 excerpt: La Sega Swing revisitée en mini bartop 2 joueurs.
 featured: false
 visible: false
+license: false
+watermark: true
 ---
 
 ## \# Projet 2 :

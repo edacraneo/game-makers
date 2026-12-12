@@ -11,6 +11,8 @@ featured: false
 feature: /images/2021/01/pong-atari-resultat.jpg
 excerpt: "Notre PONG : électronique, impression 3D et code réunis en hommage au premier jeu vidéo."
 visible: true
+license: true
+watermark: true
 ---
 «PONG»
 Notre PONG est un petit projet, qui regroupe un peu l'électronique et la 3D. Pour ceux qui veulent réaliser un kit assez simple ne demandant pas de grosses compétences.

@@ -11,6 +11,8 @@ featured: false
 feature: /images/2021/01/img66-2-1.JPG
 excerpt: "Une mini TV rétro pleine de surprises : jeux, LEDs et multimédia."
 visible: true
+license: true
+watermark: true
 ---
 ![](/images/2021/01/img66-2-1.JPG)
 

@@ -10,6 +10,8 @@ featured: false
 feature: /images/2021/01/mini02-4.PNG
 excerpt: "Zombie Escape META : notre beat'em all de zombies pour la console META."
 visible: true
+license: false
+watermark: true
 ---
 ![](/images/2021/03/img02-4.PNG)
 

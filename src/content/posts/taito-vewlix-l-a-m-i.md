@@ -10,6 +10,8 @@ featured: false
 feature: /images/2021/01/img01-16.JPG
 excerpt: "Une Vewlix L a.m.i récupérée en bon état et restaurée : la borne japonaise moderne."
 visible: true
+license: false
+watermark: true
 ---
 ![](/images/2021/03/img01-17.JPG)
 

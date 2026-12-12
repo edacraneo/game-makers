@@ -10,6 +10,8 @@ featured: false
 feature: /images/2021/01/img01-2.JPG
 excerpt: "Notre première restauration de cocktail Jeutel : la borne qui a lancé la passion."
 visible: true
+license: false
+watermark: true
 ---
 ![](/images/2021/03/img01-1.JPG)
 

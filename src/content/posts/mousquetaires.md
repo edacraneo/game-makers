@@ -10,6 +10,8 @@ featured: false
 feature: /images/2021/01/mini02.PNG
 excerpt: "Un duel de mousquetaires jouable à deux sur Gamebuino : épée, esquive et panache."
 visible: true
+license: false
+watermark: true
 ---
 ![](/images/2021/03/img02-6.PNG)
 

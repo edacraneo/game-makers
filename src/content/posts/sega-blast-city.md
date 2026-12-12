@@ -10,6 +10,8 @@ featured: false
 feature: /images/2021/01/img01-35.JPG
 excerpt: "Restauration d'une Sega Blast City : écran Toshiba 29 pouces et tri-sync."
 visible: true
+license: false
+watermark: true
 ---
 ![](/images/2021/03/img01-36.JPG)
 

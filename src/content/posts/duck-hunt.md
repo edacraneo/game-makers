@@ -10,6 +10,8 @@ featured: false
 feature: /images/2021/01/img00.JPG
 excerpt: "Le classique du pistolet Nintendo réinventé en jeu Gamebuino."
 visible: true
+license: false
+watermark: true
 ---
 ![](/images/2021/03/img00-1.JPG)
 

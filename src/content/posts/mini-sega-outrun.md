@@ -13,6 +13,8 @@ feature: /images/2021/01/IMG_20210108_215400-1.jpg
 excerpt: "Hommage à la borne SEGA OutRun : spinner, pédales, levier de vitesse et compteurs."
 featured: false
 visible: true
+license: true
+watermark: true
 ---
 
 ![](/images/2021/01/IMG_20210108_215400.jpg)

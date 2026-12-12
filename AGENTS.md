@@ -7,7 +7,7 @@ Contenu éditable via le CMS (Sveltia) sur `/admin`.
 
 - `npm run compile-cms` — compile `src/content/**/*.md` (Markdown + frontmatter YAML) vers `src/data/site.json`. À relancer après toute édition manuelle des `.md` (le CMS et la CI le font automatiquement).
 - `npm run dev` — serveur de dev Astro (port 4321)
-- `npm run build` — build statique dans `dist/` puis applique le filigrane `game-makers.fr` sur les images (`scripts/watermark.mjs` : jpg/png/webp ≥300px, bas-droite 28% ; exclut `bom/`, GIF, logos, et les articles **sans BudDevil ni Frakasss** dans les auteurs — les images partagées y sont remplacées par des copies intactes sous `/images-nw/`)
+- `npm run build` — build statique dans `dist/` puis applique le filigrane `game-makers.fr` sur les images (`scripts/watermark.mjs` : jpg/png/webp ≥300px, bas-droite 28% ; exclut `bom/`, GIF, logos, et les articles avec **`watermark: false`** — les images partagées y sont remplacées par des copies intactes sous `/images-nw/`)
 - `npm run preview` — sert `dist/` en local
 
 ## Structure
@@ -29,6 +29,7 @@ Contenu éditable via le CMS (Sveltia) sur `/admin`.
 - Ligne séparatrice : `---` sur une ligne vide. Image seule = figure, images consécutives sur la même ligne = rangée de galerie.
 - La 1re image du corps identique à l'image à la une (`feature`) est dédupliquée à l'affichage (`EntryArticle.astro`) — `miniNN`/`imgNN` et suffixes `-N` Ghost reconnus comme même photo.
 - Fichiers sans `visible: false` sont publiés ; `featured: true` épingle sur l'accueil.
+- `license: true` affiche le bandeau licence CC BY-NC-ND en haut de l'article ; `watermark: false` exclut ses images du filigrane (cases dans le CMS, valeurs par défaut `true`).
 
 ## BOM (listes de matériel)
 

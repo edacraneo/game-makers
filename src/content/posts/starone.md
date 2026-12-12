@@ -11,6 +11,8 @@ featured: false
 feature: /images/2021/01/mini01-9.JPG
 excerpt: "Mini bartop Star Wars autonome : Raspberry Pi 3, écran tactile 5 pouces et Recalbox."
 visible: true
+license: true
+watermark: true
 ---
 ![](/images/2021/03/img01-53.JPG)
 

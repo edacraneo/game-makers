@@ -10,6 +10,8 @@ feature: /images/2021/01/img01-9.JPG
 excerpt: "La BAM! Board V2.0 : notre carte maison pour câbler boutons et joysticks en USB."
 featured: false
 visible: true
+license: true
+watermark: true
 ---
 ![](/images/2021/03/img01-47.JPG)
 

@@ -10,6 +10,8 @@ featured: false
 feature: /images/2021/01/img01-39.JPG
 excerpt: "Zombie Escape : notre premier beat'em all développé sur Gamebuino."
 visible: true
+license: false
+watermark: true
 ---
 ![](/images/2021/01/img01-40.JPG)
 

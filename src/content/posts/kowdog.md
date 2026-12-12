@@ -10,6 +10,8 @@ featured: false
 feature: /images/2021/01/mini00.JPG
 excerpt: "Un petit jeu web maison pour travailler le code et le fun."
 visible: true
+license: false
+watermark: true
 ---
 ![](/images/2021/01/img00-2.JPG)
 

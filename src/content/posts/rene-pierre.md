@@ -10,6 +10,8 @@ featured: false
 feature: /images/2021/01/img01-22.JPG
 excerpt: "René Pierre : une borne française vintage remise en état de A à Z."
 visible: true
+license: false
+watermark: true
 ---
 ![](/images/2021/03/img01-23.JPG)
 

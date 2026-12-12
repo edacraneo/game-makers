@@ -11,6 +11,8 @@ featured: false
 feature: /images/2021/01/img01-7.JPG
 excerpt: "La mini Vewlix v2.0 : écran 9,7 pouces, mini LCD au fronton et sides lumineuses."
 visible: true
+license: true
+watermark: true
 ---
 ![](/images/2021/01/img01-7.JPG)
 

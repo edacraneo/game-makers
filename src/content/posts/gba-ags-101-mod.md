@@ -10,6 +10,8 @@ featured: false
 feature: /images/2021/01/mini01-11.JPG
 excerpt: "Le fameux mod écran AGS-101 : un Game Boy Advance enfin rétroéclairé."
 visible: true
+license: false
+watermark: true
 ---
 ![](/images/2021/03/img01-55.JPG)
 

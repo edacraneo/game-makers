@@ -10,6 +10,8 @@ featured: false
 feature: /images/2021/09/NaomiNetBootNBanniere-1.png
 excerpt: "Naomi NetBoot : lancez vos jeux Naomi depuis un Raspberry Pi, sans GD-ROM."
 visible: true
+license: false
+watermark: false
 ---
 Naomi NetBoot [https://gitlab.com/ian57/pidimboot](https://gitlab.com/ian57/pidimboot) est basé sur l'excellent projet PiDimBoot ([https://gitlab.com/ezechiel/pidimboot](https://gitlab.com/ezechiel/pidimboot)) de ezechiel, également basé sur PiforceTools ([https://github.com/travistyoj/piforcetools](https://github.com/travistyoj/piforcetools)) pour charger des jeux sur Sega Netdimm (Naomi 1 et 2, TriForce, Chihiro) avec Raspberry et un écran Lcd tactile résistif 3.5" (320x480).
 J'ai utilisé un écran geekcreit 3.5" 480x320 bon marché qui est un clone du waveshare [https://www.waveshare.com/wiki/3.5inch\_RPi\_LCD\_(A)](https://www.waveshare.com/wiki/3.5inch_RPi_LCD_(A)) (le rétro-éclairage ne peut pas être réglé, vous aurez besoin du revB ou revC pour le faire [https://www.waveshare.com/wiki/3.5inch\_RPi\_LCD\_(B)](https://www.waveshare.com/wiki/3.5inch_RPi_LCD_(B)), [https://www.waveshare.com/wiki/3.5inch\_RPi\_LCD\_(C)](https://www.waveshare.com/wiki/3.5inch_RPi_LCD_(C)))

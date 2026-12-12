@@ -10,6 +10,8 @@ featured: false
 feature: /images/2021/01/img45-5.JPG
 excerpt: "Notre version XXL de la mini Neo G' officielle avec un écran 8 pouces 4/3 !"
 visible: true
+license: true
+watermark: true
 ---
 ![](/images/2021/03/img01-54.JPG)
 

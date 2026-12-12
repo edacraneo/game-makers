@@ -12,8 +12,8 @@ const TEXT = 'game-makers.fr';
 const EXTS = new Set(['.jpg', '.jpeg', '.png', '.webp']);
 const SKIP_NAME = /logo|favicon|icon/i;
 const CONCURRENCY = 8;
-const WM_AUTHORS = /^(buddevil|frakasss)$/i; // filigrane uniquement si l'un de ces auteurs co-signe l'article
-const isExempt = p => !(p.authors || []).some(a => WM_AUTHORS.test(a));
+// Articles avec watermark: false dans le frontmatter → pas de filigrane (case « watermark » du CMS)
+const isExempt = p => p.watermark === false;
 
 // Images des articles exemptés (ni BudDevil ni Frakasss), sauf si partagées avec d'autres contenus
 function collectImages(entry) {
@@ -109,4 +109,4 @@ for (let i = 0; i < files.length; i += CONCURRENCY) {
     }
   }));
 }
-console.log(`watermark: ${done} traitées, ${skipped} ignorées (<${MIN_W}px), ${NO_WM.size} exclues (sans BudDevil/Frakasss), ${nwCopies} copies /images-nw/, ${failed} erreurs`);
+console.log(`watermark: ${done} traitées, ${skipped} ignorées (<${MIN_W}px), ${NO_WM.size} exclues (watermark: false), ${nwCopies} copies /images-nw/, ${failed} erreurs`);

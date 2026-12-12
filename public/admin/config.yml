@@ -37,6 +37,8 @@ collections:
       - { label: "Extrait", name: excerpt, widget: string, required: false }
       - { label: "Contenu", name: body, widget: markdown }
       - { label: "En vedette", name: featured, widget: boolean, default: false }
+      - { label: "Bandeau licence CC", name: license, widget: boolean, default: true }
+      - { label: "Filigrane sur les images", name: watermark, widget: boolean, default: true }
       - { label: "Visible", name: visible, widget: boolean, default: true }
 
   - name: pages

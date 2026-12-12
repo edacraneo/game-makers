@@ -10,6 +10,8 @@ featured: false
 feature: /images/2021/12/zeldahead.png
 excerpt: "Boitier de protection imprimé en 3D et son stand pour la Game & Watch Zelda."
 visible: true
+license: true
+watermark: false
 ---
 Nous vous proposons ce boitier de protection et son stand pour la nouvelle console  Game & Watch Zelda.
 Il permet d'emporter votre console partout tout en protégeant l'écran. Le coloris principal est le vert mais vous pouvez choisir autre chose: Blanc, Noir, Bordeaux, Rouge, Vert, Bleu pour l'instant. Coulissement doux grâce à la feutrine (cf. Photos).

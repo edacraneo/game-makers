@@ -11,6 +11,8 @@ featured: false
 feature: /images/2021/01/mini01-15.JPG
 excerpt: "La Big 8 : notre bartop à écran 8 pouces né d'une collaboration avec Frakasss."
 visible: true
+license: true
+watermark: true
 ---
 ![](/images/2021/03/img01-59.JPG)
 
