@@ -200,7 +200,7 @@ Voici le post en question — mk_arcade_customGPIO : [>>>>>>ici<<<<<<](https://w
 
 ## Plexi fumé
 
-Commander sur le net une plaque de plexi fumée sur mesure, elle cachera l'écran principal ainsi que le mini LCD.  
+Commander sur le net une plaque de plexi fumée sur mesure — **235 × 209 mm, épaisseur 3 mm** — elle cachera l'écran principal ainsi que le mini LCD.  
 Les couleurs sont atténuées légèrement, ce qui donne un petit effet visuel sympa et un super look à la borne !
 
 ![](/images/2021/01/aero-img32.JPG) ![](/images/2021/01/aero-img33.JPG)
