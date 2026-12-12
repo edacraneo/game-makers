@@ -169,7 +169,21 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 ## La prise C14
 
-> **Version V2 :** dans la seconde version du châssis, l'embase secteur C14 et l'interrupteur KCD11 sont remplacés par un **bloc filtre EMI secteur** (embase C14 + interrupteur + fusible intégrés), afin de garantir une meilleure conformité électrique et éviter les parasites. Les étapes qui suivent concernent la version d'origine.
+> **Version V2 :** dans la seconde version du châssis, l'embase secteur C14 et l'interrupteur KCD11 sont remplacés par un **bloc filtre EMI secteur** (embase C14 + interrupteur + fusible intégrés), afin de garantir une meilleure conformité électrique et éviter les parasites.
+
+**Câblage pour la Version V2 (Bloc filtre EMI)**
+
+> **⚠️ ATTENTION : L'alimentation ne doit en aucun cas être reliée au secteur durant cette opération !**
+
+\- **Installation mécanique :** Insérer le bloc filtre EMI (type BSS2C-10A) dans son emplacement à l'arrière du châssis et le fixer à l'aide de deux vis M3 et de leurs écrous.
+
+\- **Repérage des broches :** Sur l'arrière du bloc filtre, repérer les trois cosses de sortie (généralement indiquées **L** pour la phase, **N** pour le neutre, et **E** ou le symbole terre **⏚** pour la masse). *Note : L'interrupteur et le fusible étant déjà intégrés en interne, il n'y a pas de pontage complexe à réaliser.*
+
+\- **Soudure et isolation :** Souder trois fils (section 20 AWG minimum) sur ces cosses en respectant le code couleur (marron ou rouge pour la Phase, bleu pour le Neutre, vert/jaune pour la Terre), puis recouvrir chaque soudure de gaine thermorétractable.
+
+\- **Raccordement à l'alimentation :** Couper les fils à la bonne longueur pour atteindre le bornier de l'alimentation arcade sans tension, dénuder les extrémités et les visser sur les entrées correspondantes (**L**, **N** et **FG/Terre**).
+
+**Version d'origine (embase C14 + interrupteur KCD11)**
 
 \- Souder la phase, le neutre et la masse sur la prise C14, puis mettre de la gaine thermo rétractable pour isoler et rendre sécuritaire cette partie.
 
