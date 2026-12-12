@@ -227,6 +227,3 @@ Ma Neo Geo est opérationnelle pour de longues heures de netplay, dans de bonnes
 
 ![](/images/2021/01/img74-3.JPG)
 
----
-
-La liste en détail du matériel utilisé est disponible : [ici](https://drive.google.com/file/d/14A-QFgu-zZbDdfksLUgNYzwukUtL9pg4/view?usp=sharing)

@@ -83,8 +83,6 @@ voir section "Activation du mode veille".
 
 ### Informations importantes
 
-1. Liste des jeux compatibles : [https://drive.google.com/file/d/1AhWIBGnlyyTDlshie6sODfSJadcdYxgx/view](https://drive.google.com/file/d/1AhWIBGnlyyTDlshie6sODfSJadcdYxgx/view)
-
 Vidéos montrant les fonctionnalités principales (avec l'ancienne interface) :
 
 1. Démarrage : [https://youtu.be/7DgBk39FfiE](https://youtu.be/7DgBk39FfiE)
