@@ -45,14 +45,9 @@ visible: true
 
 ---
 
-Les fichiers .STL, les stickers, etc  sont disponibles :
+Les fichiers .STL, les stickers, etc :
 
-[**Mini New Astro City**](https://cults3d.com/fr/mod%C3%A8le-3d/jeu/mini-new-astro-city)
-
-![](https://files.cults3d.com/uploaders/13841606/illustration-file/b21e1055-15e8-4310-bea8-8f5508437e48/4j2sul_large.gif)
-
-
-
+**BIENTÔT DISPONIBLE SUR MAKERWORLD !**
 
 **Présentation du projet :**
 
@@ -66,7 +61,6 @@ Nous tenons à remercier [**Art'Cab**](/partenaires#artcab) pour nous avoir four
 
 ## Le Design :
 
-
 Nous gardons les traits spécifiques de notre Candy préférée en y ajoutant un peu de modernité : Un mini TFT marquee qui affichera vidéos et photos des jeux et systèmes. Big merci **Ian57** qui a développé cette partie du projet et donc cette fonctionnalité géniale, qui sera incluse à recalbox 7.0 !
 
 Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'original.
@@ -77,7 +71,6 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 ---
 
 ## Le châssis
-
 
 \- Il se compose de 3 parties dont le "corps" est la principale pièce, la plus grosse et la plus longue à imprimer. Il aura fallu 5 jours en 0,2 mm avec un taux de remplissage à 40% !
 
@@ -93,7 +86,6 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 ## Montage à blanc
 
-
 \- Avant d'aller plus loin, je dois m'assurer que tout s'emboîte parfaitement, détecter les problèmes liés aux erreurs de conception et améliorer ce qui peut l'être encore...En l'occurrence tout va bien !
 
 \- Pas de décalages disgracieux ou d'anomalies visibles.
@@ -108,7 +100,6 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 ## Démonstration de l'assemblage des pièces du KIT
 
-
 \- Le montage se fait dans cet ordre précis :
 
 <figure class="gm-embed"><iframe width="560" height="315" src="https://www.youtube.com/embed/H2H8LaWJn-I" frameborder="0" allowfullscreen=""></iframe></figure>
@@ -116,7 +107,6 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 ---
 
 ## Peinture
-
 
 \- Après une séance de ponçage intensive, un coup d'apprêt, ponçage de nouveau, on passe les pièces à la peinture.
 
@@ -127,7 +117,6 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 ---
 
 ## Résultat obtenu
-
 
 \- Le résultat dépendra de votre skill, du temps et de la qualité de votre travail.
 
@@ -143,7 +132,6 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 ## Extension carte SD
 
-
 \- Première étape le montage de l'extension carte SD dans le corps de la borne.
 
 \- Il faut utiliser de la colle, ou un pistolet à colle chaude pour fixer la pièce dans son logement.
@@ -156,7 +144,6 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 ## Alimentation
 
-
 \- Pour fixer l'alimentation au châssis, vous devez utiliser deux vis de diam 2,5 mm et de 10 mm de longueur environ, que vous passerez par l'arrière de la borne.
 
 \- Positionner l'alimentation dans son logement et visser raisonnablement
@@ -168,7 +155,6 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 ## Ventilateur
 
-
 \- Mettre en place le ventilateur et la grille puis utiliser 4 vis de 2,5 mm de diamètre et assez longues, mettre ensuite les écrous et enfin visser.
 
 \- Si les câbles du ventilateur ne sont pas assez longs, il faut souder/ajouter une extension de façon à ce qu'ils puissent atteindre les borniers à vis de l'alimentation.
@@ -178,7 +164,6 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 ---
 
 ## La prise C14
-
 
 \- Souder la phase, le neutre et la masse sur la prise C14, puis mettre de la gaine thermo rétractable pour isoler et rendre sécuritaire cette partie.
 
@@ -241,7 +226,6 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 ## Le panel
 
-
 \- Prendre le panel et visser le joystick en orientant les pins de la prise vers l'intérrieur du panel. Sans ça vous risquez de ne plus pouvoir le brancher.
 
 \- Nettoyer la surface du panel et vaporiser un peu d'eau (legèrement et uniformement sur la surface).
@@ -267,7 +251,6 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 ---
 
 ## Amplificateur
-
 
 \- Pour aller plus vite et pour me passer de câbles spécifiques, je soude directement les fils sur le Raspberry Pi comme suit :
 
@@ -297,7 +280,6 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 ## Carte vidéo
 
-
 \- Souder directement 2 fils sur la carte vidéo pour l'alimenter comme sur la photo ou utiliser un connecteur DC.
 
 \- Placer ensuite la carte sur son support.
@@ -309,7 +291,6 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 ---
 
 ## Topper
-
 
 \- Prendre le mini TFT, les plots et le topper, le but étant de fixer le petit TfT sur celui-ci.
 
@@ -326,7 +307,6 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 ## Raspberry Pi3 B+
 
-
 \- Inserrer l'extrémité de l'extension carte SD dans le slot micro USB du Pi.
 
 \- Brancher les 2 fils + et - (rouge et noir) qui vont alimenter le PI sur les **borniers 5v** de l'alimentation.
@@ -341,7 +321,6 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 ## Câblage du panel sur les GPIO
 
-
 \- Bien suivre ce schéma (photo) pour réaliser le câblage du panel sur votre Raspberry Pi.
 
 ![](/images/2021/01/img74a.JPG) ![](/images/2021/01/img74b.JPG)
@@ -349,7 +328,6 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 ---
 
 ## Câblage du mini TFT
-
 
 \- J'ai fabriqué un câble avec des connecteurs Dupont pour relier le Pi au mini TFT.
 
@@ -370,7 +348,6 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 ## Support HP
 
-
 \- Visser les Haut Parleurs sur le support HP comme sur la photo.
 
 \- Poser ensuite le support HP à côté de la borne.
@@ -380,7 +357,6 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 ---
 
 ## Grilles Protection HP
-
 
 \- Prendre les grilles HP et le Topper.
 
@@ -399,7 +375,6 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 ## Bezel
 
-
 \- Insérer l'écran LCD 9.7" dans le bezel.
 
 \- Insérer les vis M2x6mm dans les plots de serrage, il faut ensuite les visser à travers les trous des pattes de fixation métalliques de l'écran dans le bezel.
@@ -411,7 +386,6 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 ---
 
 ## Test fonctionnel
-
 
 \- Il est temps de réaliser un test fonctionnel ! Le but est de vérifier que le Pi, le ventilateur, l'ampli et l'écran 9.7" fonctionnent, le joystick et les boutons risquent de ne pas encore fonctionner correctement, c'est normal !
 
@@ -451,7 +425,6 @@ Si toutes les étapes ont été respectés et que vous êtes sûr de vous ? il e
 
 ## Assemblage du Bezel & Support HP
 
-
 \- Le bezel et le support HP s'insérent dans leur logement d'une manière précise, il est très important de respecter la méthode afin de ne rien détèriorer.
 
 \- Je vous invite à regarder la petite vidéo de montage ci-dessous.
@@ -481,7 +454,6 @@ Si toutes les étapes ont été respectés et que vous êtes sûr de vous ? il e
 
 ## Montage du Topper
 
-
 \- Positionner le topper comme sur la photo et brancher les câbles du faisceau que vous avez préalablement préparé sur le mini TFT.
 
 \- Prendre ensuite la dernière pièce et la poser déilcatement sur la borne, en prenant soin de positionner correctement le Topper afin qu'il prenne sa place à l'intérrieur de celui-ci, dans la fente.
@@ -496,7 +468,6 @@ Si toutes les étapes ont été respectés et que vous êtes sûr de vous ? il e
 
 ## Paramétrage du mini TFT marquee et des customs GPIO
 
-
 \- Vous pouvez télécharger le guide complet réalisé par Ian57 :  [ici](https://drive.google.com/file/d/1puGZ6nShOqCVGokk1sZ6r9yrHXsJVVqF/view?usp=sharing) ^^
 
 Il faut maintenant réaliser un test de fonctionnement pour vérifier que le mini TfT marquee fonctionne correctement
@@ -505,7 +476,6 @@ Il faut maintenant réaliser un test de fonctionnement pour vérifier que le min
 
 ## Boutons "START" et "SELECT"
 
-
 \- Brancher les deux boutons et les clipser dans les 2 trous en façade de la borne.
 
 ![](/images/2021/01/img95-1.JPG) ![](/images/2021/01/img100d.JPG)
@@ -513,7 +483,6 @@ Il faut maintenant réaliser un test de fonctionnement pour vérifier que le min
 ---
 
 ## Résultat
-
 
 \- Alors comment la trouvez-vous ?
 

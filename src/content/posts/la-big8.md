@@ -49,11 +49,9 @@ Le projet Big8" a vu le jour en coopération avec mon pote Frakasss; de discussi
 
 ---
 
-Les fichiers .STL, les stickers, etc sont disponibles :
+Les fichiers .STL, les stickers, etc :
 
-[**Console portable : Big 8″**](https://cults3d.com/fr/mod%C3%A8le-3d/jeu/console-portable-big-8)
-
-![](https://files.cults3d.com/uploaders/13841606/illustration-file/925cf18f-12bd-479d-8b59-4c7152ee3d2b/img52_large.JPG)
+**BIENTÔT DISPONIBLE SUR MAKERWORLD !**
 
 ---
 

@@ -54,13 +54,9 @@ visible: true
 
 ---
 
-Les fichiers .STL, les stickers, etc sont disponibles :
+Les fichiers .STL, les stickers, etc :
 
-[**Mini console : TV Rétro**](https://cults3d.com/fr/mod%C3%A8le-3d/jeu/mini-console-tv-retro)
-
-![](https://files.cults3d.com/uploaders/13841606/illustration-file/634e121a-570e-44dc-907b-f7eb5aaaa659/0_large.JPG)
-
-
+**BIENTÔT DISPONIBLE SUR MAKERWORLD !**
 
 **Présentation du projet**
 
@@ -91,7 +87,6 @@ Possibilité de jouer sur secteur ou sur batterie, un bon système audio, et plu
 \- Longueur: 254 mm
 \- Largeur: 198 mm
 \- Hauteur: 152 mm 
-
 
 #### Elements de la structure :
 

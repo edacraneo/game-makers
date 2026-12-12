@@ -42,11 +42,9 @@ visible: true
 </table>
 </details>
 
-Les fichiers .STL, les stickers, etc sont disponibles :
+Les fichiers .STL, les stickers, etc :
 
-[**Mini bartop : StarOne**](https://cults3d.com/fr/mod%C3%A8le-3d/jeu/mini-bartop-starone)
-
-![](https://files.cults3d.com/uploaders/13841606/illustration-file/dccf661e-0dd4-45f6-9313-513ed4cab30f/1_large.JPG)
+**BIENTÔT DISPONIBLE SUR MAKERWORLD !**
 
 ---
 

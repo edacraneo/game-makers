@@ -49,11 +49,9 @@ Notre version XXL de la mini Neo G' officielle avec un écran 8" 4/3 !
 
 ---
 
-Les fichiers .STL, les stickers, etc sont disponibles :
+Les fichiers .STL, les stickers, etc :
 
-[**Mini bartop : Neo Geo**](https://cults3d.com/fr/mod%C3%A8le-3d/jeu/mini-bartop-neo-geo)
-
-![](https://files.cults3d.com/uploaders/13841606/illustration-file/d566d86c-bb9f-4b84-8eda-7efa52e83e70/2_large.JPG)
+**BIENTÔT DISPONIBLE SUR MAKERWORLD !**
 
 ---
 

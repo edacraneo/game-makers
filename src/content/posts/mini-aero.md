@@ -49,13 +49,9 @@ visible: true
 
 ---
 
-Les fichiers .STL, les stickers, etc  sont disponibles : 
+Les fichiers .STL, les stickers, etc :
 
-[**Mini bartop : Sega Aero City**](https://cults3d.com/fr/mod%C3%A8le-3d/jeu/mini-sega-aero-city-game-makers)
-
-![](https://files.cults3d.com/uploaders/13841606/illustration-file/91d42c01-578b-4dbb-9eb7-3c2612000847/0_large.JPG)
-
-
+**BIENTÔT DISPONIBLE SUR MAKERWORLD !**
 
 **Présentation du projet :**
 
@@ -271,4 +267,6 @@ Je crois que c'est un de nos plus beaux projets !
 
 ## Les fichiers .STL
 
-Tu as envie de réaliser ta Mini Aero City ? Les fichiers .STL sont disponibles sur la [page Cults3D du projet](https://cults3d.com/fr/mod%C3%A8le-3d/jeu/mini-sega-aero-city-game-makers).
+Tu as envie de réaliser ta Mini Aero City ?
+
+**BIENTÔT DISPONIBLE SUR MAKERWORLD !**

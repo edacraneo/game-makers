@@ -59,14 +59,11 @@ visible: true
 </table>
 </details>
 
-Les fichiers .STL, les stickers, etc sont disponibles :
+Les fichiers .STL, les stickers, etc :
 
-**[Mini Sega OutRun](https://cults3d.com/fr/mod%C3%A8le-3d/jeu/mini-sega-outrun)**
-
-![](https://video.cults3d.com/o8Qck1kWJVKhqP_4_2OdzRBASjM&#x3D;/516x516/https://files.cults3d.com/uploaders/13841606/illustration-file/01396ace-97e0-4f0f-b930-d106d45fea1e/1.gif)
+**BIENTÔT DISPONIBLE SUR MAKERWORLD !**
 
 &lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;
-
 
 **Présentation du projet :**
 

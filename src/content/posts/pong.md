@@ -40,13 +40,9 @@ Notre PONG est un petit projet, qui regroupe un peu l'électronique et la 3D. Po
 
 ---
 
-Les fichiers .STL , les stickers , etc sont disponibles :
+Les fichiers .STL, les stickers, etc :
 
-[**Console : ATARI Pong**](https://cults3d.com/fr/mod%C3%A8le-3d/jeu/concole-atari-pong)
-
-![](https://files.cults3d.com/uploaders/13841606/illustration-file/e7efe582-495a-42bd-8594-c0f4d3d1bc56/img38_large.JPG)
-
-
+**BIENTÔT DISPONIBLE SUR MAKERWORLD !**
 
 **Présentation du projet :**
 

@@ -45,7 +45,6 @@ visible: true
 </table>
 </details>
 
-
 > **Specs Techniques**
 > \- SANWA JLF-TPRG-8AYT, _super silencieux_
 > \- Seimitsu PS-15, _pour leur petite profondeur_ super silencieux
@@ -54,11 +53,9 @@ visible: true
 
 ---
 
-Les fichiers .STL, les stickers, etc sont disponibles :
+Les fichiers .STL, les stickers, etc :
 
-[**[Kit] pour : Minitel Arcade (Bartel)**](https://cults3d.com/fr/mod%C3%A8le-3d/jeu/kit-minitel-arcade-bartel)
-
-![](https://files.cults3d.com/uploaders/13841606/illustration-file/16e74147-2ca2-454e-a362-530df0053894/img57_large.JPG)
+**BIENTÔT DISPONIBLE SUR MAKERWORLD !**
 
 ---
 
