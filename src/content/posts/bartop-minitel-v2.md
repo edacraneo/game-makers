@@ -45,6 +45,9 @@ visible: true
 </table>
 </details>
 
+> **À noter :** ce projet a été réalisé et testé avec un Raspberry Pi 2 ou 3 — les versions supérieures (Pi 4, Pi 5…) n'ont pas été testées.
+
+
 > **Specs Techniques**
 > \- SANWA JLF-TPRG-8AYT, _super silencieux_
 > \- Seimitsu PS-15, _pour leur petite profondeur_ super silencieux

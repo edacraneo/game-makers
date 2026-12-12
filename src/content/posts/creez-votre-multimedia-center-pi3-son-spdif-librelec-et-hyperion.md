@@ -39,6 +39,9 @@ Cet article va vous permettre de construire votre propre "multimedia center" con
 </div>
 </details>
 
+> **À noter :** ce projet a été réalisé et testé avec un Raspberry Pi 2 ou 3 — les versions supérieures (Pi 4, Pi 5…) n'ont pas été testées.
+
+
 ## Design et impression du boitier
 
 Le boitier est un remix de [https://www.thingiverse.com/thing:4073281](https://www.thingiverse.com/thing:4073281) et est disponible à l'adresse : [https://www.thingiverse.com/thing:5229262](https://www.thingiverse.com/thing:5229262)

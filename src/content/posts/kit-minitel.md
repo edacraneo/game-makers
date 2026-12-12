@@ -36,6 +36,8 @@ Ce support vous permettra de fixer divers éléments:
 \- Le MODULE1 (_à sélectionner ci-dessous_)
 \- Le MODULE2 (_à sélectionner ci-dessous_)
 
+> **À noter :** ce projet a été réalisé et testé avec un Raspberry Pi 2 ou 3 — les versions supérieures (Pi 4, Pi 5…) n'ont pas été testées.
+
 ![](/images/2021/01/img02-2.png)
 
 ---

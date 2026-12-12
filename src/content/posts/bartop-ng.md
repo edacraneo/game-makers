@@ -47,6 +47,9 @@ Notre version XXL de la mini Neo G' officielle avec un écran 8" 4/3 !
 </div>
 </details>
 
+> **À noter :** ce projet a été réalisé et testé avec un Raspberry Pi 2 ou 3 — les versions supérieures (Pi 4, Pi 5…) n'ont pas été testées.
+
+
 ---
 
 Les fichiers .STL, les stickers, etc :

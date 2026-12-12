@@ -19,6 +19,8 @@ Afin de faciliter la fabrication de notre mini OutRun, nous avons réalisé 5 PC
 - **D-Sub IN** : qui se fixe à l'intérieur de la borne et permet de communiquer avec les différents éléments du pédalier à l'aide d'un câble DB-9 (RS232).
 - **D-Sub OUT** : qui se fixe à l'intérieur du pédalier et permet de communiquer avec la borne.
 
+> **À noter :** ce projet a été réalisé et testé avec un Raspberry Pi 2 ou 3 — les versions supérieures (Pi 4, Pi 5…) n'ont pas été testées.
+
 ![](/images/2021/03/IMG_20201023_173702.jpg) ![](/images/2021/01/IMG_20201023_173712-1.jpg)
 
 ---

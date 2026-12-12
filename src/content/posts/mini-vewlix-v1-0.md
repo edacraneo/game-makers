@@ -39,6 +39,9 @@ visible: true
 </table>
 </details>
 
+> **À noter :** ce projet a été réalisé et testé avec un Raspberry Pi 2 ou 3 — les versions supérieures (Pi 4, Pi 5…) n'ont pas été testées.
+
+
 **Présentation du projet :**
 
 Réalisation d'une Vewlix en version mini bartop.
