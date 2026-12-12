@@ -11,7 +11,7 @@ feature: /images/2021/01/img01-31.JPG
 excerpt: "Restauration d'une vraie New Astro City : écran Toshiba 29 pouces et slot MVS."
 visible: true
 license: false
-watermark: true
+watermark: false
 ---
 ![](/images/2021/03/img01-32.JPG)
 
