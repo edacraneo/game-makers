@@ -117,7 +117,7 @@ const site = {
 writeFileSync(join(SITE, 'src', 'data', 'site.json'), JSON.stringify(site, null, 2), 'utf8');
 
 // Sitemap : routes statiques + articles visibles
-const BASE = 'https://game-makers-xyz.pages.dev';
+const BASE = 'https://game-makers.fr';
 const staticRoutes = ['', 'projets/', 'a-propos/', 'contact/', 'partenaires/', 'montage-global-borne-outrun/', 'mentions-legales/'];
 const urls = [
   ...staticRoutes.map((r) => `${BASE}/${r}`),

@@ -59,7 +59,7 @@ Voir `VIDEOS_R2.md` pour la liste complète (4 fichiers MP4).
 Upload sur votre bucket R2 public :
 - Créez un bucket public (ex: `game-makers-media`)
 - Uploadez les fichiers en respectant le chemin `media/2022/02/`
-- Activez l'accès public via Custom Domain (ex: `r2.game-makers.xyz`)
+- Activez l'accès public via Custom Domain (ex: `r2.game-makers.fr`)
 
 ### Configurer les URLs
 Modifiez `src/lib/videos.ts` avec vos URLs R2 réelles.
