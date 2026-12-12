@@ -349,6 +349,8 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- Laisser le faisceau de câble à l'intérieur de la borne pour le moment.
 
+\- **Solution au problème des plots** (voir le rectificatif de la section « Topper ») : on la voit d'ailleurs sur les photos de cette section — les têtes des plots qui maintiennent le bas du mini TFT ont été retirées après collage, ce qui libère le passage lors de la mise en place du topper.
+
 ![](/images/2021/01/img75.JPG) ![](/images/2021/01/img76.JPG) ![](/images/2021/01/img77.JPG)
 ![](/images/2021/01/img78.JPG) ![](/images/2021/01/img78a.JPG)
 
