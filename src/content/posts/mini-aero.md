@@ -114,6 +114,18 @@ Installation du Pi et de la rallonge SD sur les supports dédiés, en profiter p
 
 Installation de la BAM! Board, elle permet le câblage rapide de tous les éléments importants du bartop.
 
+**À noter : la BAM! Board n'est pas indispensable** pour réaliser ce projet — il est tout à fait possible de câbler directement le joystick, les boutons et le mini LCD I2C sur les broches GPIO du Raspberry Pi à l'aide de câbles Dupont femelles, en tenant compte du bus I2C sur les pins 3 et 5 et du remappage `customGPIO` pour les contrôles :
+
+| **Élément** | **Fonction** | **Broche physique (Pin)** | **GPIO (BCM)** |
+|---|---|---|---|
+| **Mini LCD 16×2 I2C** | VCC (5V) | Pin 2 | 5V Power |
+| **Mini LCD 16×2 I2C** | GND (Masse) | Pin 6 | Ground |
+| **Mini LCD 16×2 I2C** | SDA (Données) | Pin 3 | GPIO 2 |
+| **Mini LCD 16×2 I2C** | SCL (Horloge) | Pin 5 | GPIO 3 |
+| **Joystick (Custom GPIO)** | Haut / Bas / Gauche / Droite | Pins libres au choix (ex. Pins 7, 29, 31, 33) | À définir dans `mk_arcade_customGPIO` |
+| **Boutons (Custom GPIO)** | A, B, X, Y, L, R, Start, Select | Pins libres au choix (ex. Pins 38, 40, 26, 32, 8, 36, 35, 37) | À définir dans `mk_arcade_customGPIO` |
+| **Masses communes** | GND Joystick & Boutons | Pin 9, 14, 20, 25, 30, 34 ou 39 | Ground |
+
 ![](/images/2021/01/aero-img15.JPG) ![](/images/2021/01/aero-img16.JPG) ![](/images/2021/01/aero-img17.JPG) ![](/images/2021/01/aero-img18.JPG) ![](/images/2021/01/aero-img19.JPG)
 
 ---
