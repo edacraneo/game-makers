@@ -254,9 +254,9 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- Faire la découpe des trous puis insérer les boutons Sanwa verts.
 
-\- Réaliser le cablâge en soudant les fils avec des connecteurs Dupont femelles à l'extrémité qui permettront un montage rapide sur les pins du Raspberry PI.
+\- Réaliser le câblage en soudant les fils avec des connecteurs Dupont femelles à l'extrémité qui permettront un montage rapide sur les pins du Raspberry PI.
 
-\- Une fois le cablâge réalisé et testé, utiliser des colliers de serrage pour faire une nappe de fils uniforme, un beau faisceau bien propre quoi !
+\- Une fois le câblage réalisé et testé, utiliser des colliers de serrage pour faire une nappe de fils uniforme, un beau faisceau bien propre quoi !
 
 \- Fabriquer 4 câbles de plus pour les boutons **Start et Select** et les glisser dans les trous en façade jusqu'à l'intérieur de la borne en passant dans les orifices prévus comme pour le faisceau de fils.
 
