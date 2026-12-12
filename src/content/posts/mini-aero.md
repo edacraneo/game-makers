@@ -216,41 +216,44 @@ Pose du sticker, montage des boutons puis pour finir : le câblage.
 
 ---
 
-## Assemblage des autres éléments
+## Assemblage final
 
-***Fixer les différents éléments :***  
-- La carte vidéo sur son support.
-- L'écran sur le bezel.
+**1. Montage de l'écran, du bezel et du panel**
 
-***Fixer ensuite :***  
-- Le bezel sur la borne.
-- Le plexi fumé sur le bezel avec 4 petits points de colle dans chaque angle.
-- Le panel sur la borne.
-- Plugger la nappe (fils) entre l'écran et la carte vidéo.
+- **Carte vidéo et écran :** Fixer la carte vidéo sur son support, puis installer la dalle LCD dans le bezel.
+- **Face avant :** Fixer le bezel sur la borne, puis coller la plaque de plexi fumé sur le bezel avec 4 petits points de colle dans chaque angle.
+- **Panel :** Mettre en place et fixer le panel sur la borne.
+- **Liaisons vidéo et contrôles :**
+  - Brancher la nappe entre l'écran et la carte vidéo.
+  - Relier le câble HDMI entre le Raspberry Pi et la carte vidéo.
+  - Faire passer les câbles du panel et les brancher sur la BAM! Board (ou directement sur les broches GPIO du Pi).
+- **Connectique arrière :** Installer l'interrupteur général « Power » et l'embase secteur C14 femelle sur la face arrière de la borne.
 
-- Relier les différents câbles du panel jusqu'à la BAM! Board et plugger ceux-ci aux emplacements prévus.
-- Mettre le câble HDMI entre le PI et la carte vidéo.
-- Installer le bouton "Power" et la prise C14 femelle sur la face arrière de la borne.
+**2. Branchements basse tension (5V et 12V)**
 
-***Il faut maintenant :***  
-- Réaliser les divers branchements comme la carte vidéo à l'alimentation 12v, le Raspberry Pi au bouton Power sur le panel ainsi que l'amplificateur jusqu'à l'alimentation 5V.
+- **Alimentation des modules :**
+  - Relier la carte vidéo au bornier **12V** de l'alimentation.
+  - Relier l'amplificateur PAM 8403 (et le Raspberry Pi si vous n'alimentez pas par micro-USB) au bornier **5V** de l'alimentation.
+- **Câblage du bouton Power lumineux en façade (4 broches) :**
+  - **Anneau LED 5V :** relier la borne `+` de la LED au **5V** (via la BAM! Board ou le bornier 5V de l'alimentation) et la borne `-` à la **masse (GND)**.
+  - **Contact d'allumage/extinction :** relier les deux broches du contact (`NO` et `COM`) aux broches dédiées de la BAM! Board (ou directement sur le GPIO du Raspberry Pi configuré pour l'extinction propre sous Recalbox).
 
-> **Câblage du bouton Power lumineux (4 broches) :**
-> - **Anneau LED 5V :** relier la borne `+` de la LED au **5V** (via la BAM! Board ou le bornier 5V de l'alimentation) et la borne `-` à la **masse (GND)**.
-> - **Contact d'allumage/extinction :** relier les deux broches du contact (`NO` et `COM`) aux broches dédiées de la BAM! Board (ou directement sur le GPIO du Raspberry Pi configuré pour l'extinction propre sous Recalbox).
-> **⚠️ ATTENTION : L'alimentation ne doit en aucun cas être reliée au secteur durant ces opérations — du 220v circule sur les borniers et les manipulations peuvent s'avérer mortelles !**
+**3. Câblage secteur 220V et test à blanc**
 
-- Câbler de la prise C14 : "la phase" au bouton POWER général (celui derrière la borne), puis de ce bouton jusqu'à l'alimentation sur le bornier 220v.
-- Le neutre lui va directement de la prise C14 à la borne "-" de l'alimentation.
-- Une fois que tout est branché, on teste **"prudemment"** le fonctionnement, l'alimentation reste hors de la borne pour le moment "ATTENTION AU 220v et aux manipulations" qui pourraient s'avérer mortelles.
+> **⚠️ ATTENTION : L'alimentation ne doit en aucun cas être reliée au secteur durant ces opérations — du 220V circule sur les borniers et les manipulations peuvent s'avérer mortelles !**
 
-***Pour finir :***  
-- Si ok, on insère l'alimentation dans le logement prévu et on la fixe avec 4 vis 6X2mm.
-- Assembler les diverses pièces qui composent le "support HP".
-- Fixer les haut-parleurs, sous le support HP et les 4 fils +- -+ soudés préalablement sur l'ampli aux HP.
-- Coller le support HP sur les 2 points de fixation prévus à cet effet.
-- Coller les aimants dans les points prévus sur le carter et sur les points prévus sur le corps de la borne.
-- Coller le marquee sur le Header de la borne avec le sticker posé dessus au préalable.
+- **Câblage de la prise C14 :**
+  - Relier la **phase (L)** de la prise C14 à l'interrupteur général (à l'arrière de la borne), puis repartir de cet interrupteur jusqu'à l'entrée **L** du bornier 220V de l'alimentation.
+  - Relier le **neutre (N)** directement de la prise C14 à l'entrée **N** de l'alimentation (ainsi que la terre sur la borne **⏚ / FG**).
+- **Premier test hors châssis :** Une fois tous les branchements vérifiés, effectuer un test de mise sous tension **prudemment**, en laissant l'alimentation hors de la borne pour le moment (attention à ne rien toucher).
+
+**4. Finitions, audio et fermeture**
+
+- **Fixation de l'alimentation :** Si le test est concluant, débrancher le secteur, insérer l'alimentation dans son logement et la fixer avec 4 vis 2×6 mm.
+- **Haut-parleurs :** Assembler les pièces du support HP, fixer les deux haut-parleurs dessous, souder les 4 fils venant de l'ampli PAM 8403, puis coller le support HP sur les 2 points de fixation prévus.
+- **Carter et fronton :**
+  - Coller les aimants néodyme dans les emplacements prévus sur le carter arrière et sur le corps de la borne.
+  - Coller le marquee (avec son sticker posé au préalable) sur le header de la borne.
 
 La borne est prête !
 
