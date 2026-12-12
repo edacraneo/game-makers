@@ -202,6 +202,9 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 >
 > **L'alimentation ne doit pas être reliée au secteur !**
 
+>
+> **Version V2 :** dans la seconde version du châssis, l'interrupteur KCD11 est remplacé par un **bloc filtre EMI secteur** qui intègre l'interrupteur (voir les sections « Le châssis » et « La prise C14 »). Les étapes qui suivent concernent la version d'origine.
+
 \- Prendre le fil de la phase de notre prise C14, le raccourcir puis le souder à notre interrupteur en n'oubliant pas de la passer par l'orifice avant, utiliser de la gaine thermo rétractable pour sécuriser le montage.
 
 \- Prendre le fil de la phase que vous avez coupé durant l'étape précédente et le souder sur l'interrupteur, utiliser de la gaine thermo rétractable pour sécuriser le montage.
