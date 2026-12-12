@@ -51,7 +51,7 @@ Notre version XXL de la mini Neo G' officielle avec un écran 8" 4/3 !
 
 Les fichiers .STL, les stickers, etc :
 
-**BIENTÔT DISPONIBLE SUR MAKERWORLD !**
+<p class="gm-makerworld">BIENTÔT DISPONIBLE SUR MAKERWORLD !</p>
 
 ---
 

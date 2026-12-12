@@ -51,7 +51,7 @@ Le projet Big8" a vu le jour en coopération avec mon pote Frakasss; de discussi
 
 Les fichiers .STL, les stickers, etc :
 
-**BIENTÔT DISPONIBLE SUR MAKERWORLD !**
+<p class="gm-makerworld">BIENTÔT DISPONIBLE SUR MAKERWORLD !</p>
 
 ---
 

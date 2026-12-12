@@ -42,7 +42,7 @@ Notre PONG est un petit projet, qui regroupe un peu l'électronique et la 3D. Po
 
 Les fichiers .STL, les stickers, etc :
 
-**BIENTÔT DISPONIBLE SUR MAKERWORLD !**
+<p class="gm-makerworld">BIENTÔT DISPONIBLE SUR MAKERWORLD !</p>
 
 **Présentation du projet :**
 

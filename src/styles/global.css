@@ -143,6 +143,12 @@ body {
 }
 .gm-content a:hover { color: var(--color-neon-300); }
 .gm-content strong { color: var(--color-ink-100); font-weight: 600; }
+.gm-content .gm-makerworld {
+  color: #ff4d4d;
+  font-weight: 700;
+  font-size: 1.1rem;
+  letter-spacing: 0.02em;
+}
 .gm-content ul,
 .gm-content ol {
   padding-left: 1.4em;

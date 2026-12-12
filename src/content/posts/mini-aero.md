@@ -51,7 +51,7 @@ visible: true
 
 Les fichiers .STL, les stickers, etc :
 
-**BIENTÔT DISPONIBLE SUR MAKERWORLD !**
+<p class="gm-makerworld">BIENTÔT DISPONIBLE SUR MAKERWORLD !</p>
 
 **Présentation du projet :**
 
@@ -269,4 +269,4 @@ Je crois que c'est un de nos plus beaux projets !
 
 Tu as envie de réaliser ta Mini Aero City ?
 
-**BIENTÔT DISPONIBLE SUR MAKERWORLD !**
+<p class="gm-makerworld">BIENTÔT DISPONIBLE SUR MAKERWORLD !</p>
