@@ -306,6 +306,8 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- Mettre les plots dans chaque trou et exercer une pression le temps que la colle fasse son effet.
 
+\- **Rectificatif :** j'ai remarqué durant le montage que les plots qui maintiennent le bas du mini TFT peuvent éventuellement gêner la mise en place du topper — il faudra peut-être retirer la tête du plot après collage.
+
 ![](/images/2021/01/img63.JPG) ![](/images/2021/01/img64.JPG) ![](/images/2021/01/img65.JPG)
 ![](/images/2021/01/img66.JPG) ![](/images/2021/01/img67.JPG)
 
