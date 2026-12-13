@@ -12,6 +12,7 @@ feature: /images/2021/01/img59-4-1.JPG
 excerpt: "Une PlayStation SCPH-1001 sauvée de la déchetterie et modernisée au Raspberry Pi."
 visible: true
 license: true
+support: true
 watermark: true
 ---
 ![](/images/2021/01/img59-4-1.JPG)

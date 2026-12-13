@@ -12,6 +12,7 @@ feature: /images/2021/01/pong-atari-resultat.jpg
 excerpt: "Notre PONG : électronique, impression 3D et code réunis en hommage au premier jeu vidéo."
 visible: true
 license: true
+support: true
 watermark: true
 ---
 «PONG»

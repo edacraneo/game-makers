@@ -6,7 +6,7 @@ import { team } from '../lib/authors';
 const entry = (data.pages as any[]).find((p) => p.slug === 'qui-sommes-nous');
 ---
 <Base title="À propos — Game Makers" description={entry?.excerpt}>
-  {entry && <EntryArticle entry={entry} basePath="/a-propos/" />}
+  {entry && <EntryArticle entry={entry} basePath="/a-propos/" forceSupport />}
 
   <section class="mx-auto max-w-3xl px-5 sm:px-8 pb-20">
     <h2 class="font-display text-2xl sm:text-3xl font-bold mb-8">L'équipe</h2>

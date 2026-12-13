@@ -39,6 +39,7 @@ collections:
       - { label: "En vedette", name: featured, widget: boolean, default: false }
       - { label: "Bandeau licence CC", name: license, widget: boolean, default: true }
       - { label: "Filigrane sur les images", name: watermark, widget: boolean, default: true }
+      - { label: "Encart don bobine Amazon", name: support, widget: boolean, default: true }
       - { label: "Visible", name: visible, widget: boolean, default: true }
 
   - name: pages

@@ -11,6 +11,7 @@ feature: /images/2021/01/img01-10.JPG
 excerpt: "Un isolateur DIY pour éliminer les parasites du son analogique du Pi."
 visible: true
 license: true
+support: true
 watermark: true
 ---
 ![](/images/2021/03/img01-11.JPG)

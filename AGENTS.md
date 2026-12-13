@@ -29,7 +29,7 @@ Contenu éditable via le CMS (Sveltia) sur `/admin`.
 - Ligne séparatrice : `---` sur une ligne vide. Image seule = figure, images consécutives sur la même ligne = rangée de galerie.
 - La 1re image du corps identique à l'image à la une (`feature`) est dédupliquée à l'affichage (`EntryArticle.astro`) — `miniNN`/`imgNN` et suffixes `-N` Ghost reconnus comme même photo.
 - Fichiers sans `visible: false` sont publiés ; `featured: true` épingle sur l'accueil.
-- `license: true` affiche le bandeau licence CC BY-NC-ND en haut de l'article ; `watermark: false` exclut ses images du filigrane (cases dans le CMS, valeurs par défaut `true`).
+- `license: true` affiche le bandeau licence CC BY-NC-ND en haut de l'article ; `watermark: false` exclut ses images du filigrane ; `support: true` affiche l'encart don « Liste de matériel Amazon » en bas d'article (cases dans le CMS, valeurs par défaut `true`). L'encart don est aussi permanent sur la page À propos (`forceSupport`).
 
 ## BOM (listes de matériel)
 

@@ -14,6 +14,7 @@ excerpt: "Hommage à la borne SEGA OutRun : spinner, pédales, levier de vitesse
 featured: false
 visible: true
 license: true
+support: true
 watermark: true
 ---
 

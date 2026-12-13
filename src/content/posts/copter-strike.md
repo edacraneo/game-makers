@@ -11,6 +11,7 @@ feature: /images/2021/01/img01-26.JPG
 excerpt: "Un shoot d'hélico façon Choplifter pour Gamebuino : sauvez les otages !"
 visible: true
 license: false
+support: true
 watermark: true
 ---
 ![](/images/2021/01/img01-28.JPG)

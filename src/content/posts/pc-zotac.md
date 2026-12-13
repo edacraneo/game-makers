@@ -12,6 +12,7 @@ feature: /images/2021/01/img01-4.JPG
 excerpt: "Un mini PC Zotac comme cœur de borne : compact, silencieux et puissant."
 visible: true
 license: false
+support: true
 watermark: true
 ---
 ![](/images/2021/03/img01-3.JPG)

@@ -92,6 +92,7 @@ const posts = readDir(join(CONTENT_DIR, 'posts'))
     visible: p.visible !== false,
     license: p.license === true,
     watermark: p.watermark !== false,
+    support: p.support === true,
     html: renderBody(p.body),
   }))
   .sort((a, b) => (b.date || '').localeCompare(a.date || ''));

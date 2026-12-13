@@ -11,6 +11,7 @@ feature: /images/2021/12/zeldahead.png
 excerpt: "Boitier de protection imprimé en 3D et son stand pour la Game & Watch Zelda."
 visible: true
 license: true
+support: true
 watermark: false
 ---
 Nous vous proposons ce boitier de protection et son stand pour la nouvelle console  Game & Watch Zelda.

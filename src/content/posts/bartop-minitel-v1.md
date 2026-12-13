@@ -12,6 +12,7 @@ feature: /images/2021/01/img34-4-1.JPG
 excerpt: "Un Minitel détourné en borne d'arcade : écran N&B d'origine, Recalbox et Sanwa."
 visible: true
 license: true
+support: true
 watermark: true
 ---
 ![](/images/2021/03/img01-63-1.JPG)

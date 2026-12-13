@@ -11,6 +11,7 @@ excerpt: "La BAM! Board V2.0 : notre carte maison pour câbler boutons et joysti
 featured: false
 visible: true
 license: true
+support: true
 watermark: true
 ---
 ![](/images/2021/03/img01-47.JPG)

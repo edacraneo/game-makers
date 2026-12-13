@@ -11,6 +11,7 @@ excerpt: La Sega Swing revisitée en mini bartop 2 joueurs.
 featured: false
 visible: false
 license: false
+support: true
 watermark: true
 ---
 

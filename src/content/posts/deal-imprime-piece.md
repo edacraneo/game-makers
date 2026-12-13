@@ -12,6 +12,7 @@ excerpt: Un de nos projets vous intéresse ? On vous imprime les pièces 3D sur 
 featured: false
 visible: false
 license: true
+support: true
 watermark: true
 ---
 

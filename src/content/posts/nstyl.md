@@ -11,6 +11,7 @@ feature: /images/2021/01/img01-37.JPG
 excerpt: "Restauration d'une N'Styl, la borne cocktail française d'Automatic."
 visible: true
 license: false
+support: true
 watermark: false
 ---
 ![](/images/2021/03/img01-38.JPG)

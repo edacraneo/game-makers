@@ -4,11 +4,11 @@ interface Entry {
   slug: string; title: string; date: string | null;
   tags: Tag[]; authors: string[]; feature: string | null;
   html: string; excerpt: string;
-  license?: boolean;
+  license?: boolean; support?: boolean;
 }
-interface Props { entry: Entry; basePath?: string }
+interface Props { entry: Entry; basePath?: string; forceSupport?: boolean }
 import { authorIcon } from '../lib/authors';
-const { entry, basePath = '/projets/' } = Astro.props;
+const { entry, basePath = '/projets/', forceSupport = false } = Astro.props;
 entry.tags = (entry.tags || []).filter((t) => t.slug && t.name?.trim());
 const d = entry.date ? new Date(entry.date + 'T00:00:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' }) : null;
 let body = entry.html;
@@ -20,6 +20,8 @@ if (entry.feature) {
 }
 // Bandeau licence : case « license » de l'article (CMS)
 const showLicense = entry.license === true;
+// Encart don : case « support » de l'article (CMS), ou permanent si forceSupport
+const showSupport = forceSupport || entry.support === true;
 ---
 <article class="mx-auto max-w-3xl px-5 sm:px-8 pt-28 pb-16">
   <header class="mb-10">
@@ -69,6 +71,19 @@ const showLicense = entry.license === true;
   )}
 
   <div class="gm-content" set:html={body} />
+
+  {showSupport && (
+    <aside class="mt-14 rounded-xl border border-ink-700/60 bg-ink-900/70 px-5 py-4 flex flex-wrap items-center gap-x-5 gap-y-3">
+      <p class="flex-1 min-w-[260px] font-mono text-[11.5px] leading-relaxed text-ink-400">
+        <strong class="text-neon-400">🧵 Un coup de pouce pour les prochains prototypes ?</strong><br />
+        Tous nos fichiers 3D, PCB et visuels sont partagés gratuitement. Si nos réalisations vous plaisent, vous pouvez nous offrir une bobine de filament pour les futurs projets.
+      </p>
+      <a href="https://www.amazon.fr/hz/wishlist/ls/B944GIMMFZ10?ref_=wl_share" target="_blank" rel="noopener noreferrer"
+        class="shrink-0 rounded-lg border border-neon-500/50 bg-neon-500/10 px-4 py-2 font-mono text-xs text-neon-300 hover:bg-neon-500/20 transition-colors">
+        Liste de matériel Amazon →
+      </a>
+    </aside>
+  )}
 </article>
 
 <script>
