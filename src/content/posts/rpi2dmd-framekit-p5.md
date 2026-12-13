@@ -11,7 +11,7 @@ feature: /images/2021/01/img01-8.JPG
 excerpt: 'Une DMD-Clock : horloge évoluée affichant des animations rétro sur panneau P5.'
 featured: false
 license: true
-support: true
+support: false
 watermark: true
 visible: true
 ---

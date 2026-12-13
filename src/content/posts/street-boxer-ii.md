@@ -11,7 +11,7 @@ feature: /images/2021/01/mini02-2.PNG
 excerpt: "Street Boxer II : la suite de notre jeu de boxe Gamebuino, plus technique."
 visible: true
 license: false
-support: true
+support: false
 watermark: true
 ---
 ![](/images/2021/03/img02-5.PNG)

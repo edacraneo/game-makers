@@ -12,7 +12,7 @@ excerpt: Le kit complet pour transformer votre Minitel en borne d'arcade.
 featured: false
 visible: false
 license: true
-support: true
+support: false
 watermark: true
 ---
 

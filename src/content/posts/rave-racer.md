@@ -11,7 +11,7 @@ feature: /images/2021/01/img01-25.JPG
 excerpt: "Restauration d'une Rave Racer : écran Sony Trinitron 76 cm et PCB d'époque."
 visible: true
 license: false
-support: true
+support: false
 watermark: false
 ---
 ![](/images/2021/03/img01-24.JPG)

@@ -11,7 +11,7 @@ feature: /images/2021/01/img01-29.JPG
 excerpt: "Une Ninja Assault Deluxe restaurée : rétroprojecteur 50 pouces et gun Namco."
 visible: true
 license: false
-support: true
+support: false
 watermark: false
 ---
 ![](/images/2021/03/img01-30.JPG)

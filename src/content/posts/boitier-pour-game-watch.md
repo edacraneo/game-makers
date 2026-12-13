@@ -12,7 +12,7 @@ feature: /images/2021/09/GnWs.jpg
 excerpt: "Boitier de protection imprimé en 3D et son stand pour les Game & Watch 35th."
 visible: true
 license: true
-support: true
+support: false
 watermark: false
 ---
 Nous vous proposons ce boitier de protection et son stand pour les consoles Game & Watch Mario 35ème anniversaire et originale.

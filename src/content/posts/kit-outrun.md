@@ -11,7 +11,7 @@ feature: /images/2021/01/IMG_20201023_173712.jpg
 excerpt: "Le kit de fabrication de la Mini OutRun : PCB maison et pièces pour monter la vôtre."
 visible: true
 license: true
-support: true
+support: false
 watermark: true
 ---
 Afin de faciliter la fabrication de notre mini OutRun, nous avons réalisé 5 PCB :

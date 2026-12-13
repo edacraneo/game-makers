@@ -11,7 +11,7 @@ feature: /images/2021/01/img01-33.JPG
 excerpt: "Un jeu d'artillerie au tour par tour façon Worms, pour s'affronter entre potes."
 visible: true
 license: false
-support: true
+support: false
 watermark: true
 ---
 ![](/images/2021/03/img01-34.JPG)

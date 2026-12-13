@@ -11,7 +11,7 @@ feature: /images/2021/01/mini02-3.PNG
 excerpt: "Street Boxer : notre jeu de boxe pour Gamebuino — crochet, esquive, KO."
 visible: true
 license: false
-support: true
+support: false
 watermark: true
 ---
 ![](/images/2021/01/img02-7.PNG)

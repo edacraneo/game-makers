@@ -11,7 +11,7 @@ feature: /images/2021/09/NaomiNetBootNBanniere-1.png
 excerpt: "Naomi NetBoot : lancez vos jeux Naomi depuis un Raspberry Pi, sans GD-ROM."
 visible: true
 license: false
-support: true
+support: false
 watermark: false
 ---
 Naomi NetBoot [https://gitlab.com/ian57/pidimboot](https://gitlab.com/ian57/pidimboot) est basé sur l'excellent projet PiDimBoot ([https://gitlab.com/ezechiel/pidimboot](https://gitlab.com/ezechiel/pidimboot)) de ezechiel, également basé sur PiforceTools ([https://github.com/travistyoj/piforcetools](https://github.com/travistyoj/piforcetools)) pour charger des jeux sur Sega Netdimm (Naomi 1 et 2, TriForce, Chihiro) avec Raspberry et un écran Lcd tactile résistif 3.5" (320x480).
