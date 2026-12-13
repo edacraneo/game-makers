@@ -152,6 +152,8 @@ Fixer ensuite le petit ampli à la structure avec l'écrou.
 - **Sans la BAM! Board (câblage direct) :** cette carte n'est pas obligatoire. Il suffit de récupérer le signal audio directement sur les points de test du Raspberry Pi (**PP6** pour la masse/Ground, **PP25** pour Left, **PP26** pour Right) ou via sa sortie jack, d'aller vers le socle jack 3,5 mm à coupure (**CA017**), puis de repartir vers l'ampli PAM 8403. Vous pouvez retrouver le détail de ce branchement sur notre article dédié à la [Mini Vewlix v2.0](/projets/mini-vewlix-v2-0/).
   - **Alternative sans soudure :** vous pouvez vous passer des soudures en reliant la sortie jack 3,5 mm du Raspberry Pi au socle jack à coupure (CA017), puis repartez de ce socle vers l'entrée de l'amplificateur PAM 8403.
 
+**Fixation du connecteur :** mettez de la colle à l'intérieur du trou de la face avant de la borne, puis insérez le pas de vis du connecteur jack dans ce trou — la colle le verrouille fermement en place.
+
 ![](/images/2021/01/aero-img25.JPG) ![](/images/2021/01/aero-img26.JPG) ![](/images/2021/01/aero-img27.JPG) ![](/images/2021/01/aero-img28.JPG) ![](/images/2021/01/aero-img29.JPG)
 
 ---
