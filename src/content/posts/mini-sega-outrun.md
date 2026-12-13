@@ -446,7 +446,7 @@ La première étape consiste à brancher le relais sur une alimentation 5v afin 
 
 \- Le +5v de l'alimentation arrive au Neiman, puis du Neiman jusqu'au connecteur bleu de la PCB **OMB**. Lorsque vous tournerez la clef, la pcb **OMB** sera alimentée en 5V.
 
-Le - de la pcb **OMB** va directement au 5 v de l'alimentation.
+Le - (GND) de la pcb **OMB** va directement à la masse (- / COM) de l'alimentation.
 
 ![](/images/2021/01/IMG_20201221_210010.jpg) ![](/images/2021/01/IMG_20201221_210015.jpg) ![](/images/2021/01/IMG_20201221_210101.jpg)
 ![](/images/2021/01/IMG_20201221_210116.jpg) ![](/images/2021/01/IMG_20201221_210120-1.jpg)
