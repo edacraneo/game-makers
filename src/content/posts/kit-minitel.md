@@ -84,7 +84,7 @@ _Une aération est prévue pour optimiser le refroidissement du système._
 
 **Bezel** \[#BEZEL\]
 Ce Module permet de fixer l'écran plat tout en respectant parfaitement l'aspect bombé d'origine du minitel.
-_Cette pièce a été conceptualisée par **Glook**._
+_Cette pièce a été conceptualisée par [**Glook**](https://forum.recalbox.com/user/glook)._
 
 ![](/images/2021/01/img09_1.png)
 

@@ -100,7 +100,7 @@ Pour la gestion du volume, je voulais réutiliser la molette présente sur la ca
 
 #### Le panel
 
-Ça sert à rien de réinventer la roue, alors je récupère le [Panel](/00_Projets/lien%20pannel) que Glook et Arkader ont réalisé. Mon imprimante n'étant pas assez grande pour le faire en une seule fois, je l'imprime en deux parties.
+Ça sert à rien de réinventer la roue, alors je récupère le [Panel](/00_Projets/lien%20pannel) que [Glook](https://forum.recalbox.com/user/glook) et Arkader ont réalisé. Mon imprimante n'étant pas assez grande pour le faire en une seule fois, je l'imprime en deux parties.
 Après réflexion, je décide de boucher les 2 trous 'hotkey' en façade: je les mettrai ailleurs.
 
 J'aime bien voir au fur et à mesure comment ça va rendre, alors je mets tout en place. Dans la plupart des projets que j'ai pu voir, le panel est fixé sur la partie basse de la coque. Moi, je choisis délibérément de fixer le panel sur la partie supérieure du minitel, pour avoir une surface plane et uniforme et du coup un aspect général du minitel encore amélioré! 
@@ -114,7 +114,7 @@ Le câblage du joystick et des boutons sera réalisé avec des connecteurs AMP :
 #### Le bezel
 
 Le Bezel permettra d'adapter le TFT tout en respectant l'aspect Bombé du minitel, qui était équipé d'un écran cathodique à l'origine.
-Même principe, j'ai récupéré le Bezel créé par Glook. Je l'ai imprimé en deux étapes pour assurer le coup, et ai réussi à le faire en un seul bloc.
+Même principe, j'ai récupéré le Bezel créé par [Glook](https://forum.recalbox.com/user/glook). Je l'ai imprimé en deux étapes pour assurer le coup, et ai réussi à le faire en un seul bloc.
 
 Je teste la mise en place sur le minitel, et tout est parfait !
 
