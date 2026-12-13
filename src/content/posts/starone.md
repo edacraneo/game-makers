@@ -63,15 +63,42 @@ Du coup, quoi de plus logique que de nous lancer, à notre niveau, dans un nouve
 
 ---
 
-#### Le Design
+**Sommaire :**
+
+1. [Conception & Impression 3D](#chap-1)
+   - [Le Design](#design)
+   - [Le cahier des charges](#cahier-des-charges)
+   - [Conception de la Structure](#structure)
+   - [Impression 3D](#impression-3d)
+2. [Préparation & Finitions](#chap-2)
+   - [Assemblage](#assemblage)
+   - [Coque supérieure](#coque-superieure)
+   - [Bezel et Ecran](#bezel-ecran)
+3. [Électronique, Batterie & Câblage](#chap-3)
+   - [Système](#systeme)
+   - [Coque inférieure](#coque-inferieure)
+   - [Boutons et Joystick](#boutons-joystick)
+   - [Alimentation electrique](#alimentation)
+   - [Câblage](#cablage)
+   - [Support batteries](#support-batteries)
+4. [Audio, Tests finaux & Bilan](#chap-4)
+   - [Du son!](#son)
+   - [Derniers Tests](#derniers-tests)
+   - [Bilan](#bilan)
+   - [Vidéo!](#video)
+
+---
+
+<h2 id="chap-1">1. Conception &amp; Impression 3D</h2>
+
+<h3 id="design">Le Design</h3>
 
 Les codes de l'Empire sont clairs: pas de fioritures, le design sera sobre et épuré. Deux couleurs représentatives, des formes simples et fonctionnelles, une sensation de robustesse et d'invulnérabilité.
 
 ![](/images/2021/01/img02-12.JPG)
 
 ---
-
-#### Le cahier des charges
+<h3 id="cahier-des-charges">Le cahier des charges</h3>
 
 **_**Descriptif :**_**
 Mini bartop autonome, compact, avec un design proche des Stormtroopers. 
@@ -92,8 +119,7 @@ Mini bartop autonome, compact, avec un design proche des Stormtroopers.
 >
 
 ---
-
-#### Conception de la Structure
+<h3 id="structure">Conception de la Structure</h3>
 
 Afin d'être certain de ne pas manquer de place, j'ai commencé par simuler en 3D les divers éléments techniques qui doivent prendre place dans le bartop.
 
@@ -102,8 +128,7 @@ Ensuite, à l'aide de photos du StarForce, j'ai modélisé les éléments à imp
 ![](/images/2021/01/img03-11.JPG) ![](/images/2021/01/img04-9.JPG)
 
 ---
-
-#### Impression 3D
+<h3 id="impression-3d">Impression 3D</h3>
 
 Le fait de réduire le nombre de pièce implique que les différentes parties sont bien plus grandes... Et du coup les impressions sont longues... Très longues :
 
@@ -117,21 +142,21 @@ Mais le rendu final sera à la fois plus solide et beaucoup plus beau!
 ![](/images/2021/01/img08-10.JPG) ![](/images/2021/01/img09-10.JPG) ![](/images/2021/01/img10-11.JPG)
 
 ---
+<h2 id="chap-2">2. Préparation &amp; Finitions</h2>
 
-#### Assemblage
+<h3 id="assemblage">Assemblage</h3>
 
 Après l'impression de toutes les pièces, et avant de poursuivre, je veux être certain que tout s'assemble comme prévu : ça ne sert à rien de continuer si tout ne s'emboîte pas parfaitement.
 C'est donc parti pour une multitude d'heures de ponçage, de masticage, de vérifications, d'ajustements...
 
-### \- \#Test 01 \- Assemblage de toutes les pièces. \- \#Test 01 \- OK
+<p><strong>- #Test 01 - Assemblage de toutes les pièces. - #Test 01 - OK</strong></p>
 
 ![](/images/2021/01/img11-10.JPG) ![](/images/2021/01/img12-11.JPG) ![](/images/2021/01/img13-11.JPG)
 ![](/images/2021/01/img14-10.JPG) ![](/images/2021/01/img15-10.JPG) ![](/images/2021/01/img16-10.JPG)
 ![](/images/2021/01/img17-10.JPG) ![](/images/2021/01/img18-10.JPG) ![](/images/2021/01/img19-9.JPG)
 
 ---
-
-#### Coque supérieure
+<h3 id="coque-superieure">Coque supérieure</h3>
 
 La coque supérieure sera la plus visible et la plus sollicitée par les manipulations. Il est donc important que la finition soit impeccable! Je ne lésine donc pas : je mastique et je ponce pour faire disparaître les traces de l'impression , je peins, je vernis.
 
@@ -140,8 +165,7 @@ Pas moins de 15 couches de blanc satiné et 5 couches de vernis pour que j'estim
 ![](/images/2021/01/img20-10.JPG) ![](/images/2021/01/img21-9.JPG) ![](/images/2021/01/img22-9.JPG)
 
 ---
-
-#### Bezel et Ecran
+<h3 id="bezel-ecran">Bezel et Ecran</h3>
 
 Le Bezel est imprimé en deux parties : la partie visible en façade, et une seconde partie qui permettra de maintenir l'écran.
 
@@ -153,13 +177,16 @@ Ces deux éléments s'emboîtent au dixième de millimètre près et seront fix�
 ![](/images/2021/01/img29-7.JPG) ![](/images/2021/01/img30-8.JPG)
 
 ---
+<h2 id="chap-3">3. Électronique, Batterie &amp; Câblage</h2>
 
-#### Système
+<h3 id="systeme">Système</h3>
 
 Ça sera encore une fois un RaspberryPi3 qui sera la base du bartop. Je décide de tout souder sur ce dernier (contrairement à d'autres projets pour lesquels j'avais fait le choix d'utiliser des connecteurs).
 
 Les fils rouge et noir soudés sur PP2 et PP5 alimenteront le PI.
-Pour gérer l'audio, 3 soudures de 3 fils supplémentaires sur PP6 (ground), PP26 et P25 seront nécessaires.
+Pour gérer l'audio, 3 soudures de 3 fils supplémentaires sur PP6 (ground), PP26 et PP25 seront nécessaires.
+
+*NB : la tige du joystick Sanwa est allongée (et peinte en noir) pour compenser l'épaisseur de la coque imprimée.*
 
 A l'autre extrémité de ces 3 fils se trouve l'ampli PAM8403. Sur ce dernier, je soude l'alimentation (le + et le -) ainsi que les 4 sorties qui seront reliées aux Haut-parleurs.
 
@@ -167,8 +194,7 @@ A l'autre extrémité de ces 3 fils se trouve l'ampli PAM8403. Sur ce dernier, j
 ![](/images/2021/01/img34-8.JPG) ![](/images/2021/01/img35-6.JPG) ![](/images/2021/01/img36-7.JPG)
 
 ---
-
-#### Coque inférieure
+<h3 id="coque-inferieure">Coque inférieure</h3>
 
 La coque inférieure sert de support aux éléments suivants:
 
@@ -180,7 +206,7 @@ La coque inférieure sert de support aux éléments suivants:
 
 Tout se place comme je l'ai prévu.
 
-### \- \#Test 02 \- Test sur secteur : je branche l'écran qui ne nécessite pas d'alimentation particulière (tout passe par le câble HDMI) et j'allume le tout. \- \#Test 02 \- OK
+<p><strong>- #Test 02 - Test sur secteur : je branche l'écran qui ne nécessite pas d'alimentation particulière (tout passe par le câble HDMI) et j'allume le tout. - #Test 02 - OK</strong></p>
 
 ![](/images/2021/01/img37-7.JPG) ![](/images/2021/01/img38-5.JPG) ![](/images/2021/01/img39-5.JPG)
 ![](/images/2021/01/img40-5.JPG) ![](/images/2021/01/img41-5.JPG) ![](/images/2021/01/img42-6.JPG)
@@ -189,8 +215,7 @@ Tout se place comme je l'ai prévu.
 ![](/images/2021/01/img46-6.JPG)
 
 ---
-
-#### Boutons et Joystick
+<h3 id="boutons-joystick">Boutons et Joystick</h3>
 
 Dans mon design, deux boutons RAFI sont placés dans le Bezel. Je soude 2 fils sur chacun d'entre eux avant de les fixer définitivement.
 
@@ -201,17 +226,18 @@ Je mets en place boutons et Joystick.
 ![](/images/2021/01/img47-6.JPG)
 
 ---
-
-#### Alimentation electrique
+<h3 id="alimentation">Alimentation electrique</h3>
 
 J'ai choisi la power bank IMUTO 30 000 mah car elle possède deux ports USB: un de 3,5A et un de 2,5A. C'est parfait pour alimenter le PI, l'écran, le ventilateur et l'ampli.
 
 Je me lance encore une fois dans la dangereuse étape du démontage de celle-ci pour en récupérer les batteries, la carte de gestion d'énergie et le mini LCD.
+
+> **⚠ Attention : le démontage d'une batterie externe (accus Li-ion) comporte des risques de court-circuit et d'incendie — manipulez les cellules avec une extrême prudence sans jamais percer ni court-circuiter les pôles. De même, ne reliez jamais l'alimentation Mean Well au secteur 220V durant le câblage.**
 Je soude les différents fils sur la carte et sur le mini LCD puis je place ce dernier à sa place sur la coque supérieure.
 
-### \- \#Test 03 \- Vérification du bon fonctionnement du DIGIT. Je rebranche les batteries et le DIGIT, et je contrôle que l'écran avec le pourcentage de charge s'allume comme prévu. \- \#Test 03 \- OK
+<p><strong>- #Test 03 - Vérification du bon fonctionnement du DIGIT. Je rebranche les batteries et le DIGIT, et je contrôle que l'écran avec le pourcentage de charge s'allume comme prévu. - #Test 03 - OK</strong></p>
 
-### \- \#Test 04 \- Vérification du bon fonctionnement des batteries. Je connecte mon téléphone pour vérifier que la charge s'y fait correctement. \- \#Test 03 \- OK
+<p><strong>- #Test 04 - Vérification du bon fonctionnement des batteries. Je connecte mon téléphone pour vérifier que la charge s'y fait correctement. - #Test 04 - OK</strong></p>
 
 Les tests étant concluants, je fixe la carte de gestion d'énergie sur la coque inférieure.
 
@@ -222,10 +248,11 @@ Pour recharger ou pour jouer sur secteur, je préfère réaliser ma propre alime
 ![](/images/2021/01/img54-3.JPG) ![](/images/2021/01/img55-4.JPG) ![](/images/2021/01/img56-4.JPG)
 
 ---
-
-#### Câblage
+<h3 id="cablage">Câblage</h3>
 
 Je relie l'interrupteur 3 positions à 2 ports USB de la carte de gestion de l'énergie.
+
+**Interrupteur 3 positions ON-OFF-ON (DPDT 6 broches) :** il permet d'isoler complètement les deux sources d'alimentation (position centrale OFF) afin que le 5V de l'alimentation secteur Mean Well et le 5V de la batterie ne soient jamais reliés ensemble en parallèle.
 
 Après ça je câble les boutons avec des connecteurs DUPONT qui iront se loger sur les ports GPIO du RaspberryPI3 suivant le schéma de cablage dispo sur le site Recalbox.
 Et pour avoir un câblage impeccable, je fixe les fils entre eux à l'aide de collier de serrage. La perfection réside dans les détails!
@@ -239,8 +266,7 @@ Et pour avoir un câblage impeccable, je fixe les fils entre eux à l'aide de co
 ![](/images/2021/01/img72-2.JPG) ![](/images/2021/01/img73-2.JPG)
 
 ---
-
-#### Support batteries
+<h3 id="support-batteries">Support batteries</h3>
 
 Il faut maintenant que je fasse rentrer les batteries. Mon support imprimé, je le visse sur la coque inférieure, au-dessus du RaspberryPI3, à l'aide de vis 6x2.
 Je passe les fils des accus dans le trou que j'ai prévu à cet effet, et je les fais rejoindre la carte de gestion d'énergie.
@@ -251,8 +277,9 @@ Une fois les batteries en place, je referme le boitier pour les maintenir bien e
 ![](/images/2021/01/img76-2.JPG) ![](/images/2021/01/img77-2.JPG)
 
 ---
+<h2 id="chap-4">4. Audio, Tests finaux &amp; Bilan</h2>
 
-#### Du son!
+<h3 id="son">Du son!</h3>
 
 J'ai prévu deux supports pour réhausser les hauts-parleurs pour qu'ils soient bien en face des sorties prévues sur la coque supérieure.
 Une fois ces supports fixés sur le capot du compartiment batteries, il suffit d'emboîter les haut-parleurs à leur place.
@@ -260,10 +287,9 @@ Une fois ces supports fixés sur le capot du compartiment batteries, il suffit d
 ![](/images/2021/01/img78-2.JPG) ![](/images/2021/01/img79-1.JPG) ![](/images/2021/01/img80-1.JPG)
 
 ---
+<h3 id="derniers-tests">Derniers Tests</h3>
 
-#### Derniers Tests
-
-### \- \#Test 05 \- Test global avant de refermer le StarOne. Tout tourne comme prévu, on va pouvoir refermer!. \- \#Test 05 \- OK
+<p><strong>- #Test 05 - Test global avant de refermer le StarOne. Tout tourne comme prévu, on va pouvoir refermer!. - #Test 05 - OK</strong></p>
 
 Je fixe enfin la coque supérieure et la coque inférieure à l'aide de vis 10x2. Pour un plus grand confort, je mets aussi des patins transparents en dessous (ça évitera que le bartop s'en aille lors de parties un peu mouvementées).
 
@@ -272,8 +298,7 @@ Le StarOne est prêt!
 ![](/images/2021/01/img81-1.JPG)
 
 ---
-
-#### Bilan
+<h3 id="bilan">Bilan</h3>
 
 Le StarOne est un projet réalisé en coop' avec Frakasss. Nous sommes très contents du rendu final. L'écran est petit, mais bien proportionné à la taille globale du bartop.
 
@@ -286,8 +311,7 @@ Nous allons maintenant présenter le résultat de notre travail à Dark Vador...
 ![](/images/2021/01/img88-1.JPG) ![](/images/2021/01/img89-1.JPG)
 
 ---
-
-#### Vidéo!
+<h3 id="video">Vidéo!</h3>
 
 <figure class="gm-embed"><iframe width="560" height="315" src="https://www.youtube.com/embed/kp9E6sOM90w" frameborder="0" allowfullscreen=""></iframe></figure>
 
