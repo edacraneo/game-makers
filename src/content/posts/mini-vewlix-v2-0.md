@@ -65,15 +65,38 @@ Je vous laisse découvrir les améliorations que nous lui avons apportées....!
 
 ---
 
-#### Le Design :
+**Sommaire :**
+
+1. [Conception & Châssis](#chap-1)
+   - [Le Design](#design)
+   - [Châssis](#chassis)
+   - [Sides Lumineuses](#sides)
+   - [Test d'assemblage](#test-assemblage)
+2. [Contrôles & Mini LCD](#chap-2)
+   - [Panel](#panel)
+   - [Mini LCD I2C](#mini-lcd)
+   - [Script Python de Frakasss](#script-frakasss)
+   - [Custom GPIO Recalbox](#custom-gpio)
+3. [Électronique, Écran & Audio](#chap-3)
+   - [SSR (Solid-State Relay)](#ssr)
+   - [Bezel](#bezel)
+   - [Raspberry PI et Audio](#pi-audio)
+4. [Assemblage final & Résultat](#chap-4)
+   - [Assemblage](#assemblage)
+   - [Résultat](#resultat)
+
+---
+
+<h2 id="chap-1">1. Conception &amp; Châssis</h2>
+
+<h3 id="design">Le Design</h3>
 
 Sobre et épurée, elle doit conserver les traits spécifiques à la Vewlix, avec un peu de Light Fun !
 
 ![](/images/2021/01/vewlix2-img02.JPG) ![](/images/2021/01/vewlix2-img03.JPG) ![](/images/2021/01/vewlix2-img04.JPG)
 
 ---
-
-#### Châssis
+<h3 id="chassis">Châssis</h3>
 
 Contrairement à la V1.0, il nous faut gagner beaucoup de place afin de pouvoir intégrer un écran 9,7", tout en conservant le châssis initialement conçu avec en plus : une alimentation 12/5v ainsi qu'un Solid State Relay (SSR)....Un nouveau challenge sur la gestion de l'espace.
 Certaines pièces de la structure sont collées définitivement, d'autres sont aimantées comme la porte arrière, qui permet un accès rapide pour certains réglages
@@ -81,8 +104,7 @@ Certaines pièces de la structure sont collées définitivement, d'autres sont a
 ![](/images/2021/01/vewlix2-img05.JPG) ![](/images/2021/01/vewlix2-img06.JPG) ![](/images/2021/01/vewlix2-img07.JPG) ![](/images/2021/01/vewlix2-img08.JPG) ![](/images/2021/01/vewlix2-img09.JPG) ![](/images/2021/01/vewlix2-img10.JPG)
 
 ---
-
-#### Sides Lumineuses
+<h3 id="sides">Sides Lumineuses</h3>
 
 Un peu de lumière pour le fun mais aussi pour l'aspect général ! Ce contraste de noir et de bleu discret permet une élégante touche de modernité.
 J'utilise 1 Led bleue de 5V avec 1 résistance de 180 ohms que j'ai fixé avec de la colle chaude dans la pièce prévue (cf photos).
@@ -92,28 +114,27 @@ J'imprime les petites plaques de protection avec de la "matière translucide/tra
 ![](/images/2021/01/vewlix2-img11.JPG) ![](/images/2021/01/vewlix2-img12.JPG) ![](/images/2021/01/vewlix2-img13.JPG) ![](/images/2021/01/vewlix2-img14.JPG) ![](/images/2021/01/vewlix2-img15.JPG) ![](/images/2021/01/vewlix2-img16.JPG) ![](/images/2021/01/vewlix2-img17.JPG) ![](/images/2021/01/vewlix2-img18.JPG) ![](/images/2021/01/vewlix2-img19.JPG) ![](/images/2021/01/vewlix2-img20.JPG) ![](/images/2021/01/vewlix2-img21.JPG) ![](/images/2021/01/vewlix2-img22.JPG) ![](/images/2021/01/vewlix2-img23.JPG) ![](/images/2021/01/vewlix2-img24.JPG) ![](/images/2021/01/vewlix2-img25.JPG)
 
 ---
-
-#### Test d'assemblage
+<h3 id="test-assemblage">Test d'assemblage</h3>
 
 Avant d'aller plus loin, je dois m'assurer que tout s'emboîte parfaitement, détecter les problèmes liés aux erreurs de conception et améliorer ce qui peut l'être encore...En l'occurrence tout va bien !
 
 ![](/images/2021/01/vewlix2-img26.JPG) ![](/images/2021/01/vewlix2-img27.JPG)
 
 ---
+<h2 id="chap-2">2. Contrôles &amp; Mini LCD</h2>
 
-#### Panel
+<h3 id="panel">Panel</h3>
 
 Le panel compte 6 boutons d'action, 1 start, 1 select et le Power. Le câblage est réalisé sur les gpio de la même manière que nos autres réalisations.
 Je vous rassure, les câbles sont triés et fixés avec des colliers de serrage proprement ! Comme d'habitude, joystick et boutons Sanwa et Seimitsu.
 
 Le panel repose sur la structure et est fixé avec 6 vis 2X10mm et 2X6mm, le bouton power est muni d'une led de 5V, pas besoin d'ajouter une résistance, c'est d'origine.
-Le sticker que j'ai utilisé sera disponible dans la section Settings.
+Les planches de stickers seront disponibles avec les fichiers du projet sur MakerWorld.
 
 ![](/images/2021/01/vewlix2-img28.JPG) ![](/images/2021/01/vewlix2-img29.JPG) ![](/images/2021/01/vewlix2-img30.JPG) ![](/images/2021/01/vewlix2-img31.JPG) ![](/images/2021/01/vewlix2-img32.JPG) ![](/images/2021/01/vewlix2-img33.JPG) ![](/images/2021/01/vewlix2-img34.JPG) ![](/images/2021/01/vewlix2-img35.JPG)
 
 ---
-
-#### Mini LCD I2C
+<h3 id="mini-lcd">Mini LCD I2C</h3>
 
 Le petit LCD permettra d'afficher fièrement notre logo Game Makers avec une petite animation mais sa principale fonction est de donner le nom des jeux, systèmes, genre, nombre de joueurs etc etc !
 Il est relié aux pins 2 (5v), 6 (ground), 3 (SDA), 5 (SCL). Il faut bien penser à régler le contraste avec la petite vis à l'arrière.
@@ -126,8 +147,7 @@ C'est un peu la nouveauté, notre nouveau challenge d'intégrer ce mini LCD car 
 ![](/images/2021/01/vewlix2-img42.JPG) ![](/images/2021/01/vewlix2-img43.JPG)
 
 ---
-
-#### Script Python de Frakasss
+<h3 id="script-frakasss">Script Python de Frakasss</h3>
 
 Pour fonctionner, notre mini LCD a besoin aussi d'un script qui va chercher les informations (dans un fichier .XML) que nous souhaitons voir s'afficher sur le fronton. Pour ça, nous avons repris un script qui a été réalisé par [**CHOUM**](https://forum.recalbox.com/topic/8689/script-clcd-display-on-recalbox) du forum Recalbox, avec l'aide d'autres personnes. Il nous a servi de base pour réaliser le nôtre...
 
@@ -139,8 +159,7 @@ J'ai suivi cette procédure afin d'installer et faire fonctionner celui-ci : [>>
 
 Le script de **Frakasss** est téléchargeable ici : [>>>>>>ici<<<<<<](/files/Scripts-Python-Frakasss.zip) — l'archive contient les versions Vewlix et Aero City, ainsi que le script original de CHOUM ayant servi de base.
 
----
-#### Custom GPIO Recalbox
+---<h3 id="custom-gpio">Custom GPIO Recalbox</h3>
 
 Pour faire fonctionner le mini LCD I2C en mode GPIO=1, il est nécessaire de faire quelques modifications dans recalbox. En effet, les PINs utilisées par le mini LCD sont en conflit avec les Hot Keys... Aïe, c'est un Big Trouble !
 
@@ -155,19 +174,21 @@ mk\_arcade\_customGPIO :[ &gt;&gt;&gt;&gt;&gt;&gt;ici&lt;&lt;&lt;&lt;&lt;&lt;](h
 Sans cette option, notre projet serait tombé à l'eau ! J'adresse **"Un grand MERCI"** à tous ceux qui bossent, dans l'ombre, chez Recalbox afin que nous puissions en jouir ! Un spécial "Thanks" to **Ian57** pour sa gentillesse et son aide précieuse.
 
 ---
+<h2 id="chap-3">3. Électronique, Écran &amp; Audio</h2>
 
-#### SSR (Solid-State Relay)
+<h3 id="ssr">SSR (Solid-State Relay)</h3>
 
 Notre choix d'utiliser un écran 9,7" nous impose de travailler avec 2 tensions : le 5v (raspberry pi etc) et 12v (écran), nous avons donc utilisé une alimentation proposant ces deux tensions.
 Pour que l'ensemble des éléments soit alimenté en même temps que l'on appuie sur le bouton power, j'utilise un SSR (SSR-25 DD).
 
 Ce relais permet à partir d'une basse tension de laisser passer une tension plus forte. En gros, lorsque le 5V circule le 12V aussi ! Donc lorsque je presse mon bouton power, le 5V circule partout et ordonne au SSR de laisser passer le 12v, destiné à alimenter l'écran.
 
+**Câblage polarisé du SSR-25 DD :** côté commande (Input 3-32V DC), reliez le **+** au 5V commuté par le bouton Power et le **-** à la masse (GND) ; côté puissance (Output 5-60V DC), faites passer le fil **+12V** de l'alimentation vers la carte contrôleur de l'écran (en respectant les bornes + et -).
+
 ![](/images/2021/01/img44-9.JPG)
 
 ---
-
-#### Bezel
+<h3 id="bezel">Bezel</h3>
 
 L'écran 9,7" se loge dans le bezel, il faut cependant couper les pattes de fixation métalliques qui dépassent de celui-ci sur les côtés.
 Mettre ensuite 2 vis dans les 2 pattes restantes et déposer de la colle chaude dans les orifices de la partie inférieure du bezel afin que notre écran soit bien calé.
@@ -178,27 +199,29 @@ Le bezel sera fixé un peu plus tard sur le bartop.
 ![](/images/2021/01/img48-8.JPG) ![](/images/2021/01/img49-8.JPG) ![](/images/2021/01/img50-8.JPG)
 
 ---
-
-#### Raspberry PI et Audio
+<h3 id="pi-audio">Raspberry PI et Audio</h3>
 
 En gros, 3 fils à souder du Raspberry pi sur PP6 (ground), PP26 et PP25 que l'on relie ensuite au "connecteur". Celui-ci permet de commuter le son lorsque l'on branche un casque..
 
 On repart ensuite du connecteur jusqu'au PAM8403 (l'ampli) puis on soude 4 fils ( -+ +-) de notre PAM jusqu'aux enceintes.
 
-n soude ensuite les fils qui vont alimenter le PI 'rouge et noir', PP2 et PP5. Même chose pour la carte de gestion de l'écran.
+On soude ensuite les fils qui vont alimenter le PI 'rouge et noir', PP2 et PP5. Même chose pour la carte de gestion de l'écran.
 Je ne rentre pas plus dans les détails de cette étape car c'est la même procédure que pour nos autres créations, je vous laisse donc le soin d'aller y jeter un œil.
 
 ![](/images/2021/01/img53-7.JPG) ![](/images/2021/01/img54-5.JPG)
 ![](/images/2021/01/img51-8.JPG) ![](/images/2021/01/img52-7.JPG)
 
 ---
+<h2 id="chap-4">4. Assemblage final &amp; Résultat</h2>
 
-#### Assemblage
+<h3 id="assemblage">Assemblage</h3>
 
 Je réalise les branchements sur les gpio du pi, puis relie les câbles d'alimentation au bouton power et au SSR.
 Je prépare ensuite la prise C14 qui se sera connectée à l'alimentation.
 
-e place chaque élément sur leurs emplacements respectifs.
+> **⚠ Attention au 220V : ne reliez jamais l'alimentation au secteur pendant le câblage de la prise C14.**
+
+Je place chaque élément sur leurs emplacements respectifs.
 
 ![](/images/2021/01/img55-8.JPG) ![](/images/2021/01/img56-7.JPG) ![](/images/2021/01/img57-7.JPG)
 ![](/images/2021/01/img58-6.JPG) ![](/images/2021/01/img60-6.JPG) ![](/images/2021/01/img61-5.JPG)
@@ -225,8 +248,7 @@ Après un rapide check =&gt; Tout est OK !
 ![](/images/2021/01/img72-4.JPG)
 
 ---
-
-#### Résultat
+<h3 id="resultat">Résultat</h3>
 
 Cette fois, c'est concluant ! La vewlix est à notre goût. Les sides lumineuses offrent une touche de modernité, mais restent discrètes comme voulu.
 L'écran est fabuleux et parfaitement homogène, il offre un confort visuel indéniable, c'est vraiment un Big Up.
