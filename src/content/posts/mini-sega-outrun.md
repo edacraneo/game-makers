@@ -350,6 +350,10 @@ La première étape consiste à brancher le relais sur une alimentation 5v afin 
 
 ## L'alimentation :
 
+>
+>  **Attention au 220v !!**
+>  L'alimentation ne doit en aucun cas être reliée au secteur durant ces opérations. Attention où vous mettez vos mains : du 220v circule dans l'alimentation, ne touchez surtout pas les borniers à vis.
+
 \- Mettre en place le module EMI (bloc électrique).
 \- Souder/fixer la phase, le neutre et la masse, puis mettre de la gaine thermo rétractable pour isoler et rendre sécuritaire cette partie.
 
