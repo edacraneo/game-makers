@@ -44,6 +44,7 @@ Notre version XXL de la mini Neo G' officielle avec un écran 8" 4/3 !
 <tr><td>Contrôles</td><td><img src="/images/bom/bouton-sanwa-obsf24.png" alt="Bouton Sanwa OBSF-24"><strong>Boutons Sanwa Ø24mm</strong> (type OBSF-24)</td><td>4</td><td><a href="https://www.google.com/search?q=sanwa+bouton+OBSF-24" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Contrôles</td><td><img src="/images/bom/rafi-boutons.png" alt="Boutons RAFI"><strong>Boutons poussoirs RAFI 1.10.107.011/0205</strong> — blancs, 24V 0,1A, IP40</td><td>2</td><td><a href="https://www.google.com/search?q=RAFI+1.10.107.011%2F0205+bouton+poussoir+blanc" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Contrôles</td><td><img src="/images/bom/capuchon-potentiometre.png" alt="Capuchon de potentiomètre"><strong>Capuchon de potentiomètre</strong> — bouton de volume, coloris assortis</td><td>1</td><td><a href="https://www.google.com/search?q=capuchon+potentiometre+volume" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Contrôles</td><td><img src="/images/bom/micro-switch-tactile.png" alt="Bouton tactile 12x12"><strong>Boutons tactiles 12×12×18H</strong> (DIP 4 broches) — remplacement des microswitchs de la télécommande écran</td><td>—</td><td><a href="https://www.google.com/search?q=bouton+tactile+12x12x18h+dip+4+broches" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Visserie</td><td><img src="/images/bom/vis-metal.png" alt="Vis métal">Vis métal <strong>2×6mm</strong> et <strong>3×25mm</strong></td><td>—</td><td><a href="https://www.google.com/search?q=vis+metal+2x6mm+3x25mm" target="_blank" rel="noopener">Rechercher</a></td></tr>
 </tbody>
 </table>
@@ -65,15 +66,35 @@ Nous attendons de pied ferme le mini Bartop Neo Geo annoncé par SNK, nous avons
 
 ---
 
-#### Le design
+**Sommaire :**
+
+1. [Conception & Impression 3D](#chap-1)
+   - [Le design](#design)
+   - [Le cahier des charges](#cahier)
+   - [La structure](#structure)
+   - [L'impression](#impression)
+2. [Électronique & Alimentation](#chap-2)
+   - [Alimentation 220V et réglage du 5V](#alim-220v)
+   - [Raspberry Pi 3 et Audio](#pi-audio)
+3. [Panel, Bezel & Assemblage final](#chap-3)
+   - [Panel et contrôles](#panel-controles)
+   - [Bezel, écran et fermeture](#bezel-fermeture)
+4. [Résultat & Vidéo](#chap-4)
+   - [Le résultat](#resultat)
+   - [Vidéo!](#video)
+
+---
+
+<h2 id="chap-1">1. Conception &amp; Impression 3D</h2>
+
+<h3 id="design">Le design</h3>
 
 Nous avons voulu respecter au maximum la forme que les designers de chez SNK ont choisie, nous nous sommes aussi inspirés d'autres projets comme le design réalisé par Max7th, puis nous avons ajouté notre grain de sel.
 
 ![](/images/2021/01/img02-2_1.PNG)
 
 ---
-
-#### Le cahier des charges
+<h3 id="cahier">Le cahier des charges</h3>
 
 _**Descriptif:**_
 
@@ -83,11 +104,11 @@ Boutons "Start" et "Select" en façade avec une prise casque
 Gestion du volume sur le côté droit
 Télécommande filaire de l'écran incorporé au Bezel.
 
-#### _Détails techniques:_
+<p><strong>Détails techniques:</strong></p>
 
 Pas de batterie, juste une alimentation électrique de 5v-10 Ampères.
 
-#### _Mesures:_
+<p><strong>Mesures:</strong></p>
 
 Longueur: 280.50 mm
 Largeur: 250 mm
@@ -95,8 +116,7 @@ Hauteur: 330 mm
 Poids: 2kg
 
 ---
-
-#### La structure
+<h3 id="structure">La structure</h3>
 
 A l'aide de photos et du cahier des charges, j'ai réalisé en 3D la structure à construire avec mon imprimante 3D. J'ai même modélisé les différents éléments (Rasp, cartes diverses) pour ajuster les dimensions au mieux. Pour optimiser, j'ai réduit le nombre de pièces au maximum! Je précise qu'il y a les pièces pour la version EU et JAP dans la première photo
 
@@ -104,8 +124,7 @@ A l'aide de photos et du cahier des charges, j'ai réalisé en 3D la structure �
 ![](/images/2021/01/img05-4.PNG) ![](/images/2021/01/img06-5.PNG)
 
 ---
-
-#### L'impression
+<h3 id="impression">L'impression</h3>
 
 Les pièces sont longues à imprimer, il faut compter 2 jours pour le 'Header', 3 jours pour le 'Corps', 9 heures pour le 'Panel' et 1j 1/2 pour le 'Bezel'.L'avantage est que le rendu est nettement plus joli.
 
@@ -113,8 +132,9 @@ Les pièces sont longues à imprimer, il faut compter 2 jours pour le 'Header', 
 ![](/images/2021/01/img09-9.JPG) ![](/images/2021/01/img10-10.JPG)
 
 ---
+<h2 id="chap-2">2. Électronique &amp; Alimentation</h2>
 
-#### Le montage
+<h3 id="alim-220v">Alimentation 220V et réglage du 5V</h3>
 
 La première étape consiste à monter notre alimentation Meanwell de 5 V 10 A sur le Corps du bartop, 3 vis de 3mm&#42;10 suffisent, on fixe l'alim en passant les vis derrière le bartop, celles-ci iront se loger parfaitement dans les trous d'origine du boitier métallique.
 Ensuite, la prise C14, elle se fixe elle aussi avec des vis de diamètre 3mm&#42;25mm que vous pouvez retailler.
@@ -123,11 +143,14 @@ C'est au tour de l'interrupteur 220v de se loger dans son emplacement.
 Vous pouvez ensuite souder ou utiliser des cosses pour relier la phase de la prise C14 à l'interrupteur pour repartir ensuite vers l'alim, la terre et le neutre iront directement de la prise C14 à l'alimentation.
 
 Notez que sur l'alim, les indications L,N et // vous permettront de trouver facilement où doivent se loger les fils..
+> **⚠ Attention au 220V : ne reliez jamais l'embase C14 au secteur pendant le câblage de l'alimentation Mean Well RS-50-5.**
+
 Une fois ces étapes réalisées, vous pouvez faire un test en branchant celle-ci sur secteur, un voyant vert s'allumera vous confirmant son bon fonctionnement.
 il faut à présent régler le "5V", l'alimentation dispose d'une vis de réglage blanche en plastique qui permet d'ajuster le voltage j'ai personnellement réglé sur 5.15v (MAX), il vous faudra un multimètre pour cette étape.
 
 ![](/images/2021/01/img11-9.JPG) ![](/images/2021/01/img12-10.JPG) ![](/images/2021/01/img13-10.JPG)
 ![](/images/2021/01/img14-9.JPG) ![](/images/2021/01/img15-9.JPG) ![](/images/2021/01/img16-9.JPG)
+<h3 id="pi-audio">Raspberry Pi 3 et Audio</h3>
 
 Penchons-nous à présent sur le raspberry PI3 et la carte TfT qui gère l'écran :
 
@@ -154,15 +177,19 @@ C'est l'heure de réaliser un test, afin de s'assurer que tout fonctionne correc
 ![](/images/2021/01/img29-6.JPG) ![](/images/2021/01/img30-7.JPG) ![](/images/2021/01/img31-7.JPG)
 
 ![](/images/2021/01/img32-7.JPG) ![](/images/2021/01/img33-6.JPG)
+<h2 id="chap-3">3. Panel, Bezel &amp; Assemblage final</h2>
+
+<h3 id="panel-controles">Panel et contrôles</h3>
 
 Il est temps de poser les différents stickers puis le joystick et les boutons sur le panel !
 
-On réalise une masse commune entre les boutons et le joystick puis on relie tous les fils au Raspberry (il y a plein de tutos qui expliquent cette étape).
+On réalise une masse commune entre les boutons et le joystick puis on relie tous les fils au Raspberry (il y a plein de tutos qui expliquent cette étape). Pensez également à activer les contrôles GPIO dans le fichier `recalbox.conf` (`controllers.gpio.enabled=1`).
 
 Pour les boutons en façade, on passe simplement les fils dans les trous prévus, on les fixera à la dernière étape.
 
 ![](/images/2021/01/img34-7.JPG) ![](/images/2021/01/img35-5.JPG) ![](/images/2021/01/img36-6.JPG)
 ![](/images/2021/01/img37-6.JPG) ![](/images/2021/01/img38-4.JPG)
+<h3 id="bezel-fermeture">Bezel, écran et fermeture</h3>
 
 Prenons notre Bezel et fixons l'écran à l'aide des clips avec les vis 2&#42;6mm.
 
@@ -182,8 +209,9 @@ Placez le panel dans son logement puis soudez les boutons et la prise casque sur
 Fixez 2 vis sous l'avant du bartop qui serviront à maintenir aussi le panel en place.
 
 ---
+<h2 id="chap-4">4. Résultat &amp; Vidéo</h2>
 
-#### Le résultat
+<h3 id="resultat">Le résultat</h3>
 
 Ahhhh !, je pense qu'il est réussi ! J'ai préparé une version du panel en 6 boutons pour ceux qui souhaiteraient exploiter tout le potentiel du bartop!
 
@@ -192,8 +220,7 @@ Ahhhh !, je pense qu'il est réussi ! J'ai préparé une version du panel en 6 b
 ![](/images/2021/01/img50-4.JPG) ![](/images/2021/01/img51-4.JPG)
 
 ---
-
-#### Vidéo!
+<h3 id="video">Vidéo!</h3>
 
 <figure class="gm-embed"><iframe width="560" height="315" src="https://www.youtube.com/embed/ra6oeDn5oD0" frameborder="0" allowfullscreen=""></iframe></figure>
 
