@@ -65,7 +65,48 @@ Nous tenons à remercier [**Art'Cab**](/partenaires#artcab) pour nous avoir four
 
 ---
 
-## Le Design :
+**Sommaire :**
+
+1. [Conception & Finitions](#chap-1)
+   - [Le Design](#design)
+   - [Le châssis](#chassis)
+   - [Montage à blanc](#montage-a-blanc)
+   - [Démonstration de l'assemblage des pièces du KIT](#demo-assemblage)
+   - [Peinture](#peinture)
+   - [Résultat obtenu](#resultat-obtenu)
+2. [Alimentation & Électronique interne](#chap-2)
+   - [Extension carte SD](#extension-sd)
+   - [Alimentation](#alimentation)
+   - [Ventilateur](#ventilateur)
+   - [La prise C14](#prise-c14)
+   - [Interrupteur général](#interrupteur)
+   - [Tests et réglage de l'alimentation](#tests-alim)
+   - [Câblage de l'alimentation](#cablage-alim)
+3. [Contrôles, Audio & Écrans](#chap-3)
+   - [Le panel](#panel)
+   - [Amplificateur](#ampli)
+   - [Carte vidéo](#carte-video)
+   - [Topper](#topper)
+   - [Raspberry Pi3 B+](#pi3)
+   - [Câblage du panel sur les GPIO](#cablage-gpio)
+   - [Câblage du mini TFT](#cablage-tft)
+4. [Assemblage final, Logiciel & Résultat](#chap-4)
+   - [Support HP](#support-hp)
+   - [Grilles Protection HP](#grilles-hp)
+   - [Bezel](#bezel)
+   - [Test fonctionnel](#test-fonctionnel)
+   - [Assemblage du Bezel & Support HP](#assemblage-bezel-hp)
+   - [Montage du Topper](#montage-topper)
+   - [Paramétrage du mini TFT marquee et des customs GPIO](#parametrage-tft)
+   - [Boutons "START" et "SELECT"](#boutons-start-select)
+   - [Résultat](#resultat)
+   - [Vidéo](#video)
+
+---
+
+<h2 id="chap-1">1. Conception &amp; Finitions</h2>
+
+<h3 id="design">Le Design :</h3>
 
 Nous gardons les traits spécifiques de notre Candy préférée en y ajoutant un peu de modernité : un mini TFT marquee qui affichera vidéos et photos des jeux et systèmes. Big merci à **Ian57** qui a développé cette partie du projet et donc cette fonctionnalité géniale, qui sera incluse dans Recalbox 7.0 !
 
@@ -75,8 +116,7 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 ![](/images/2021/01/img05.JPG) ![](/images/2021/01/img06.JPG)
 
 ---
-
-## Le châssis
+<h3 id="chassis">Le châssis</h3>
 
 \- Il se compose de 3 parties dont le "corps" est la principale pièce, la plus grosse et la plus longue à imprimer. Il aura fallu 5 jours en 0,2 mm avec un taux de remplissage à 40% !
 
@@ -93,8 +133,7 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 ![](/images/2021/01/img13.JPG) ![](/images/2021/01/img14.JPG)
 
 ---
-
-## Montage à blanc
+<h3 id="montage-a-blanc">Montage à blanc</h3>
 
 \- Avant d'aller plus loin, je dois m'assurer que tout s'emboîte parfaitement, détecter les problèmes liés aux erreurs de conception et améliorer ce qui peut l'être encore... En l'occurrence tout va bien !
 
@@ -107,16 +146,14 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 ![](/images/2021/01/img20.JPG) ![](/images/2021/01/img21.JPG)
 
 ---
-
-## Démonstration de l'assemblage des pièces du KIT
+<h3 id="demo-assemblage">Démonstration de l'assemblage des pièces du KIT</h3>
 
 \- Le montage se fait dans cet ordre précis :
 
 <figure class="gm-embed"><iframe width="560" height="315" src="https://www.youtube.com/embed/H2H8LaWJn-I" frameborder="0" allowfullscreen=""></iframe></figure>
 
 ---
-
-## Peinture
+<h3 id="peinture">Peinture</h3>
 
 \- Après une séance de ponçage intensive, un coup d'apprêt, ponçage de nouveau, on passe les pièces à la peinture.
 
@@ -125,8 +162,7 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 \- Attention à l'excédent de peinture qui risque d'empêcher certains emboîtements.
 
 ---
-
-## Résultat obtenu
+<h3 id="resultat-obtenu">Résultat obtenu</h3>
 
 \- Le résultat dépendra de votre skill, du temps et de la qualité de votre travail.
 
@@ -139,8 +175,9 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 ![](/images/2021/01/img27.JPG) ![](/images/2021/01/img28.JPG)
 
 ---
+<h2 id="chap-2">2. Alimentation &amp; Électronique interne</h2>
 
-## Extension carte SD
+<h3 id="extension-sd">Extension carte SD</h3>
 
 \- Première étape : le montage de l'extension carte SD dans le corps de la borne.
 
@@ -151,8 +188,7 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 ![](/images/2021/01/img29.JPG) ![](/images/2021/01/img30.JPG)
 
 ---
-
-## Alimentation
+<h3 id="alimentation">Alimentation</h3>
 
 \- Pour fixer l'alimentation au châssis, vous devez utiliser deux vis de diam 2,5 mm et de 10 mm de longueur environ, que vous passerez par l'arrière de la borne.
 
@@ -162,8 +198,7 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 ![](/images/2021/01/img33.JPG) ![](/images/2021/01/img34.JPG)
 
 ---
-
-## Ventilateur
+<h3 id="ventilateur">Ventilateur</h3>
 
 \- Mettre en place le ventilateur et la grille puis utiliser 4 vis de 2,5 mm de diamètre et assez longues, mettre ensuite les écrous et enfin visser.
 
@@ -172,8 +207,7 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 ![](/images/2021/01/img35.JPG) ![](/images/2021/01/img36.JPG) ![](/images/2021/01/img37.JPG)
 
 ---
-
-## La prise C14
+<h3 id="prise-c14">La prise C14</h3>
 
 > **Version V2 :** dans la seconde version du châssis, l'embase secteur C14 et l'interrupteur KCD11 sont remplacés par un **bloc filtre EMI secteur** (embase C14 + interrupteur + fusible intégrés), afin de garantir une meilleure conformité électrique et éviter les parasites.
 
@@ -202,8 +236,7 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 ![](/images/2021/01/img43.JPG) ![](/images/2021/01/img44.JPG)
 
 ---
-
-## Interrupteur général
+<h3 id="interrupteur">Interrupteur général</h3>
 
 >
 > **L'alimentation ne doit pas être reliée au secteur !**
@@ -222,8 +255,7 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 ![](/images/2021/01/img45.JPG) ![](/images/2021/01/img46.JPG) ![](/images/2021/01/img47.JPG)
 
 ---
-
-## Tests et réglage de l'alimentation
+<h3 id="tests-alim">Tests et réglage de l'alimentation</h3>
 
 >
 > **ATTENTION au 220v !!**
@@ -237,8 +269,7 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 ![](/images/2021/01/img48.JPG) ![](/images/2021/01/img49.JPG)
 
 ---
-
-## Câblage de l'alimentation
+<h3 id="cablage-alim">Câblage de l'alimentation</h3>
 
 >
 > **ATTENTION au 220v !!**
@@ -252,8 +283,9 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 ![](/images/2021/01/img50.JPG)
 
 ---
+<h2 id="chap-3">3. Contrôles, Audio &amp; Écrans</h2>
 
-## Le panel
+<h3 id="panel">Le panel</h3>
 
 \- Prendre le panel et visser le joystick en orientant les pins de la prise vers l'intérieur du panel. Sans ça vous risquez de ne plus pouvoir le brancher.
 
@@ -278,8 +310,7 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 ![](/images/2021/01/img56.JPG) ![](/images/2021/01/img57.JPG)
 
 ---
-
-## Amplificateur
+<h3 id="ampli">Amplificateur</h3>
 
 \- Pour aller plus vite et pour me passer de câbles spécifiques, je soude directement les fils sur le Raspberry Pi comme suit :
 
@@ -306,8 +337,7 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 ![](/images/2021/01/img61b.JPG) ![](/images/2021/01/img61c.JPG)
 
 ---
-
-## Carte vidéo
+<h3 id="carte-video">Carte vidéo</h3>
 
 *NB : l'appellation « carte vidéo » désigne la carte contrôleur fournie avec la dalle LCD.*
 
@@ -320,8 +350,7 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 ![](/images/2021/01/img62.JPG) ![](/images/2021/01/img62a.JPG)
 
 ---
-
-## Topper
+<h3 id="topper">Topper</h3>
 
 \- Prendre le mini TFT, les plots et le topper, le but étant de fixer le petit TFT sur celui-ci.
 
@@ -337,8 +366,7 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 ![](/images/2021/01/img66.JPG) ![](/images/2021/01/img67.JPG)
 
 ---
-
-## Raspberry Pi3 B+
+<h3 id="pi3">Raspberry Pi3 B+</h3>
 
 \- Insérer l'extrémité de l'extension carte SD dans le slot micro USB du Pi.
 
@@ -351,16 +379,14 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 ![](/images/2021/01/img73.JPG) ![](/images/2021/01/img74.JPG)
 
 ---
-
-## Câblage du panel sur les GPIO
+<h3 id="cablage-gpio">Câblage du panel sur les GPIO</h3>
 
 \- Bien suivre ce schéma (photo) pour réaliser le câblage du panel sur votre Raspberry Pi.
 
 ![](/images/2021/01/img74a.JPG) ![](/images/2021/01/img74b.JPG)
 
 ---
-
-## Câblage du mini TFT
+<h3 id="cablage-tft">Câblage du mini TFT</h3>
 
 \- J'ai fabriqué un câble avec des connecteurs Dupont pour relier le Pi au mini TFT.
 
@@ -380,8 +406,9 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 ![](/images/2021/01/img78.JPG) ![](/images/2021/01/img78a.JPG)
 
 ---
+<h2 id="chap-4">4. Assemblage final, Logiciel &amp; Résultat</h2>
 
-## Support HP
+<h3 id="support-hp">Support HP</h3>
 
 \- Visser les haut-parleurs sur le support HP comme sur la photo.
 
@@ -390,8 +417,7 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 ![](/images/2021/01/img79.JPG) ![](/images/2021/01/img80.JPG)
 
 ---
-
-## Grilles Protection HP
+<h3 id="grilles-hp">Grilles Protection HP</h3>
 
 \- Prendre les grilles HP et le Topper.
 
@@ -407,8 +433,7 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 ![](/images/2021/01/img83.JPG) ![](/images/2021/01/img84.JPG)
 
 ---
-
-## Bezel
+<h3 id="bezel">Bezel</h3>
 
 Il existe 2 versions du bezel (fichiers .stl nommés « Bezel » et « Bezel no rotate »), à choisir selon votre préférence :
 
@@ -425,8 +450,7 @@ Il existe 2 versions du bezel (fichiers .stl nommés « Bezel » et « Bezel no 
 ![](/images/2021/01/img85.JPG) ![](/images/2021/01/img86.JPG)
 
 ---
-
-## Test fonctionnel
+<h3 id="test-fonctionnel">Test fonctionnel</h3>
 
 \- Il est temps de réaliser un test fonctionnel ! Le but est de vérifier que le Pi, le ventilateur, l'ampli et l'écran 9.7" fonctionnent, le joystick et les boutons risquent de ne pas encore fonctionner correctement, c'est normal !
 
@@ -463,8 +487,7 @@ Si toutes les étapes ont été respectées et que vous êtes sûr de vous, il e
 \- Débrancher la télécommande filaire de la carte vidéo et gardez-la précieusement chez vous, vous pouvez aussi la laisser dedans en vous assurant qu'elle ne touche rien et ne bouge pas.
 
 ---
-
-## Assemblage du Bezel & Support HP
+<h3 id="assemblage-bezel-hp">Assemblage du Bezel &amp; Support HP</h3>
 
 \- Le bezel et le support HP s'insèrent dans leur logement d'une manière précise, il est très important de respecter la méthode afin de ne rien détériorer.
 
@@ -492,8 +515,7 @@ Si toutes les étapes ont été respectées et que vous êtes sûr de vous, il e
 ![](/images/2021/01/img89.JPG) ![](/images/2021/01/img90.JPG)
 
 ---
-
-## Montage du Topper
+<h3 id="montage-topper">Montage du Topper</h3>
 
 \- Positionner le topper comme sur la photo et brancher les câbles du faisceau que vous avez préalablement préparé sur le mini TFT.
 
@@ -506,24 +528,21 @@ Si toutes les étapes ont été respectées et que vous êtes sûr de vous, il e
 ![](/images/2021/01/img96.JPG) ![](/images/2021/01/img97.JPG)
 
 ---
-
-## Paramétrage du mini TFT marquee et des customs GPIO
+<h3 id="parametrage-tft">Paramétrage du mini TFT marquee et des customs GPIO</h3>
 
 \- Vous pouvez télécharger le guide complet réalisé par Ian57 : <a href="/files/MiniMarqueeTFTNewAstroCityV2.pdf" download><strong>ici</strong></a> ^^
 
 Il faut maintenant réaliser un test de fonctionnement pour vérifier que le mini TFT marquee fonctionne correctement.
 
 ---
-
-## Boutons "START" et "SELECT"
+<h3 id="boutons-start-select">Boutons "START" et "SELECT"</h3>
 
 \- Brancher les deux boutons et les clipser dans les 2 trous en façade de la borne.
 
 ![](/images/2021/01/img95-1.JPG) ![](/images/2021/01/img100d.JPG)
 
 ---
-
-## Résultat
+<h3 id="resultat">Résultat</h3>
 
 \- Alors comment la trouvez-vous ?
 
@@ -534,7 +553,6 @@ Il faut maintenant réaliser un test de fonctionnement pour vérifier que le min
 ![](/images/2021/01/img110.JPG) ![](/images/2021/01/img111.JPG)
 
 ---
-
-## Vidéo
+<h3 id="video">Vidéo</h3>
 
 <figure class="gm-embed"><iframe width="560" height="315" src="https://www.youtube.com/embed/Axzaw6IRtcI" frameborder="0" allowfullscreen></iframe></figure>
