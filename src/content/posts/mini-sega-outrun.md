@@ -106,6 +106,8 @@ Une des nouveautés que nous avons voulu absolument ajouter ! Mais c'est quoi la
 >
 > \- C'est tout simplement un flux d'air assuré par un ventilateur puissant qui vous donne une immersion supplémentaire lorsque vous la sentez sur votre visage et vos mains !
 
+À noter : cette appellation vient de l'invention de **Mister X** et **Olivier WahWah** lors de leur projet de restauration de la borne OutRun — du vent sortait de la borne proportionnellement à l'accélération et à la vitesse ! [Nous ici, on ne fera que déclencher le vent après quelques secondes d'appui sur la pédale : nous avons simplement repris le nom, sans copier le fonctionnement ingénieux de Mister X.](https://www.google.com/search?kgmid=%2Fg%2F11v0hptn6h&q=outun+whawha+youtube+olivier+wahwah)
+
 ![](/images/2021/01/118936239_316996699725402_7463597922935286672_o-1.png) ![](/images/2021/01/118889114_316996593058746_2392723968081668172_o-1.png)
 ![](/images/2021/01/51T8mKkhrwL._AC_.jpg) ![](/images/2021/01/41pzLLPoN-L._AC_.jpg)
 
