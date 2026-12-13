@@ -619,10 +619,6 @@ Câble droit — pins reliés 1 à 1 : OK !
 
 ![](/images/2021/01/cable.gif)
 
-Câble croisé — pins inversés : NON !
-
-![](/images/2021/01/image.jpg)
-
 ***
 
 ## Résultat :
