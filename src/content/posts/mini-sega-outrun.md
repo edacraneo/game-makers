@@ -607,18 +607,19 @@ Une fois les tests concluants, vous pouvez fermer le boîtier avec des vis 2x6mm
 
 ***
 
-## ! Attention ! au câble RS 232 que vous utilisez !
+## ⚠️ Attention : le câble RS 232 doit être DROIT !
 
-Vous devez absolument utiliser un Câble DB9 (RS232) type **"DROIT"** sous peine de détériorer le Raspberry Pi.
+> **Vous devez ABSOLUMENT utiliser un câble DB9 (RS232) de type "DROIT" — c'est-à-dire un câble où chaque pin est relié au pin de même numéro de l'autre côté (le 1 au 1, le 2 au 2, etc.).**
+> **Un câble "CROISÉ" (aussi appelé null-modem) inverse des pins entre les deux extrémités (TX/RX et masse) : il risque d'endommager votre Raspberry Pi !**
 
-> En effet, il existe plusieurs types de câbles : "**DROITS**" ou "**CROISES**" avec des inversions de pins.
-> Vous devez donc vous assurer d'utiliser un câble droit, vous pouvez vous servir d'un multimètre pour vérifier que les pins sont bien identiques des deux côtés.
+Il existe plusieurs types de câbles : les "**DROITS**" (pins identiques des deux côtés) et les "**CROISÉS**" (inversions de pins).
+Pour vérifier votre câble, utilisez un multimètre en mode continuité : chaque pin d'une extrémité doit être relié au pin de même numéro de l'autre extrémité.
 
-Câble droit : OK !
+Câble droit — pins reliés 1 à 1 : OK !
 
 ![](/images/2021/01/cable.gif)
 
-Câble croisé : NON !
+Câble croisé — pins inversés : NON !
 
 ![](/images/2021/01/image.jpg)
 
