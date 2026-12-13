@@ -29,7 +29,7 @@ watermark: true
 <tr><td>Système</td><td><img src="/images/bom/radiateurs-pi.png" alt="Kit radiateurs Raspberry Pi"><strong>Kit de radiateurs</strong> pour Raspberry Pi</td><td>1 lot</td><td><a href="https://www.google.com/search?q=kit+radiateurs+raspberry+pi" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Système</td><td><img src="/images/bom/microsd-recalbox.png" alt="Carte microSD Recalbox"><strong>Carte microSD classe 10</strong> — système Recalbox</td><td>1</td><td><a href="https://www.google.com/search?q=carte+micro+sd+classe+10+raspberry" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Système</td><td><img src="/images/bom/rallonge-microsd-tf.png" alt="Rallonge microSD TF"><strong>Rallonge microSD</strong> — déporte le slot</td><td>1</td><td><a href="https://www.google.com/search?q=rallonge+extension+micro+sd+TF" target="_blank" rel="noopener">Rechercher</a></td></tr>
-<tr><td>Système</td><td><img src="/images/bom/pcb-outrun.png" alt="PCB OutRun Game Makers"><strong>5 PCB OutRun</strong> — cartes maison Game Makers (D-SUB IN, ampli, etc.)</td><td>5</td><td>—</td></tr>
+<tr><td>Système</td><td><img src="/images/bom/pcb-outrun.png" alt="PCB OutRun Game Makers"><strong>5 PCB OutRun</strong> — cartes maison Game Makers (**D-SUB IN**, ampli, etc.)</td><td>5</td><td>—</td></tr>
 <tr><td>Système</td><td><img src="/images/bom/ventilateur-40x40x20.png" alt="Ventilateur 40mm"><strong>Ventilateur 40×40×10mm 5V</strong></td><td>1</td><td><a href="https://www.google.com/search?q=ventilateur+40x40x10mm+5v" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Système</td><td><img src="/images/bom/ventilateur-60x60x25-sunon.png" alt="Ventilateur Sunon 60x60x25 12V"><strong>Ventilateur Sunon MF60251VX-1000U-A99</strong> — 60×60×25mm, 12V DC 1,56W, 5200 tr/min, 45,9 m³/h « Breeze »</td><td>1</td><td><a href="https://www.google.com/search?q=Sunon+MF60251VX+ventilateur+60x60x25+12v" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Système</td><td><img src="/images/bom/grille-ventilateur-40.png" alt="Grille ventilateur 40mm"><strong>Grille de protection</strong> métal ventilateur 40×40mm</td><td>1</td><td><a href="https://www.google.com/search?q=grille+protection+ventilateur+40mm" target="_blank" rel="noopener">Rechercher</a></td></tr>
@@ -174,7 +174,7 @@ Afin de faciliter la fabrication de notre mini OutRun, nous avons réalisé 5 PC
 
 **Principe de fonctionnement :**
 
-La simplicité même ! Il suffit de plug les nappes de câbles JST sur les différentes PCB jusqu'à la Master Board qui est elle-même pluggée sur les ports GPIO du Raspberry Pi.
+La simplicité même ! Il suffit de plug les nappes de câbles JST sur les différentes PCB jusqu'à la **Master Board** qui est elle-même pluggée sur les ports GPIO du Raspberry Pi.
 
 On active ensuite l'option GPIO=1 dans le Recalbox.conf et le tour est joué !
 
@@ -187,7 +187,7 @@ On active ensuite l'option GPIO=1 dans le Recalbox.conf et le tour est joué !
 
 **OutRun Master Board  (OMB) :**
 
-C'est la PCB principale, la Master Board est alimentée par du 5V à travers le connecteur bleu et permet :
+C'est la PCB principale, la **Master Board** est alimentée par du 5V à travers le connecteur bleu et permet :
 
 \- D'alimenter le Raspberry Pi en 5v à travers les GPIO. (s'assurer de la bonne tension de l'alimentation)
 
@@ -195,7 +195,7 @@ C'est la PCB principale, la Master Board est alimentée par du 5V à travers le 
 
 \- De brancher et d'alimenter directement les leds de la borne (Topper).
 
-\- De supprimer les parasites sonores grâce à des filtres incorporés, il suffit de brancher la prise jack sortie du Raspberry Pi à la Master Board puis repartir de celle-ci vers l'amplificateur. Le son sera atténué mais pur !
+\- De supprimer les parasites sonores grâce à des filtres incorporés, il suffit de brancher la prise jack sortie du Raspberry Pi à la **Master Board** puis repartir de celle-ci vers l'amplificateur. Le son sera atténué mais pur !
 
 \- Vous pouvez à partir d'un bouton branché sur le slot ON/OFF de la carte, utiliser la fonction Shut down présente dans Recalbox. En appuyant sur celui-ci, la borne s'éteint. ( il faut activer cette option dans le recalbox.conf)
 
@@ -205,7 +205,7 @@ C'est la PCB principale, la Master Board est alimentée par du 5V à travers le 
 
 ## Les Stickers :
 
-Nous avons réalisé et reproduit des stickers sur adobe Illustrator, avec l'aide de Ian57, nous avons réussi à sortir des planches de grande qualité voici quelques exemples et tests que nous avons réalisé :
+Nous avons réalisé et reproduit des stickers sur adobe Illustrator, avec l'aide de **Ian57**, nous avons réussi à sortir des planches de grande qualité voici quelques exemples et tests que nous avons réalisé :
 
 ![](/images/2021/01/OR.jpg) ![](/images/2021/01/gfdown.png)
 ![](/images/2021/01/unknfdsdfsown.png) ![](/images/2021/01/sdfown.png)
@@ -277,7 +277,7 @@ Les stickers des Sides sont à mettre à la fin, lorsque la borne sera terminée
 
 ## Schéma électrique simplifié de la borne:
 
-Ne pas oublier que le Raspberry Pi est alimenté par la pcb OMB !
+Ne pas oublier que le Raspberry Pi est alimenté par la pcb **OMB** !
 
 ![](/images/2021/07/Breeze-1.png)
 
@@ -296,9 +296,9 @@ Le montage commence en fixant les différentes PCB à l'intérieur de la borne :
 ![](/images/2021/01/20201130_205941-1.jpg) ![](/images/2021/01/20201130_210023-1.jpg) ![](/images/2021/01/IMG_20201130_205912-1.jpg)
 ![](/images/2021/01/IMG_20201201_160721-1.jpg) ![](/images/2021/01/IMG_20201201_160740-1.jpg)
 
-\- J'utilise des vis 2x6mm,  je place et visse la PCB de contrôle sur la face de la borne en ayant pris soin avant de mettre en place les boutons cylindriques.
+\- J'utilise des vis 2x6mm,  je place et visse la **PCB de contrôle** sur la face de la borne en ayant pris soin avant de mettre en place les boutons cylindriques.
 
-\- Je visse ensuite la PCB D-SUB IN à l'arrière et enfin la PCB de l'amplificateur PAM 8610.
+\- Je visse ensuite la PCB **D-SUB IN** à l'arrière et enfin la PCB de l'amplificateur PAM 8610.
 
 \- J'en profite aussi pour visser mon ventilateur 12v dédié à la Breeze avec les deux orifices du haut prévus avec des vis de 2.5x30mm.
 
@@ -311,10 +311,10 @@ Le montage commence en fixant les différentes PCB à l'intérieur de la borne :
 
 ***
 
-\- Je plug maintenant ma PCB OutRun Master Board (OMB) sur les GPIO de mon Raspberry PI.
-\- Je branche mon ventilateur sur le bornier de l'OMB.
+\- Je plug maintenant ma PCB **OutRun Master Board** (**OMB**) sur les GPIO de mon Raspberry PI.
+\- Je branche mon ventilateur sur le bornier de l'**OMB**.
 \- Je branche mon câble HDMI.
-\- Je branche 1 câble Jack du PI à l'OMB puis un autre qui repart de la sortie de mon OMB jusqu'à la prise jack de l'amplificateur.
+\- Je branche 1 câble Jack du PI à l'**OMB** puis un autre qui repart de la sortie de mon **OMB** jusqu'à la prise jack de l'amplificateur.
 
 ![](/images/2021/01/IMG_20201222_153227.jpg) ![](/images/2021/01/IMG_20201222_154449.jpg) ![](/images/2021/01/IMG_20201222_153353.jpg)
 ![](/images/2021/01/IMG_20201222_153802-1.jpg) ![](/images/2021/01/IMG_20201222_154524-1.jpg) ![](/images/2021/01/IMG_20201222_154530-1.jpg)
@@ -343,8 +343,8 @@ La première étape consiste à brancher le relais sur une alimentation 5v afin 
 \- Brancher ensuite la phase du ventilateur (fil rouge) sur le deuxième slot du bornier du relais côté ventilateur breeze (connecteur 3 pins).
 \- Brancher un fil (rouge)  sur le premier slot du bornier (juste à côté de l'autre) qui sera relié au +12v de l'alimentation.
 \- Le fil noir du ventilateur sera directement relié au neutre de l'alimentation.
-\- Sur l'autre extrémité du relais tempo, là où se trouve le petit bornier (2 pins) bleu foncé, brancher un fil rouge qui sera relié au + de la pcb D-SUB IN.
-\- Brancher ensuite un fil noir qui sera relié au - de la pcb D-SUB IN comme dans les photos ci-dessus.
+\- Sur l'autre extrémité du relais tempo, là où se trouve le petit bornier (2 pins) bleu foncé, brancher un fil rouge qui sera relié au + de la pcb **D-SUB IN**.
+\- Brancher ensuite un fil noir qui sera relié au - de la pcb **D-SUB IN** comme dans les photos ci-dessus.
 
 ***
 
@@ -400,9 +400,9 @@ La première étape consiste à brancher le relais sur une alimentation 5v afin 
 
 \- Le Neiman assure le démarrage du PI, des leds et divers composants 5V de la borne, il se clips tout simplement dans son logement.
 
-\- Le +5v de l'alimentation arrive au Neiman, puis du Neiman jusqu'au connecteur bleu de la PCB OMB. Lorsque vous tournerez la clef, la pcb OMB sera alimentée en 5V.
+\- Le +5v de l'alimentation arrive au Neiman, puis du Neiman jusqu'au connecteur bleu de la PCB **OMB**. Lorsque vous tournerez la clef, la pcb **OMB** sera alimentée en 5V.
 
-Le - de la pcb OMB va directement au 5 v de l'alimentation.
+Le - de la pcb **OMB** va directement au 5 v de l'alimentation.
 
 ![](/images/2021/01/IMG_20201221_210010.jpg) ![](/images/2021/01/IMG_20201221_210015.jpg) ![](/images/2021/01/IMG_20201221_210101.jpg)
 ![](/images/2021/01/IMG_20201221_210116.jpg) ![](/images/2021/01/IMG_20201221_210120-1.jpg)
@@ -444,7 +444,7 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 
 \- Poser le sticker sur le tableau de bord
 
-\- Fixer la PCB D-pad sur le panel.
+\- Fixer la PCB **D-Pad** sur le panel.
 
 \- Fixer le Cover ( le truc qui ressemble à des lunettes Zarby !) sur les compteurs et le panel avec 4 vis 2x6mm et 2 vis 11x6mm.
 
@@ -461,7 +461,7 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 ![](/images/2021/01/IMG_20201226_165422.jpg) ![](/images/2021/01/IMG_20201226_135130.jpg) ![](/images/2021/01/IMG_20201226_135134-1.jpg)
 ![](/images/2021/01/IMG_20201226_135138-1.jpg) ![](/images/2021/01/IMG_20201226_165408.jpg) ![](/images/2021/01/IMG_20201226_165417-1.jpg)
 
-\- Le levier de vitesse aura comme commandes : X et Y, les fils de celui-ci sont reliés aux bornes prévues sur la PCB contrôle (photos ci-dessous).
+\- Le levier de vitesse aura comme commandes : X et Y, les fils de celui-ci sont reliés aux bornes prévues sur la **PCB contrôle** (photos ci-dessous).
 
 \- Fixer le volant sur l'axe du "Spin Trak" avec les deux vis disponibles sur la tête du Spinner avec une clef hexagonale.
 
@@ -492,7 +492,7 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 
 ![](/images/2021/01/IMG_20201221_145542.jpg) ![](/images/2021/01/IMG_20201228_213008.jpg) ![](/images/2021/01/IMG_20201228_212142-1.jpg)
 
-\- Tirer ensuite un câble (rouge-noir) qui part du bornier LED de l'OMB (pcb branchée sur le Raspberry pi), il servira à alimenter les Leds du Topper.
+\- Tirer ensuite un câble (rouge-noir) qui part du bornier LED de l'**OMB** (pcb branchée sur le Raspberry pi), il servira à alimenter les Leds du Topper.
 
 \- Le faire passer à travers le support Haut-parleurs jusqu'en haut de la borne comme sur les photos ci-dessus/dessous.
 
@@ -539,7 +539,7 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 
 \- Retirer les 8 patins en caoutchouc des pédales puis les insérer dans les 8 orifices de la partie inférieure du pédalier.; vous pouvez utiliser un point de colle afin qu'ils ne bougent plus.
 
-\- Insérer et visser la pcb "D-SUB OUT".
+\- Insérer et visser la pcb "**D-SUB OUT**".
 
 \- Coller le ruban led RGB comme sur la photo, attention à ce que l'extrémité du ruban ne soit pas en contact avec le bord sinon le capot ne pourra pas se refermer correctement.
 
