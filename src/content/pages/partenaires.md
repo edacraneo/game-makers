@@ -21,6 +21,17 @@ Sans eux, nous ne serions pas là :
 
 ---
 
+<figure id="atomiccity">
+<a href="https://www.facebook.com/Atomic.City/">
+<div>
+<div>Atomic City</div>
+<div>Créateur de fichiers graphiques arcade haute qualité — ses visuels nous ont permis de réaliser nos stickers et habillages sur mesure.</div>
+</div>
+</a>
+</figure>
+
+---
+
 <figure>
 <a href="https://www.kubii.fr/">
 <div>

@@ -221,7 +221,7 @@ Les couleurs sont atténuées légèrement, ce qui donne un petit effet visuel s
 
 ## Le panel
 
-Stickers réalisés sur mesure à partir des fichiers fournis par **"ATOMIC CITY"** et [**ART'CAB**](/partenaires#artcab), nous les remercions beaucoup pour ça.  
+Stickers réalisés sur mesure à partir des fichiers fournis par [**"ATOMIC CITY"**](https://www.facebook.com/Atomic.City/) et [**ART'CAB**](/partenaires#artcab), nous les remercions beaucoup pour ça.  
 Pose du sticker, montage des boutons puis pour finir : le câblage.
 
 ![](/images/2021/01/aero-img34.JPG) ![](/images/2021/01/aero-img35.JPG) ![](/images/2021/01/aero-img36.JPG) ![](/images/2021/01/aero-img37.JPG) ![](/images/2021/01/aero-img38.JPG) ![](/images/2021/01/aero-img39.JPG)
