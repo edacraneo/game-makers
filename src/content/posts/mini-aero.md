@@ -172,6 +172,8 @@ Nous avons déjà réalisé cette étape sur notre [mini Vewlix 2.0](/projets/mi
 
 ## Carte vidéo
 
+*NB : l'appellation « carte vidéo » désigne la carte contrôleur fournie avec la dalle LCD.*
+
 \- Souder directement 2 fils sur la carte vidéo pour l'alimenter comme sur la photo ou utiliser un connecteur DC.
 
 \- Placer ensuite la carte sur son support.

@@ -308,6 +308,8 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 ## Carte vidéo
 
+*NB : l'appellation « carte vidéo » désigne la carte contrôleur fournie avec la dalle LCD.*
+
 \- Souder directement 2 fils sur la carte vidéo pour l'alimenter comme sur la photo ou utiliser un connecteur DC.
 
 \- Placer ensuite la carte sur son support.
