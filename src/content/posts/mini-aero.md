@@ -67,15 +67,41 @@ Nous tenons à remercier [**Art'Cab**](/partenaires#artcab) pour nous avoir four
 
 ---
 
-## Le Design :
+**Sommaire :**
+
+1. [Conception & Préparation](#chap-1)
+   - [Le Design](#design)
+   - [Châssis](#chassis)
+   - [Test d'assemblage](#test-assemblage)
+   - [Peinture](#peinture)
+2. [Électronique & Audio](#chap-2)
+   - [Montage du Raspberry Pi](#montage-pi)
+   - [Montage de la BAM! Board](#bam-board)
+   - [L'amplificateur PAM 8403](#ampli)
+   - [La sortie Jack](#sortie-jack)
+   - [Mini LCD I2C](#mini-lcd)
+   - [Carte vidéo](#carte-video)
+3. [Logiciel & Habillage](#chap-3)
+   - [Script Python de Frakasss](#script-frakasss)
+   - [Custom GPIO Recalbox](#custom-gpio)
+   - [Plexi fumé](#plexi)
+   - [Le panel](#panel)
+4. [Assemblage final & Résultat](#chap-4)
+   - [Assemblage final](#assemblage-final)
+   - [Résultat](#resultat)
+
+---
+
+<h2 id="chap-1">1. Conception &amp; Préparation</h2>
+
+<h3 id="design">Le Design :</h3>
 
 Nous y avons mis tout notre cœur, notre but étant de la rendre la plus fidèle possible à l'originale.
 
 ![](/images/2021/01/img02-1.JPG) ![](/images/2021/01/img03-1.JPG) ![](/images/2021/01/img04-1.JPG)
 
 ---
-
-## Châssis
+<h3 id="chassis">Châssis</h3>
 
 C'est la plus grosse pièce de la borne, elle est imprimée sur une S5 d'un seul tenant ce qui permet d'avoir une plus jolie finition, sans raccords.
 
@@ -86,8 +112,7 @@ Il existe 2 versions du châssis : une version **séparée panel/châssis** (com
 ![](/images/2021/01/img05-1.JPG) ![](/images/2021/01/img06-1.JPG) ![](/images/2021/01/img07-1.JPG)
 
 ---
-
-## Test d'assemblage
+<h3 id="test-assemblage">Test d'assemblage</h3>
 
 Avant d'aller plus loin, je dois m'assurer que tout s'emboîte parfaitement, détecter les problèmes liés aux erreurs de conception et améliorer ce qui peut l'être encore...En l'occurrence tout va bien !
 
@@ -96,8 +121,7 @@ Pas de décalages disgracieux ou d'anomalies visibles.
 ![](/images/2021/01/img08-1.JPG) ![](/images/2021/01/img09-1.JPG) ![](/images/2021/01/img10-1.JPG)
 
 ---
-
-## Peinture
+<h3 id="peinture">Peinture</h3>
 
 Après une séance de ponçage intensive, on passe les pièces à la peinture.
 J'utilise de l'apprêt, de la peinture et du vernis en bombe de qualité.
@@ -107,16 +131,16 @@ Attention à l'excédent de peinture qui risque d'empêcher certains emboîtemen
 ![](/images/2021/01/img11-1.JPG) ![](/images/2021/01/img12-1.JPG)
 
 ---
+<h2 id="chap-2">2. Électronique &amp; Audio</h2>
 
-## Montage du Raspberry Pi
+<h3 id="montage-pi">Montage du Raspberry Pi</h3>
 
 Installation du Pi et de la rallonge SD sur les supports dédiés, en profiter pour fixer le ventilateur au châssis.
 
 ![](/images/2021/01/aero-img13.JPG) ![](/images/2021/01/aero-img14.JPG)
 
 ---
-
-## Montage de la BAM! Board
+<h3 id="bam-board">Montage de la BAM! Board</h3>
 
 Installation de la BAM! Board, elle permet le câblage rapide de tous les éléments importants du bartop.
 
@@ -135,8 +159,7 @@ Installation de la BAM! Board, elle permet le câblage rapide de tous les élém
 ![](/images/2021/01/aero-img15.JPG) ![](/images/2021/01/aero-img16.JPG) ![](/images/2021/01/aero-img17.JPG) ![](/images/2021/01/aero-img18.JPG) ![](/images/2021/01/aero-img19.JPG)
 
 ---
-
-## L'amplificateur PAM 8403
+<h3 id="ampli">L'amplificateur PAM 8403</h3>
 
 Souder les fils directement sur la PCB du PAM 8403, le placer ensuite dans son logement. Les fils seront reliés dans les prochaines étapes.  
 Fixer ensuite le petit ampli à la structure avec l'écrou.
@@ -144,8 +167,7 @@ Fixer ensuite le petit ampli à la structure avec l'écrou.
 ![](/images/2021/01/aero-img20.JPG) ![](/images/2021/01/aero-img21.JPG) ![](/images/2021/01/aero-img22.JPG) ![](/images/2021/01/aero-img23.JPG) ![](/images/2021/01/aero-img24.JPG)
 
 ---
-
-## La sortie Jack
+<h3 id="sortie-jack">La sortie Jack</h3>
 
 **Principe de fonctionnement :** le signal audio part du Raspberry Pi, passe par le connecteur jack à coupure placé en façade (qui bascule automatiquement le son dans le casque et coupe les haut-parleurs dès qu'on branche une prise), puis repart vers l'amplificateur **PAM 8403**.
 
@@ -158,8 +180,7 @@ Fixer ensuite le petit ampli à la structure avec l'écrou.
 ![](/images/2021/01/aero-img25.JPG) ![](/images/2021/01/aero-img26.JPG) ![](/images/2021/01/aero-img27.JPG) ![](/images/2021/01/aero-img28.JPG) ![](/images/2021/01/aero-img29.JPG)
 
 ---
-
-## Mini LCD I2C
+<h3 id="mini-lcd">Mini LCD I2C</h3>
 
 Le petit LCD permettra d'afficher fièrement notre logo Game Makers avec une petite animation mais sa principale fonction est de donner le nom des jeux, systèmes, genre, nombre de joueurs etc etc !  
 Il est relié aux pins 2 (5v), 6 (ground), 3 (SDA), 5 (SCL) mais grâce à la BAM! Board, j'ai juste à PLUG les câbles du mini LCD à la BAM!. Il faut bien penser à régler le contraste avec la petite vis à l'arrière.
@@ -170,8 +191,7 @@ Nous avons déjà réalisé cette étape sur notre [mini Vewlix 2.0](/projets/mi
 ![](/images/2021/01/aero-img30.JPG)
 
 ---
-
-## Carte vidéo
+<h3 id="carte-video">Carte vidéo</h3>
 
 *NB : l'appellation « carte vidéo » désigne la carte contrôleur fournie avec la dalle LCD.*
 
@@ -184,8 +204,9 @@ Nous avons déjà réalisé cette étape sur notre [mini Vewlix 2.0](/projets/mi
 ![](/images/2021/01/aero-img31.JPG)
 
 ---
+<h2 id="chap-3">3. Logiciel &amp; Habillage</h2>
 
-## Script Python de Frakasss
+<h3 id="script-frakasss">Script Python de Frakasss</h3>
 
 Pour fonctionner, notre mini LCD a besoin aussi d'un script qui va chercher les informations (dans un fichier .XML) que nous souhaitons voir s'afficher sur le fronton. Pour ça, nous avons repris un script qui a été réalisé par [**CHOUM**](https://forum.recalbox.com/topic/8689/script-clcd-display-on-recalbox) du forum Recalbox, avec l'aide d'autres personnes. Il nous a servi de base pour réaliser le nôtre...
 
@@ -198,8 +219,7 @@ J'ai suivi cette procédure afin d'installer et faire fonctionner celui-ci : [>>
 Le script de **Frakasss** est téléchargeable ici : [>>>>>>ici<<<<<<](/files/Scripts-Python-Frakasss.zip) — l'archive contient les versions Aero City et Vewlix, ainsi que le script original de CHOUM ayant servi de base.
 
 ---
-
-## Custom GPIO Recalbox
+<h3 id="custom-gpio">Custom GPIO Recalbox</h3>
 
 Pour faire fonctionner le mini LCD I2C en mode GPIO=1, il est nécessaire de faire quelques modifications dans recalbox. En effet, les PINs utilisés par le mini LCD sont en conflit avec les Hot Keys... Aïe, c'est un Big Trouble !
 
@@ -210,8 +230,7 @@ Cette nouvelle fonctionnalité me permet de libérer les 2 pins indispensables a
 Voici le post en question — mk_arcade_customGPIO : [>>>>>>ici<<<<<<](https://wiki.recalbox.com/fr/tutorials/controllers/gpio/gpio-controllers)
 
 ---
-
-## Plexi fumé
+<h3 id="plexi">Plexi fumé</h3>
 
 Commander sur le net une plaque de plexi fumée sur mesure — **235 × 209 mm, épaisseur 3 mm** — elle cachera l'écran principal ainsi que le mini LCD.  
 Les couleurs sont atténuées légèrement, ce qui donne un petit effet visuel sympa et un super look à la borne !
@@ -219,8 +238,7 @@ Les couleurs sont atténuées légèrement, ce qui donne un petit effet visuel s
 ![](/images/2021/01/aero-img32.JPG) ![](/images/2021/01/aero-img33.JPG)
 
 ---
-
-## Le panel
+<h3 id="panel">Le panel</h3>
 
 Stickers réalisés sur mesure à partir des fichiers fournis par [**"ATOMIC CITY"**](https://www.facebook.com/Atomic.City/) et [**ART'CAB**](/partenaires#artcab), nous les remercions beaucoup pour ça.  
 Pose du sticker, montage des boutons puis pour finir : le câblage.
@@ -228,8 +246,9 @@ Pose du sticker, montage des boutons puis pour finir : le câblage.
 ![](/images/2021/01/aero-img34.JPG) ![](/images/2021/01/aero-img35.JPG) ![](/images/2021/01/aero-img36.JPG) ![](/images/2021/01/aero-img37.JPG) ![](/images/2021/01/aero-img38.JPG) ![](/images/2021/01/aero-img39.JPG)
 
 ---
+<h2 id="chap-4">4. Assemblage final &amp; Résultat</h2>
 
-## Assemblage final
+<h3 id="assemblage-final">Assemblage final</h3>
 
 **1. Montage de l'écran, du bezel et du panel**
 
@@ -283,8 +302,7 @@ La borne est prête !
 ![](/images/2021/01/aero-img53.JPG)
 
 ---
-
-## Résultat
+<h3 id="resultat">Résultat</h3>
 
 Je crois que c'est un de nos plus beaux projets !
 
@@ -303,11 +321,3 @@ Je crois que c'est un de nos plus beaux projets !
 ![](/images/2021/01/aero-img71.JPG) ![](/images/2021/01/aero-img72.JPG) ![](/images/2021/01/aero-img73.JPG) ![](/images/2021/01/aero-img74.JPG)
 
 ![](/images/2021/01/aero-img75.JPG) ![](/images/2021/01/aero-img76.JPG) ![](/images/2021/01/aero-img77.JPG) ![](/images/2021/01/aero-img78.JPG)
-
----
-
-## Les fichiers .STL
-
-Tu as envie de réaliser ta Mini Aero City ?
-
-<p class="gm-makerworld">BIENTÔT DISPONIBLE SUR MAKERWORLD !</p>
