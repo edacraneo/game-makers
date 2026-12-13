@@ -103,7 +103,9 @@ Nous y avons mis tout notre cœur, notre but étant de la rendre la plus fidèle
 ---
 <h3 id="chassis">Châssis</h3>
 
-C'est la plus grosse pièce de la borne, elle est imprimée sur une S5 d'un seul tenant ce qui permet d'avoir une plus jolie finition, sans raccords.
+C'est la plus grosse pièce de la borne, elle est imprimée sur une **Creality CR-10 S5** (grand plateau) d'un seul tenant ce qui permet d'avoir une plus jolie finition, sans raccords.
+
+*NB : pour les imprimantes à plateau standard (220×220 mm ou 256×256 mm), il est tout à fait possible de découper le châssis en plusieurs parties directement dans votre slicer (comme Bambu Studio ou OrcaSlicer) avant l'impression.*
 
 Il aura fallu plus de 72h en 0,12 mm, mais le résultat est plutôt satisfaisant !
 
@@ -275,13 +277,13 @@ Pose du sticker, montage des boutons puis pour finir : le câblage.
 > **⚠️ ATTENTION : L'alimentation ne doit en aucun cas être reliée au secteur durant ces opérations — du 220V circule sur les borniers et les manipulations peuvent s'avérer mortelles !**
 
 - **Câblage de la prise C14 :**
-  - Relier la **phase (L)** de la prise C14 à l'interrupteur général (à l'arrière de la borne), puis repartir de cet interrupteur jusqu'à l'entrée **L** du bornier 220V de l'alimentation.
+  - **Interrupteur KCD11 :** souder le fil de phase (**L**) venant de la prise C14 sur l'une des deux broches de l'interrupteur KCD11, puis faire partir un second fil depuis l'autre broche jusqu'à l'entrée **L** du bornier 220V de l'alimentation.
   - Relier le **neutre (N)** directement de la prise C14 à l'entrée **N** de l'alimentation (ainsi que la terre sur la borne **⏚ / FG**).
 - **Premier test hors châssis :** Une fois tous les branchements vérifiés, effectuer un test de mise sous tension **prudemment**, en laissant l'alimentation hors de la borne pour le moment (attention à ne rien toucher).
 
 **4. Finitions, audio et fermeture**
 
-- **Fixation de l'alimentation :** Si le test est concluant, débrancher le secteur, insérer l'alimentation dans son logement et la fixer avec 4 vis 2×6 mm.
+- **Fixation de l'alimentation :** Si le test est concluant, débrancher le secteur, insérer l'alimentation dans son logement et la fixer avec 4 vis M3×6 mm (ou M2,5×6 mm selon le filetage de votre modèle d'alimentation arcade).
 - **Haut-parleurs :** Assembler les pièces du support HP, fixer les deux haut-parleurs dessous, souder les 4 fils venant de l'ampli PAM 8403, puis coller le support HP sur les 2 points de fixation prévus.
 - **Carter et fronton :**
   - Coller les aimants néodyme dans les emplacements prévus sur le carter arrière et sur le corps de la borne.
