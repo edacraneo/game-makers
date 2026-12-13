@@ -274,7 +274,7 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 >
 > **ATTENTION au 220v !!**
 
-\- Vous pouvez brancher le ventilateur sur la partie 5v.
+\- Vous pouvez brancher le ventilateur sur la partie 5v (attention à ne pas le relier au 12V réservé à la carte vidéo).
 
 \- Il faudra un peu plus tard brancher le Raspberry pi sur le 5v ainsi que l'amplificateur.
 
