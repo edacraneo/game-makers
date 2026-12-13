@@ -57,13 +57,12 @@ Les fichiers .STL, les stickers, etc :
 **Présentation du projet :**
 
 Réalisation d'une Vewlix en version mini bartop.
-Nous étions tombés sur des photos d'un modèle coréen qui nous en a mis plein les yeux ! Malheureusement pour nous, ces modèles sont indisponibles pour l'EU, impossible de les commander ! Tant pis, nous allons le réaliser nous-mêmes !
-Première version du projet avec un LCD 8".
-Le but n'est pas de faire "une copie" mais de rendre un projet qui nous a beaucoup plu "accessible".
+
+Les fichiers .STL de cette V1.0 seront disponibles sur MakerWorld. Le montage est pratiquement identique à celui de notre [Mini Vewlix v2.0](/projets/mini-vewlix-v2-0/) — vous pouvez suivre le même tutoriel étape par étape, sans la partie dédiée au mini LCD ni aux sides lumineuses.
 
 ---
 
-#### Le Design :
+## Le Design
 
 Nous avons tenté de conserver les traits bien spécifiques à cette borne, en version mini bartop.
 
@@ -77,8 +76,8 @@ Le panel assez long, permet un confort total en jeu, même s'il pénalise un peu
 
 ---
 
-#### Bilan
+## Bilan
 
-Le bartop est plutôt réussi. Cependant, l'écran 8" n'est pas assez grand pour rendre homogène l'ensemble du bartop. Je ne rentre pas plus en détail dans le processus de fabrication car une nouvelle version va voir le jour avec quelques améliorations et du matériel différent ...
+Le bartop est plutôt réussi. Cependant, l'écran 8" n'est pas assez grand pour rendre homogène l'ensemble du bartop. Je ne rentre pas plus en détail dans le processus de fabrication car une nouvelle version va voir le jour avec quelques améliorations et du matériel différent ... [Voir la Mini Vewlix v2.0 →](/projets/mini-vewlix-v2-0/)
 
 ![](/images/2021/01/img11-13.JPG) ![](/images/2021/01/img12-14.JPG) ![](/images/2021/01/img13-14.JPG)
