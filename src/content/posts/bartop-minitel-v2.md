@@ -29,7 +29,7 @@ watermark: true
 <tr><td>Alimentation</td><td><img src="/images/bom/alim-meanwell-rs25.png" alt="Mean Well RS-25-5"><strong>Mean Well RS-25-5</strong> — alimentation à découpage 5V / 5A / 25W — mode secteur</td><td>1</td><td><a href="https://www.google.com/search?q=mean+well+RS-25-5+alimentation+5v" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Alimentation</td><td><img src="/images/bom/powerbank-imuto.png" alt="Power bank iMuto X6 Pro"><strong>Power bank iMuto X6 Pro</strong> ~30 000 mAh — bloc batteries, 2 sorties USB 3,5A — mode autonome</td><td>1</td><td><a href="https://www.google.com/search?q=imuto+X6+pro+power+bank+30000mah" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Alimentation</td><td><img src="/images/bom/embase-iec-c14.png" alt="Embase IEC C14"><strong>Embase secteur IEC C14</strong> — 3 broches, 10A/250V, fixation panneau 2 trous — plaque arrière</td><td>1</td><td><a href="https://www.google.com/search?q=embase+iec+c14+10a+fixation+panneau+2+trous" target="_blank" rel="noopener">Rechercher</a></td></tr>
-<tr><td>Alimentation</td><td><img src="/images/bom/cable-usb-y.png" alt="Câble USB mâle à fils dénudés"><strong>Câbles USB en Y</strong> — 2 câbles USB mâle → fils dénudés, des 2 ports power bank au sélecteur (équilibre la consommation)</td><td>1</td><td><a href="https://www.google.com/search?q=cable+usb+Y+double+alimentation" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Alimentation</td><td><img src="/images/bom/cable-usb-y.png" alt="Câble USB mâle à fils dénudés"><strong>Câble USB mâle à fils dénudés</strong> — relié à une seule sortie USB 3,5A de la power bank vers le sélecteur</td><td>1</td><td><a href="https://www.google.com/search?q=cable+usb+male+fils+denudes" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Alimentation</td><td><img src="/images/bom/fil-20awg.png" alt="Fil 20 AWG"><img src="/images/bom/gaine-thermo.png" alt="Gaine thermo rétractable"><strong>Fil 20 AWG</strong> + <strong>gaine thermo rétractable</strong></td><td>—</td><td><a href="https://www.google.com/search?q=fil+20+awg+gaine+thermo+retractable" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Interrupteurs</td><td><img src="/images/bom/interrupteur-onoffon.png" alt="Interrupteur ON-OFF-ON"><strong>Interrupteurs à bascule ON-OFF-ON</strong> — 6 broches DPDT, ~21,5×15mm, 10A — sélecteur secteur/batterie + interrupteur général</td><td>2</td><td><a href="https://www.google.com/search?q=interrupteur+bascule+on+off+on+6+broches+dpdt+10a" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Interrupteurs</td><td><img src="/images/bom/micro-switch-tactile.png" alt="Bouton tactile 12x12"><strong>Boutons tactiles 12×12×18H</strong> — DIP 4 broches, à souder — remplace les microswitchs de la télécommande écran</td><td>7</td><td><a href="https://www.google.com/search?q=bouton+tactile+12x12x18h+dip+4+broches" target="_blank" rel="noopener">Rechercher</a></td></tr>
@@ -70,38 +70,61 @@ Je me suis donc lancé dans une version autonome qui fonctionne sur secteur ET b
 
 ---
 
-#### La nouvelle structure
+**Sommaire :**
+
+1. [Structure interne & Coque](#chap-1)
+   - [La nouvelle structure](#structure)
+   - [Support bas (en bleu)](#support-bas)
+   - [Support middle (en jaune)](#support-middle)
+   - [Support haut (en vert)](#support-haut)
+   - [Support des haut-parleurs](#support-hp)
+   - [Support connectique](#support-connectique)
+   - [Le Panel](#panel)
+   - [Le Bezel](#bezel)
+   - [La @#&#42;! de vitre de protection](#vitre)
+2. [Écran, Alimentation & Finitions](#chap-2)
+   - [L'écran et sa télécommande](#ecran)
+   - [L'alim (jauge batterie 4 LEDs)](#alim)
+   - [La peinture](#peinture)
+3. [Assemblage & Câblage électrique](#chap-3)
+   - [L'assemblage](#assemblage)
+   - [Schéma électrique simple des principaux éléments](#schema)
+   - [Le câblage GPIO sur le Raspberry PI 3](#cablage-gpio)
+4. [Bilan & Vidéos](#chap-4)
+   - [Bilan](#bilan)
+   - [Vidéos](#videos)
+
+---
+
+<h2 id="chap-1">1. Structure interne &amp; Coque</h2>
+
+<h3 id="structure">La nouvelle structure</h3>
 
 La nouvelle structure est réalisée en 3 parties:
-
-#### _Support bas (en bleu) :_
+<h3 id="support-bas">Support bas (en bleu)</h3>
 
 C'est une des pièces maîtresses de la structure, les deux autres parties y sont fixées.
 Au centre j'ai placé le bloc de batteries, ventilé correctement grâce aux aérations.
 Devant, la carte de gestion d’énergie.
 
 ![](/images/2021/01/img02-5.JPG) ![](/images/2021/01/img03-4.JPG) ![](/images/2021/01/img04-3.JPG)
-
-#### _Support middle(en jaune) :_
+<h3 id="support-middle">Support middle (en jaune)</h3>
 
 Le middle repose et maintient fermement les batteries qui se trouvent en dessous.
 Il accueille aussi l'alim 5V 5A sur secteur et sur la droite la carte de split HDMI qui distribue la vidéo sur l’écran principal et sur la sortie HDMI.
 
 ![](/images/2021/01/img05-3.JPG) ![](/images/2021/01/img06-4.JPG) ![](/images/2021/01/img07-3.JPG)
-
-#### _Support haut (en vert) :_
+<h3 id="support-haut">Support haut (en vert)</h3>
 
 Sur le support haut, je fixe le RPI3 ainsi que la carte de contrôle vidéo.
 
 ![](/images/2021/01/img08-4.JPG) ![](/images/2021/01/img09-4.JPG) ![](/images/2021/01/img10-4.JPG)
-
-#### _Support des haut-parleurs :_
+<h3 id="support-hp">Support des haut-parleurs</h3>
 
 Pour assurer l'extraction de l'air, je prévois de mettre un ventilateur 5V de 40&#42;40&#42;10 au centre. A gauche et à droite, il reste pile poil la place des Haut Parleurs qui se positionneront en face de la grille d'aération de la coque.
 
 ![](/images/2021/01/img11-4.JPG) ![](/images/2021/01/img12-4.JPG) ![](/images/2021/01/img13-4.JPG)
-
-#### _Support connectique :_
+<h3 id="support-connectique">Support connectique</h3>
 
 Plutôt que de tout percer avec précision, reboucher, et poncer comme sur la version précédente, ben j'ai préféré créer une plaque arrière avec tous les trous de prêts ! Elle se fixe sur la partie arrière et est faite pour accueillir :
 \- Une prise HDMI
@@ -114,8 +137,7 @@ Avec un sticker sur mesure, ça habille bien!
 ![](/images/2021/01/img17-3.JPG) ![](/images/2021/01/img18-4.JPG)
 
 ---
-
-#### Le Panel :
+<h3 id="panel">Le Panel</h3>
 
 Pour des questions pratiques, je reviens sur mon idée de panel fixé à la partie supérieure. Le rendre solidaire de la partie inférieure me permettra de gagner quelques centimètres de fils (économie d'énergie!), et la maintenance intérieure sera plus simple.
 
@@ -125,8 +147,7 @@ Une fois imprimé, séance mastic et ponçage! C'était un peu risqué d'imprime
 ![](/images/2021/01/img21-3.JPG) ![](/images/2021/01/img22-3.JPG)
 
 ---
-
-#### _Le Bezel :_
+<h3 id="bezel">Le Bezel</h3>
 
 Une fois imprimé, séance mastic et ponçage! 
 
@@ -135,8 +156,7 @@ J'innove un peu en faisant un Bezel avec le logo S..A en triangle.
 ![](/images/2021/01/img23-3.JPG)
 
 ---
-
-#### _La @#&#42;! de vitre de protection_
+<h3 id="vitre">La @#&#42;! de vitre de protection</h3>
 
 Je redoute cette étape: le thermoformage, c'est une punition! Si je chauffe trop ça marque le plexi, si je chauffe pas assez ça risque de fissurer... J'en ai flingué une paire de vitre sur le précédent Minitel
 Je cherche une solution alternative qui m'évitera de me faire (encore plus) des cheveux blancs!
@@ -149,8 +169,9 @@ Une fois les 4 vis bien serrées, on retrouve l'aspect bombé, ça fait propre e
 ![](/images/2021/01/img24-4.JPG) ![](/images/2021/01/img25-3.JPG) ![](/images/2021/01/img26-2.JPG)
 
 ---
+<h2 id="chap-2">2. Écran, Alimentation &amp; Finitions</h2>
 
-#### _L'écran et sa télécommande_
+<h3 id="ecran">L'écran et sa télécommande</h3>
 
 Ma commande d'écrans est une histoire en soi! Après une première commande qui n'est jamais arrivée, je dois recommander, et re-patienter une vingtaine de jours pour être livré!
 Une fois les écrans arrivés, je vire tout de suite la LED qui ne sert à rien! L'énergie est précieuse et 20mA c'est toujours ça de gagné!
@@ -169,16 +190,14 @@ Je fabrique aussi une fixation pour qu'on ne voit pas les vis à l’extérieur.
 ---
 
 <a id="alim"></a>
-
-#### L'alim
+<h3 id="alim">L'alim (jauge batterie 4 LEDs)</h3>
 
 Pour suivre de près l'état de la batterie, j'ajoute 4 LEDs sur le côté. Toutes allumées, la batterie est full. Eteintes, il est temps de recharger!
 
 ![](/images/2021/01/img35-2.JPG) ![](/images/2021/01/img36-2.JPG) ![](/images/2021/01/img37-2.JPG)
 
 ---
-
-#### La peinture
+<h3 id="peinture">La peinture</h3>
 
 Pour un résultat de qualité, je fais à nouveau peindre toute la coque par un carrossier. Après quelques essais ( je suis perfectionniste, et pour le prix demandé, je n'attends pas moins que la perfection! ), le résultat est là!
 
@@ -186,8 +205,9 @@ Pour un résultat de qualité, je fais à nouveau peindre toute la coque par un 
 ![](/images/2021/01/img40-9.JPG) ![](/images/2021/01/img41-9.JPG)
 
 ---
+<h2 id="chap-3">3. Assemblage &amp; Câblage électrique</h2>
 
-#### L'assemblage
+<h3 id="assemblage">L'assemblage</h3>
 
 Dernière ligne droite: rassembler toutes les pièces! Ecran, structure, câblage, boutons, joystick, stickers...
 
@@ -196,12 +216,13 @@ Dernière ligne droite: rassembler toutes les pièces! Ecran, structure, câblag
 ![](/images/2021/01/img47-2.JPG) ![](/images/2021/01/img48-2.JPG)
 
 ---
-
-#### Schéma électrique simple des principaux éléments
+<h3 id="schema">Schéma électrique simple des principaux éléments</h3>
 
 **Dans la version sans batteries :** L'interrupteur principal gère 2 lignes simultanément, lorsque vous appuyez sur le bouton, les 2 lignes sont alimentées en même temps. J'ai séparé les composants électroniques sur deux lignes séparées dans un ordre précis car au démarrage, le Raspberry et l’écran créent un pic de consommation de courant (Ampères) qui diminue quelques instants après mais provoque durant ce laps de temps une sous alimentation, ce qui n'est pas très bon pour notre alim 5V et les appareils eux-mêmes... Certains diront que ça n'a aucun intérêt de faire ça, moi j'ai remarqué la différence au multimètre et dans le comportement général.
 
-**Dans la version avec batteries :** Un premier interrupteur gère la source, on sélectionne soit l'alimentation, soit la batterie. Le deuxième interrupteur permet le démarrage global des appareils. Dans mon schéma (ouais je sais il est moche !) on remarque que j'utilise un câble USB en "Y" qui part de 2 ports USB de la power bank jusqu'au bouton de sélection, j'ai choisi ce principe de fonctionnement pour équilibrer un peu la consommation, car notre power bank est équipée de 2 ports USB pouvant supporter jusqu'à 3,5 ampères chacun, un seul aurait été un peu limite. Je conseille aussi d'utiliser du fil de qualité ayant une section suffisante pour alimenter tout l'appareillage.
+**Dans la version avec batteries :** Un premier interrupteur gère la source, on sélectionne soit l'alimentation, soit la batterie. Le deuxième interrupteur permet le démarrage global des appareils. Dans mon schéma (ouais je sais il est moche !) on utilise une seule sortie USB 3,5A de la power bank, reliée au bouton de sélection via un câble USB mâle à fils dénudés — largement suffisant pour alimenter l'ensemble, et cela évite tout risque lié au branchement de deux sorties en parallèle. Je conseille aussi d'utiliser du fil de qualité ayant une section suffisante pour alimenter tout l'appareillage.
+
+> **⚠ Attention au 220V : ne reliez jamais l'embase C14 au secteur pendant le câblage de l'alimentation Mean Well RS-25-5.**
 
 Je conseille aussi de mettre un **filtre** à la sortie de l'ampli afin de supprimer les grésillements ou de **la ferrite**.
 
@@ -210,19 +231,19 @@ Je conseille aussi de mettre un **filtre** à la sortie de l'ampli afin de suppr
 ![](/images/2021/01/img50-2.JPG)
 
 ---
-
-#### Le câblage GPIO sur le Raspberry PI 3
+<h3 id="cablage-gpio">Le câblage GPIO sur le Raspberry PI 3</h3>
 
 Sur les GPIO du Raspberry PI 3
 
 Vous pouvez utiliser des connecteurs Dupont sur le Raspberry et des cosses côté boutons et joysticks.
-Il faut bien activer le mode GPIO sur le fichier .config de Recalbox.
+Il faut bien activer le mode GPIO dans le fichier `recalbox.conf` de Recalbox (`controllers.gpio.enabled=1`).
 
 ![](/images/2021/01/img51-2.JPG)
 
 ---
+<h2 id="chap-4">4. Bilan &amp; Vidéos</h2>
 
-#### Bilan
+<h3 id="bilan">Bilan</h3>
 
 Voilà c'est fini, je suis un peu déçu de l’autonomie qui finalement n'est que d'environ 3 heures, j'avais espéré un peu plus ! Tant pis.
 
@@ -232,8 +253,7 @@ Ce point mis à part, le résultat reste à la hauteur de mes attentes.
 ![](/images/2021/01/img56-2.JPG) ![](/images/2021/01/img57-2.JPG) ![](/images/2021/01/mini01-24.JPG)
 
 ---
-
-#### Vidéos
+<h3 id="videos">Vidéos</h3>
 
 <figure class="gm-embed"><iframe width="560" height="315" src="https://www.youtube.com/embed/ZzBUWbPvURo" frameborder="0" allowfullscreen=""></iframe></figure>
 
