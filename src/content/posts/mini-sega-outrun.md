@@ -84,7 +84,7 @@ Nous tenons à remercier **[Art'Cab](/partenaires#artcab)** pour nous avoir four
 
 **Sommaire :**
 
-1. [1. Conception & Impression 3D](#chap-1)
+1. [Conception & Impression 3D](#chap-1)
    - [Le Design](#design)
    - [La Breeze](#breeze)
    - [Vibrations au freinage](#vibrations)
@@ -92,12 +92,12 @@ Nous tenons à remercier **[Art'Cab](/partenaires#artcab)** pour nous avoir four
    - [L'impression des différentes pièces](#impression)
    - [Assemblage des pièces 3D](#assemblage)
    - [Les Stickers](#stickers)
-2. [2. Préparation & Finitions](#chap-2)
+2. [Préparation & Finitions](#chap-2)
    - [Montage à blanc](#montage-a-blanc)
    - [Ponçage et préparation](#poncage)
    - [Peinture](#peinture)
    - [Pose des stickers](#pose-stickers)
-3. [3. Électronique & Câblage](#chap-3)
+3. [Électronique & Câblage](#chap-3)
    - [Conception de 5 PCB](#pcb)
    - [Schéma électrique simplifié de la borne](#schema-borne)
    - [Schéma électrique simplifié du pédalier](#schema-pedalier)
@@ -107,7 +107,7 @@ Nous tenons à remercier **[Art'Cab](/partenaires#artcab)** pour nous avoir four
    - [Tests et réglage de l'alimentation](#tests-alim)
    - [Amplificateur audio 12v PAM 8610](#ampli)
    - [Neiman](#neiman)
-4. [4. Assemblage final & Résultat](#chap-4)
+4. [Assemblage final & Résultat](#chap-4)
    - [Les haut-parleurs](#haut-parleurs)
    - [Rétro-éclairage des compteurs](#retro-eclairage)
    - [Tableau de bord](#tableau-de-bord)
@@ -138,7 +138,8 @@ _Quelques esquisses lors de la conception :_
 ***
 
 Nous avons quelques idées pour améliorer l'expérience en jeu comme :
-<h3 id="breeze">La Breeze :</h3>
+
+<h3 id="breeze">La Breeze :</h3>
 
 Une des nouveautés que nous avons voulu absolument ajouter ! Mais c'est quoi la Breeze au fait ?
 
@@ -151,14 +152,16 @@ Une des nouveautés que nous avons voulu absolument ajouter ! Mais c'est quoi la
 ![](/images/2021/01/51T8mKkhrwL._AC_.jpg) ![](/images/2021/01/41pzLLPoN-L._AC_.jpg)
 
 ***
-<h3 id="vibrations">Vibrations au freinage :</h3>
+
+<h3 id="vibrations">Vibrations au freinage :</h3>
 
 \- Afin d'augmenter encore l'immersion ! Un moteur "petit mais costaud" assurera des vibrations lors des freinages !
 
 ![](/images/2021/01/51Cuv-YWenL._SL1001_.jpg)
 
 ***
-<h3 id="structure">La structure :</h3>
+
+<h3 id="structure">La structure :</h3>
 
 \- Elle se compose de plusieurs parties dont le "corps" est la principale pièce, la plus grosse et la plus longue à imprimer. Il aura fallu 5 jours en 0,2 mm avec un taux de remplissage à 30% !
 
@@ -172,7 +175,8 @@ _Le Corps ci-dessous :_
 ![](/images/2021/01/IMG_20201108_220858_1.jpg) ![](/images/2021/01/IMG_20201108_220906.jpg)
 
 ***
-<h3 id="impression">L'impression des différentes pièces :</h3>
+
+<h3 id="impression">L'impression des différentes pièces :</h3>
 
 \- J'utilise du PLA noir de qualité avec un remplissage de 30%, 2 épaisseurs de coque.
 
@@ -185,14 +189,16 @@ _Le Corps ci-dessous :_
 ***
 
 **&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;**
-<h3 id="assemblage">Assemblage des pièces 3D:</h3>
+
+<h3 id="assemblage">Assemblage des pièces 3D:</h3>
 
 **Un petit guide de montage a été réalisé** &gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;[**ici**](/montage-global-borne-outrun/)**&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;**
 
 **&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;&lt;&gt;**
 
 ***
-<h3 id="stickers">Les Stickers :</h3>
+
+<h3 id="stickers">Les Stickers :</h3>
 
 Nous avons réalisé et reproduit des stickers sur adobe Illustrator, avec l'aide de **Ian57**, nous avons réussi à sortir des planches de grande qualité voici quelques exemples et tests que nous avons réalisé :
 
@@ -207,7 +213,8 @@ Le but est de couvrir intégralement la borne sur les faces visibles.
 Certains stickers sont laminés afin d'être encore plus résistant.
 
 ***
-<h2 id="chap-2">2. Préparation &amp; Finitions</h2>
+
+<h2 id="chap-2">2. Préparation &amp; Finitions</h2>
 
 <h3 id="montage-a-blanc">Montage à blanc :</h3>
 
@@ -220,7 +227,8 @@ Certains stickers sont laminés afin d'être encore plus résistant.
 ![](/images/2021/01/IMG_20201213_141822.jpg) ![](/images/2021/01/IMG_20201213_141831.jpg)
 
 ***
-<h3 id="poncage">Ponçage et préparation :</h3>
+
+<h3 id="poncage">Ponçage et préparation :</h3>
 
 _La seule pièce concernée par cette étape est le "Corps", les autres pièces sont suffisamment propres pour recevoir les stickers directement._
 
@@ -238,7 +246,8 @@ _La seule pièce concernée par cette étape est le "Corps", les autres pièces 
 ![](/images/2021/01/IMG_20201118_151114.jpg) ![](/images/2021/01/IMG_20201118_174459.jpg) ![](/images/2021/01/IMG_20201118_174503.jpg)
 
 ***
-<h3 id="peinture">Peinture :</h3>
+
+<h3 id="peinture">Peinture :</h3>
 
 Après une séance de ponçage intensive, un coup d'apprêt, ponçage de nouveau, on passe les pièces à la peinture.
 
@@ -251,7 +260,8 @@ Après une séance de ponçage intensive, un coup d'apprêt, ponçage de nouveau
 ![](/images/2021/01/20201129_171751-1.jpg) ![](/images/2021/01/20201129_171846-1.jpg) ![](/images/2021/01/20201129_171920-1.jpg)
 
 ***
-<h3 id="pose-stickers">Pose des stickers :</h3>
+
+<h3 id="pose-stickers">Pose des stickers :</h3>
 
 On pose les différents stickers sur le corps de la borne **uniquement**, certains nécessitent d'être retouchés au scalpel comme ici pour réaliser les orifices du Raspberry Pi et du Neiman :
 
@@ -261,7 +271,8 @@ On pose les différents stickers sur le corps de la borne **uniquement**, certai
 Les stickers des Sides sont à mettre à la fin, lorsque la borne sera terminée afin de cacher les trous.
 
 ***
-<h2 id="chap-3">3. Électronique &amp; Câblage</h2>
+
+<h2 id="chap-3">3. Électronique &amp; Câblage</h2>
 
 <h3 id="pcb">Conception de 5 PCB :</h3>
 
@@ -307,19 +318,22 @@ C'est la PCB principale, la **Master Board** est alimentée par du 5V à travers
 ![](/images/2021/01/IMG_20201023_173841-2.jpg) ![](/images/2021/01/IMG_20201023_173846-2.jpg)
 
 ***
-<h3 id="schema-borne">Schéma électrique simplifié de la borne:</h3>
+
+<h3 id="schema-borne">Schéma électrique simplifié de la borne:</h3>
 
 Ne pas oublier que le Raspberry Pi est alimenté par la pcb **OMB** !
 
 ![](/images/2021/07/Breeze-1.png)
 
 ***
-<h3 id="schema-pedalier">Schéma électrique simplifié du pédalier :</h3>
+
+<h3 id="schema-pedalier">Schéma électrique simplifié du pédalier :</h3>
 
 ![](/images/2021/07/P-dalier.png)
 
 ***
-<h3 id="montage-pcb">Montage des PCB et divers éléments :</h3>
+
+<h3 id="montage-pcb">Montage des PCB et divers éléments :</h3>
 
 Le montage commence en fixant les différentes PCB à l'intérieur de la borne :
 
@@ -350,7 +364,8 @@ Le montage commence en fixant les différentes PCB à l'intérieur de la borne :
 ![](/images/2021/01/IMG_20201222_153802-1.jpg) ![](/images/2021/01/IMG_20201222_154524-1.jpg) ![](/images/2021/01/IMG_20201222_154530-1.jpg)
 
 ***
-<h3 id="relais-breeze">Montage et réglage du relais pour la Breeze :</h3>
+
+<h3 id="relais-breeze">Montage et réglage du relais pour la Breeze :</h3>
 
 La première étape consiste à brancher le relais sur une alimentation 5v afin de régler le timer ! Mais quel Timer ?
 
@@ -376,7 +391,8 @@ La première étape consiste à brancher le relais sur une alimentation 5v afin 
 \- Brancher ensuite un fil noir qui sera relié au - de la pcb **D-SUB IN** comme dans les photos ci-dessus.
 
 ***
-<h3 id="alimentation">L'alimentation :</h3>
+
+<h3 id="alimentation">L'alimentation :</h3>
 
 >
 >  **Attention au 220v !!**
@@ -399,7 +415,8 @@ La première étape consiste à brancher le relais sur une alimentation 5v afin 
 ![](/images/2021/01/IMG_20201226_232600.jpg) ![](/images/2021/01/IMG_20201226_232611.jpg)
 
 ***
-<h3 id="tests-alim">Tests et réglage de l'alimentation :</h3>
+
+<h3 id="tests-alim">Tests et réglage de l'alimentation :</h3>
 
 >
 >  **Attention au 220v !!**
@@ -411,7 +428,8 @@ La première étape consiste à brancher le relais sur une alimentation 5v afin 
 \- Le 12V est prédéfinie, pas de réglage à faire mais ça ne vous empêche pas de contrôler la valeur de celle-ci.
 
 ***
-<h3 id="ampli">Amplificateur audio 12v PAM 8610 :</h3>
+
+<h3 id="ampli">Amplificateur audio 12v PAM 8610 :</h3>
 
 >
 >  **Attention au 220v !!**
@@ -421,7 +439,8 @@ La première étape consiste à brancher le relais sur une alimentation 5v afin 
 ![](/images/2021/01/IMG_20201227_183340-3.jpg)
 
 ***
-<h3 id="neiman">Neiman :</h3>
+
+<h3 id="neiman">Neiman :</h3>
 
 \- Le Neiman assure le démarrage du PI, des leds et divers composants 5V de la borne, il se clips tout simplement dans son logement.
 
@@ -433,7 +452,8 @@ Le - de la pcb **OMB** va directement au 5 v de l'alimentation.
 ![](/images/2021/01/IMG_20201221_210116.jpg) ![](/images/2021/01/IMG_20201221_210120-1.jpg)
 
 ***
-<h2 id="chap-4">4. Assemblage final &amp; Résultat</h2>
+
+<h2 id="chap-4">4. Assemblage final &amp; Résultat</h2>
 
 <h3 id="haut-parleurs">Les haut-parleurs :</h3>
 
@@ -447,7 +467,8 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 ![](/images/2021/01/IMG_20201227_184916.jpg) ![](/images/2021/01/IMG_20201227_184922.jpg)
 
 ***
-<h3 id="retro-eclairage">Rétro-éclairage des compteurs :</h3>
+
+<h3 id="retro-eclairage">Rétro-éclairage des compteurs :</h3>
 
 \- Le rétro éclairage des compteurs est assuré par 2 leds 5v.
 
@@ -464,7 +485,8 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 ![](/images/2021/01/IMG_20201226_164947-2.jpg) ![](/images/2021/01/IMG_20201226_165417.jpg)
 
 ***
-<h3 id="tableau-de-bord">Tableau de bord :</h3>
+
+<h3 id="tableau-de-bord">Tableau de bord :</h3>
 
 \- Poser le sticker sur le tableau de bord
 
@@ -501,7 +523,8 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 ![](/images/2021/01/IMG_20201226_233552.jpg) ![](/images/2021/01/IMG_20201226_233603.jpg)
 
 ***
-<h3 id="bezel">Bezel :</h3>
+
+<h3 id="bezel">Bezel :</h3>
 
 \- Placer le LCD 9.7 pouces dans le bezel.
 
@@ -526,7 +549,8 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 ![](/images/2021/01/IMG_20201228_213116.jpg)
 
 ***
-<h3 id="topper">Topper :</h3>
+
+<h3 id="topper">Topper :</h3>
 
 \- Placer et coller le ruban LED à l'intérieur du Topper, retirer au préalable la gaine qui protège les fils et couper la prise USB à ras.
 
@@ -556,7 +580,8 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 ![](/images/2021/01/IMG_20201228_213259.jpg) ![](/images/2021/01/IMG_20201228_213440.jpg) ![](/images/2021/01/IMG_20201228_213618.jpg)
 
 ***
-<h3 id="pedalier">Pédalier :</h3>
+
+<h3 id="pedalier">Pédalier :</h3>
 
 \- Retirer les 8 patins en caoutchouc des pédales puis les insérer dans les 8 orifices de la partie inférieure du pédalier.; vous pouvez utiliser un point de colle afin qu'ils ne bougent plus.
 
@@ -627,7 +652,8 @@ Une fois les tests concluants, vous pouvez fermer le boîtier avec des vis 2x6mm
 ![](/images/2021/01/IMG_20210101_175609-1.jpg) ![](/images/2021/01/IMG_20210101_175614-1.jpg) ![](/images/2021/01/IMG_20210101_175605-1.jpg)
 
 ***
-<h3 id="cable-rs232">⚠️ Attention : le câble RS 232 doit être DROIT !</h3>
+
+<h3 id="cable-rs232">⚠️ Attention : le câble RS 232 doit être DROIT !</h3>
 
 > **Vous devez ABSOLUMENT utiliser un câble DB9 (RS232) de type "DROIT" — c'est-à-dire un câble où chaque pin est relié au pin de même numéro de l'autre côté (le 1 au 1, le 2 au 2, etc.).**
 > **Un câble "CROISÉ" (aussi appelé null-modem) inverse des pins entre les deux extrémités (TX/RX et masse) : il risque d'endommager votre Raspberry Pi !**
@@ -640,7 +666,8 @@ Câble droit — pins reliés 1 à 1 : OK !
 ![](/images/2021/01/cable.gif)
 
 ***
-<h3 id="resultat">Résultat :</h3>
+
+<h3 id="resultat">Résultat :</h3>
 
 Les proportions et la jouabilité sont plutôt bonnes ! La Breeze souffle sans être trop, les vibrations sont sympa même si j'avoue ne pas freiner beaucoup !
 Le pédalier est plutôt agréable si l'on se positionne bien au-dessus.
@@ -663,7 +690,8 @@ Cette petite borne est une réussite, elle est toute aussi jolie qu'agréable à
 ![](/images/2021/01/IMG_20210108_215634.jpg) ![](/images/2021/01/IMG_20210108_215637.jpg)
 
 ***
-<h3 id="video">Vidéo réalisée lors de nos essais :</h3>
+
+<h3 id="video">Vidéo réalisée lors de nos essais :</h3>
 
 <figure class="gm-embed"><iframe width="356" height="200" src="https://www.youtube.com/embed/5enJmUk8rP4?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></figure>
 
