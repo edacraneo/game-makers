@@ -41,6 +41,10 @@ watermark: true
 > **À noter :** ce projet a été réalisé et testé avec un Raspberry Pi 2 ou 3 — les versions supérieures (Pi 4, Pi 5…) n'ont pas été testées.
 
 
+Les fichiers .STL, gabarits de découpe, etc :
+
+<p class="gm-makerworld">BIENTÔT DISPONIBLE SUR MAKERWORLD !</p>
+
 **Présentation**
 
 La Neo Geo....c'est LA console mythique que tout le monde a rêvé un jour d'avoir dans son salon ! Une réédition plutôt ratée a été réalisée il y a quelques années avec un concept plutôt sympa : Une console portable que l'on peut insérer dans un boitier quasiment identique à celui d'origine, pour jouer sur sa TV avec des sticks !
@@ -52,15 +56,37 @@ Tout n'est pas négatif dans cette histoire car des petits malins ont eu l'idée
 
 ---
 
-#### Projet
+**Sommaire :**
+
+1. [Le projet & Préparation du boîtier](#chap-1)
+   - [Projet](#projet)
+   - [La chaleur](#chaleur)
+   - [Les pièces 3D](#pieces-3d)
+   - [Les orifices](#orifices)
+2. [Modifications internes & Refroidissement](#chap-2)
+   - [Raspberry Pi et câble USB](#pi-usb)
+   - [La ventilation](#ventilation)
+   - [Câble d'alimentation](#cable-alim)
+   - [Port RJ45](#rj45)
+3. [Assemblage & Alimentation](#chap-3)
+   - [Montage des éléments](#montage)
+   - [L'alimentation](#alimentation)
+   - [Bonus Power ON/OFF](#bonus-power)
+4. [Tests & Résultat](#chap-4)
+   - [Le résultat](#resultat)
+
+---
+
+<h2 id="chap-1">1. Le projet &amp; Préparation du boîtier</h2>
+
+<h3 id="projet">Projet</h3>
 
 Il existe un 'MOD' simple de la Neo Geo X qui consiste à se servir du boîtier afin d'y intégrer un Raspberry PI. Il suffit simplement d'acheter un câble qui permet de relier le PI à la connectique d'origine de la console, sans modifier quoi que ce soit, le TOP quoi!
 
 Sauf qu'en réalité, on se heurte rapidement à quelques complications :
 
 ---
-
-#### La chaleur
+<h3 id="chaleur">La chaleur</h3>
 
 Le Raspberry pi ne dispose que de très peu de place, il est enfermé dans le boitier sans aérations, l'air ne circule pas, ce qui provoque rapidement des problèmes de surchauffe. Certains utilisent un ventilateur directement positionné au-dessus du processeur, mais l'air brassé reste chaude...
 
@@ -83,16 +109,14 @@ Pour profiter du NetPlay, on nous conseille d'être connecté 'par câble', le w
 Bref, il est temps d'optimiser tout ça ! **Je vais donc tout faire pour essayer de corriger ces problèmes !**
 
 ---
-
-#### Les pièces 3D
+<h3 id="pieces-3d">Les pièces 3D</h3>
 
 J'ai donc conçu de nouvelles pièces qui vont s'intégrer à la console afin d'améliorer la circulation de l'air à l'intérieur du boîtier et de fixer le Raspberry correctement.
 
 ![](/images/2021/01/img03-13.JPG) ![](/images/2021/01/img04-11.JPG)
 
 ---
-
-#### Les orifices
+<h3 id="orifices">Les orifices</h3>
 
 La première étape consiste à faire des 'trous' dans le boitier pour y intégrer le système de ventilation et de maintien du Raspberry. Pour ça, il faut commencer par démonter le boitier en retirant toutes les vis qui se trouvent en dessous, il sera nécessaire de retirer les patins pour trouver celles qui se cachent en dessous.
 Il faut ensuite prendre les gabarits que j'ai réalisés et les positionner correctement comme sur les photos, ils vont m'aider à créer des orifices sur mesure, ainsi, les pièces entreront parfaitement.
@@ -108,11 +132,12 @@ Une fois que tout est collé, on peut glisser les 4 clips autour des cylindres s
 ![](/images/2021/01/img11-12.JPG) ![](/images/2021/01/img12-13.JPG)
 
 ---
+<h2 id="chap-2">2. Modifications internes &amp; Refroidissement</h2>
 
-#### Raspberry Pi et câble USB
+<h3 id="pi-usb">Raspberry Pi et câble USB</h3>
 
 Je vais commencer par corriger le problème du port USB et du câble qui prend trop de place.
-Pour ça, je vais créer un câble qui sera soudé directement sur les pins d'un des ports USB sous le Raspberry, l'autre extrémité sera soudé sur un connecteur micro SD femelle, je pourrais donc positionner le PI le plus haut possible dans le boitier car plus rien ne gênera à l'extrémité.
+Pour ça, je vais créer un câble qui sera soudé directement sur les pins d'un des ports USB sous le Raspberry, l'autre extrémité sera soudé sur un connecteur micro USB femelle, je pourrais donc positionner le PI le plus haut possible dans le boitier car plus rien ne gênera à l'extrémité.
 
 Ce câble a pour fonction de récupérer les ports USB du boitier (dans lesquels seront pluggés les joysticks USB) jusqu'au Raspberry.
 
@@ -123,8 +148,7 @@ Ce câble a pour fonction de récupérer les ports USB du boitier (dans lesquels
 ![](/images/2021/01/img17-12.JPG) ![](/images/2021/01/img18-12.JPG)
 
 ---
-
-#### La ventilation
+<h3 id="ventilation">La ventilation</h3>
 
 Pour faire circuler l'air à l'intérieur de la console, rien de mieux qu'un ventilateur !
 Je soude et tire 2 fils qui partent du + et du - de la carte USB du boîtier en suivant les contours, comme le câblage d'origine, pour arriver jusqu'à l'angle en haut à droite de la coque inférieure.
@@ -140,8 +164,7 @@ Je dois maintenant régler le flux d'air du ventilo, pour ça, je branche une al
 ![](/images/2021/01/img25-11.JPG) ![](/images/2021/01/img27-9.JPG)
 
 ---
-
-#### Câble d\`'alimentation
+<h3 id="cable-alim">Câble d'alimentation</h3>
 
 J'ai précisé un peu plus haut que la tension aux bornes du Raspberry n'était pas de 5v mais de 4,80v, certainement à cause des pertes dues à la qualité et au nombre de brins des 2 câbles. Il est donc nécessaire d'adopter une autre méthode.
 Le connecteur jack d'origine destiné à la sortie vidéo ne me servira à rien, je décide donc de le supprimer pour laisser la place au câble d'alimentation destiné à alimenter le Raspberry.
@@ -149,8 +172,7 @@ Le connecteur jack d'origine destiné à la sortie vidéo ne me servira à rien,
 Je soude et tire une seconde ligne qui part du + et du - de la carte USB du boîtier (comme pour le ventilateur), sauf que j'utilise du câble de qualité de 20 AWG avec, à son extrémité, un connecteur micro USB, il servira uniquement à alimenter le Raspberry.
 
 ---
-
-#### Port RJ45
+<h3 id="rj45">Port RJ45</h3>
 
 Pour intégrer un port RJ45 à la console, je découpe proprement un rectangle dans la coque, aux dimensions légèrement inférieures au port RJ45 du Raspberry puis je perce un trou bien centré de 5,5mm, à l'arrière.
 Je prends et coupe ma rallonge RJ45 de façon à garder une dizaine de cm de longueur, je passe le câble dans le trou et dénude celui-ci afin de rendre visibles les fils qui sont à l'intérieur.
@@ -158,7 +180,7 @@ Je prends et coupe ma rallonge RJ45 de façon à garder une dizaine de cm de lon
 ![](/images/2021/01/img28-9.JPG) ![](/images/2021/01/img29-9.JPG) ![](/images/2021/01/img30-10.JPG)
 ![](/images/2021/01/img31-10.JPG) ![](/images/2021/01/img32-10.JPG)
 
-Je prends ensuite un connecteur RJ45 à sertir, plug les fils en respectant l'ordre des couleurs puis sertir le connecteur.
+Je prends ensuite un connecteur RJ45 à sertir, plug les fils en respectant l'ordre des couleurs de la norme standard T568B puis sertir le connecteur.
 Je plug ensuite mon câble RJ45 au Raspberry pi.
 
 ![](/images/2021/01/img33-9.JPG) ![](/images/2021/01/img34-10.JPG) ![](/images/2021/01/img35-8.JPG)
@@ -168,13 +190,14 @@ Je plug ensuite mon câble RJ45 au Raspberry pi.
 ![](/images/2021/01/img42-8.JPG) ![](/images/2021/01/img43-8.JPG) ![](/images/2021/01/img44-8.JPG)
 
 ---
+<h2 id="chap-3">3. Assemblage &amp; Alimentation</h2>
 
-**Montage des éléments**
+<h3 id="montage">Montage des éléments</h3>
 
-Je plug le câble micro sd destiné à l'alimentation sur le Raspberry et je fixe celui-ci, sur les 4 plots de fixation avec des vis 6X2mm.
+Je plug le câble micro USB destiné à l'alimentation sur le Raspberry et je fixe celui-ci, sur les 4 plots de fixation avec des vis 6X2mm.
 J'emboîte les coques inférieures et supérieures ensemble en faisant attention de ne pas pincer les différents câbles et je remets les vis.
 
-Je plug le câble micro sd 'femelle' (celui qui est soudé au Raspberry) dans celui de la console 'mâle'.
+Je plug le câble micro USB 'femelle' (celui qui est soudé au Raspberry) dans celui de la console 'mâle'.
 Je plug ensuite le câble HDMI &lt;=&gt; mini HDMI entre le Pi et la console.
 
 Je pose et fixe mon ventilateur sur le support avec 4 vis courtes et je rentre, en poussant avec une pince, le surplus de fil dans le trou.
@@ -186,10 +209,9 @@ Voilà, tout est en place, la console est prête !
 ![](/images/2021/01/img50-7.JPG) ![](/images/2021/01/img51-7.JPG)
 
 ---
+<h3 id="alimentation">L'alimentation</h3>
 
-#### L'alimentation
-
-Je prends mon alimentation de qualité et je coupe le connecteur micro sd à l'extrémité.
+Je prends mon alimentation de qualité et je coupe le connecteur micro USB à l'extrémité.
 Je dénude les fils et les soude en respectant les polarités sur mon connecteur DC 4 X 1,7mm.
 
 Mon alim est prête elle aussi, c'est le moment de réaliser quelques tests !
@@ -197,13 +219,12 @@ Mon alim est prête elle aussi, c'est le moment de réaliser quelques tests !
 ![](/images/2021/01/img52-6.JPG) ![](/images/2021/01/img53-6.JPG)
 
 ---
-
-#### 'BONUS' Power OFF-ON
+<h3 id="bonus-power">Bonus Power ON/OFF</h3>
 
 Après une longue nuit courte de sommeil, une idée me vint à l'esprit : Exploiter le bouton MENU pour allumer ou éteindre la console.
 Un peu de réflexion ... et je conçois un support qui s'emboîte dans le support de fixation du Raspberry, (patte en bas à droite). Il contient un microswitch positionné juste en dessous l'axe contrôlé par le bouton menu, sur lequel j'ai soudé 2 fils reliés aux GPIO 3 et Ground du Pi.
 
-Je vais maintenant dans le .conf de ma Recalbox afin d'activer le script permettant le power OFF et ON.
+Je vais maintenant dans le `recalbox.conf` de ma Recalbox afin d'activer le script permettant le power OFF et ON : `system.power.switch=PIN356ONOFFRESET`.
 Lorsque l'on presse ce bouton, la console s'allume ou s'éteint, c'est plutôt pratique !
 
 ![](/images/2021/01/img54-4.JPG) ![](/images/2021/01/img55-6.JPG) ![](/images/2021/01/img56-6.JPG)
@@ -214,10 +235,11 @@ Lorsque l'on presse ce bouton, la console s'allume ou s'éteint, c'est plutôt p
 ![](/images/2021/01/img64-4.JPG) ![](/images/2021/01/img65-4.JPG) ![](/images/2021/01/img66-4.JPG)
 
 ---
+<h2 id="chap-4">4. Tests &amp; Résultat</h2>
 
-#### Le résultat
+<h3 id="resultat">Le résultat</h3>
 
-Je branche mon alimentation, j'appuie sur 'ON', le ventilateur tourne, le Raspberry fonctionne, je vois le logo Recalbox apparaître sur ma TV. J'arrive à naviguer dans les menus, donc mon câble USB &lt;=&gt; micro sd fait maison fonctionne !
+Je branche mon alimentation, j'appuie sur 'ON', le ventilateur tourne, le Raspberry fonctionne, je vois le logo Recalbox apparaître sur ma TV. J'arrive à naviguer dans les menus, donc mon câble USB &lt;=&gt; micro USB fait maison fonctionne !
 La température interne est de 46°c, l'éclair de sous-alimentation a disparu, le pi est donc parfaitement alimenté ! (contrôlé à 5,10v). Je plug ensuite mon câble RJ45, parfait j'ai bien le net !
 
 ![](/images/2021/01/img68-3.JPG) ![](/images/2021/01/img69-3.JPG) ![](/images/2021/01/img70-3.JPG)
