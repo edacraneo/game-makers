@@ -18,7 +18,7 @@ watermark: true
 
 ---
 
-## Genèse :
+## Genèse
 
 Après avoir mené à terme différents projets longs et ambitieux, nous avons constaté lors du montage, que certaines étapes étaient coûteuses en temps et pouvaient être simplifiées !
 Nous nous sommes focalisés sur les différentes phases qui entourent le Raspberry Pi et constatons que certaines sont assez chronophages comme :
@@ -31,9 +31,18 @@ Nous nous sommes focalisés sur les différentes phases qui entourent le Raspber
 
 Nous avons ensuite cherché un moyen de simplifier au maximum toutes ces étapes, une solution nous est alors parue évidente...
 
+**Sommaire :**
 
+1. [Présentation du projet](#presentation)
+2. [La BAM! Board V3.1](#bam-board)
+3. [Caractéristiques](#caracteristiques)
+4. [Isolateur de boucle de masse (GLI) intégré](#isolateur)
+5. [Montage](#montage)
+6. [Où la faire fabriquer ?](#fabrication)
 
-**Présentation du projet :**
+---
+
+<h2 id="presentation">Présentation du projet</h2>
 
 **"PCB"** signifie Printed Circuit Board, en Français un circuit imprimé ! C'est le meilleur choix selon nous pour simplifier un peu plus la fabrication de nos bartops.
 Pour ça nous avons réfléchi et posé nos idées, nous en avons gardé certaines, jeté d'autres.... puis nous avons rédigé un cahier des charges en respectant ces maîtres mots : **simple, pratique, rapide**.
@@ -45,9 +54,9 @@ Maisss concrètement, il fait quoi ce **PCB** !?
 
 ![](/images/2021/01/img02-2.JPG) ![](/images/2021/01/img03-2.JPG) ![](/images/2021/01/img04-2.JPG)
 
-#### La BAM! Board V3.1 :
+<h2 id="bam-board">La BAM! Board V3.1</h2>
 
-Cette petite carte est avant tout **pratique**, elle permet un câblage **simple** et **rapide**. Elle est spécifique à **Recalbox©** et se **"BAM !**" (plug) directement sur les ports GPIO du raspberry PI (modèle 1,2,3 et 4).
+Cette petite carte est avant tout **pratique**, elle permet un câblage **simple** et **rapide**. Elle est spécifique à **Recalbox©** et se **"BAM !**" (plug) directement sur les ports GPIO du raspberry PI (modèles 2 et 3, connecteur GPIO 40 broches).
 
 > **À noter :** ce projet a été réalisé et testé avec un Raspberry Pi 2 ou 3 — les versions supérieures (Pi 4, Pi 5…) n'ont pas été testées.
 
@@ -83,9 +92,9 @@ Vous l'aurez compris, notre **BAM! Board** est avant tout pratique, permet un c�
 
 ---
 
-#### Caractéristiques :
+<h2 id="caracteristiques">Caractéristiques</h2>
 
-Carte spécifique à **Recalbox©**, qui se branche sur les ports GPIO d'un Raspberry Pi modèle (1,2,3,4), vous devez activer l'option GPIO=1 dans le fichier .conf disponible dans **Recalbox©**.
+Carte spécifique à **Recalbox©**, qui se branche sur les ports GPIO d'un Raspberry Pi modèles 2 et 3 (connecteur GPIO 40 broches), vous devez activer l'option GPIO=1 dans le fichier .conf disponible dans **Recalbox©**.
 
 \- 18 câbles doubles avec connecteurs rapides type JST pour les boutons (**non fournis**).
 \- 2 jumpers (**non fournis**). (**Ne pas laisser les jumpers sur la carte si vous n'utilisez pas les sorties LED et FAN**).
@@ -99,7 +108,7 @@ Carte spécifique à **Recalbox©**, qui se branche sur les ports GPIO d'un Rasp
 
 ---
 
-#### Isolateur de boucle de masse (GLI) intégré :
+<h2 id="isolateur">Isolateur de boucle de masse (GLI) intégré</h2>
 
 Le son analogique des raspberry Pi n'a pas très bonne réputation, des parasites perturbent la qualité du signal et on se retrouve souvent avec un bourdonnement désagréable. Certains de ces parasites sont dus à l'effet boucle de masse qui prend effet lorsque l'on branche le Raspberry Pi et l'amplificateur sur la même alimentation.
 
@@ -107,7 +116,7 @@ Pour résoudre ce problème, nous avons réalisé notre propre **"Isolateur de b
 
 ---
 
-#### Montage :
+<h2 id="montage">Montage</h2>
 
 Voici quelques exemples de montages réalisés avec :
 
@@ -118,11 +127,13 @@ Voici quelques exemples de montages réalisés avec :
 
 **\- Notre BAM! Board V3.0 :** (prototype sans perforations)
 
+*(Le câblage de la V3.1 est strictement identique à celui de la V3.0 ci-dessous.)*
+
 ![](/images/2021/01/img23-2.JPG) ![](/images/2021/01/img24-3.JPG) ![](/images/2021/01/img25-2.JPG)
 
 ---
 
-#### Où la faire fabriquer ? :
+<h2 id="fabrication">Où la faire fabriquer ?</h2>
 
 La **BAM! Board** sera présentée sur **JLCPCB** : vous pourrez la faire fabriquer vous-même en passant commande directement auprès de leur service de fabrication — aucun composant n'est fourni (câbles JST, jumpers…).
 
