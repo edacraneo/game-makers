@@ -27,6 +27,7 @@ Sans eux, nous ne serions pas là :
 <div>Atomic City</div>
 <div>Créateur de fichiers graphiques arcade haute qualité — ses visuels nous ont permis de réaliser nos stickers et habillages sur mesure.</div>
 </div>
+<div><img class="gm-partner-logo" src="/logo/atomiccity.png" alt="Atomic City" /></div>
 </a>
 </figure>
 
