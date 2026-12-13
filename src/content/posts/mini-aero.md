@@ -164,7 +164,7 @@ Le petit LCD permettra d'afficher fièrement notre logo Game Makers avec une pet
 Il est relié aux pins 2 (5v), 6 (ground), 3 (SDA), 5 (SCL) mais grâce à la BAM! Board, j'ai juste à PLUG les câbles du mini LCD à la BAM!. Il faut bien penser à régler le contraste avec la petite vis à l'arrière.
 
 Pour fixer celui-ci à la pièce imprimée : 2 vis 2X6mm.  
-Nous avons déjà réalisé cette étape sur notre mini Vewlix 2.0.
+Nous avons déjà réalisé cette étape sur notre [mini Vewlix 2.0](/projets/mini-vewlix-v2-0/).
 
 ![](/images/2021/01/aero-img30.JPG)
 
