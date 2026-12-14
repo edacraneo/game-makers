@@ -50,6 +50,8 @@ watermark: true
 
 Les fichiers .STL, les stickers, etc :
 
+Pour vous concevoir un Bartop Minitel sur mesure, toutes les pièces modulaires imprimables en 3D sont détaillées dans notre [Kit Minitel →](/projets/kit-minitel/).
+
 <p class="gm-makerworld">BIENTÔT DISPONIBLE SUR MAKERWORLD !</p>
 
 ---

@@ -17,7 +17,9 @@ visible: true
 
 Nous avons conçu un ensemble complet de pièces modulaires imprimables en 3D pour transformer un Minitel 1B (La Radiotechnique) en bartop arcade, sans avoir à bricoler des fixations internes hasardeuses. Chaque pièce possède un rôle précis et plusieurs variantes (alimentation, connectique arrière, panel) selon votre configuration.
 
-> **🧩 Les fichiers .STL de tous ces modules : BIENTÔT DISPONIBLE SUR MAKERWORLD !**
+Les fichiers .STL de tous ces modules :
+
+<p class="gm-makerworld">BIENTÔT DISPONIBLE SUR MAKERWORLD !</p>
 
 Pour voir l'assemblage complet étape par étape, consultez également nos tutoriels dédiés : [Bartop Minitel (v2) →](/projets/bartop-minitel-v2/) et [Bartop Minitel (v1) →](/projets/bartop-minitel-v1/).
 
