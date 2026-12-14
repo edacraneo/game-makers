@@ -18,11 +18,11 @@ watermark: false
 
 ---
 
-**WDK, la deuxième**
+## Une WDK pour mon meilleur pote
 
 Soirée arcade pour montrer la bestiole à mon meilleur pote. Et quelques minutes après :
  _\- Alors ça te plaît?_
-_\- Ben j'en veux une?_
+_\- Ben j'en veux une !_
 _\- Ok!_
 
 
@@ -33,7 +33,7 @@ Super Beau-père, un panel Siouplay Merci !
 
 Et maintenant il faut bosser, je veux un travail de qualité.
 Pac-Led, Ledblinky, boutons multicolores...
-Paramétrage (là je me suis amusé: mon pote m'a ramené un PC HP sur lequel rien n'était compatible... J'en ai passé des heures à contourner tous les problèmes!
+Paramétrage (là je me suis amusé: mon pote m'a ramené un PC HP sur lequel rien n'était compatible... J'en ai passé des heures à contourner tous les problèmes !)
 Mais enfin, elle est prête !
 
 
