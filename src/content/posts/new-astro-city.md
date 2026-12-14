@@ -18,12 +18,16 @@ watermark: false
 
 ---
 
-### Specs Techniques									 Ecran : Toshiba 29" Platine : NANAO Carte Mère : slot MVS et 161-en-1
+## Specs Techniques
 
-La Reine des Japonaises
+- **Écran :** Toshiba 29"
+- **Platine :** NANAO
+- **Carte Mère :** Slot MVS et cartouche 161-en-1
 
-Étant entièrement satisfait par ma Blast City.. je décide donc de goûter à la Reine des Japonaises, la NAC...
-Écran TOSHIBA platine NANAO... à pleurer..tellement c'est beau.
+## La Reine des Japonaises
+
+Étant entièrement satisfait par ma Blast City... je décide donc de goûter à la Reine des Japonaises, la NAC...
+Écran TOSHIBA platine NANAO... à pleurer... tellement c'est beau.
 
 
 Je l'équipe d'un slot MVS et d'une 161 en 1 qui est vraiment une des meilleures cartes de ce type.
