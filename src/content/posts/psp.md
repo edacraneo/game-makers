@@ -37,6 +37,12 @@ watermark: true
 
 
 
+Les fichiers .STL (adaptés PS1 SCPH-1001), etc :
+
+<p class="gm-makerworld">BIENTÔT DISPONIBLE SUR MAKERWORLD !</p>
+
+---
+
 **Présentation**
 
 Lors d'une expédition à la déchèterie, je suis tombé sur l'un des premiers modèles de Playstation (SCPH-1001) dans un sale état. Triste fin pour cette console...?
@@ -49,7 +55,36 @@ En somme, un petit projet simple et rapide !
 
 ---
 
-#### Projet à la Frakasss
+**Sommaire :**
+
+1. [Cahier des charges &amp; Préparation](#chap-1)
+   - [Projet à la Frakasss](#projet-frakasss)
+   - [/!/ Erreur /!/](#erreur)
+   - [/!/ Fatal Error /!/](#fatal-error)
+   - [[i] Reboot [i]](#reboot)
+   - [La base du MOD : le Kit](#base-mod-kit)
+   - [Préparation de la coque](#preparation-coque)
+   - [Les pièces imprimées en 3D](#pieces-3d)
+2. [Boutons &amp; Contrôles en façade](#chap-2)
+   - [Le bouton Open](#bouton-open)
+   - [Le bouton Power](#bouton-power)
+   - [Le bouton Reset](#bouton-reset)
+   - [Mise en place](#mise-en-place)
+3. [Électronique, Ventilation &amp; Câblage](#chap-3)
+   - [Raspberry Pi et câblage](#raspberry-cablage)
+   - [PCB d'alimentation](#pcb-alimentation)
+   - [LED et interrupteur du carter](#led-interrupteur)
+   - [Fixer les supports amovibles](#supports-amovibles)
+   - [Les slots pour les manettes](#slots-manettes)
+   - [Colliers de serrage](#colliers-serrage)
+4. [Résultat](#chap-4)
+   - [Le résultat](#resultat)
+
+---
+
+<h2 id="chap-1">1. Cahier des charges &amp; Préparation</h2>
+
+<h3 id="projet-frakasss">Projet à la Frakasss</h3>
 
 **/!/ Erreur /!/**
 
@@ -57,8 +92,7 @@ J'ai oublié que réaliser un projet pour Frakasss, c'est se tirer une balle dan
 Frakasss n'aime pas trop l'aspect général de la console avec le kit tout fait... Il souhaite le même aspect que la vraie, avec les ports USB camouflés dans des prises similaires aux prises des manettes PS1 et que la façade reprenne les trous des cartes mémoires.
 
 J'essaie vaguement de le raisonner, sachant parfaitement que c'est peine perdue... Après tout il n'a pas tout à fait tort, ça fera sympa une belle façade comme sur la vraie. Et puis refaire quelques modifs sur un projet existant ne me coutera pas trop de temps; le projet reste simple.
-
-#### /!/ Erreur /!/
+<h3 id="erreur">/!/ Erreur /!/</h3>
 
 Et le voila qui rallonge la liste...
 
@@ -68,13 +102,11 @@ _Je sais pas, pour faire comme l'originale. Et dans le capot qui s'ouvrira, tu p
 Mais... Aucun des projets de reconditionnement de PS1 que j'ai vu n'a gardé la fonctionnalité du capot!
 _J'ai confiance, surprend moi!_
 Fait chier... C'est plus du tout un projet simple ça...
-
-#### /!/ Fatal Error /!/
+<h3 id="fatal-error">/!/ Fatal Error /!/</h3>
 
 Après les premiers tests d'impression, je me rends compte que les pièces 3D proposées dans le kit ne sont pas compatibles avec ma version de PS1 (SCPH-1001)...
 Je suis fait comme un rat.
-
-#### \[i\] Reboot \[i\]
+<h3 id="reboot">[i] Reboot [i]</h3>
 
 Du coup, nous avons essayé d'améliorer le concept initial :
 
@@ -83,8 +115,7 @@ Du coup, nous avons essayé d'améliorer le concept initial :
 \- on essaie de se rapprocher au plus près de l'esthétique de la facade de la PS1 (slots cartes mémoires et prises manettes originales)
 
 ---
-
-#### La base du MOD: le Kit
+<h3 id="base-mod-kit">La base du MOD : le Kit</h3>
 
 En 3 commandes sur Internet, j'ai tout ce qu'il me faut: le kit complet de composants, la rallonge double USB et le Raspberry PI3B+. Voici le contenu du kit :
 
@@ -110,8 +141,7 @@ En 3 commandes sur Internet, j'ai tout ce qu'il me faut: le kit complet de compo
 ![](/images/2021/01/img03-12.JPG) ![](/images/2021/01/img04-10.JPG) ![](/images/2021/01/img05-10.JPG)
 
 ---
-
-#### Préparation de la coque
+<h3 id="preparation-coque">Préparation de la coque</h3>
 
 Je vide la console complètement, et je coupe la patte du côté droit (cf Photo).
 
@@ -125,8 +155,7 @@ Dans ce qui reste des pattes, je perce des trous avec un forêt de 2mm.
 ![](/images/2021/01/img13-12.JPG) ![](/images/2021/01/img14-11.JPG) ![](/images/2021/01/img15-11.JPG)
 
 ---
-
-#### Les pièces imprimées en 3D
+<h3 id="pieces-3d">Les pièces imprimées en 3D</h3>
 
 Je conçois un nouvel ensemble de pièces 3D qui s'adapte parfaitement à la SCPH-1001.
 J'en profite pour apporter quelques améliorations surtout au niveau des fixations que je trouve un peu limite. 
@@ -148,25 +177,22 @@ j'ai rogné légèrement le bas du gros bloc USB de la rallonge double afin qu'i
 ![](/images/2021/01/img21-10.JPG) ![](/images/2021/01/img22-10.JPG)
 
 ---
+<h2 id="chap-2">2. Boutons &amp; Contrôles en façade</h2>
 
-#### Les boutons
 
-**Le bouton Open**
+<h3 id="bouton-open">Le bouton Open</h3>
 
 Il conserve sa fonction et le mécanisme d'origine. Je n'ai rien à faire de ce côté là.
-
-#### Le bouton Power
+<h3 id="bouton-power">Le bouton Power</h3>
 
 Le montage est simple : le bouton rouge va au centre du support, la LED va devant et le condensateur va derrière.
-Je soude les différents éléments en faisant attention à la polarité de la LED \[Grande patte : +\]. Pas de polarité pour le condo.
+Je soude les différents éléments en faisant attention à la polarité de la LED \[Grande patte : +\]. Vérifiez le type de condensateur : s'il est électrolytique (cylindrique), respectez sa polarité (bande `-` sur le côté) ; s'il est céramique, il n'est pas polarisé.
 Rien de plus simple en suivant les [instructions vidéos](https://www.youtube.com/watch?v=6eOFiuv2PGQ&t=1232s) du fournisseur.
-
-#### Le bouton Reset
+<h3 id="bouton-reset">Le bouton Reset</h3>
 
 Sur le support du bouton power, il y a un second emplacement pour le microswitch. Je l'installe, et je soude deux fils dessus; ils iront sur Raspberry plus tard.
-Le bouton Reset fonctionnera avec un script disponible dans la Recalbox.
-
-#### Mise en place
+Le bouton Reset fonctionnera avec un script disponible dans la Recalbox (à activer dans `recalbox.conf` via `system.power.switch=PIN356ONOFFRESET`).
+<h3 id="mise-en-place">Mise en place</h3>
 
 Je mets enfin le support à sa place, dans la coque inférieure de la console.
 
@@ -175,8 +201,9 @@ Je mets enfin le support à sa place, dans la coque inférieure de la console.
 ![](/images/2021/01/img29-8.JPG) ![](/images/2021/01/img30-9.JPG)
 
 ---
+<h2 id="chap-3">3. Électronique, Ventilation &amp; Câblage</h2>
 
-#### Raspberry Pi et câblage
+<h3 id="raspberry-cablage">Raspberry Pi et câblage</h3>
 
 Je visse le raspberry sur son support et je pose l'ensemble dans la coque inférieure.
 
@@ -186,8 +213,7 @@ Après un passage en peinture, je prends les différents supports et j'y insére
 ![](/images/2021/01/img33-8.JPG) ![](/images/2021/01/img34-9.JPG)
 
 ---
-
-#### PCB d'alimentation
+<h3 id="pcb-alimentation">PCB d'alimentation</h3>
 
 La PCB fournie avec le Kit est top car elle est équipée de résistances variables, on peut contrôler facilement la puissance des LEDs et la vitesse de ventilation.
 Le montage est simple avec les [instructions vidéo](https://www.youtube.com/watch?v=6eOFiuv2PGQ&t=1232s).
@@ -195,8 +221,7 @@ Le montage est simple avec les [instructions vidéo](https://www.youtube.com/wat
 ![](/images/2021/01/img35-7.JPG) ![](/images/2021/01/img36-8.JPG)
 
 ---
-
-#### LED et interruteur du carter
+<h3 id="led-interrupteur">LED et interrupteur du carter</h3>
 
 J'installe l'interrupteur sur le carter et je soude un fil rouge sur l'une de ses pattes.
 Je soude l'autre bout du fil rouge au _plus (+)_ sur la PCB d'alim (slot réservé au ventilateur).
@@ -213,16 +238,14 @@ _Pour mieux repérer les câbles, j'ai changé les couleurs: rouge devient viole
 ![](/images/2021/01/img37-8.JPG) ![](/images/2021/01/img38-6.JPG)
 
 ---
-
-#### Fixer les supports amovibles
+<h3 id="supports-amovibles">Fixer les supports amovibles</h3>
 
 Certains supports bougent encore. Je les immobilise à coup de pistolet à colle.
 
 ![](/images/2021/01/img39-6.JPG) ![](/images/2021/01/img40-6.JPG) ![](/images/2021/01/img41-6.JPG)
 
 ---
-
-#### Les slots pour les manettes
+<h3 id="slots-manettes">Les slots pour les manettes</h3>
 
 Une fois imprimés, j'insère les deux câbles USB dans les slots puis je visse les plaques de maintien derrière. 
 Je les fixe ensuite sur la coque inférieure puis je relie les câbles USB au Raspberry.
@@ -235,8 +258,7 @@ La console est parfaitement ventilée.
 ![](/images/2021/01/img45-7.JPG) ![](/images/2021/01/img46-7.JPG)
 
 ---
-
-#### Colliers de serrage
+<h3 id="colliers-serrage">Colliers de serrage</h3>
 
 J'utilise un maximum de colliers de serrage pour rendre solidaire les câbles entre eux.
 Le manque de place implique une organisation parfaite; tout doit être en ordre et à sa place.
@@ -246,8 +268,9 @@ Le manque de place implique une organisation parfaite; tout doit être en ordre 
 ![](/images/2021/01/img52-5.JPG) ![](/images/2021/01/img53-5.JPG)
 
 ---
+<h2 id="chap-4">4. Résultat</h2>
 
-#### Le résultat
+<h3 id="resultat">Le résultat</h3>
 
 La PlayStation est fonctionnelle. Je la présente à Frakasss et il l'adore!
 Tous les défis ont été relevés :
