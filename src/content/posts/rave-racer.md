@@ -18,13 +18,17 @@ watermark: false
 
 ---
 
-### Specs Techniques									 Année : 1995 Ecran : SONY TRINITRON de 76 CM Plateforme	: NAMCO sur SYSTEM 22
+## Specs Techniques
+
+- **Année :** 1995
+- **Écran :** Sony Trinitron de 76 cm
+- **Plateforme :** Namco System 22
 
 ---
 
-#### Une racer!
+## Une racer !
 
-Nouvelle acquisition, une 'Rave Racer' (jeu video de course sorti en 1995). L'écran et l'état général ne semblent pas top.
+Nouvelle acquisition, une 'Rave Racer' (jeu vidéo de course sorti en 1995). L'écran et l'état général ne semblent pas top.
 Je check : écran d'origine qui siffle au bout de 20 mins, et la THT qui n'est pas loin de rendre l'âme.
 Je veux la retaper !
 
@@ -34,12 +38,12 @@ L'écran est trop grand de quelques millimètres! Je coupe donc une partie des p
 Je démonte entièrement la borne pour la nettoyer, et je ponce toutes les parties métalliques. Elle repasse ensuite en peinture complète.
 Je m'occupe enfin de refaire un beau Bezel et des stickers. Et la voilà prête à jouer !
 
-Mon pote Frakasss n'est jamais loin dans ces cas là :-)
+Mon pote Frakasss n'est jamais loin dans ces cas-là :-)
 
 ![](/images/2021/01/img02-26.JPG) ![](/images/2021/01/img03-25.JPG) ![](/images/2021/01/img04-23.JPG)
 
 ---
 
-#### Vidéo
+## Vidéo
 
 <figure class="gm-embed"><iframe src="https://www.youtube.com/embed/45QixuLGKEY" allowfullscreen="" width="560" height="315" frameborder="0"></iframe></figure>
