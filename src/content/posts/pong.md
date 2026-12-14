@@ -155,6 +155,10 @@ Je passe les fils 'mamba' destinés aux manettes dans le boîtier et soude les f
 ![](/images/2021/01/img20-7.JPG) ![](/images/2021/01/img21-6.JPG) ![](/images/2021/01/img22-6.JPG)
 ![](/images/2021/01/img23-5.JPG) ![](/images/2021/01/img24-6.JPG)
 
+En résumé, voici le schéma global du câblage de la console (alimentation Li-Ion 3,7V et connexions du kit Velleman MK191) :
+
+![](/images/2021/01/pong-schema-cablage.jpg)
+
 <h2 id="chap-3">3. Manettes &amp; Assemblage final</h2>
 
 <h3 id="montage-manettes">Montage des manettes</h3>
