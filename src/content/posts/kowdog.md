@@ -23,7 +23,7 @@ Encore une fois, je me suis arrêté avant de finir complètement le jeu... Mais
 
 ---
 
-#### LES SPRITES
+## Les sprites
 
 Comme toujours, je vais chercher une partie de mes images sur internet. Je les retravaille ensuite pour que tout corresponde à ce dont j'ai besoin.
 Je complète ces éléments par les personnages que je dessine moi-même.
@@ -34,9 +34,9 @@ Je complète ces éléments par les personnages que je dessine moi-même.
 
 ---
 
-#### LES REGLES DU JEU
+## Les règles du jeu
 
-Les règles ne sont pas très compliquées : le chien se déplace à l'endroit ou le joueur clique.
+Les règles ne sont pas très compliquées : le chien se déplace à l'endroit où le joueur clique.
 Lorsqu'on clique sur le chien, il aboie et fait peur aux vaches à proximité.
 
 
@@ -65,13 +65,13 @@ Le but est, au final, d'amener toutes les vaches au camion...
 
 ---
 
-#### ET ENSUITE...
+## Et ensuite...
 
 Le jeu est disponible dans cet état-là.
 J'ai encore des idées, mais trop peu de temps pour les développer :
 \- Les vaches doivent disparaître dans le camion.
 \- Une fois toutes les vaches dans le camion, on passe au niveau suivant.
-\- On trouvera également des taureaux, qui chargeront le chien lorsqu'il aboie
+\- On trouvera également des taureaux, qui chargeront le chien lorsqu'il aboie.
 \- Je veux aussi gérer les collisions entre les vaches...
 
 
