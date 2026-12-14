@@ -20,7 +20,7 @@ watermark: true
 
 ---
 
-#### Genèse :
+<h2 id="genese">Genèse</h2>
 
 Après avoir mené à terme différents projets longs et ambitieux, nous avons constaté lors du montage, que certaines étapes étaient coûteuses en temps et pouvaient être simplifiées !
 Nous nous sommes focalisés sur les différentes phases qui entourent le Raspberry Pi et constatons que certaines sont assez chronophages comme :
@@ -35,7 +35,15 @@ Nous avons ensuite cherché un moyen de simplifier au maximum toutes ces étapes
 
 
 
-**Présentation du projet :**
+**Sommaire :**
+
+1. [Genèse](#genese)
+2. [Présentation du projet](#presentation)
+3. [La BAM! Board](#la-bam-board)
+4. [Caractéristiques](#caracteristiques)
+5. [Isolateur de boucle de masse (GLI) (en complément de la BAM! Board)](#isolateur)
+
+<h2 id="presentation">Présentation du projet</h2>
 
 **"PCB"** signifie Printed Circuit Board, en Français un circuit imprimé ! C'est le meilleur choix selon nous pour simplifier un peu plus la fabrication de nos bartops.
 Pour ça nous avons réfléchi et posé nos idées, nous en avons gardé certaines, jeté d'autres.... puis nous avons rédigé un cahier des charges en respectant ces maîtres mots : **simple, pratique, rapide**.
@@ -49,9 +57,9 @@ Maisss concrètement, il fait quoi ce **PCB** !?
 
 ---
 
-#### La BAM! Board :
+<h2 id="la-bam-board">La BAM! Board</h2>
 
-Cette petite carte est avant tout **pratique**, elle permet un câblage **simple** et **rapide**. Elle est spécifique à **Recalbox©** et se **"BAM !**" (plug) directement sur les ports GPIO du raspberry PI (modèle 1,2,3 et 4).
+Cette petite carte est avant tout **pratique**, elle permet un câblage **simple** et **rapide**. Elle est spécifique à **Recalbox©** et se **"BAM !**" (plug) directement sur les ports GPIO du raspberry PI modèles 2 et 3 (connecteur GPIO 40 broches).
 
 > **À noter :** ce projet a été réalisé et testé avec un Raspberry Pi 2 ou 3 — les versions supérieures (Pi 4, Pi 5…) n'ont pas été testées.
 
@@ -65,7 +73,7 @@ Elle permet :
 
 **\- De brancher et gérer la vitesse de rotation du ventilateur (bruit)**. Un emplacement est prévu pour le branchement d'un ventilateur 5v, une résistance variable vous permet de régler facilement la vitesse de rotation de celui-ci, il suffit de tourner la vis de réglage à l'aide d'un tournevis jusqu'à la vitesse désirée et Hop! C'est fini !
 
-\- De disposer d'une sortie audio sur 3 fils (L.G.R). Plus besoin de dénuder l'extrémité d'un câble jack pour récupérer les fils à mettre sur l'ampli (L.G.R), il suffit simplement de brancher votre câble jack sortant du Raspberry Pi3 dans l'entrée audio de la carte pour ressortir sur des borniers à vis, vous n'avez plus qu'à brancher 3 fils dans la sortie dédiée jusqu'à votre amplificateur.
+\- **De disposer d'une sortie audio sur 3 fils (L.G.R)**. Plus besoin de dénuder l'extrémité d'un câble jack pour récupérer les fils à mettre sur l'ampli (L.G.R), il suffit simplement de brancher votre câble jack sortant du Raspberry Pi3 dans l'entrée audio de la carte pour ressortir sur des borniers à vis, vous n'avez plus qu'à brancher 3 fils dans la sortie dédiée jusqu'à votre amplificateur.
 
 **\- De disposer de 2 ports : 5v et 3,3v** . Vous avez à disposition 2 borniers à vis qui délivrent du 5v et du 3,3v (attention à la limitation du courant par pin imposée par le chipset du raspberry pi, sous peine d'endommager celui-ci). ils peuvent être utilisés pour alimenter d'autres modules comme par exemple un mini LCD I2C en 5v.
 
@@ -76,9 +84,9 @@ Vous l'aurez compris, notre **BAM! Board** est avant tout pratique, permet un c�
 
 ---
 
-#### Caractéristiques :
+<h2 id="caracteristiques">Caractéristiques</h2>
 
-Carte spécifique à **Recalbox©**, qui se branche sur les ports GPIO d'un Raspberry Pi modèle (1,2,3,4), vous devez activer l'option GPIO=1 dans le fichier .conf disponible dans **Recalbox©**.
+Carte spécifique à **Recalbox©**, qui se branche sur les ports GPIO d'un Raspberry Pi modèles 2 et 3 (connecteur GPIO 40 broches), vous devez activer l'option GPIO=1 dans le fichier .conf disponible dans **Recalbox©**.
 
 \- 18 câbles (longueur 30 cm) doubles avec connecteur rapide type JST pour les boutons (**non fournis**).
 \- 2 jumpers (**non fournis**). (**Ne pas laisser les jumpers sur la carte si vous n'utilisez pas les sorties LED et FAN**).
@@ -93,11 +101,11 @@ Carte spécifique à **Recalbox©**, qui se branche sur les ports GPIO d'un Rasp
 
 ---
 
-#### Isolateur de boucle de masse (GLI) (en complément de la BAM! Board) :
+<h2 id="isolateur">Isolateur de boucle de masse (GLI) (en complément de la BAM! Board)</h2>
 
 Le son analogique des raspberry Pi n'a pas très bonne réputation, des parasites perturbent la qualité du signal et on se retrouve souvent avec un bourdonnement désagréable. Certains de ces parasites sont dus à l'effet boucle de masse qui prend effet lorsque l'on branche le Raspberry Pi et l'amplificateur sur la même alimentation.
 
-Pour résoudre ce problème, nous avons réalisé notre propre **"Isolateur de boucle de masse"** qui filtre ces parasites, le son est légèrement atténué mais de meilleure qualité. Ce petit module est complémentaire à notre carte et se branche directement de la sortie jack du Raspberry Pi à l'entrée jack de la **BAM! Board**.
+Pour résoudre ce problème, nous avons réalisé notre propre [**"Isolateur de boucle de masse"**](/projets/isolateur-de-boucle-de-masse/) qui filtre ces parasites, le son est légèrement atténué mais de meilleure qualité. Ce petit module est complémentaire à notre carte et se branche directement de la sortie jack du Raspberry Pi à l'entrée jack de la **BAM! Board**.
 Vous pouvez aussi le brancher directement entre le Raspberry Pi et l'amplificateur.
 
 ![](/images/2021/01/img17-15.JPG) ![](/images/2021/01/img18-15.JPG) ![](/images/2021/01/img19-14.JPG)
