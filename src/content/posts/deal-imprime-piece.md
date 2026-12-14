@@ -2,8 +2,7 @@
 title: On t'imprime les pièces !
 slug: deal-imprime-piece
 date: 2016-07-20
-tags:
-  - OFFRES
+tags: []
 authors:
   - BudDevil
   - Ian57

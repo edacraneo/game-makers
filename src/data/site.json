@@ -29,10 +29,6 @@
       "slug": "JEUX"
     },
     {
-      "name": "OFFRES",
-      "slug": "OFFRES"
-    },
-    {
       "name": "PROJETS",
       "slug": "PROJETS"
     }
@@ -725,8 +721,8 @@
       "date": "2017-01-28",
       "tags": [
         {
-          "name": "OFFRES",
-          "slug": "OFFRES"
+          "name": "BARTOPS",
+          "slug": "BARTOPS"
         }
       ],
       "authors": [
@@ -909,12 +905,7 @@
       "title": "On t'imprime les pièces !",
       "kind": "post",
       "date": "2016-07-20",
-      "tags": [
-        {
-          "name": "OFFRES",
-          "slug": "OFFRES"
-        }
-      ],
+      "tags": [],
       "authors": [
         "BudDevil",
         "Ian57"

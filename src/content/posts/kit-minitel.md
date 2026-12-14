@@ -3,7 +3,7 @@ title: Kit Minitel !
 slug: kit-minitel
 date: 2017-01-28
 tags:
-  - OFFRES
+  - BARTOPS
 authors:
   - BudDevil
 feature: /images/2021/01/img01-2.PNG
