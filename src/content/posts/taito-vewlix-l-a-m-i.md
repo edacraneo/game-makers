@@ -41,7 +41,7 @@ J'en ai profité pour virer la vitre de protection en verre Sécurit (!!) qui fa
 ## Le panel
 
 Ensuite, je me suis attaqué au panel.
-D'origine, elle était équipée d'un AMI, donc 1 joueur (les Vewlix L ami sont dédiées aux shoots). J'ai choisi un panel 2 joueurs et ai dû recâbler le tout en 2&#42;8 boutons !
+D'origine, elle était équipée d'un AMI, donc 1 joueur (les Vewlix L ami sont dédiées aux shoots). J'ai choisi un panel 2 joueurs et ai dû recâbler le tout en 2×8 boutons !
 J'ai pris du Sanwa et les derniers joysticks silence JLF-TPRG-8AYT _\- que je recommande grandement, plus jamais je ne changerai! -_
 
 ---

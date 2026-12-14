@@ -136,8 +136,8 @@ Les pièces sont longues à imprimer, il faut compter 2 jours pour le 'Header', 
 
 <h3 id="alim-220v">Alimentation 220V et réglage du 5V</h3>
 
-La première étape consiste à monter notre alimentation Meanwell de 5 V 10 A sur le Corps du bartop, 3 vis de 3mm&#42;10 suffisent, on fixe l'alim en passant les vis derrière le bartop, celles-ci iront se loger parfaitement dans les trous d'origine du boitier métallique.
-Ensuite, la prise C14, elle se fixe elle aussi avec des vis de diamètre 3mm&#42;25mm que vous pouvez retailler.
+La première étape consiste à monter notre alimentation Meanwell de 5 V 10 A sur le Corps du bartop, 3 vis de 3mm×10 suffisent, on fixe l'alim en passant les vis derrière le bartop, celles-ci iront se loger parfaitement dans les trous d'origine du boitier métallique.
+Ensuite, la prise C14, elle se fixe elle aussi avec des vis de diamètre 3mm×25mm que vous pouvez retailler.
 
 C'est au tour de l'interrupteur 220v de se loger dans son emplacement.
 Vous pouvez ensuite souder ou utiliser des cosses pour relier la phase de la prise C14 à l'interrupteur pour repartir ensuite vers l'alim, la terre et le neutre iront directement de la prise C14 à l'alimentation.
@@ -165,9 +165,9 @@ On soude ensuite les fils sur notre ampli PAM8403 sur les emplacements prévus, 
 ![](/images/2021/01/img17-9.JPG) ![](/images/2021/01/img18-9.JPG) ![](/images/2021/01/img19-8.JPG)
 ![](/images/2021/01/img20-9.JPG) ![](/images/2021/01/img21-8.JPG) ![](/images/2021/01/img22-8.JPG)
 
-Ensuite on place le raspberry PI dans le corps du bartop (bien centré) et on le fixe à l'aide des vis 2&#42;6mm, on emboîte la rallonge micro SD et on relie l'extrémité au PI.
+Ensuite on place le raspberry PI dans le corps du bartop (bien centré) et on le fixe à l'aide des vis 2×6mm, on emboîte la rallonge micro SD et on relie l'extrémité au PI.
 
-On clips le câble HDMI dans les slots PI&lt;=&gt; carte TfT et on fixe celle-ci à son emplacement avec les vis 2&#42;6mm.
+On clips le câble HDMI dans les slots PI ↔ carte TfT et on fixe celle-ci à son emplacement avec les vis 2×6mm.
 Au tour de l'ampli de prendre sa place, légèrement incliné.
 
 C'est l'heure de réaliser un test, afin de s'assurer que tout fonctionne correctement ! apparemment c'est good !
@@ -191,7 +191,7 @@ Pour les boutons en façade, on passe simplement les fils dans les trous prévus
 ![](/images/2021/01/img37-6.JPG) ![](/images/2021/01/img38-4.JPG)
 <h3 id="bezel-fermeture">Bezel, écran et fermeture</h3>
 
-Prenons notre Bezel et fixons l'écran à l'aide des clips avec les vis 2&#42;6mm.
+Prenons notre Bezel et fixons l'écran à l'aide des clips avec les vis 2×6mm.
 
 Fixez la télécommande de l'écran en dessous, entre les HP mais avant il est nécessaire de remplacer les micro switch par des plus grands (comme pour le minitel V2) afin qu'ils traversent le Bezel.
 Il faut maintenant brancher la nappe reliée à la carte TfT à l'écran ainsi que le câble de la télécommande.

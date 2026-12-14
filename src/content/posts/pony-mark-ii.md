@@ -17,7 +17,7 @@ watermark: true
 
 ## \# Projet 1 :
 
-Une version "mini bartop" d'après le modèle original avec un Écran rotatif  Tate &lt;=&gt;Yoko ?
+Une version "mini bartop" d'après le modèle original avec un Écran rotatif  Tate ↔ Yoko ?
 
 ![](/images/2021/03/pony_opt-700x700.jpg)
 

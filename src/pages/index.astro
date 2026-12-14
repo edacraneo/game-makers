@@ -8,7 +8,7 @@ const FEATURED = ['mini-sega-outrun', 'bam-board', 'mini-new-astro-city', 'mini-
 const flagged = posts.filter((p) => p.featured === true).slice(0, 6);
 const featured = flagged.length > 0 ? flagged : FEATURED.map((s) => posts.find((p) => p.slug === s)).filter(Boolean);
 const latest = posts.filter((p) => !FEATURED.includes(p.slug)).slice(0, 6);
-const year = new Date().getFullYear();
+
 const count = posts.length;
 ---
 <Base title="Game Makers — Mini-bornes d’arcade, consoles et PCB sur mesure" description="Impression 3D, électronique et développement : nous imaginons et assemblons nos propres projets autour du jeu vidéo et du multimédia.">

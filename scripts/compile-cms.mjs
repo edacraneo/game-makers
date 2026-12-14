@@ -4,6 +4,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import YAML from 'yaml';
 import { marked } from 'marked';
+import sharp from 'sharp';
 
 marked.use({ gfm: true, breaks: true });
 
@@ -34,7 +35,7 @@ function mdToHtml(body) {
   );
   // figcaption orpheline juste après une figure -> repliée dedans
   html = html.replace(/<\/figure>\s*<figcaption>([\s\S]*?)<\/figcaption>/g, '<figcaption>$1</figcaption></figure>');
-  html = html.replace(/<img(?![^>]*loading)/g, '<img loading="lazy" ');
+  html = html.replace(/<img(?![^>]*loading)/g, '<img loading="lazy" decoding="async" ');
   return html;
 }
 
@@ -116,6 +117,35 @@ const site = {
   posts,
   pages,
 };
+
+// Post-traitement des <img> du corps : alt de secours + dimensions réelles (CLS)
+const entries = [...posts, ...pages];
+const srcSet = new Set();
+for (const e of entries)
+  for (const m of e.html.matchAll(/<img[^>]*src="(\/images[^"]*)"/g))
+    srcSet.add(decodeURIComponent(m[1]));
+
+const dims = new Map();
+await Promise.all([...srcSet].map(async (src) => {
+  const fsPath = src.startsWith('/images-nw/') ? src.replace('/images-nw/', '/images/') : src;
+  try {
+    const meta = await sharp(readFileSync(join(SITE, 'public', fsPath))).metadata();
+    if (meta.width && meta.height) dims.set(src, [meta.width, meta.height]);
+  } catch { /* fichier absent ou illisible */ }
+}));
+
+for (const e of entries) {
+  const altText = `Photo : ${(e.title || 'Game Makers').replaceAll('"', "'")}`;
+  e.html = e.html.replace(/<img([^>]*?)src="(\/images[^"]*)"([^>]*?)>/g, (tag, _a, src, _b) => {
+    let t = tag;
+    const key = decodeURIComponent(src);
+    const d = dims.get(key) ?? dims.get(key.replace('/images-nw/', '/images/'));
+    if (d && !/\bwidth=/.test(t)) t = t.replace('<img', `<img width="${d[0]}" height="${d[1]}"`);
+    if (t.includes('alt=""')) t = t.replace('alt=""', `alt="${altText}"`);
+    else if (!/\balt=/.test(t)) t = t.replace('<img', `<img alt="${altText}"`);
+    return t;
+  });
+}
 
 writeFileSync(join(SITE, 'src', 'data', 'site.json'), JSON.stringify(site, null, 2), 'utf8');
 

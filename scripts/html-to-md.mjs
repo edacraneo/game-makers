@@ -99,7 +99,6 @@ function inline(html) {
 }
 
 // --- blocs ---
-const skipWs = (s, i) => { while (i < s.length && /\s/.test(s[i])) i++; return i; };
 
 function findClose(s, openIdx, tag) {
   // cherche </tag> avec gestion de l'imbrication du même tag
@@ -151,7 +150,6 @@ function convertFigure(f) {
   if (/class="gm-gallery/.test(f) && imgs.length) {
     // chaque <div> de rangée contient des cellules <div><img>
     const rows = [];
-    const rowRe = /<div[^>]*>((?:(?!<div\b)[\s\S])*?)<\/div>/g; // rangées = divs les plus externes… approximation
     // Plus simple : parcourir la structure linéaire
     let depth = 0, row = [];
     const tok = /<div[^>]*>|<\/div>|<img[^>]*src="([^"]+)"[^>]*>|<figcaption>([\s\S]*?)<\/figcaption>/g;

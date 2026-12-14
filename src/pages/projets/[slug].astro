@@ -39,7 +39,7 @@ const related = posts.filter((p) => p.slug !== post.slug && p.tags?.some((t: any
       <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {related.map((p) => (
           <a href={`/projets/${p.slug}/`} class="group flex gap-4 rounded-xl border border-ink-700/70 bg-ink-850 p-3 hover:border-neon-500/60 transition-colors">
-            {p.feature && <img src={p.feature} alt="" loading="lazy" class="w-24 h-20 object-cover rounded-lg border border-ink-700 shrink-0" />}
+            {p.feature && <img src={p.feature} alt={p.title} loading="lazy" decoding="async" width="96" height="80" class="w-24 h-20 object-cover rounded-lg border border-ink-700 shrink-0" />}
             <div class="min-w-0">
               <p class="font-display font-semibold text-sm text-ink-100 group-hover:text-neon-300 transition-colors line-clamp-2">{p.title}</p>
               <p class="mt-1 font-mono text-[11px] text-ink-500">{p.date}</p>

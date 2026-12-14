@@ -90,10 +90,10 @@ async function optimize(p, wm) {
   }
   const ext = extname(p).toLowerCase();
   const buf = ext === '.png'
-    ? await pipe.png({ compressionLevel: 9, palette: true }).toBuffer()
+    ? await pipe.png({ compressionLevel: 9, palette: true, colors: 128 }).toBuffer()
     : ext === '.webp'
-      ? await pipe.webp({ quality: 82 }).toBuffer()
-      : await pipe.jpeg({ quality: 82, mozjpeg: true }).toBuffer();
+      ? await pipe.webp({ quality: 80 }).toBuffer()
+      : await pipe.jpeg({ quality: 80, mozjpeg: true }).toBuffer();
   writeFileSync(p, buf);
   return 'done';
 }

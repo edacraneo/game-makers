@@ -81,7 +81,7 @@ Je me suis donc lancé dans une version autonome qui fonctionne sur secteur ET b
    - [Support connectique](#support-connectique)
    - [Le Panel](#panel)
    - [Le Bezel](#bezel)
-   - [La @#&#42;! de vitre de protection](#vitre)
+   - [La @#*! de vitre de protection](#vitre)
 2. [Écran, Alimentation & Finitions](#chap-2)
    - [L'écran et sa télécommande](#ecran)
    - [L'alim (jauge batterie 4 LEDs)](#alim)
@@ -121,7 +121,7 @@ Sur le support haut, je fixe le RPI3 ainsi que la carte de contrôle vidéo.
 ![](/images/2021/01/img08-4.JPG) ![](/images/2021/01/img09-4.JPG) ![](/images/2021/01/img10-4.JPG)
 <h3 id="support-hp">Support des haut-parleurs</h3>
 
-Pour assurer l'extraction de l'air, je prévois de mettre un ventilateur 5V de 40&#42;40&#42;10 au centre. A gauche et à droite, il reste pile poil la place des Haut Parleurs qui se positionneront en face de la grille d'aération de la coque.
+Pour assurer l'extraction de l'air, je prévois de mettre un ventilateur 5V de 40×40×10 au centre. A gauche et à droite, il reste pile poil la place des Haut Parleurs qui se positionneront en face de la grille d'aération de la coque.
 
 ![](/images/2021/01/img11-4.JPG) ![](/images/2021/01/img12-4.JPG) ![](/images/2021/01/img13-4.JPG)
 <h3 id="support-connectique">Support connectique</h3>
@@ -156,7 +156,7 @@ J'innove un peu en faisant un Bezel avec le logo S..A en triangle.
 ![](/images/2021/01/img23-3.JPG)
 
 ---
-<h3 id="vitre">La @#&#42;! de vitre de protection</h3>
+<h3 id="vitre">La @#*! de vitre de protection</h3>
 
 Je redoute cette étape: le thermoformage, c'est une punition! Si je chauffe trop ça marque le plexi, si je chauffe pas assez ça risque de fissurer... J'en ai flingué une paire de vitre sur le précédent Minitel
 Je cherche une solution alternative qui m'évitera de me faire (encore plus) des cheveux blancs!

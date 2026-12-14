@@ -1,5 +1,5 @@
 import fs from 'fs';
-import path from 'path';
+
 
 const R = (dir) => fs.readdirSync(dir, { recursive: true });
 const posts = fs.readdirSync('src/content/posts').filter((f) => f.endsWith('.md'));

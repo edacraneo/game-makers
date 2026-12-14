@@ -330,7 +330,7 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- Mettre en place l'ampli dans le trou prévu sur la borne, mettre l'écrou et serrer à l'aide d'une pince.
 
-\- Placer ensuite le Raspberry Pi sur son emplacement puis vissez-le à l'aide de 4 vis M2&#42;6MM.
+\- Placer ensuite le Raspberry Pi sur son emplacement puis vissez-le à l'aide de 4 vis M2×6mm.
 
 ![](/images/2021/01/img58.JPG) ![](/images/2021/01/img59.JPG) ![](/images/2021/01/img60.JPG)
 ![](/images/2021/01/img61.JPG) ![](/images/2021/01/img61a.JPG)

@@ -9,10 +9,12 @@
 </style>
 <script>
   (() => {
-    const canvas = document.getElementById('retro-bg');
-    if (!(canvas instanceof HTMLCanvasElement)) return;
-    const ctx = canvas.getContext('2d');
-    if (!ctx) return;
+    const el = document.getElementById('retro-bg');
+    if (!(el instanceof HTMLCanvasElement)) return;
+    const canvas: HTMLCanvasElement = el;
+    const context = canvas.getContext('2d');
+    if (!context) return;
+    const ctx: CanvasRenderingContext2D = context;
     if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
     let w = 0, h = 0;
@@ -40,8 +42,10 @@
       '..X.X..X.X..',
     ];
 
-    const stars = [];
-    const ships = [];
+    interface Star { x: number; y: number; s: number; v: number; cyan: boolean; a: number }
+    interface Ship { sprite: string[]; x: number; y: number; px: number; v: number; bob: number; orange: boolean }
+    const stars: Star[] = [];
+    const ships: Ship[] = [];
 
     function resize() {
       w = innerWidth; h = innerHeight;
@@ -76,7 +80,7 @@
       }
     }
 
-    function drawSprite(sprite, x, y, px, color) {
+    function drawSprite(sprite: string[], x: number, y: number, px: number, color: string) {
       ctx.fillStyle = color;
       for (let r = 0; r < sprite.length; r++) {
         const row = sprite[r];
@@ -87,7 +91,7 @@
     }
 
     let last = 0;
-    function tick(t) {
+    function tick(t: number) {
       const dt = Math.min((t - last) / 1000, 0.05); last = t;
       ctx.clearRect(0, 0, w, h);
 

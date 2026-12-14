@@ -198,7 +198,7 @@ Je plug le câble micro USB destiné à l'alimentation sur le Raspberry et je fi
 J'emboîte les coques inférieures et supérieures ensemble en faisant attention de ne pas pincer les différents câbles et je remets les vis.
 
 Je plug le câble micro USB 'femelle' (celui qui est soudé au Raspberry) dans celui de la console 'mâle'.
-Je plug ensuite le câble HDMI &lt;=&gt; mini HDMI entre le Pi et la console.
+Je plug ensuite le câble HDMI ↔ mini HDMI entre le Pi et la console.
 
 Je pose et fixe mon ventilateur sur le support avec 4 vis courtes et je rentre, en poussant avec une pince, le surplus de fil dans le trou.
 Je rajoute des patins plus épais sous la console pour la surélever un peu afin que l'air passe plus facilement.
@@ -239,7 +239,7 @@ Lorsque l'on presse ce bouton, la console s'allume ou s'éteint, c'est plutôt p
 
 <h3 id="resultat">Le résultat</h3>
 
-Je branche mon alimentation, j'appuie sur 'ON', le ventilateur tourne, le Raspberry fonctionne, je vois le logo Recalbox apparaître sur ma TV. J'arrive à naviguer dans les menus, donc mon câble USB &lt;=&gt; micro USB fait maison fonctionne !
+Je branche mon alimentation, j'appuie sur 'ON', le ventilateur tourne, le Raspberry fonctionne, je vois le logo Recalbox apparaître sur ma TV. J'arrive à naviguer dans les menus, donc mon câble USB ↔ micro USB fait maison fonctionne !
 La température interne est de 46°c, l'éclair de sous-alimentation a disparu, le pi est donc parfaitement alimenté ! (contrôlé à 5,10v). Je plug ensuite mon câble RJ45, parfait j'ai bien le net !
 
 ![](/images/2021/01/img68-3.JPG) ![](/images/2021/01/img69-3.JPG) ![](/images/2021/01/img70-3.JPG)

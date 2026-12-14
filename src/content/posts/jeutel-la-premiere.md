@@ -60,7 +60,7 @@ Je vois l'écran par terre!!! Non, c'est pas possible, je dois faire un cauchema
 Dépité, je remets l’écran dans son logement... Apparemment, il n'a pas souffert plus que ça... Je cherche le schéma de câblage de la bête sur le net, je rebranche tout.
 J'espère que ça ira... J'allume...
 
-**&#42;&#42;CLAC!!&#42;&#42;**
+****CLAC!!****
 
 J’aperçois de la lumière, mais non, seule une ligne blanche traverse l'écran horizontalement...
 Que faire ? Trouver un autre écran ? Presque impossible, d'autant que je ne voulais pas non plus le remplacer par un CRT lambda.

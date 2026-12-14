@@ -45,6 +45,9 @@ const showLang = Astro.url.hostname.includes('.');
         {links.map((l) => (
           <a href={l.href} class="px-3 py-2 rounded-md text-ink-200 hover:bg-ink-800 hover:text-neon-400">{l.label}</a>
         ))}
+        {showLang && (
+          <a href={enUrl} class="px-3 py-2 rounded-md text-ink-200 hover:bg-ink-800 hover:text-cyanx-300">English</a>
+        )}
       </nav>
     </details>
   </div>
