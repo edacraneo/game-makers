@@ -18,7 +18,7 @@ watermark: false
 
 ---
 
-**La naissance d'une passion**
+## La naissance d'une passion
 
 Tout commence lorsqu'un pote me raconte qu'il possède depuis tout petit... une borne d'arcade! Elle est chez ses parents par manque de place... Et probablement à cause de sa femme aussi, je pense...
 Bref c'est à ce moment précis que le projet se lance dans ma tête. Il faudrait trouver une borne, une belle. Il faudrait trouver le budget aussi. Et accessoirement, convaincre ma femme. Le projet n'est encore qu'à l'état d'embryon que les premières complications apparaissent déjà!
@@ -37,7 +37,7 @@ Impatient comme je suis, la route va être loooongue! Et j'arrive devant chez mo
 
 ---
 
-#### Retour à la maison
+## Retour à la maison
 
 Retour à la réalité! J'ai trop hâte de la montrer aux enfants! Je cours chez mon voisin demander son aide pour ne pas l'abîmer, elle est trop belle !
 _\- T'es prêt? Surtout prends-la bien par les poignées!_
@@ -48,14 +48,14 @@ On descend la partie basse, relativement sereins. Il reste à sortir la partie h
 _\- On y retourne? A 3?_
 _\- C'est parti! 1, 2, 3! Oh hisse!_
 
-**&#42;&#42; CRASHH &#42;&#42;**
+**CRASHH**
 
 ---
 
-#### Fin de ma première borne...
+## Fin de ma première borne...
 
 _\- C'EST QUOI ÇA??!?_
-Je vois l'écran par terre!!! Non, c'est pas possible, je dois faire un cauchemar! La partie supérieure a cédé sous le poids!!!Je suis anéanti! Mon voisin ramasse l'écran en tenant les fils qui pendent. Certains sont dénudés, d'autres rompus! Scène horrible!
+Je vois l'écran par terre!!! Non, c'est pas possible, je dois faire un cauchemar! La partie supérieure a cédé sous le poids !!! Je suis anéanti ! Mon voisin ramasse l'écran en tenant les fils qui pendent. Certains sont dénudés, d'autres rompus! Scène horrible!
 
 Dépité, je remets l’écran dans son logement... Apparemment, il n'a pas souffert plus que ça... Je cherche le schéma de câblage de la bête sur le net, je rebranche tout.
 J'espère que ça ira... J'allume...
@@ -69,11 +69,13 @@ Je décide de jeter un œil sur le net, je tape sur Google : borne arcade...
 
 ---
 
-#### Et renaissance!
+## Et renaissance !
 
 Tiens, Hyperspin ? c'est quoi ça ?
-L'aventure commence ....
+L'aventure commence...
 
-#### Vidéo!
+[Découvrir la suite : JEUTEL, la deuxième ! →](/projets/jeutel-la-deuxieme/)
+
+## Vidéo !
 
 <figure class="gm-embed"><iframe src="https://www.youtube.com/embed/KuLzPVTZSyc" allowfullscreen="" width="560" height="315" frameborder="0"></iframe></figure>
