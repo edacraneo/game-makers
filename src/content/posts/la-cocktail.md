@@ -23,7 +23,7 @@ Le projet démarre sur une vision un peu futuriste inspirée des bornes : www.ar
 
 ---
 
-#### Fabrication de la Carcasse
+## Fabrication de la carcasse
 
 On commence par la conception sur papier, puis on fait appel à Beau-papa pour la menuiserie de précision!
 
@@ -31,7 +31,7 @@ On commence par la conception sur papier, puis on fait appel à Beau-papa pour l
 
 ---
 
-#### LE SYSTÈME
+## Le système
 
 De retour à la maison, peinture et je m'attaque à la partie PC. Je décide de lui mettre un MaLa en front-end!
 
@@ -39,7 +39,7 @@ De retour à la maison, peinture et je m'attaque à la partie PC. Je décide de 
 
 ---
 
-#### FINITIONS
+## Finitions
 
 Tout fonctionne, il ne reste qu'à la personnaliser en lui appliquant les stickers sur le thème de Pac-Man!
 
@@ -48,7 +48,7 @@ Tout fonctionne, il ne reste qu'à la personnaliser en lui appliquant les sticke
 
 ---
 
-#### Vidéo!
+## Vidéo !
 
 <figure class="gm-embed"><iframe src="https://www.youtube.com/embed/BjGkdEijRXw" allowfullscreen="" width="560" height="315" frameborder="0"></iframe></figure>
 
