@@ -70,37 +70,61 @@ La miniaturisation est de rigueur en cette « rétro-période », je pense à la
 
 ---
 
-## Le Design :
+**Sommaire :**
+
+1. [Conception &amp; Cahier des charges](#chap-1)
+   - [Le Design](#design)
+   - [Le cahier des charges](#cahier-des-charges)
+2. [Structure &amp; Pièces 3D](#chap-2)
+   - [La structure dans le détail](#structure-detail)
+   - [En façade](#facade)
+   - [Le corps](#corps)
+   - [L'arrière](#arriere)
+   - [Le support composant](#support-composant)
+   - [Finitions](#finitions)
+3. [Impressions, Électronique &amp; Assemblage](#chap-3)
+   - [Façade et écran](#facade-ecran)
+   - [Panneau arrière et connectique](#panneau-arriere)
+   - [Bloc composants, batterie et audio](#bloc-composants)
+   - [Assemblage final et tests](#assemblage-final)
+4. [Résultat &amp; Vidéo](#chap-4)
+   - [Résultat](#resultat)
+   - [La vidéo](#video)
+
+---
+
+<h2 id="chap-1">1. Conception &amp; Cahier des charges</h2>
+
+<h3 id="design">Le Design</h3>
 
 Nous sommes partis sur les modèles année 70-80, époque Kiiiiitch, La vraie ! Avec quelques anachronismes pour qu’elle soit moderne !
 
 ![](/images/2021/01/img02-8.JPG)
 
 ---
+<h3 id="cahier-des-charges">Le cahier des charges</h3>
 
-## Le cahier des charges
-
-### _Descriptif :_
+<p><strong><em>Descriptif :</em></strong></p>
 
 Mini TV avec un style bien rétro, équipée d’un système de jeux intégré (recalbox) capable de recevoir des sources vidéo extérieures de type analogique et numérique.
 
-### _Fonctionnalités :_
+<p><strong><em>Fonctionnalités :</em></strong></p>
 
 Possibilité de jouer sur secteur ou sur batterie, un bon système audio, et plusieurs options vidéo (RCA, VGA, HDMI)
 
-**_Mesures :_**
+<p><strong><em>Mesures :</em></strong></p>
 \- Poids: 3kg
 \- Longueur: 254 mm
 \- Largeur: 198 mm
 \- Hauteur: 152 mm 
 
-#### Elements de la structure :
+<p><strong><em>Elements de la structure :</em></strong></p>
 
-#### _Sur le dessus :_
+<p><strong><em>Sur le dessus :</em></strong></p>
 
-Une antenne factice bien rétro&lt;
+Une antenne factice bien rétro
 
-#### _En façade :_
+<p><strong><em>En façade :</em></strong></p>
 
 Deux portes à droite qui hébergent :
 \- Potentiomètre du son
@@ -111,7 +135,7 @@ Deux portes à droite qui hébergent :
 \- Un petit LCD qui indique le niveau de la batterie en %
 \- Une led infrarouge cachée qui permet l’utilisation d’une télécommande pour gérer l’écran.
 
-#### _De chaque côté :_
+<p><strong><em>De chaque côté :</em></strong></p>
 
 Deux Haut-parleurs puissants :
 
@@ -124,24 +148,25 @@ Deux prises RCA (vidéo + son)
 \- Boutons permettant la sélection du mode batterie/secteur
 \- Un port USB délivrant du 5V depuis la batterie afin d’alimenter la mini NES/SNES en mode autonome.
 
-#### _En dessous :_
+<p><strong><em>En dessous :</em></strong></p>
 
 Quatre pieds dont deux réglables en hauteur
 \- Plusieurs aérations localisées
 
-#### _A l'intérieur :_
+<p><strong><em>A l'intérieur :</em></strong></p>
 
 En jaune le bloc central qui contient toute l’électronique.
 \- En bleu les HP.
 
-#### Aperçu :
+<p><strong><em>Aperçu :</em></strong></p>
 
 ![](/images/2021/01/img03-2_1.PNG) ![](/images/2021/01/img04-2.PNG) ![](/images/2021/01/img05-2.PNG)
 ![](/images/2021/01/img06-3.PNG) ![](/images/2021/01/img07-3.PNG) ![](/images/2021/01/img08-3.PNG)
 
 ---
+<h2 id="chap-2">2. Structure &amp; Pièces 3D</h2>
 
-#### La structure dans le détail :
+<h3 id="structure-detail">La structure dans le détail</h3>
 
 Il aura fallu réaliser bon nombre de pièces pour avoir des finitions parfaites, les contraintes de l’impression 3D nous obligent à faire des compromis. Pour avoir un maximum de faces lisses, il faut découper en morceaux des parties qui paraissent pourtant simples. La taille du plateau de notre machine a aussi ses limites et la TV dispose d’une taille plutôt conséquente.
 
@@ -150,8 +175,7 @@ J’ai donc divisé la TV en plusieurs parties :
 ![](/images/2021/01/img09-3.PNG)
 
 ---
-
-#### _En façade :_
+<h3 id="facade">En façade</h3>
 
 On distingue dans l’angle la partie où sera logé le petit LCD et la led infrarouge, en dessous le potentiomètre du son, la rallonge pour la carte SD, le port USB.
 Plus bas la prise casque et la double prise USB.
@@ -161,8 +185,7 @@ Ces prises seront masquées par les portes qu'on clipsera à l'aide des charniè
 ![](/images/2021/01/img12-3.PNG) ![](/images/2021/01/img13-3.PNG)
 
 ---
-
-#### _Le corps :_
+<h3 id="corps">Le corps</h3>
 
 Là c’est la big impression : pratiquement 24 heures d’impression et un rouleau complet de 750 grammes pour faire cette pièce! Pas le droit à l’erreur. J'aurais pu la sectionner en plusieurs parties, mais l’aspect général aurait été moins réussi.
 Ce bloc est l'élément principal sur lequel seront fixés tous les autres modules, à l'aide de petites vis de 10X2mm et 6X2mm.
@@ -171,8 +194,7 @@ Les aérations sont placées stratégiquement: le flux d’air doit passer sur l
 ![](/images/2021/01/img14-2.PNG) ![](/images/2021/01/img15-3.PNG)
 
 ---
-
-#### _L'arrière :_
+<h3 id="arriere">L'arrière</h3>
 
 Le panneau arrière est imprimé en deux parties pour faciliter l'impression et améliorer le rendu final.
 On retrouve une aération en haut au centre qui correspond à la position du ventilateur responsable de l'extraction de l'air.
@@ -181,8 +203,7 @@ Les connectiques vidéo sont regroupées à gauche, la prise secteur et les bout
 ![](/images/2021/01/img16-1.PNG) ![](/images/2021/01/img17-1.PNG)
 
 ---
-
-#### _Le support composant :_
+<h3 id="support-composant">Le support composant</h3>
 
 On trouve sur le support les composants suivants :
 
@@ -199,8 +220,7 @@ Ce bloc sera logé au centre de la TV, l’espace de travail est petit, chaud po
 ![](/images/2021/01/img19-1.PNG) ![](/images/2021/01/img20-1.PNG) ![](/images/2021/01/img18-1.PNG)
 
 ---
-
-#### _Finitions :_
+<h3 id="finitions">Finitions</h3>
 
 Et pour une finition parfaite, j'ajoute les bezels imprimés en bois, et une antenne factice sur le dessus de la télé.
 J’ai placé aussi deux pieds, en dessous, qui permettent le réglage en hauteur vers l’avant à l'aide d’un pas de vis. Il suffit de les faire tourner pour monter ou descendre
@@ -209,8 +229,9 @@ J’ai placé aussi deux pieds, en dessous, qui permettent le réglage en hauteu
 ![](/images/2021/01/img23_1.PNG) ![](/images/2021/01/img24_1.PNG)
 
 ---
+<h2 id="chap-3">3. Impressions, Électronique &amp; Assemblage</h2>
 
-#### _Impressions et montage :_
+<h3 id="facade-ecran">Façade et écran</h3>
 
 Je commence les impressions par la face avec les portes et les éléments frontaux. Les portes sont clipsées, les trous en haut à droite sont prévus pour installer la led infrarouge et le mini LCD.
 L'écran est ensuite mis en place et fixé avec les pièces prévues. Je finalise la façade en mettant en place les éléments de la façade (rallonge SD, rallonge USB, prise Jack).
@@ -218,6 +239,8 @@ L'écran est ensuite mis en place et fixé avec les pièces prévues. Je finalis
 ![](/images/2021/01/img25-4.JPG) ![](/images/2021/01/img26-3.JPG) ![](/images/2021/01/img27-3.JPG)
 ![](/images/2021/01/img28-3.JPG) ![](/images/2021/01/img29-3.JPG)
 ![](/images/2021/01/img30-3.JPG) ![](/images/2021/01/img31-3.JPG)
+
+<h3 id="panneau-arriere">Panneau arrière et connectique</h3>
 
 Je m'attaque ensuite à la partie arrière sur laquelle j'installe les différents composants, chacun à sa place.
 Pour brancher des appareils extérieurs en HDMI, il faudra débrancher le Raspberry embarquée. Pour simplifier la saisie de la prise, j'ai fabriqué une extension en forme d'anneau sur lequel tirer pour débrancher.
@@ -229,15 +252,23 @@ Le bouton principal permet de sélectionner le mode secteur ou batterie.
 ![](/images/2021/01/img32-3.JPG) ![](/images/2021/01/img33-2.JPG) ![](/images/2021/01/img34-3.JPG)
 ![](/images/2021/01/img35.PNG) ![](/images/2021/01/img36-3.JPG)
 
+<h3 id="bloc-composants">Bloc composants, batterie et audio</h3>
+
 Après, je continue avec le bloc qui supportera la majorité des composants. Pourquoi cette forme ? Aucune idée. J’ai fait en sorte que ça rentre en essayant diverses combinaisons.
 _Si un ingénieur lit ce post, il va bien rigoler!_
 Le pack de batteries, le PI, la carte TFT, l’alimentation sont mis en place en premier. Sur le dessus, je place le splitter Son qui va convertir le signal audio numérique en analogique.
 La batterie est protégée et enfermée sous l’alim.
 Enfin, j'installe les deux filtres de terre pour supprimer les parasites sur les HP et la prise casque.
 
+> **⚠ Attention : le démontage d'une power bank (accus Li-ion) et le câblage 220V de l'alimentation Mean Well demandent une grande prudence — manipulez les accus sans jamais les percer ni court-circuiter les pôles, et ne branchez jamais la prise C14 au secteur pendant le câblage.**
+
+L'interrupteur 3 positions ON-OFF-ON (DPDT 6 broches) permet d'isoler totalement les deux sources (position centrale OFF) afin que le 5V de l'alimentation secteur Mean Well et le 5V de la batterie ne soient jamais reliés ensemble en parallèle.
+
 ![](/images/2021/01/img37-3.JPG) ![](/images/2021/01/img38-2.JPG) ![](/images/2021/01/img39-2.JPG)
 ![](/images/2021/01/img40-2.JPG) ![](/images/2021/01/img41-2.JPG)
 ![](/images/2021/01/img42-3.JPG) ![](/images/2021/01/img43-3.JPG)
+
+<h3 id="assemblage-final">Assemblage final et tests</h3>
 
 Pendant ce temps, l’imprimante ne chômait pas ! Elle s’occupait du corps de la TV, pratiquement 24 h d’impression!
 Une fois toutes les pièces imprimées, il est temps de passer à l'assemblage. Je commence donc par assembler la face et le corps avec des vis 10X2 mm. Tout rentre nickel, mais il faut de petites mains car tout est serré à l\\’intérieur!
@@ -256,7 +287,9 @@ Il est 2h du mat, il me reste 4 heures de sommeil… Les finitions ( Bezels impr
 
 ---
 
-#### Résultat :
+<h2 id="chap-4">4. Résultat &amp; Vidéo</h2>
+
+<h3 id="resultat">Résultat</h3>
 
 Encore un gros projet mené à bien et quelques challenges relevés. Quelques photos du produit fini, dans ses différents modes de fonctionnement : Recalbox embarquée et MiniNes.
 
@@ -269,8 +302,7 @@ Pour mieux visualiser la taille 'mini' de la TV, elle a à peu près les mêmes 
 ![](/images/2021/01/img66-2.JPG)
 
 ---
-
-#### La vidéo :
+<h3 id="video">La vidéo</h3>
 
 <figure class="gm-embed"><iframe width="560" height="315" src="https://www.youtube.com/embed/ugCcweT--FA" frameborder="0" allowfullscreen=""></iframe></figure>
 
