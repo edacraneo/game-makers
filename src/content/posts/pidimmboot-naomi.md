@@ -42,7 +42,45 @@ Merci pas de business, pas d'argent pour cette application, c'est seulement GRAT
 
 ---
 
-### Quoi de neuf ?
+**Sommaire :**
+
+1. [Présentation, Interface &amp; Vidéos](#chap-1)
+   - [Quoi de neuf ?](#quoi-de-neuf)
+   - [Nouvelle interface](#nouvelle-interface)
+   - [Vidéos](#videos)
+   - [Informations importantes](#infos-importantes)
+   - [Mise en route](#mise-en-route)
+2. [Installation rapide (Image prête à l'emploi)](#chap-2)
+   - [Installation](#installation)
+   - [Installation facile avec le fichier img](#installation-img)
+3. [Installation manuelle &amp; Configuration avancée](#chap-3)
+   - [Manuellement](#manuellement)
+   - [Installer l'OS et les paquets utiles sur SD](#installer-os-sd)
+   - [Installation de paquets utiles](#paquets-utiles)
+   - [Configuration de l'autologin](#autologin)
+   - [Installation de Naomi NetBoot dans /opt](#install-netboot-opt)
+   - [Installation des pilotes TFT](#pilotes-tft)
+   - [Installation de binaires et de scripts utiles](#binaires-scripts)
+   - [Configuration de l'écran TFT](#config-tft)
+   - [Créer des règles udev (Exemple : Pour mon écran, Adafruit est une valeur différente)](#regles-udev)
+   - [Passage de l'architecture PC à l'architecture RPI](#archi-rpi)
+   - [Calibrage de l'écran tactile](#calibrage)
+   - [Logging en Ram](#logging-ram)
+   - [Configuration IP statique](#ip-statique)
+   - [Ajouter les roms dans Naomi Netboot](#ajouter-roms)
+   - [Lancement automatique de l'application Naomi Netboot au démarrage](#lancement-auto)
+   - [Ajout vidéo de boot](#video-boot)
+   - [Réglage de /boot/cmdline.txt](#cmdline-txt)
+   - [Activation du mode veille](#mode-veille)
+4. [Démonstration &amp; Crédits](#chap-4)
+   - [Projet en fonctionnement](#projet-fonctionnement)
+   - [Credits](#credits)
+
+---
+
+<h2 id="chap-1">1. Présentation, Interface &amp; Vidéos</h2>
+
+<h3 id="quoi-de-neuf">Quoi de neuf ?</h3>
 
 Ce fork utilise le dernier Raspbian OS Lite (Raspbian GNU/Linux 10) pour éviter les logiciels inutiles (comme xorg), et faire une image plus légère (1.6 GB sans roms).
 
@@ -61,8 +99,7 @@ Le patch "DIMM\_CheckOff" est ajouté, évitant à la borne de vérifier la ram 
 
 J'ai ajouté un "sleep mode" qui éteint l'écran après un temps fixe, et une simple pression sur l'écran tactile le rallume. Dans le cas d'un écran tft qui permet la gestion du rétro-éclairage (waveshare 3.5 revB ou revC) l'extinction est progressive par rétro-éclairage de l'écran. Dans le cas d'un écran sans gestion du rétro-éclairage, une image noire est affichée pour simuler l'extinction.
 voir section "Activation du mode veille".
-
-### Nouvelle interface
+<h3 id="nouvelle-interface">Nouvelle interface</h3>
 
 ![](/images/2021/10/screen9.png) ![](/images/2021/10/screen8.png) ![](/images/2021/10/screen7.png)
 ![](/images/2021/10/screen6.png) ![](/images/2021/10/screen5.png) ![](/images/2021/10/screen4.png)
@@ -71,20 +108,18 @@ voir section "Activation du mode veille".
 ![](/images/2021/10/screen18.png) ![](/images/2021/10/screen17.png) ![](/images/2021/10/screen16.png)
 ![](/images/2021/10/screen15.png) ![](/images/2021/10/screen14.png) ![](/images/2021/10/screen13.png)
 ![](/images/2021/10/screen12.png) ![](/images/2021/10/screen11.png) ![](/images/2021/10/screen10.png)
+<h3 id="videos">Vidéos</h3>
 
-### Vidéos
-
-#### Boot
+<p><strong>Boot</strong></p>
 
 <figure class="gm-embed "><iframe width="200" height="113" src="https://www.youtube.com/embed/fM5QfNOL61w?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe><figcaption>Boot écran 3.5 Waveshare RevA</figcaption></figure>
 
 <figure class="gm-embed "><iframe width="200" height="113" src="https://www.youtube.com/embed/Uuy6FNywZF4?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe><figcaption>Boot écran Waveshare 3.5 RevC</figcaption></figure>
 
-#### Interface
+<p><strong>Interface</strong></p>
 
 <figure class="gm-embed"><iframe width="200" height="113" src="https://www.youtube.com/embed/FzK1-MPqmy4?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></figure>
-
-### Informations importantes
+<h3 id="infos-importantes">Informations importantes</h3>
 
 Vidéos montrant les fonctionnalités principales (avec l'ancienne interface) :
 
@@ -96,8 +131,7 @@ Vidéos montrant les fonctionnalités principales (avec l'ancienne interface) :
 6. Gestion des jeux favoris : [https://youtu.be/9S-s0mjNalg](https://youtu.be/9S-s0mjNalg)
 7. Téléverser un jeu unique au boot : [https://youtu.be/cApJJM8fajM](https://youtu.be/cApJJM8fajM)
 8. Arrêt de PiDimBoot et Raspberry : [https://youtu.be/XCpo7qEe0-U](https://youtu.be/XCpo7qEe0-U)
-
-### Mise en route
+<h3 id="mise-en-route">Mise en route</h3>
 
 
 Vous aurez besoin des éléments détaillés dans la liste de matériel (BOM) ci-dessus.
@@ -106,14 +140,14 @@ Notez que la Netdimm devra être configurée et que l'écran tactile fera l'obje
 
 ![](/images/2021/10/naomieeprompic.jpg) ![](/images/2021/10/naomieeprom4.02.jpg) ![](/images/2021/10/naomizerokey.jpg)
 ![](/images/2021/10/naomiCheck.jpg) ![](/images/2021/10/netdimm.jpg)
+<h2 id="chap-2">2. Installation rapide (Image prête à l'emploi)</h2>
 
-### Installation
+<h3 id="installation">Installation</h3>
 
 ![](/images/2021/10/warning.png)
 
 **_Pour éviter un repartitionnement et déplacement hasardeux des FAT32 et EXT4 pour permettre la dépose des roms depuis un OS Windows, sur mon image, les roms sont à déposer sur la partition EXT4. Vous ne pourrez pas donc le faire directement depuis un poste Windows en insérant la carte SD dans votre lecteur. Vous devrez soit utiliser un poste Linux pour effectuer votre copie, ou encore connecter votre Raspberry à votre réseau personnel et téléverser les roms comme décrit plus bas._** 
-
-#### Installation facile avec le fichier img
+<h3 id="installation-img">Installation facile avec le fichier img</h3>
 
 
 Voici un lien vers une image avec Naomi Netboot  déjà installée, basée sur RaspbianOS Lite (Debian10) :
@@ -134,10 +168,10 @@ sur mon NUC, `/dev/mmcblk0`   est le lecteur de carte SD. Vous pouvez utiliser w
 **Attention** En fonction de votre écran, vous aurez peut-être besoin de recalibrer l'écran tactile. Veuillez vous référer au paragraphe sur la calibration ci-dessous pour connaître la procédure.
 
 Une fois tout ceci réalisé, il faut ensuite ajouter les roms sur la carte SD.
+<h2 id="chap-3">3. Installation manuelle &amp; Configuration avancée</h2>
 
-### Manuellement
-
-#### Installer l'OS et les paquets utiles sur SD
+<h3 id="manuellement">Manuellement</h3>
+<h3 id="installer-os-sd">Installer l'OS et les paquets utiles sur SD</h3>
 
 Téléchargez et installez le dernier Raspbian OS Lite [https://www.raspberrypi.org/downloads/raspbian/](https://www.raspberrypi.org/downloads/raspbian/), en fait Debian 10 Lite : [https://downloads.raspberrypi.org/raspios\_lite\_armhf/images/raspios\_lite\_armhf-2021-05-28/2021-05-07-raspios-buster-armhf-lite.zip](https://downloads.raspberrypi.org/raspios_lite_armhf/images/raspios_lite_armhf-2021-05-28/2021-05-07-raspios-buster-armhf-lite.zip)
 
@@ -151,8 +185,7 @@ sudo dd if=2021-05-07-raspios-buster-armhf-lite.img of=/dev/mmcblk0 bs=1M status
 **En fait, vous devriez connecter un écran et un clavier à votre pi ou utiliser SSH depuis un autre ordinateur pour effectuer toutes les configurations avant de mettre en place l'écran tft.**
 
 ![](/images/2021/10/bothscreens.jpg)
-
-#### Installation de paquets utiles
+<h3 id="paquets-utiles">Installation de paquets utiles</h3>
 
 
 Afin d'installer Naomi Netboot et d'utiliser l'écran TFT, nous aurons besoin de quelques nouveaux paquets
@@ -168,8 +201,7 @@ Installation de Git pour télécharger Naomi NetBoot
 ```
 sudo apt-get install git
 ```
-
-#### Configuration de l'autologin
+<h3 id="autologin">Configuration de l'autologin</h3>
 
 Pour exécuter Naomi Netboot au démarrage, nous devons nous authentifier, pour cela il suffit d'exécuter `raspi-config` :
 
@@ -178,8 +210,7 @@ sudo raspi-config
 ```
 
 Choisissez System Option -&gt; Boot / Auto login -&gt; Console Autologin, validez et quittez. Vous pouvez redémarrer pour voir si cela fonctionne.
-
-#### Installation de Naomi NetBoot dans /opt
+<h3 id="install-netboot-opt">Installation de Naomi NetBoot dans /opt</h3>
 
 On commence par devenir `root` :
 
@@ -195,8 +226,7 @@ git clone https://gitlab.com/ian57/pidimboot.git pidimboot
 ```
 
 En faisant cela, il sera facile d'obtenir la prochaine mise à jour avec un simple `git pull`.
-
-#### Installation des pilotes TFT
+<h3 id="pilotes-tft">Installation des pilotes TFT</h3>
 
 (la plupart des écrans 480x320 utilisent le pilote de superposition waveshare35a)Les pilotes Waveshare sont disponibles sur [https://github.com/swkim01/waveshare-dtoverlays](https://github.com/swkim01/waveshare-dtoverlays)
 
@@ -212,20 +242,20 @@ Dans le cas de la Waveshare 3.5 rev C il y a un problème avec les overlays swki
 cd /opt/pidimboot/waveshare-dtoverlays
 sudo cp waveshare35c.dtbo /boot/overlays/
 ```
-
-#### Installation de binaires et de scripts utiles
+<h3 id="binaires-scripts">Installation de binaires et de scripts utiles</h3>
 
 J'ai utilisé  `fbcp` avec `omxplayer` et `fbv` pour afficher respectivement la vidéo et l'image de démarrage. Ils ne sont pas inclus dans le paquetage du système d'exploitation Raspbian, nous devons donc les copier dans le répertoire `/usr/bin` :
 
 ```
-cd /opt/pidimboot/binariessudo 
-cp fbcp fbv2 /usr/bin
+cd /opt/pidimboot/binaries
+sudo cp fbcp fbv2 /usr/bin
 ```
 
 J'ai créé un petit script pour lier toutes les commandes afin d'afficher la vidéo et l'image de démarrage.
 
 ```
-cd /opt/pidimboot/binariescp splash.sh /home/pi
+cd /opt/pidimboot/binaries
+cp splash.sh /home/pi
 chmod 755 /home/pi/splash.sh
 ```
 
@@ -238,8 +268,7 @@ Script `splash.sh`
 #sleep(1)
 #FRAMEBUFFER=/dev/fb1 /usr/bin/fbv2 -e #/opt/pidimboot/splashscreen/splashscreen3.png &> /dev/null
 ```
-
-#### Configuration de l'écran TFT
+<h3 id="config-tft">Configuration de l'écran TFT</h3>
 
 Ajoutez les lignes suivantes au fichier `/boot/config.txt`, nous devons faire tourner l'écran de 90°, car la résolution du matériel est de 320x480, et non de 480x320 !
 
@@ -295,8 +324,7 @@ $ dmesg | grep fb1
 ```
 
 Ça devrait être bon.
-
-#### Créer des règles udev (Exemple : Pour mon écran, Adafruit est une valeur différente)
+<h3 id="regles-udev">Créer des règles udev (Exemple : Pour mon écran, Adafruit est une valeur différente)</h3>
 
 Ceci permet au système de reconnaître l'écran tactile comme une entrée.
 
@@ -346,8 +374,7 @@ Supported events:
       Max      255
 Properties:
 ```
-
-#### Passage de l'architecture PC à l'architecture RPI
+<h3 id="archi-rpi">Passage de l'architecture PC à l'architecture RPI</h3>
 
 Il suffit de modifier le fichier `const.py` comme suit
 
@@ -362,7 +389,8 @@ C'est tout !
 Il y a un bug avec l'écran tactile entre libsdl 1.2 et pygame. La libsdl debian originale empêche Naomi Netboot de fonctionner, car l'écran tactile ne fonctionne pas bien ! Nous devons installer une version corrigée de la bibliothèque.Voir [https://www.raspberrypi.org/forums/viewtopic.php?t=250001](https://www.raspberrypi.org/forums/viewtopic.php?t=250001) pour plus de détails.
 
 ```
-sudo -scd /opt/pidimboot/SDLLibDebian
+sudo -s
+cd /opt/pidimboot/SDLLibDebian
 sudo dpkg -i libsdl1.2debian_1.2.15+veloci1-1_armhf.deb
 ```
 
@@ -372,8 +400,7 @@ et vérifiez la bonne installation
 dpkg -l | grep sdl1.2
 ii libsdl1.2debian:armhf 1.2.15+veloci1-1 armhf Simple DirectMedia Layer
 ```
-
-#### Calibrage de l'écran tactile
+<h3 id="calibrage">Calibrage de l'écran tactile</h3>
 
 L'écran tactile doit être calibré pour obtenir les bonnes coordonnées de votre doigt :
 
@@ -421,8 +448,7 @@ TSLIB_FBDEVICE=/dev/fb1 TSLIB_TSDEVICE=/dev/input/touchscreen ts_test
 ```
 
 ![](/images/2021/10/screenTest2.png) ![](/images/2021/10/screenTest.png)
-
-#### Logging en Ram
+<h3 id="logging-ram">Logging en Ram</h3>
 
 Pour éviter de nombreux Read/Write sur la carte SD, ce qui n'est pas bon pour sa durée de vie, il est préférable de mettre les logs dans la RAM.
 
@@ -437,10 +463,9 @@ tmpfs /tmp tmpfs defaults,noatime,nosuid,size=10m 0 0
 tmpfs /var/tmp tmpfs defaults,noatime,nosuid,size=10m 0 0
 tmpfs /var/log tmpfs defaults,noatime,nosuid,mode=0755,size=10m 0 0
 ```
+<h3 id="ip-statique">Configuration IP statique</h3>
 
-#### Configuration IP statique
-
-Nous devons mettre notre raspberry pi et la Netdimm dans le même réseau pour les connecter. Nous allons donc fixer l'IP du raspberry pi à `192.168.1.99` et il faut fixer l'IP de la netdimm dans ce même réseau (par exemple `192.168.1.2`.
+Nous devons mettre notre raspberry pi et la Netdimm dans le même réseau pour les connecter. Nous allons donc fixer l'IP du raspberry pi à `192.168.1.99` et il faut fixer l'IP de la netdimm dans ce même réseau (par exemple `192.168.1.2`).
 
 Nous devons éditer le fichier `/etc/dhcpcd.conf`
 
@@ -460,8 +485,7 @@ static routers=192.168.1.254
 # to be able to get packages and make updates (google DNS ip address)
 static domain_name_servers=8.8.8.8
 ```
-
-#### Ajouter les roms dans Naomi Netboot
+<h3 id="ajouter-roms">Ajouter les roms dans Naomi Netboot</h3>
 
 Les roms sont stockées dans `/home/pi/pidimboot/roms` et nous créons le fichier `autoboot.txt` qui est utilisé pour lancer un seul jeu au démarrage.
 
@@ -486,8 +510,7 @@ Acceptez la connexion
 ![](/images/2021/10/winscp3.png)
 
 Maintenant vous pouvez transférer simplement vos roms dans le répertoire `/home/pi/pidimboot/roms`.
-
-#### Lancement automatique de l'application Naomi Netboot au démarrage
+<h3 id="lancement-auto">Lancement automatique de l'application Naomi Netboot au démarrage</h3>
 
 ```
 cd ~
@@ -504,8 +527,7 @@ else
   sudo python /opt/pidimboot/main.py
 fi
 ```
-
-#### Ajout vidéo de boot
+<h3 id="video-boot">Ajout vidéo de boot</h3>
 
 Voici le fichier `splashscreen.service`
 
@@ -532,8 +554,7 @@ cd /opt/pidimboot/
 sudo cp splashscreen.service /etc/systemd/system
 sudo systemctl enable splashscreen.service
 ```
-
-#### Réglage de /boot/cmdline.txt
+<h3 id="cmdline-txt">Réglage de /boot/cmdline.txt</h3>
 
 Pour éviter que les logs n'apparaissent au boot, on ajoute en fin de ligne
 
@@ -542,8 +563,7 @@ Pour éviter que les logs n'apparaissent au boot, on ajoute en fin de ligne
 ```
 console=serial0,115200 console=tty1 loglevel=3 vt.global_cursor_default=0 root=PARTUUID=74f8f662-02 rootfstype=ext4 elevator=deadline fsck.repair=yes rootwait logo.nologo quiet
 ```
-
-#### Activation du mode veille
+<h3 id="mode-veille">Activation du mode veille</h3>
 
 Il existe deux façons de faire fonctionner le mode veille :
 
@@ -562,7 +582,7 @@ Selon le wiki Waveshare, pour permettre la gestion du rétro-éclairage, il faut
 
 ![](/images/2021/10/waveshareRevCSoldering.jpg)
 
-Ensuite il suffit de configurer la variable `timout` dans le fichier `/opt/pidimboot/consts.py` en passant de :
+Ensuite il suffit de configurer la variable `timeout` dans le fichier `/opt/pidimboot/consts.py` en passant de :
 
 ```
 timeout = -1 #in ms. -1 -> no sleep mode
@@ -590,14 +610,14 @@ backlightPWM = False # True for screen with backlight management on gpio 18
 Vous obtiendrez un écran noir après 1m30s d'inactivité.
 
 <figure class="gm-embed"><iframe width="200" height="113" src="https://www.youtube.com/embed/yP-XVZBVGYY?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></figure>
+<h2 id="chap-4">4. Démonstration &amp; Crédits</h2>
 
-### Projet en fonctionnement
+<h3 id="projet-fonctionnement">Projet en fonctionnement</h3>
 
 ![](/images/2021/10/netboot2Gens.jpg) ![](/images/2021/10/netbootUploadBorderDown.jpg) ![](/images/2021/10/netbootUploadDOA3.jpg)
 ![](/images/2021/10/netbootUploadDOA2.jpg) ![](/images/2021/10/netbootUploadDOA.jpg)
 ![](/images/2021/10/netbootUploadMS6.jpg) ![](/images/2021/10/netbootUpload.jpg)
-
-## Credits
+<h3 id="credits">Credits</h3>
 
 - Thanks ezechiel for his great job on pidimboot [https://gitlab.com/ezechiel/pidimboot](https://gitlab.com/ezechiel/pidimboot)
 - Thanks inquisitom for his new UI and new snapshots
