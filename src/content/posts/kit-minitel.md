@@ -15,202 +15,155 @@ support: true
 visible: true
 ---
 
-### PRÉ-REQUIS :
+Nous avons conçu un ensemble complet de pièces modulaires imprimables en 3D pour transformer un Minitel 1B (La Radiotechnique) en bartop arcade, sans avoir à bricoler des fixations internes hasardeuses. Chaque pièce possède un rôle précis et plusieurs variantes (alimentation, connectique arrière, panel) selon votre configuration.
 
-**Avoir un Minitel type La Radiotechnique**
-_Pas évident à trouver et à des prix parfois exorbitants..._
+> **🧩 Les fichiers .STL de tous ces modules : BIENTÔT DISPONIBLE SUR MAKERWORLD !**
 
-**Être un peu bricoleur :**
-_Les pièces que nous fournissons ne sont pas parfaitement lisses (car imprimées avec une imprimante 3D type FDM). Il faudra donc les poncer afin d'obtenir une finition parfaite._
+Pour voir l'assemblage complet étape par étape, consultez également nos tutoriels dédiés : [Bartop Minitel (v2) →](/projets/bartop-minitel-v2/) et [Bartop Minitel (v1) →](/projets/bartop-minitel-v1/).
 
-**Être patient:**
-_Vous vous lancez dans un projet qui n'est pas 'plug and play'. On vous donne des conseils, on répond à toutes vos questions pour limiter les difficultés liées à certaines étapes délicates._
+## Pré-requis
 
+- **Avoir un Minitel type La Radiotechnique** — *pas évident à trouver, et à des prix parfois exorbitants…*
+- **Être un peu bricoleur** — *les pièces imprimées en 3D (FDM) ne sont pas parfaitement lisses. Il faudra donc les poncer afin d'obtenir une finition parfaite.*
+- **Être patient** — *vous vous lancez dans un projet qui n'est pas « plug and play ». Nous donnons des conseils et répondons à toutes vos questions pour limiter les difficultés liées à certaines étapes délicates.*
 
+***
 
+**Sommaire :**
 
-### OPTIONS DU KIT :
+1. [Châssis interne & Supports électroniques](#chap-1)
+   - [Support principal (Raspberry Pi & Carte vidéo)](#support-principal)
+   - [MODULE 1 : Sous-support gauche (Alimentation ou Universel)](#module-1)
+   - [MODULE 2 : Sous-support droit (Alimentation, Splitter ou Universel)](#module-2)
+   - [Support des haut-parleurs](#support-hp)
+2. [Écran & Bezel](#chap-2)
+   - [Le Bezel (cadre d'écran)](#bezel)
+3. [Le Panel de contrôle (3 variantes)](#chap-3)
+   - [Choix du Panel](#panel)
+4. [Plaque arrière & Connectique (9 variantes)](#chap-4)
+   - [Choix de la plaque arrière](#plaque-arriere)
+5. [Pièces diverses & Finitions](#chap-5)
+   - [Accessoires de montage et d'habillage](#divers)
 
-**Support Raspberry / Carte Video de l'écran LCD** \[#MODULE\_SUPPORT\]
-Ce support vous permettra de fixer divers éléments:
-\- Le Raspberry
-\- La carte vidéo de l'écran LCD
-\- Le MODULE1 (_à sélectionner ci-dessous_)
-\- Le MODULE2 (_à sélectionner ci-dessous_)
+***
+
+<h2 id="chap-1">1. Châssis interne &amp; Supports électroniques</h2>
+
+<h3 id="support-principal">Support principal (Raspberry Pi &amp; Carte vidéo)</h3>
+
+**Fichier : `MODULE_SUPPORT.stl`**
+
+Ce support vous permettra de fixer divers éléments :
+- Le Raspberry Pi
+- La carte vidéo de l'écran LCD
+- Le MODULE 1 *(à choisir parmi les variantes ci-dessous)*
+- Le MODULE 2 *(à choisir parmi les variantes ci-dessous)*
 
 > **À noter :** ce projet a été réalisé et testé avec un Raspberry Pi 2 ou 3 — les versions supérieures (Pi 4, Pi 5…) n'ont pas été testées.
 
 ![](/images/2021/01/img02-2.png)
 
----
+***
 
-**MODULE1 fixé sous le support Raspberry (côté gauche)**
-\- <u>Option 1 : Module Alim</u> \[#MODULE1\_ALIM\]
-Ce module permet de fixer le bloc Alimentation
-Vous pourrez trouver l'alim que nous utilisons [ici](/projets/bartop-minitel-v2/#alim).
- 
-\- <u>Option 2 : Module Universel</u> \[#MODULE1\_UNIV\]
-Ce module vous permettra de fixer ce que vous voulez à l'aide de colliers de serrage.
-ex: Splitter HDMI différent du notre, Alim plus grande, ...
+<h3 id="module-1">MODULE 1 : Sous-support gauche (Alimentation ou Universel)</h3>
+
+Fixé sous le support Raspberry Pi (côté gauche), deux variantes à imprimer selon votre configuration :
+
+- **Variante Alimentation — `MODULE1_ALIM.stl`** : permet de visser directement une alimentation Mean Well RS-25-5 (celle utilisée dans notre [Bartop Minitel v2](/projets/bartop-minitel-v2/#alim)).
+- **Variante Universelle — `MODULE1_UNIV.stl`** : permet de fixer ce que vous voulez à l'aide de colliers de serrage (splitter HDMI différent, alim plus grande, …).
 
 ![](/images/2021/01/img03-1_1.png) ![](/images/2021/01/img04-1.png)
 
----
+***
 
-**MODULE2 fixé sous le support de la carte vidéo (côté droit)**
-\- <u>Option 1 : Module Alim</u> \[#MODULE2\_ALIM\]
-Ce module permet de fixer le bloc Alimentation
-_Vous pourrez trouver l'alim que nous utilisons [ici](/projets/bartop-minitel-v2/#alim)._
+<h3 id="module-2">MODULE 2 : Sous-support droit (Alimentation, Splitter ou Universel)</h3>
 
-\- <u>Option 2 : Module Splitter</u> \[#MODULE2\_SPLITTER\]
-Ce module vous permettra de fixer le Splitter.
-_Comme le nom l'indique..._
- 
-\- <u>Option 3 : Module Universel</u> \[#MODULE2\_UNIV\]
-Ce module vous permettra de fixer ce que vous voulez à l'aide de colliers de serrage.
-_ex: Splitter HDMI différent du notre, Alim plus grande, ..._
+Fixé sous le support de la carte vidéo (côté droit), trois variantes à imprimer selon votre configuration :
+
+- **Variante Alimentation — `MODULE2_ALIM.stl`** : permet de visser directement une alimentation Mean Well RS-25-5 (celle utilisée dans notre [Bartop Minitel v2](/projets/bartop-minitel-v2/#alim)).
+- **Variante Splitter — `MODULE2_SPLITTER.stl`** : permet de fixer le splitter HDMI.
+- **Variante Universelle — `MODULE2_UNIV.stl`** : permet de fixer ce que vous voulez à l'aide de colliers de serrage (splitter HDMI différent, alim plus grande, …).
 
 ![](/images/2021/01/img05_1.png) ![](/images/2021/01/img06_1.png) ![](/images/2021/01/img07_1.png)
 
----
+***
 
-**Support Haut-parleurs** \[#MODULE\_SPEAKER\]
-Ce module sert de support aux Haut-parleurs.
-_Une aération est prévue pour optimiser le refroidissement du système._
+<h3 id="support-hp">Support des haut-parleurs</h3>
+
+**Fichier : `MODULE_SPEAKER.stl`**
+
+Ce module sert de support aux haut-parleurs.
+*Une aération est prévue pour optimiser le refroidissement du système.*
 
 ![](/images/2021/01/img08.png)
 
----
+***
 
-**Bezel** \[#BEZEL\]
-Ce Module permet de fixer l'écran plat tout en respectant parfaitement l'aspect bombé d'origine du minitel.
-_Cette pièce a été conceptualisée par [**Glook**](https://forum.recalbox.com/user/glook)._
+<h2 id="chap-2">2. Écran &amp; Bezel</h2>
+
+<h3 id="bezel">Le Bezel (cadre d'écran)</h3>
+
+**Fichier : `BEZEL.stl`**
+
+Ce module permet de fixer l'écran plat tout en respectant parfaitement l'aspect bombé d'origine du Minitel.
+*Cette pièce a été conceptualisée par [**Glook**](https://forum.recalbox.com/user/glook).*
 
 ![](/images/2021/01/img09_1.png)
 
----
+***
 
-**Panel**
-\- <u>Option 1 : Panel Standard</u> \[#PANEL\_STD\]
-   \- 1 emplacement Joystick
-   \- 6 trous ø 30mm
- 
-\- <u>Option 2 : Panel LS</u> \[#PANEL\_LS\]
-   \- 1 emplacement Joystick
-   \- 6 trous ø 30mm (_plus rapprochés les uns des autres_)
+<h2 id="chap-3">3. Le Panel de contrôle (3 variantes)</h2>
 
-\- <u>Option 3 : Panel 8 boutons</u> \[#PANEL\_8BT\]
-   \- 1 emplacement Joystick
-   \- 6 trous ø 30mm
-   \- 2 trous ø 16mm pour les boutons "start" et "select"
+<h3 id="panel">Choix du Panel</h3>
+
+Trois variantes de panel à imprimer selon votre configuration :
+
+- **Panel Standard — `PANEL_STD.stl`** :
+  - 1 emplacement joystick
+  - 6 trous ø 30 mm (disposition standard)
+- **Panel LS — `PANEL_LS.stl`** :
+  - 1 emplacement joystick
+  - 6 trous ø 30 mm, *disposition resserrée type Sega/Astro*
+- **Panel 8 boutons — `PANEL_8BT.stl`** :
+  - 1 emplacement joystick
+  - 6 trous ø 30 mm
+  - 2 trous ø 16 mm pour les boutons « start » et « select »
 
 ![](/images/2021/01/img10_1.png) ![](/images/2021/01/img11_1.png) ![](/images/2021/01/img12.png)
 
----
+***
 
-**Plaque arrière**
-\- <u>Option 1 : Plaque simple</u> \[#PLAQUE\_NAKED\]
-   \- Aucune connectique
-_Les trous pour Rallonge carte SD et Prise C14 sont inclus systématiquement_
- 
+<h2 id="chap-4">4. Plaque arrière &amp; Connectique (9 variantes)</h2>
 
-\- <u>Option 2 : Plaque 1x Simple USB</u> \[#PLAQUE\_SGLUSBx1\]
-   \- Un emplacement port USB simple
-_Les trous pour Rallonge carte SD et Prise C14 sont inclus systématiquement_
- 
+<h3 id="plaque-arriere">Choix de la plaque arrière</h3>
 
-\- <u>Option 3 : Plaque 2x Simple USB</u> \[#PLAQUE\_SGLUSBx2\]
-   \- Deux emplacements port USB simple
-_Les trous pour Rallonge carte SD et Prise C14 sont inclus systématiquement_
- 
+Neuf variantes de plaque arrière à imprimer selon la connectique souhaitée. **Toutes les plaques intègrent d'origine les découpes pour l'embase secteur C14 et la rallonge microSD.**
 
-\- <u>Option 4 : Plaque 1x Simple USB + Neutrik</u> \[#PLAQUE\_SGLUSBx1\_NTRK\]
-   \- Un emplacement port USB simple
-   \- Un emplacement Neutrik
-_Les trous pour Rallonge carte SD et Prise C14 sont inclus systématiquement_
- 
-
-
-\- <u>Option 5 : Plaque 4x Simple USB + Neutrik</u> \[#PLAQUE\_SGLUSBx4\_NTRK\]
-   \- Quatre emplacements port USB simple
-   \- Un emplacement Neutrik
-_Les trous pour Rallonge carte SD et Prise C14 sont inclus systématiquement_
-
-
-\- <u>Option 6 : Plaque 1x Double USB</u> \[#PLAQUE\_DBLUSBx1\]
-   \- Un emplacement port USB double
-_Les trous pour Rallonge carte SD et Prise C14 sont inclus systématiquement_
- 
-
-\- <u>Option 7 : Plaque 1x Double USB + Neutrik</u> \[#PLAQUE\_DBLUSBx1\_NTRK\]
-   \- Un emplacement port USB double
-   \- Un emplacement Neutrik
-_Les trous pour Rallonge carte SD et Prise C14 sont inclus systématiquement_
- 
-
-\- <u>Option 8 : Plaque 2x Double USB</u> \[#PLAQUE\_DBLUSBx2\]
-   \- Deux emplacements port USB double
-_Les trous pour Rallonge carte SD et Prise C14 sont inclus systématiquement_
- 
-
-\- <u>Option 9 : Plaque 2x Double USB + Neutrik</u> \[#PLAQUE\_DBLUSBx2\_NTRK\]
-   \- Deux emplacements port USB double
-   \- Un emplacement Neutrik
-_Les trous pour Rallonge carte SD et Prise C14 sont inclus systématiquement_
+- `PLAQUE_NAKED.stl` — aucune connectique
+- `PLAQUE_SGLUSBx1.stl` — 1 emplacement port USB simple
+- `PLAQUE_SGLUSBx2.stl` — 2 emplacements port USB simple
+- `PLAQUE_SGLUSBx1_NTRK.stl` — 1 emplacement port USB simple + 1 emplacement Neutrik
+- `PLAQUE_SGLUSBx4_NTRK.stl` — 4 emplacements port USB simple + 1 emplacement Neutrik
+- `PLAQUE_DBLUSBx1.stl` — 1 emplacement port USB double
+- `PLAQUE_DBLUSBx1_NTRK.stl` — 1 emplacement port USB double + 1 emplacement Neutrik
+- `PLAQUE_DBLUSBx2.stl` — 2 emplacements port USB double
+- `PLAQUE_DBLUSBx2_NTRK.stl` — 2 emplacements port USB double + 1 emplacement Neutrik
 
 ![](/images/2021/01/img13_1.png) ![](/images/2021/01/img14.png) ![](/images/2021/01/img15_1.png)
 ![](/images/2021/01/img16_1.png) ![](/images/2021/01/img17.png) ![](/images/2021/01/img18_1.png)
 ![](/images/2021/01/img19.png) ![](/images/2021/01/img20.png) ![](/images/2021/01/img21.png)
 
----
+***
 
-**Divers**
-<u>Clips support Ecran (x8)</u> \[#DIVERS\_CLIPS\]
-\- Permettent de fixer l'écran LCD sur le Bezel
- 
-<u>Gabarit Télécommande</u> \[#DIVERS\_TELECMD\_GABARIT\]
-\- Pour percer la coque au bon endroit
- 
-<u>Support Télécommande</u> \[#DIVERS\_TELECMD\_SUPPORT\]
-\- Pour maintenir la télécommande de l'écran en place
- 
-<u>Wheel audio</u> \[#DIVERS\_WHEEL\]
-\- Pour remplacer la Wheel d'origine
- 
-<u>Cache under</u> \[#DIVERS\_CACHE\]
-\- Pour colmater le trou sous le minitel (entre les grilles, à l'avant)
+<h2 id="chap-5">5. Pièces diverses &amp; Finitions</h2>
+
+<h3 id="divers">Accessoires de montage et d'habillage</h3>
+
+- **`DIVERS_CLIPS.stl` (×8)** — clips permettant de fixer l'écran LCD sur le Bezel
+- **`DIVERS_TELECMD_GABARIT.stl`** — gabarit pour percer la coque au bon endroit
+- **`DIVERS_TELECMD_SUPPORT.stl`** — support pour maintenir la télécommande de l'écran en place
+- **`DIVERS_WHEEL.stl`** — molette audio pour remplacer la wheel d'origine
+- **`DIVERS_CACHE.stl`** — cache pour colmater le trou sous le Minitel (entre les grilles, à l'avant)
 
 ![](/images/2021/01/img22.png) ![](/images/2021/01/img23.png) ![](/images/2021/01/img24.png)
 ![](/images/2021/01/img25.png) ![](/images/2021/01/img26.png)
-
----
-
-### CONDITIONS DU DEAL :
-
-_En général, 1 bobine de 2kg est demandée pour imprimer un kit. Cette quantité peut varier selon les pièces que vous aurez sélectionnées._
-
-Notre façon de procéder est la suivante:
-\- **Vous** vous rendez sur le site de vente de bobines 
-_(un lien sera fourni lors de la prise de contact par <u>e-mail</u>)_
-\- **Vous** achetez la matière première (bobine(s))
-\- **Vous** faites livrer le tout directement chez **Game-Makers** 
-_(coordonnées transmises lors de la prise de contact par <u>e-mail</u>)_
-
-Nous imprimons votre Kit lorsque les bobines sont bien arrivées chez **Game-Makers**.
-
-### LIVRAISON :
-
-Notre façon de procéder est la suivante:
-\- **Vous** vous rendez sur le site de la Poste
-\- **Vous** remplissez et validez le bon Colissimo, avec Départ en boîte aux lettres
-\- **Vous** choisissez vos propres options de livraison (assurance,...)
-\- **Vous** indiquez l'adresse de **Game-Makers** comme point de départ _(coordonnées transmises lors de la prise de contact par <u>e-mail</u>)_
-\- **Vous** choisissez votre adresse comme point de livraison.
-
-**Game-Makers** vous prévient dès que le colis est parti.
-Le suivi se fera sur le site de la Poste.
-
-### ALORS, DEAL ?
-
-Si ces conditions vous conviennent, merci de bien vouloir télécharger ce **&gt;&gt;&gt;&gt;&gt;**<a href="/files/Game-Makers-Commande.pdf" download><strong>formulaire</strong></a>**&lt;&lt;&lt;&lt;&lt;**, sélectionner les pièces que vous souhaitez puis nous le transmettre via le [formulaire de contact](/contact/). 
-**Game-Makers** vous recontactera pour tout valider.
