@@ -40,7 +40,19 @@ Cet article va vous permettre de construire votre propre "multimedia center" con
 </div>
 </details>
 
-## Design et impression du boitier
+**Sommaire :**
+
+1. [Design et impression du boitier](#chap-1)
+2. [Montage des composants dans le boitier](#chap-2)
+3. [Installation et configuration de CoreELEC](#chap-3)
+   - [Création SD et premier boot](#creation-sd)
+   - [Configuration de la sortie son](#config-son)
+4. [Ambilight et hyperion](#chap-4)
+5. [Chorus 2 l'interface web pour Kodi](#chap-5)
+
+---
+
+<h2 id="chap-1">1. Design et impression du boitier</h2>
 
 Le boitier est un remix de [https://www.thingiverse.com/thing:4731369](https://www.thingiverse.com/thing:4731369) et est disponible à l'adresse : [https://www.thingiverse.com/thing:5265172](https://www.thingiverse.com/thing:5265172)
 
@@ -50,7 +62,7 @@ La conception a été réalisée sous Fusion 360 en modifiant les STL du projet 
 ![](/images/2022/02/Capture-d--cran-2022-02-25-103847.png) ![](/images/2022/02/Capture-d--cran-2022-02-25-103900.png) ![](/images/2022/02/IMG_20220222_132453--1-.jpg)
 ![](/images/2022/02/IMG_20220222_132512--1-.jpg) ![](/images/2022/02/IMG_20220222_132520--1-.jpg) ![](/images/2022/02/IMG_20220222_132531--1-.jpg)
 
-## Montage des composants dans le boitier
+<h2 id="chap-2">2. Montage des composants dans le boitier</h2>
 
 On commence par récupérer la PCB de la sortie SPDIF afin de la fixer sur la face arrière du boitier
 
@@ -87,9 +99,9 @@ Tout est prêt on peut refermer le boitier
 ![](/images/2022/02/hyperionAPA102SPI_odroidN2_bb.png)
 <figcaption>Schéma de câblage</figcaption>
 
-## Installation et configuration de LibreElec
+<h2 id="chap-3">3. Installation et configuration de CoreELEC</h2>
 
-### Création SD et premier boot
+<h3 id="creation-sd">Création SD et premier boot</h3>
 
 CoreELEC est une distribution Linux légère conçue pour Kodi pour les matériels AMlogic 
 
@@ -116,7 +128,7 @@ Normalement, la résolution graphique s'est ajustée automatiquement à votre ma
 
 ![](/images/2022/02/screenshot00001.png) ![](/images/2022/02/screenshot00002.png) ![](/images/2022/02/screenshot00003.png)
 
-### Configuration de la sortie son
+<h3 id="config-son">Configuration de la sortie son</h3>
 
 Pour cela il suffit de se rendre dans la partie système de kodi et d'activer la sortie SPDIF. Mais peut-être que celle-ci fonctionne-t-elle déjà :
 
@@ -124,7 +136,7 @@ Pour cela il suffit de se rendre dans la partie système de kodi et d'activer la
 
 Normalement vous pouvez alors obtenir le son soit par la sortie Coaxiale, soit par la sortie fibre optique.
 
-## Ambilight et hyperion
+<h2 id="chap-4">4. Ambilight et hyperion</h2>
 
 Pour la partie explication et matériel, je vous renvoie à l'article suivant
 
@@ -196,9 +208,9 @@ On peut alors mettre en place directement sur la TV et couper la bande de LEDs �
 
 ![](/images/2022/02/IMG_20220225_165015.jpg)
 
-Une fois la bande collée et le système rebranché, on se rend dans la partie disposition des LEDs pour réaliser la configuration spécifique à notre TV et au montage  : nombre de leds et position de la première LEDs afin de synchroniser le système Ambilight et l'image :
+Une fois la bande collée et le système rebranché, on se rend dans la partie disposition des LEDs pour réaliser la configuration spécifique à notre TV et au montage  : nombre de leds et position de la première LED afin de synchroniser le système Ambilight et l'image :
 
-Dans mon cas, ma première LEDs est en bas au centre de l'écran et j'ai déroulé la bande autour de l'écran dans le sens des aiguilles d'une montre. J'ai compté les LEDs de côté et Haut/Bas afin de renseigner les champs. Ensuite j'ai cherché la position de la première LEDs par tâtonnement afin de faire correspondre l'image de la TV avec l'éclairage Ambilight.
+Dans mon cas, ma première LED est en bas au centre de l'écran et j'ai déroulé la bande autour de l'écran dans le sens des aiguilles d'une montre. J'ai compté les LEDs de côté et Haut/Bas afin de renseigner les champs. Ensuite j'ai cherché la position de la première LED par tâtonnement afin de faire correspondre l'image de la TV avec l'éclairage Ambilight.
 
 ![](/images/2022/02/image-10.png)
 
@@ -232,7 +244,7 @@ Quelques images de tests :
 
 <figure ><div ><figure class="gm-youtube"><iframe src="https://www.youtube.com/embed/hbcL70qUNm0" title="YouTube video" loading="lazy" allowfullscreen></iframe></figure><div ><button ><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M23.14 10.608 2.253.164A1.559 1.559 0 0 0 0 1.557v20.887a1.558 1.558 0 0 0 2.253 1.392L23.14 13.393a1.557 1.557 0 0 0 0-2.785Z"/></svg></button></div><div ><div ><button ><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M23.14 10.608 2.253.164A1.559 1.559 0 0 0 0 1.557v20.887a1.558 1.558 0 0 0 2.253 1.392L23.14 13.393a1.557 1.557 0 0 0 0-2.785Z"/></svg></button><button ><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><rect x="3" y="1" width="7" height="22" rx="1.5" ry="1.5"/><rect x="14" y="1" width="7" height="22" rx="1.5" ry="1.5"/></svg></button><span >0:00</span><div >/<span ></span></div><input type="range"  max="100" value="0"><button >1&#215;</button><button ><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M15.189 2.021a9.728 9.728 0 0 0-7.924 4.85.249.249 0 0 1-.221.133H5.25a3 3 0 0 0-3 3v2a3 3 0 0 0 3 3h1.794a.249.249 0 0 1 .221.133 9.73 9.73 0 0 0 7.924 4.85h.06a1 1 0 0 0 1-1V3.02a1 1 0 0 0-1.06-.998Z"/></svg></button><button ><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M16.177 4.3a.248.248 0 0 0 .073-.176v-1.1a1 1 0 0 0-1.061-1 9.728 9.728 0 0 0-7.924 4.85.249.249 0 0 1-.221.133H5.25a3 3 0 0 0-3 3v2a3 3 0 0 0 3 3h.114a.251.251 0 0 0 .177-.073ZM23.707 1.706A1 1 0 0 0 22.293.292l-22 22a1 1 0 0 0 0 1.414l.009.009a1 1 0 0 0 1.405-.009l6.63-6.631A.251.251 0 0 1 8.515 17a.245.245 0 0 1 .177.075 10.081 10.081 0 0 0 6.5 2.92 1 1 0 0 0 1.061-1V9.266a.247.247 0 0 1 .073-.176Z"/></svg></button><input type="range"  max="100" value="100"></div></div></div></figure>
 
-## Chorus 2 l'interface web pour Kodi
+<h2 id="chap-5">5. Chorus 2 l'interface web pour Kodi</h2>
 
 Afin de profiter de cette interface web de Kodi, il faut l'activer dans "Services" de la configuration de Kodi. Je vous conseille d'activer l'authentification
 
