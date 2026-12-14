@@ -271,7 +271,7 @@ L'interrupteur 3 positions ON-OFF-ON (DPDT 6 broches) permet d'isoler totalement
 <h3 id="assemblage-final">Assemblage final et tests</h3>
 
 Pendant ce temps, l’imprimante ne chômait pas ! Elle s’occupait du corps de la TV, pratiquement 24 h d’impression!
-Une fois toutes les pièces imprimées, il est temps de passer à l'assemblage. Je commence donc par assembler la face et le corps avec des vis 10X2 mm. Tout rentre nickel, mais il faut de petites mains car tout est serré à l\\’intérieur!
+Une fois toutes les pièces imprimées, il est temps de passer à l'assemblage. Je commence donc par assembler la face et le corps avec des vis 10X2 mm. Tout rentre nickel, mais il faut de petites mains car tout est serré à l’intérieur!
 L'écran en place, je continue avec la mise en place des enceintes.
 Puis je glisse le support des composants dans la caisse, et je branche tout.
 **C’est le moment de tester, capot ouvert !**
