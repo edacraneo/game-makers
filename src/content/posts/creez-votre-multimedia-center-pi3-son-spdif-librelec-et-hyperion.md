@@ -45,7 +45,23 @@ Cet article va vous permettre de construire votre propre "multimedia center" con
 > **À noter :** ce projet a été réalisé et testé avec un Raspberry Pi 2 ou 3 — les versions supérieures (Pi 4, Pi 5…) n'ont pas été testées.
 
 
-## Design et impression du boitier
+**Sommaire :**
+
+1. [Design et impression du boitier](#chap-1)
+2. [Montage des composants dans le boitier](#chap-2)
+3. [Installation et configuration de LibreElec](#chap-3)
+   - [Création SD et premier boot](#creation-sd)
+   - [Configuration de la carte PiFi](#config-pifi)
+   - [Overclocking](#overclocking)
+4. [Ambilight avec Hyperion](#chap-4)
+   - [Matériel requis](#materiel-requis)
+   - [Mise en oeuvre matérielle](#mise-en-oeuvre-materielle)
+   - [Hypercon pour la configuration](#hypercon)
+   - [Mise en oeuvre dans LibreElec](#mise-en-oeuvre-libreelec)
+
+---
+
+<h2 id="chap-1">1. Design et impression du boitier</h2>
 
 Le boitier est un remix de [https://www.thingiverse.com/thing:4073281](https://www.thingiverse.com/thing:4073281) et est disponible à l'adresse : [https://www.thingiverse.com/thing:5229262](https://www.thingiverse.com/thing:5229262)
 
@@ -55,7 +71,7 @@ La conception a été réalisée sous Fusion 360 en modifiant les STL du projet 
 ![](/images/2022/02/Capture_d--cran_2022-01-30_211805.jpg) ![](/images/2022/02/Capture_d--cran_2022-01-30_122617.jpg) ![](/images/2022/02/IMG_20220116_123013_1024.jpg)
 ![](/images/2022/02/IMG_20220130_211524_1024.jpg) ![](/images/2022/02/IMG_20220130_211547_1024.jpg) ![](/images/2022/02/IMG_20220202_162712_1024.jpg)
 
-## Montage des composants dans le boitier
+<h2 id="chap-2">2. Montage des composants dans le boitier</h2>
 
 Installation et fixation du Raspberry Pi dans le boitier
 
@@ -91,9 +107,9 @@ On peut ensuite positionner le ou les ventilateurs...
 
 ![](/images/2022/02/IMG_20220202_172453_1024.jpg)
 
-## Installation et configuration de LibreElec
+<h2 id="chap-3">3. Installation et configuration de LibreElec</h2>
 
-### Création SD et premier boot
+<h3 id="creation-sd">Création SD et premier boot</h3>
 
 LibreELEC est une distribution Linux légère conçue pour Kodi pour tout type de matériel  actuel et populaire : PC, raspberry pi et clone etc...
 
@@ -106,7 +122,7 @@ A l'heure de l'écriture de l'article il s'agit de la version  LibreELEC-RPi2.a
 On commence par désarchiver l'image de la distribution : 
 
 ```
-gunzip LibreELEC-RPi2.arm-9.2.8.img.gz"
+gunzip LibreELEC-RPi2.arm-9.2.8.img.gz
 ```
 
 On crée ensuite la SD bootable :
@@ -123,11 +139,11 @@ L'installation est très rapide et les questions posées sont peu nombreuses et 
 
 ![](/images/2022/02/screenshot012.png)
 
-Dans un premier temps on passe on passe l'interface de Kodi en mode "Expert" afin d'avoir l'ensemble des réglages à disposition.
+Dans un premier temps on passe l'interface de Kodi en mode "Expert" afin d'avoir l'ensemble des réglages à disposition.
 
-Normalement, le résolution graphique s'est ajustée automatiquement à votre matériel et vous n'avez rien à configurer.
+Normalement, la résolution graphique s'est ajustée automatiquement à votre matériel et vous n'avez rien à configurer.
 
-### Configuration de la carte PiFi
+<h3 id="config-pifi">Configuration de la carte PiFi</h3>
 
 On va s'interesser à la partie audio. Par défaut la carte PiFi n'est pas reconnue par le système, il faut ajouter un "overlay" spécifique pour que lors du démarrage du Raspberry, les pilotes de la carte son soient chargés. Pour cela il faut modifier le fichier config.txt de la distribution Libreelec. On va le faire à travers le réseau et une connexion SSH. Si votre Raspberry n'est pas connecté au réseau de votre maison, il faudra retirer la carte SD et éditer le fichier depuis un autre ordinateur.
 
@@ -155,7 +171,7 @@ On peut alors accéder à notre LibreElec depuis un autre ordinateur grâce à l
 ssh root@192.168.1.37
 ```
 
-Ensuite il faut passer la partition /flash en écriture afin de modifier le fichier confix.txt
+Ensuite il faut passer la partition /flash en écriture afin de modifier le fichier config.txt
 
 ```
 mount -o rw,remount /flash
@@ -178,7 +194,7 @@ Après un reboot, la carte son Pifi devrait apparaitre dans la liste des possibl
 
 Voilà vous pouvez maintenant utiliser votre sortie numérique coaxiale ou optique et profiter des multiples canaux audio proposés par votre home cinéma.
 
-### Overclocking
+<h3 id="overclocking">Overclocking</h3>
 
 Il est possible d'overclocker un peu le Raspberry Pi 3 afin de gagner un peu de puissance. Attention, il faudra mettre en place un radiateur sur le CPU et une ventilation afin de refroidir votre système.
 
@@ -212,7 +228,7 @@ On peut alors rebooter et profiter de la puissance supplémentaire :
 
 Votre système est maintenant fonctionnel , nous allons maintenant ajouter l'Ambilight à votre télévision.
 
-## Ambilight avec Hyperion
+<h2 id="chap-4">4. Ambilight avec Hyperion</h2>
 
 L'Ambilight (pour « ambient lighting » éclairage d’ambiance) est une technologie spécifique à Philips qui consiste à entourer le cadre du téléviseur d'un halo lumineux dynamique reprenant les codes couleurs de l'image affichée. Elle a été inventée en 2002 mais est apparue pour la première fois sur la gamme 2004 du constructeur. On retrouve 2 types d'Ambilight : Ambilight Spectra 2, les LEDs sont positionnées à gauche et à droite du téléviseur sur la face arrière et Ambilight Spectra 3, les LEDs sont positionnées à gauche, à droite et au-dessus du téléviseur sur la face arrière.
 
@@ -233,9 +249,9 @@ Le projet Hyperion est une implémentation opensource de la technologie Ambiligh
 - Un moteur d'effets scriptable;
 - De nombreux matériels compatibles avec Hyperion: PhilipsHue, AtmoOrb, etc.
 
-### Matériel requis
+<h3 id="materiel-requis">Matériel requis</h3>
 
-Il nous faut une bande de LEDs qui soit compatible avec le logiciel Hyperion. Une simple bande de LEDs RGB ne convient pas, il faut qu’elles soient pilotables par intermédiaire soit d’une PWM (Pulse Width Modulation) soit du bus SPI (Serial Peripheral Interface) disponibles sur le port GPIO du Raspberry PI. Sur ce type de bande de LEDs, chaque LEDs possède son circuit intégré de contrôle. Pour faire simple vous pouvez utiliser des bandes de LEDs à 3 connecteurs ou 4 connecteurs. Je présente ici les 2 types de bandes les plus utilisées dans les projets Ambilight.
+Il nous faut une bande de LEDs qui soit compatible avec le logiciel Hyperion. Une simple bande de LEDs RGB ne convient pas, il faut qu’elles soient pilotables par intermédiaire soit d’une PWM (Pulse Width Modulation) soit du bus SPI (Serial Peripheral Interface) disponibles sur le port GPIO du Raspberry PI. Sur ce type de bande de LEDs, chaque LED possède son circuit intégré de contrôle. Pour faire simple vous pouvez utiliser des bandes de LEDs à 3 connecteurs ou 4 connecteurs. Je présente ici les 2 types de bandes les plus utilisées dans les projets Ambilight.
 
 La première à 3 connecteurs (+5V, GND et DATA) se pilotera en PWM ou SPI et utilise des LEDs WS2812B couplées à un contrôleur WS2811. 
 
@@ -257,7 +273,7 @@ Même si les LEDs ne consomment pas beaucoup, il vous faudra une alimentation ex
 
 Dernière chose, suivant la taille de votre téléviseur, il vous faudra un nombre suffisant de LEDs pour faire le tour complet et obtenir un éclairage suffisant. Pour cela les bandes de LEDs sont vendues avec différentes densités au mètre allant de 30 à 144 LEDs. A titre d’exemple, pour une TV de 50 pouces, il faut un peu plus de 3m de bandes avec une densité de 30 LEDs au mètre. On approche alors la centaine de LEDs et vous devrez utiliser une alimentation plus puissante pour alimenter la bande (4-5A).
 
-### Mise en oeuvre matérielle
+<h3 id="mise-en-oeuvre-materielle">Mise en oeuvre matérielle</h3>
 
 Le câblage est décrit dans la figure suivante. La broche 19 du GPIO est reliée à la broche **DataIn**(DI) de la bande de LEDs et la broche 23 du GPIO reliée à la broche **ClockIn**(CI). Les masses de l’alimentation externe pour les LEDS et celle du Raspberry Pi sont reliées.
 
@@ -267,7 +283,7 @@ C'est ici que nos soudures sur le port GPIO de la carte PiFI nous permettent de 
 
 ![](/images/2022/02/IMG_20220129_112944.jpg)
 
-### Hypercon pour la configuration
+<h3 id="hypercon">Hypercon pour la configuration</h3>
 
 Avant de passer à l’installation d’Hyperion dans Kodi sur notre Raspberry Pi, nous allons configurer notre future installation Ambilight à l’aide du logiciel dédié Hypercon.
 
@@ -332,7 +348,7 @@ On peut alors enregistrer nos paramètres à l’aide du bouton « save » (le f
 
 ![](/images/2022/02/hypercon2.png)
 
-### Mise en oeuvre dans LibreElec
+<h3 id="mise-en-oeuvre-libreelec">Mise en oeuvre dans LibreElec</h3>
 
 Dans un premier temps on va activer le bus SPI du Raspberry Pi afin de pouvoir piloter la bande de LEDs. Pour cela il faut de nouveau éditer le fichier config.txt :
 
