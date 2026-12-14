@@ -18,11 +18,20 @@ watermark: false
 
 ---
 
-### Specs Techniques									 Constructeur : N'Styl France (Av.Automatic) Année : 1993 Dimensions : Hauteur : 1.40m Largeur :64cm Profondeur :85cm Poids : ~ 90 kilos Standard : Jamma Taille d'écran : 25 pouces, 63.50 cm, Rotatif Résolution : 15khz Sortie son : Mono ou stéréo
+## Specs Techniques
+
+- **Constructeur :** N'Styl France (Av.Automatic)
+- **Année :** 1993
+- **Dimensions :** Hauteur 1,40 m × Largeur 64 cm × Profondeur 85 cm
+- **Poids :** ~ 90 kg
+- **Standard :** JAMMA
+- **Taille d'écran :** 25 pouces (63,50 cm), rotatif
+- **Résolution :** 15 kHz
+- **Sortie son :** Mono ou stéréo
 
 ---
 
-**Une troisième!**
+## Une troisième !
 
 Je la récupère dans son jus, et elle n'est pas en grande forme! Il manque le panneau arrière mais pour une vingtaine d'années, c'est raisonnable...
 Comme à chaque fois, c'est parti ... Changement des roulettes, résine, ponçage, peinture résine...
@@ -34,6 +43,6 @@ Je décide d'y mettre un slot MVS avec une 161 en 1.
 
 ---
 
-#### Vidéo!
+## Vidéo !
 
 <figure class="gm-embed"><iframe src="https://www.youtube.com/embed/51fhvYTSZEU" allowfullscreen="" width="560" height="315" frameborder="0"></iframe></figure>
