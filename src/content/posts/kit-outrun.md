@@ -61,7 +61,6 @@ C'est la PCB principale, la Master Board est alimentée par du 5V à travers les
 \- De brancher et contrôler la vitesse d'un ventilateur 5v, vous pouvez réduire le bruit et contrôler le flux d'air.
 \- De brancher et d'alimenter directement les leds de la borne (Topper)
 \- De supprimer les parasites sonores grâce aux filtres incorporés, il suffit de brancher la prise jack sortie du Raspberry Pi à la Master Board puis repartir vers l'amplificateur. Le son sera atténué mais pur !
-\- Vous pouvez à partir d'un bouton branché sur le slot ON/OFF de la carte, utiliser la fonction Shut down présente dans Recalbox, en appuyant sur celui-ci, la borne s'éteint. (en activant `system.power.switch=PIN356ONOFFRESET` dans `recalbox.conf`)
 
 ![](/images/2021/01/IMG_20201023_173841-2.jpg) ![](/images/2021/01/IMG_20201023_173846-2.jpg)
 
