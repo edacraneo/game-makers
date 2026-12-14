@@ -59,7 +59,27 @@ Il ne me reste plus qu'à créer un boîtier pour faire revivre ce jeu légendai
 
 ---
 
-#### Le Design :
+**Sommaire :**
+
+1. [Conception &amp; Structure 3D](#chap-1)
+   - [Le Design](#design)
+   - [Le cahier des charges](#cahier-des-charges)
+   - [La structure dans le détail](#structure-detail)
+2. [Kit Velleman, Coques &amp; Alimentation](#chap-2)
+   - [Soudure du kit Velleman MK191 et coque supérieure](#soudure-velleman)
+   - [Coque inférieure et électronique d'alimentation](#coque-inferieure)
+3. [Manettes &amp; Assemblage final](#chap-3)
+   - [Montage des manettes](#montage-manettes)
+   - [Socle batterie et assemblage final](#socle-assemblage)
+4. [Résultat &amp; Vidéo](#chap-4)
+   - [Résultat](#resultat)
+   - [La vidéo](#video)
+
+---
+
+<h2 id="chap-1">1. Conception &amp; Structure 3D</h2>
+
+<h3 id="design">Le Design</h3>
 
 Je veux reprendre la forme de la console d'origine et la rendre plus moderne sans trop la dénigrer. Elle doit être au goût du jour mais rétro.
 Mon choix se porte sur le noir, le blanc et le bois que la marque ATAR.. a su si bien par la suite intégrer à ses consoles.
@@ -67,32 +87,30 @@ Mon choix se porte sur le noir, le blanc et le bois que la marque ATAR.. a su si
 ![](/images/2021/01/img03-8.JPG) ![](/images/2021/01/img04-7.JPG)
 
 ---
+<h3 id="cahier-des-charges">Le cahier des charges</h3>
 
-#### Le cahier des charges
-
-#### _Descriptif :_
+<p><strong><em>Descriptif :</em></strong></p>
 
 TENNIS ou PONG DIY, intégré dans un boîtier, fonctionnant avec des manettes analogiques, comme à l'ancienne !
 
-#### _Fonctionnalités :_
+<p><strong><em>Fonctionnalités :</em></strong></p>
 
 Fonctionne sur secteur ou sur batterie, à 2 ou seul.
 Sortie vidéo composite, Réglage de la clareté, sortie audio, PAL ou NTSC, extinction automatique.
 
-#### _Mesures :_
+<p><strong><em>Mesures :</em></strong></p>
 
 Longueur: 115 mm
 \- Largeur: 268 mm
 \- Hauteur: 72 mm
 \- Poids: 400 g
 
-#### _Elements de la structure :_
+<p><strong><em>Elements de la structure :</em></strong></p>
 
 ![](/images/2021/01/img05-7.JPG)
 
 ---
-
-#### La structure dans le détail :
+<h3 id="structure-detail">La structure dans le détail</h3>
 
 Il aura fallu réaliser bon nombre de pièces pour avoir des finitions parfaites, les contraintes de l’impression 3D nous obligent à faire des compromis. Pour avoir un maximum de faces lisses, il faut découper en morceaux des parties qui paraissent pourtant simples.
 
@@ -101,8 +119,9 @@ J’ai donc divisé la console en plusieurs parties :
 ![](/images/2021/01/img06-7.JPG)
 
 ---
+<h2 id="chap-2">2. Kit Velleman, Coques &amp; Alimentation</h2>
 
-#### Impressions et montage :
+<h3 id="soudure-velleman">Soudure du kit Velleman MK191 et coque supérieure</h3>
 
 Je commence par monter les composants du [kit VELLEMAN MK 191](https://www.velleman.eu/products/view/?country=fr&lang=fr&id=408380) (acheté sur la toile pour environ 30 euros) et réalise les soudures, rien de bien difficile. ce kit DIY est livré avec un mode d'emploi, il suffit de le suivre tout simplement et souder les composants avec de l'étain..
 
@@ -116,8 +135,10 @@ Rouge qui clignotte = Niveau batterie faible, Verte = batterie rechargée. La le
 ![](/images/2021/01/img08-7.JPG) ![](/images/2021/01/img09-7.JPG) ![](/images/2021/01/img10-7.JPG)
 ![](/images/2021/01/img11-7.JPG) ![](/images/2021/01/img12-7.JPG) ![](/images/2021/01/img13-7.JPG)
 
+<h3 id="coque-inferieure">Coque inférieure et électronique d'alimentation</h3>
+
 Je m'attaque ensuite à la coque inférieure et à la pièce qui servira de support aux prises RCA.
-Les deux pièces se fixent avec des vis 6X2mm, je mets en place l'interrupteur pour voir s'il rentre bien.
+Les deux pièces se fixent avec des vis 6X2mm, je mets en place l'interrupteur général (ON/OFF) pour voir s'il rentre bien.
 J'imprime aussi les serre-câble des manettes.
 
 ![](/images/2021/01/img14-6.JPG) ![](/images/2021/01/img15-6.JPG) ![](/images/2021/01/img16-6.JPG)
@@ -134,15 +155,21 @@ Je passe les fils 'mamba' destinés aux manettes dans le boîtier et soude les f
 ![](/images/2021/01/img20-7.JPG) ![](/images/2021/01/img21-6.JPG) ![](/images/2021/01/img22-6.JPG)
 ![](/images/2021/01/img23-5.JPG) ![](/images/2021/01/img24-6.JPG)
 
+<h2 id="chap-3">3. Manettes &amp; Assemblage final</h2>
+
+<h3 id="montage-manettes">Montage des manettes</h3>
+
 C'est au tour des manettes maintenant, je pose les PCB sur les socles blancs, j'ai avant ça désoudé le bouton 'Smash' qui est normalement placé sur le dessous des cartes, je vais le placer sur le côté des manettes ce qui rendra le jeux plus FUN.
 On pose et on visse les pcb, Il ne reste plus qu'à souder les fils 'mamba' des manettes et visser sur le socle les 'serres câbles' afin que les fils ne se décrochent pas sous la frénésie des rotations impulsives ! mouarf que c'est beau ce que je viens de dire ..... Bref
 On met en place le micro switch, le bouton dans le boîtier et on referme le tout.
 On enfonce le bouton rond dédié au potentiomètre et le tour est joué.
-Pour que les manettes ne bougent pas lorsqu'elles sont placées sur le socle de la console j'y ai fixé des aimants, même chose derrière les manettes. On les pose et ça ne bouge plus, quel inventeur je suis ! C'est bon, ne rigolez-pas !
+Pour que les manettes ne bougent pas lorsqu'elles sont placées sur le socle de la console j'y ai fixé des aimants, même chose derrière les manettes. (Veillez à bien vérifier le sens des pôles de vos aimants avant de les coller afin qu'ils s'attirent !) On les pose et ça ne bouge plus, quel inventeur je suis ! C'est bon, ne rigolez-pas !
 
 ![](/images/2021/01/img25-6.JPG) ![](/images/2021/01/img26-5.JPG) ![](/images/2021/01/img27-5.JPG)
 ![](/images/2021/01/img28-5.JPG) ![](/images/2021/01/img29-5.JPG) ![](/images/2021/01/img30-5.JPG)
 ![](/images/2021/01/img31-5.JPG) ![](/images/2021/01/img32-5.JPG) ![](/images/2021/01/img33-4.JPG)
+
+<h3 id="socle-assemblage">Socle batterie et assemblage final</h3>
 
 Je passe ensuite au socle de la console, je place les différents éléments dessus :
 \- Batterie
@@ -161,7 +188,9 @@ Il ne reste plus qu'à brancher les connecteurs du support batterie/secteur au s
 
 ---
 
-#### Résultat :
+<h2 id="chap-4">4. Résultat &amp; Vidéo</h2>
+
+<h3 id="resultat">Résultat</h3>
 
 Je pense avoir réussi mon pari.. je trouve l'ensemble parfaitement harmonieux et fonctionel. L'alliage du bois, du noir et du blanc font un mélange plutôt sympathique.
 
@@ -172,8 +201,7 @@ Je pense avoir réussi mon pari.. je trouve l'ensemble parfaitement harmonieux e
 ![](/images/2021/01/img45-4.JPG) ![](/images/2021/01/img46-4.JPG) ![](/images/2021/01/img47-4.JPG)
 
 ---
-
-#### La vidéo :
+<h3 id="video">La vidéo</h3>
 
 <figure class="gm-embed"><iframe width="560" height="315" src="https://www.youtube.com/embed/7N1LwdndwDI" frameborder="0" allowfullscreen=""></iframe></figure>
 
