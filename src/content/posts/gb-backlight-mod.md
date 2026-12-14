@@ -19,7 +19,7 @@ watermark: true
 ---
 
 > **Matériel Prérequis**
-> \- Un tournevis de type tri-wing -
+> \- Un tournevis de type tri-wing
 > \- Un bon fer à souder
 > \- Un tournevis cruciforme
 > \- De l'étain
@@ -44,7 +44,27 @@ AHHHH insupportable!!! Je réclame justice! Il est temps de remédier à ça gr�
 
 ---
 
-#### LE KIT
+**Sommaire :**
+
+1. [Le Kit &amp; La Livraison](#chap-1)
+   - [Le kit](#kit)
+   - [La livraison](#livraison)
+2. [Préparation de la Game Boy &amp; de l'écran](#chap-2)
+   - [Ouverture de la Game Boy](#ouverture-gameboy)
+   - [Préparation de l'écran](#preparation-ecran)
+3. [Installation du Backlight &amp; du Bivert](#chap-3)
+   - [Installation du GameBoy Backlight](#installation-backlight)
+   - [Installation du Game Boy DMG Bivert/Hex](#installation-bivert)
+4. [Remontage, Résultat &amp; Vidéo](#chap-4)
+   - [Tests et remontage](#tests-remontage)
+   - [Résultat](#resultat)
+   - [La vidéo du site officiel](#video)
+
+---
+
+<h2 id="chap-1">1. Le Kit &amp; La Livraison</h2>
+
+<h3 id="kit">Le kit</h3>
 
 Je fonce donc faire mes emplettes parmi tout un tas d'accessoires pour rénover ou améliorer ta GameBoy, et finis par arrêter mes choix _\-difficilement-_ sur les pièces suivantes :
 
@@ -66,8 +86,7 @@ Pareil, les boutons ont vécu! Les anciens prennent une retraite bien méritée,
 ![](/images/2021/01/img09-4.PNG) ![](/images/2021/01/img10-8.JPG) ![](/images/2021/01/img11-4.PNG)
 
 ---
-
-#### LA LIVRAISON
+<h3 id="livraison">La livraison</h3>
 
 J’ai reçu mon kit 2 semaines plus tard. L'emballage était parfait, rien à redire. **Ce sont des gens sérieux!**
 
@@ -75,12 +94,11 @@ J’ai reçu mon kit 2 semaines plus tard. L'emballage était parfait, rien à r
 ![](/images/2021/01/img14-7.JPG) ![](/images/2021/01/img15-7.JPG)
 
 ---
+<h2 id="chap-2">2. Préparation de la Game Boy &amp; de l'écran</h2>
 
-#### LE MONTAGE
 
-_**Ouverture de la GameBoy**_
+<h3 id="ouverture-gameboy">Ouverture de la Game Boy</h3>
 
-Je retire les piles et le jeu, puis j'ouvre la Game Boy en repérant bien où vont les vis.
 Je retire les piles et le jeu, puis j'ouvre la Game Boy en repérant bien où vont les vis.
 Je retire ensuite la nappe de l’écran... Délicatement...
 Après ça, je retire toutes les vis et je sors la PCB.
@@ -88,20 +106,23 @@ Il y a un carré où la poussière s’est accumulée: je le décolle, il ne ser
 
 ![](/images/2021/01/img16-7.JPG) ![](/images/2021/01/img17-7.JPG)
 
-#### _Préparation de l'écran_
+<h3 id="preparation-ecran">Préparation de l'écran</h3>
 
-L'étape suivante consiste à extraire le film gris collé juste derrière l’écran à cristaux liquidess. Pour ça, je retire les deux petites vis qui se trouvent sous l’écran.
+L'étape suivante consiste à extraire le film gris collé juste derrière l’écran à cristaux liquides. Pour ça, je retire les deux petites vis qui se trouvent sous l’écran.
 Sans tirer trop fort sur la nappe, je bascule l'ensemble vers la droite.
 
-Vient une des manipulations les plus délicates de l'opération: décoller le film gris qui se trouve derrière l’écran à cristaux liquidess.
+Vient une des manipulations les plus délicates de l'opération: décoller le film gris qui se trouve derrière l’écran à cristaux liquides.
 A l'aide d'une lame de cutter, je décolle le film dans l'angle de l'écran. Une fois un petit morceau détaché, je le saisis et je tire douuuuuucement dans toutes les directions. Ça vient petit à petit !
+
+> **⚠ Attention : veillez à ne jamais tirer ni forcer sur les nappes plates soudées sur la dalle en verre lors du décollage du film gris (elles sont très fragiles).**
 
 Avec un coton-tige imbibé d'alcool, je nettoie minutieusement les résidus de colle qui restent sur l'écran.
 
 ![](/images/2021/01/img18-2.PNG) ![](/images/2021/01/img19-7.JPG)
 ![](/images/2021/01/img20-8.JPG) ![](/images/2021/01/img21-7.JPG)
+<h2 id="chap-3">3. Installation du Backlight &amp; du Bivert</h2>
 
-#### _Installation du GameBoy Backlight_
+<h3 id="installation-backlight">Installation du GameBoy Backlight</h3>
 
 Un peu de soudure à présent. Je prends mon _GameBoy Backlight_, et je soude les fils comme demandé.
 J'enlève le film protecteur, et place le Backlight derrière l'écran. Ça rentre parfaitement, j'en profite pour re-nettoyer encore un peu les résidus de colle qui m'ont échappé la première fois.
@@ -114,8 +135,7 @@ Et là on est ok pour le _GameBoy Backlight_!
 
 ![](/images/2021/01/img22-7.JPG) ![](/images/2021/01/img23-6.JPG)
 ![](/images/2021/01/img24-7.JPG) ![](/images/2021/01/img25-7.JPG)
-
-#### _Installation du Game Boy DMG Bivert/Hex_
+<h3 id="installation-bivert">Installation du Game Boy DMG Bivert/Hex</h3>
 
 Je prends maintenant l'autre partie de ma GameBoy, et m'apprête à réaliser la seconde manipulation délicate du mod: dessouder et relever légèrement la **broche 6** et la **broche 7** du connecteur!
 Lunettes sur le nez, fer à souder prêt, je chauffe doucement la broche (numéro 6) et à l'aide de mon scalpel je la relève légèrement jusqu'à ce qu'elle ne touche plus la PCB.
@@ -128,10 +148,11 @@ Et pour finir, je soude le fil rouge fourni en faisant attention à ne pas dépo
 
 ![](/images/2021/01/img26_1.PNG) ![](/images/2021/01/img27.PNG) ![](/images/2021/01/img28.PNG)
 ![](/images/2021/01/img29.PNG) ![](/images/2021/01/img30-6.JPG) ![](/images/2021/01/img31-6.JPG)
+<h2 id="chap-4">4. Remontage, Résultat &amp; Vidéo</h2>
 
-#### _Tests et remontage_
+<h3 id="tests-remontage">Tests et remontage</h3>
 
-Avant de tout refermer, je teste pour être certain que tout fonctionne. Je rassemble les deux parties et je branche la nappe blanche et bleue dans le connecteur et vérifiant qu'il n'y ait pas de faux contact entre les deux blocs.
+Avant de tout refermer, je teste pour être certain que tout fonctionne. Je rassemble les deux parties et je branche la nappe blanche et bleue dans le connecteur en vérifiant qu'il n'y ait pas de faux contact entre les deux blocs.
 **Les piles, un jeu, et GO!!**.
 
 La LED s'illumine, je joue avec la molette pour régler mon écran... Tout semble OK!
@@ -142,8 +163,7 @@ Et enfin la touche finale: je colle la vitre toute neuve dans son emplacement. *
 ![](/images/2021/01/img32-6.JPG) ![](/images/2021/01/img33-5.JPG)
 
 ---
-
-#### RESULTAT
+<h3 id="resultat">Résultat</h3>
 
 Au final, l'autonomie baisse un peu... Normal! Mais rien de catastrophique; des piles rechargeables et on fait même plus attention!
 Le résultat est vraiment top! Jouer la nuit n'est même plus gênant, bien au contraire! Ça donne envie de fermer les volets en plein jour pour pouvoir profiter du rétro éclairage!
@@ -154,7 +174,6 @@ L'injustice est réparée! Et après quelques heures de jeu nocturne, ma GameBoy
 ![](/images/2021/01/img36-5.JPG) ![](/images/2021/01/img37-5.JPG)
 
 ---
-
-#### La vidéo du site officiel :
+<h3 id="video">La vidéo du site officiel</h3>
 
 <figure class="gm-embed"><iframe width="560" height="315" src="https://www.youtube.com/embed/xS8NQ3dds2k" frameborder="0" allowfullscreen=""></iframe></figure>
