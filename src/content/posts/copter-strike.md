@@ -18,27 +18,31 @@ watermark: true
 
 ---
 
-**Histoire du jeu**
+## Histoire du jeu
 
-J'ai passé beaucoup d'heures sur Choplifter II sur GameBoy. Mais ce jeu en particulier avait déjà été fait par un autre membre de la communauté (Clément).‌‌Alors pourquoi ne pas se lancer le challenge d'un "demake" de Nuclear Strike, un autre jeu d'hélicoptère auquel j'ai beaucoup joué sur PS1.
+J'ai passé beaucoup d'heures sur Choplifter II sur GameBoy. Mais ce jeu en particulier avait déjà été fait par un autre membre de la communauté (Clément). Alors pourquoi ne pas se lancer le challenge d'un "demake" de Nuclear Strike, un autre jeu d'hélicoptère auquel j'ai beaucoup joué sur PS1.
 
 Une grande carte, des bâtiments destructibles, des explosions! Voilà de quoi me motiver!
 
+(Développé pour la console portable open-source Gamebuino META.)
+
 ---
 
-#### Description
+## Description
 
-_**Les réglages**_
+### Les réglages
 
 Avant de commencer une partie, il est possible de choisir le niveau de difficulté.
 
-‌‌- Easy : seuls les bâtiments sont présents sur la carte (mais ils attaquent)‌‌- Normal : les tanks et les soldats vous suivent en vous tirant dessus, en plus des bâtiments‌‌- Hard : les bâtiments, tant qu'ils ne sont pas détruits, produisent de nouvelles unités lorsque vous avez tué ces dernières.
+- **Easy** : seuls les bâtiments sont présents sur la carte (mais ils attaquent)
+- **Normal** : les tanks et les soldats vous suivent en vous tirant dessus, en plus des bâtiments
+- **Hard** : les bâtiments, tant qu'ils ne sont pas détruits, produisent de nouvelles unités lorsque vous avez tué ces dernières.
 
 Les tanks sont produits dans les forts, les soldats dans les camps.
 
 ---
 
-#### _Les niveaux_
+### Les niveaux
 
 Deux maps sont disponibles, avec des dispositions de bâtiments et d'unités différentes.
 
@@ -62,21 +66,21 @@ On retrouve ainsi le désert, et la forêt.
 
 ---
 
-_**Le but du jeu**_
+### Le but du jeu
 
-Le but du jeu est de détruire tous les bâtiments ennemis, puis de rentrer à la base.‌‌
+Le but du jeu est de détruire tous les bâtiments ennemis, puis de rentrer à la base.
 
 Chaque bâtiment détruit ramène de l'argent.
 
-Votre appareil consomme du Fuel, il faut donc régulièrement faire le plein (ce qui vous coûtera de l'argent).‌‌De la même façon, les dégâts que vous subissez sont réparables... Contre de l'argent.
+Votre appareil consomme du Fuel, il faut donc régulièrement faire le plein (ce qui vous coûtera de l'argent). De la même façon, les dégâts que vous subissez sont réparables... Contre de l'argent.
 
 Si votre compte est à zéro, c'est pas grave! Tout sera payé par le contribuable... Mais vous ne serez pas rémunéré!
 
 ---
 
-#### Comment jouer
+## Comment jouer
 
-_**Les Contrôles**_
+### Les Contrôles
 
 ![](/images/2021/01/img09-21.JPG)
 
