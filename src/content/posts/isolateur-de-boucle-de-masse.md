@@ -18,21 +18,21 @@ watermark: true
 
 
 
-**Présentation du projet :**
+## Présentation du projet
 
 Le son analogique des raspberry Pi n'a pas très bonne réputation, des parasites perturbent la qualité du signal et on se retrouve souvent avec un bourdonnement désagréable. Certains de ces parasites sont dus à l'effet boucle de masse qui se produit lorsque l'on branche le Raspberry Pi et l'amplificateur sur la même alimentation.
 
-Fatalité ? mais non !
+Fatalité ? Mais non !
 
 ![](/images/2021/01/img02-19.JPG) ![](/images/2021/01/img03-18.JPG)
 
 ---
 
-#### Isolateur de boucle de masse (GLI) :
+## Isolateur de boucle de masse (GLI)
 
 Pour résoudre ce problème, nous avons réalisé notre propre **"Isolateur de boucle de masse"**, en anglais "Ground Loop Isolator", qui filtre ces parasites. Ce type de filtre existe dans le commerce un peu partout mais on a quand même voulu réaliser le nôtre !
 
-le son est légèrement atténué mais de meilleure qualité. Ce petit module est complémentaire à notre carte et se branche directement de la sortie jack du Raspberry Pi à l'entrée jack de la **BAM! Board**.
+Le son est légèrement atténué mais de meilleure qualité. Ce petit module est complémentaire à notre carte et se branche directement de la sortie jack du Raspberry Pi à l'entrée jack de la [**BAM! Board**](/projets/bam-board/) (qui intègre désormais directement ce filtre dans sa version V3.1).
 
 Vous pouvez aussi le brancher directement entre le Raspberry Pi (ou n'importe quel autre appareil disposant d'une sortie similaire) et l'amplificateur.
 
@@ -40,15 +40,20 @@ Vous pouvez aussi le brancher directement entre le Raspberry Pi (ou n'importe qu
 
 ---
 
-#### Caractéristiques :
+## Caractéristiques
 
 Carte qui se branche sur la sortie analogique (Jack) d'un Raspberry Pi ou tout autre appareil disposant de ce type de sortie vers un amplificateur.
+
+Le PCB est livré nu : seuls 4 composants traversants sont à souder :
+
+- **2 embases jack stéréo 3,5 mm femelles** (montage traversant PCB)
+- **2 transformateurs audio d'isolement 1:1 (600 Ω / 600 Ω, format EI14)**
 
 ![](/images/2021/01/img05-16.JPG) ![](/images/2021/01/img06-16.JPG)
 
 ---
 
-#### Où la faire fabriquer ? :
+## Où la faire fabriquer ?
 
 Nos cartes seront présentées sur **JLCPCB** : vous pourrez les faire fabriquer vous-même en passant commande directement auprès de leur service de fabrication — aucun composant n'est fourni.
 
