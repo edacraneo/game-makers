@@ -16,9 +16,9 @@ watermark: false
 ---
 ![](/images/2021/03/img01-23.JPG)
 
-**René PIERRE**
+## Restauration d'une René PIERRE
 
-A force de côtoyer le milieu, mon cher beau-père a succombé.
+À force de côtoyer le milieu, mon cher beau-père a succombé.
 Je ne pouvais donc pas le laisser sans borne. Et c'est une René PIERRE en bon état qui allait renaître de ses cendres!
 Et c'est reparti pour un tour... Mais j'adore ça!!
 
