@@ -18,9 +18,9 @@ watermark: false
 
 ---
 
-**WDK, la première**
+## Une WDK sur mesure pour mon frère
 
-Évidemment, mon frère ne se doutant de rien, fait irruption à la maison....Totalement, sous le charme, il s’exclame "J’en veux une !"
+Évidemment, mon frère ne se doutant de rien, fait irruption à la maison... Totalement sous le charme, il s’exclame "J’en veux une !"
 Je reçois donc une commande avec un budget serré mais réalisable. Rien ne me fait peur!
 
 
