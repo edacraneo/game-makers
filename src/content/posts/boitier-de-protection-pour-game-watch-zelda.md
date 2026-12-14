@@ -10,7 +10,7 @@ featured: false
 feature: /images/2021/12/zeldahead.png
 excerpt: "Boitier de protection imprimé en 3D et son stand pour la Game & Watch Zelda."
 visible: true
-license: true
+license: false
 support: false
 watermark: false
 ---
@@ -22,13 +22,13 @@ Il permet d'emporter votre console partout tout en protégeant l'écran. Le colo
 ![](/images/2021/12/support4.png) ![](/images/2021/12/support3.png) ![](/images/2021/12/support2.png)
 ![](/images/2021/12/support.png) ![](/images/2021/12/unknown.png) ![](/images/2021/12/Capture_decran_2021-12-20_180013.png)
 
-Le boitier et le support ont été modifiés. En effet Nintendo n'a rien trouvé de mieux que de déplacer le port USB C par rapport à la Mario 35 th anniversaire.
+Le boitier et le support ont été modifiés. En effet Nintendo n'a rien trouvé de mieux que de déplacer le port USB C par rapport à la Mario 35th anniversaire.
 
 Le boitier est donc disponible avec une large ouverture pour le port USB afin de permettre la recharge boitier ouvert ou fermé. Il est aussi disponible sans ouverture car il est possible de recharger sans par le côté non fermé. 
 
 ![](/images/2021/12/20211220_153828.jpg) ![](/images/2021/12/20211220_102617.jpg)
 
-Le support possède un insert en PLA fluorescent qui diffuse une légère lumière bleue dans l'obscurité
+Le support possède un insert en PLA fluorescent qui diffuse une légère lumière bleue dans l'obscurité.
 
 ![](/images/2021/12/IMG_20211220_163512.jpg) ![](/images/2021/12/IMG_20211220_174429.jpg)
 ![](/images/2021/12/IMG_20211220_174442.jpg) ![](/images/2021/12/IMG_20211220_174546.jpg)
@@ -40,11 +40,11 @@ Le boitier possède toujours les patins de feutrine afin de protéger la console
 
 ---
 
-### Petite FAQ :
+## Petite FAQ
 
 - _Comment puis-je me procurer un de ces boîtiers  ?_
 
- Il suffit d'envoyer un mail à :  [yann@morere.eu](mailto:yann@morere.eu) qui vous transmettra les modalités, dès que possible.
+Il suffit de contacter directement **Ian57** par mail à [yann@morere.eu](mailto:yann@morere.eu) (ou via les réseaux de Game Makers) afin qu'il vous transmette les modalités.
 
 - _C'est possible d'avoir exactement la même nuance de rouge et de vert que les new G&W ?_
 
@@ -52,7 +52,7 @@ Pour les nuances, non ce n'est pas possible, nous sommes limités par les couleu
 
 - _Les ronds noirs c'est quoi?_
 
-Les ronds noirs sont en mousse autocollante, mais je ne les mettrai pas sur les supports envoyés. Ils nuisent à la stabilité de l'ensemble s'ils sont trop épais
+Les ronds noirs sont en mousse autocollante, mais je ne les mettrai pas sur les supports envoyés. Ils nuisent à la stabilité de l'ensemble s'ils sont trop épais.
 
 - _La bande noire c'est du double face ou de la mousse?_
 
@@ -68,8 +68,8 @@ Pas de système de verrouillage, la feutrine oppose une résistance assez import
 
 - _La finition est-elle avec des fils comme on peut le voir sur une des photos? idem pour le lissage on voit les couches d'impression ou ça fait vraiment produit bien lisse comme si c'était limite d'origine? (la qualité d'impression quoi)_
 
-Nous ne pouvons pas faire mieux que ce que l'impression 3D peut faire? On n'aura jamais la même qualité qu'un plastique injecté sur des machines professionnelles. Cependant le résultat est satisfaisant rapport qualité/prix. Chaque impression boitier + support prend 6h pour avoir une qualité correcte.
+Nous ne pouvons pas faire mieux que ce que l'impression 3D peut faire. On n'aura jamais la même qualité qu'un plastique injecté sur des machines professionnelles. Cependant le résultat est satisfaisant rapport qualité/prix. Chaque impression boitier + support prend 6h pour avoir une qualité correcte.
 
 ---
 
-Vous souhaitez vous procurer un boîtier de protection ? : [yann@morere.eu](mailto:yann@morere.eu)
+Vous souhaitez obtenir un boîtier de protection réalisé par Ian57 ? Contactez-le directement par mail : [yann@morere.eu](mailto:yann@morere.eu).
