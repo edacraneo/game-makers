@@ -11,25 +11,25 @@ featured: false
 feature: /images/2021/09/GnWs.jpg
 excerpt: "Boitier de protection imprimé en 3D et son stand pour les Game & Watch 35th."
 visible: true
-license: true
+license: false
 support: false
 watermark: false
 ---
 Nous vous proposons ce boitier de protection et son stand pour les consoles Game & Watch Mario 35ème anniversaire et originale.
 Il permet d'emporter votre console partout tout en protégeant l'écran. Plusieurs coloris disponibles (Blanc, Noir, Bordeaux, Rouge, Vert, Bleu pour l'instant). Coulissement doux grâce à la feutrine (cf. Photos).
 
-### Conception sous Fusion 360
+## Conception sous Fusion 360
 
 ![](/images/2021/09/Capture-d--cran-2021-09-16-094810.png) ![](/images/2021/09/Capture-d--cran-2021-09-16-084620.png)
 ![](/images/2021/09/Capture-d--cran-2021-09-16-084445.png) ![](/images/2021/09/Capture-d--cran-2021-09-16-084358.png)
 
-### Premier test d'impression pour la finalisation des dimensions
+## Premier test d'impression pour la finalisation des dimensions
 
 ![](/images/2021/09/20210917_100316.jpg) ![](/images/2021/09/20210917_100258.jpg) ![](/images/2021/09/20210917_100134.jpg)
 ![](/images/2021/09/20210917_095959.jpg) ![](/images/2021/09/20210917_095921.jpg)
 ![](/images/2021/09/20210917_095903.jpg) ![](/images/2021/09/20210917_095843.jpg)
 
-### Version finale en plusieurs couleurs (Noir, Blanc, Bleu aussi )
+## Version finale en plusieurs couleurs (Noir, Blanc, Bleu aussi)
 
 ![](/images/2021/09/IMG_20210925_153214-1.jpg)
 
@@ -45,7 +45,7 @@ Boitier en version spécifique pour les G&W d'origine (pas de trous pour l'USB C
 
 ---
 
-### En vidéo...
+## En vidéo...
 
 <figure class="gm-embed "><iframe width="200" height="113" src="https://www.youtube.com/embed/WXY0Fa6XrkU?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe><figcaption>G&amp;W Version Mario 35ème anniversaire</figcaption></figure>
 
@@ -53,11 +53,11 @@ Boitier en version spécifique pour les G&W d'origine (pas de trous pour l'USB C
 
 ---
 
-### Petite FAQ :
+## Petite FAQ
 
 - _Comment puis-je me procurer un de ces boîtiers  ?_
 
- Il suffit d'envoyer un mail à :  [yann@morere.eu](mailto:yann@morere.eu) qui vous transmettra les modalités, dès que possible.
+Il suffit de contacter directement **Ian57** par mail à [yann@morere.eu](mailto:yann@morere.eu) (ou via les réseaux de Game Makers) afin qu'il vous transmette les modalités.
 
 - _C'est possible d'avoir exactement la même nuance de rouge et de vert que les new G&W ?_
 
@@ -65,7 +65,7 @@ Pour les nuances, non ce n'est pas possible, nous sommes limités par les couleu
 
 - _Les ronds noirs c'est quoi?_
 
-Les ronds noirs sont en mousse autocollante, mais je ne les mettrai pas sur les supports envoyés. Ils nuisent à la stabilité de l'ensemble s'ils sont trop épais
+Les ronds noirs sont en mousse autocollante, mais je ne les mettrai pas sur les supports envoyés. Ils nuisent à la stabilité de l'ensemble s'ils sont trop épais.
 
 - _La bande noire c'est du double face ou de la mousse?_
 
@@ -81,8 +81,8 @@ Pas de système de verrouillage, la feutrine oppose une résistance assez import
 
 - _La finition est-elle avec des fils comme on peut le voir sur une des photos? idem pour le lissage on voit les couches d'impression ou ça fait vraiment produit bien lisse comme si c'était limite d'origine? (la qualité d'impression quoi)_
 
-Nous ne pouvons pas faire mieux que ce que l'impression 3D peut faire? On n'aura jamais la même qualité qu'un plastique injecté sur des machines professionnelles. Cependant le résultat est satisfaisant rapport qualité/prix. Chaque impression boitier + support prend 6h pour avoir une qualité correcte.
+Nous ne pouvons pas faire mieux que ce que l'impression 3D peut faire. On n'aura jamais la même qualité qu'un plastique injecté sur des machines professionnelles. Cependant le résultat est satisfaisant rapport qualité/prix. Chaque impression boitier + support prend 6h pour avoir une qualité correcte.
 
 ---
 
-Vous souhaitez vous procurer un boîtier de protection ? : [yann@morere.eu](mailto:yann@morere.eu)
+Vous souhaitez obtenir un boîtier de protection réalisé par Ian57 ? Contactez-le directement par mail : [yann@morere.eu](mailto:yann@morere.eu).
