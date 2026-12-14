@@ -14,12 +14,12 @@ license: true
 support: false
 watermark: true
 ---
-Afin de faciliter la fabrication de notre mini OutRun, nous avons réalisé 5 PCB :
+Afin de faciliter la fabrication de notre [Mini OutRun](/projets/mini-sega-outrun/), nous avons réalisé 5 PCB :
 
 - **D-Pad** : pour la navigation dans les menus, elle se trouve sur le tableau de bord
 - **PCB de Contrôle** : pour les boutons A-B-X-Y-START-SELECT, qui se trouve en façade de la borne
-- **OutRun Master Board (OMB)** : sur laquelle toutes les autres PCB sont raccordées, elle se branche directement sur les ports GPIO d'un Raspberry Pi modèle 2-3-4.
-- **D-Sub IN** : qui se fixe à l'intérieur de la borne et permet de communiquer avec les différents éléments du pédalier à l'aide d'un câble DB-9 (RS232).
+- **OutRun Master Board (OMB)** : sur laquelle toutes les autres PCB sont raccordées, elle se branche directement sur les ports GPIO d'un Raspberry Pi modèles 2 et 3 (connecteur GPIO 40 broches).
+- **D-Sub IN** : qui se fixe à l'intérieur de la borne et permet de communiquer avec les différents éléments du pédalier à l'aide d'un câble DB-9 (RS232) DROIT (broche à broche, surtout pas croisé).
 - **D-Sub OUT** : qui se fixe à l'intérieur du pédalier et permet de communiquer avec la borne.
 
 > **À noter :** ce projet a été réalisé et testé avec un Raspberry Pi 2 ou 3 — les versions supérieures (Pi 4, Pi 5…) n'ont pas été testées.
@@ -28,7 +28,17 @@ Afin de faciliter la fabrication de notre mini OutRun, nous avons réalisé 5 PC
 
 ---
 
-**Principe de fonctionnement :**
+**Sommaire :**
+
+1. [Principe de fonctionnement](#chap-1)
+2. [OutRun Master Board (OMB)](#chap-2)
+3. [Quelques photos supplémentaires](#chap-3)
+4. [PCB à l'intérieur de la borne](#chap-4)
+5. [Où les faire fabriquer ?](#chap-5)
+
+---
+
+<h2 id="chap-1">1. Principe de fonctionnement</h2>
 
 La simplicité même ! Il suffit de plugger les nappes de câbles JST sur les différentes PCB jusqu'à la Master Board qui est elle-même pluggée sur les GPIO du Raspberry Pi.
 
@@ -43,7 +53,7 @@ On active ensuite l'option GPIO=1 dans le Recalbox.conf et c'est terminé !
 
 ---
 
-**OutRun Master Board  (OMB) :**
+<h2 id="chap-2">2. OutRun Master Board (OMB)</h2>
 
 C'est la PCB principale, la Master Board est alimentée par du 5V à travers les connecteurs bleus et permet :
 
@@ -51,19 +61,19 @@ C'est la PCB principale, la Master Board est alimentée par du 5V à travers les
 \- De brancher et contrôler la vitesse d'un ventilateur 5v, vous pouvez réduire le bruit et contrôler le flux d'air.
 \- De brancher et d'alimenter directement les leds de la borne (Topper)
 \- De supprimer les parasites sonores grâce aux filtres incorporés, il suffit de brancher la prise jack sortie du Raspberry Pi à la Master Board puis repartir vers l'amplificateur. Le son sera atténué mais pur !
-\- Vous pouvez à partir d'un bouton branché sur le slot ON/OFF de la carte, utiliser la fonction Shut down présente dans Recalbox, en appuyant sur celui-ci, la borne s'éteint. ( il faut activer cette option dans le recalbox.conf)
+\- Vous pouvez à partir d'un bouton branché sur le slot ON/OFF de la carte, utiliser la fonction Shut down présente dans Recalbox, en appuyant sur celui-ci, la borne s'éteint. (en activant `system.power.switch=PIN356ONOFFRESET` dans `recalbox.conf`)
 
 ![](/images/2021/01/IMG_20201023_173841-2.jpg) ![](/images/2021/01/IMG_20201023_173846-2.jpg)
 
 ---
 
-**Quelques photos supplémentaires :**
+<h2 id="chap-3">3. Quelques photos supplémentaires</h2>
 
 ![](/images/2021/01/IMG_20210111_122635.jpg) ![](/images/2021/01/IMG_20210111_122544.jpg)
 
 ---
 
-**PCB à l'intérieur de la borne :**
+<h2 id="chap-4">4. PCB à l'intérieur de la borne</h2>
 
 ![](/images/2021/01/IMG_20201222_145900.jpg) ![](/images/2021/01/20201130_205941.jpg) ![](/images/2021/01/20201130_210023.jpg)
 ![](/images/2021/01/IMG_20201130_205912.jpg) ![](/images/2021/01/IMG_20201201_160721.jpg) ![](/images/2021/01/IMG_20201201_160740.jpg)
@@ -74,7 +84,7 @@ C'est la PCB principale, la Master Board est alimentée par du 5V à travers les
 
 ---
 
-#### Où les faire fabriquer ? :
+<h2 id="chap-5">5. Où les faire fabriquer ?</h2>
 
 Les PCB du kit seront présentés sur **JLCPCB** : vous pourrez les faire fabriquer vous-même en passant commande directement auprès de leur service de fabrication — aucun composant n'est fourni.
 
