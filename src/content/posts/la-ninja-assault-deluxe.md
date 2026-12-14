@@ -18,9 +18,14 @@ watermark: false
 
 ---
 
-### Specs Techniques									 Année : 2000 Ecran : rétroprojecteur de 50", (tri-fréquence 15, 24 ou 31 Khz) Carte Mère : Naomi Câblage : JVS
+## Specs Techniques
 
-Une borne avec des guns!
+- **Année :** 2000
+- **Écran :** Rétroprojecteur de 50" (tri-fréquence 15, 24 ou 31 kHz)
+- **Carte Mère :** Sega Naomi
+- **Câblage :** JVS
+
+## Une borne avec des guns !
 
 Borne Namco des années 2000, avec une CM Naomi, elle est évidemment câblée en JVS et possède un rétroprojecteur de 50" tri-fréquence 15-24-31 Khz.
 Elle est tellement énorme que j'ai dû la démonter et la remonter pour lui faire passer la porte!! Je vous laisse imaginer la tête de ma femme :-)
@@ -34,6 +39,6 @@ La NAOMI, soulagée, ronronne comme il faut.
 
 ---
 
-#### Vidéo
+## Vidéo
 
 <figure class="gm-embed"><iframe src="https://www.youtube.com/embed/MoXNZiwfp_g" allowfullscreen="" width="560" height="315" frameborder="0"></iframe></figure>
