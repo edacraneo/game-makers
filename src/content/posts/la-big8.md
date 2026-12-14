@@ -61,13 +61,31 @@ Les fichiers .STL, les stickers, etc :
 
 ---
 
-Le projet Big8" a vu le jour en coopération avec mon pote Frakasss; de discussion en discussion, on a monté le projet ensemble. Moi, en concepteur, ingénieur, chef de projet et technicien et lui en designer (comme les vrais, avec des idées irréalisables et tout!
-
 Voici, en résumé, les étapes par lesquelles nous sommes passés:
 
 ---
 
-#### Le design
+**Sommaire :**
+
+1. [Conception &amp; Impression 3D](#chap-1)
+   - [Le design](#design)
+   - [Le cahier des charges](#cahier-des-charges)
+   - [La structure](#structure)
+   - [L'impression](#impression)
+2. [Batterie &amp; Électronique interne](#chap-2)
+   - [Les batteries](#batteries)
+   - [Intégration de l'électronique](#integration-electronique)
+3. [Contrôles, Écran &amp; Tests](#chap-3)
+   - [Contrôles, haut-parleurs et écran](#controles-hp-ecran)
+4. [Bilan &amp; Vidéo](#chap-4)
+   - [Le bilan](#bilan)
+   - [La Vidéo](#video)
+
+---
+
+<h2 id="chap-1">1. Conception &amp; Impression 3D</h2>
+
+<h3 id="design">Le design</h3>
 
 Tout au long de la conception, nous avons beaucoup échangé. Je lui indiquais les contraintes techniques, mais aussi les points sur lesquels je ne négocierais pas ( un BIG ECRAN! ). Il revenait avec des idées que je gardais ou pas. Comme il est toujours difficile d'expliquer par les mots un concept de design, il m'envoyait des schémas dessinés rapidement sur le coin d'un bureau, et envoyé par mail.
 
@@ -78,36 +96,34 @@ Tout au long de la conception, nous avons beaucoup échangé. Je lui indiquais l
 ![](/images/2021/01/img11-5.JPG) ![](/images/2021/01/img12-5.JPG)
 
 ---
-
-#### Le cahier des charges
+<h3 id="cahier-des-charges">Le cahier des charges</h3>
 
 Au cours de ces conversations, nous avons également validé le cahier des charges que voici:
 
-#### _Descriptif:_
+<p><strong><em>Descriptif:</em></strong></p>
 
 Console _nomade_ équipée d'un grand écran qui permettra de faire tourner principalement les jeux 8 et 16 bits (peut être 32, mais à la manette).
 
-#### _Détails techniques:_
+<p><strong><em>Détails techniques:</em></strong></p>
 
 En facade, on trouvera un afficheur LCD (indiquant en pourcentages le niveau de batterie), un grand écran LCD de 8 pouces en 4/3, un pad digital, six boutons (A, B, X, Y, select et start), deux sorties hauts-parleurs. Une 'casquette' viendra entourer l'écran sur trois côté pour une meilleure protection, mais aussi améliorer la visibilité.
 
 Sur le dessus, molette de réglage du volume, prise casque, connectique Raspberry, grille pour l'extracteur d'air, connectique de rechargement de la batterie.
 Au dos, quatre boutons (L1, R1, et deux boutons hotkey pour l'accès aux options de la RecalBox) et un réceptacle pour la batterie de 26.000 mah.
 
-#### _Mesures:_
+<p><strong><em>Mesures:</em></strong></p>
 
 Longueur: 280.90 mm
 Largeur: 148.65 mm
 Epaisseur: 36 mm _(sans coque batterie et casquette)_
 Poids: entre 800g et 1kg
 
-#### _Aperçu:_
+<p><strong><em>Aperçu:</em></strong></p>
 
 ![](/images/2021/01/img13-5.JPG)
 
 ---
-
-#### La structure
+<h3 id="structure">La structure</h3>
 
 A l'aide des schémas et du cahier des charges, j'ai réalisé en 3D la structure à construire avec l'imprimante 3D. J'ai même modélisé les différents éléments (Rasp, batterie, cartes diverses) pour ajuster les dimensions au mieux. Pour optimiser, j'ai réduit le nombre de pièces au maximum!
 
@@ -117,26 +133,25 @@ A l'aide des schémas et du cahier des charges, j'ai réalisé en 3D la structur
 ![](/images/2021/01/img19-4.JPG)
 
 ---
-
-#### L'impression
+<h3 id="impression">L'impression</h3>
 
 Je commence par imprimer les trois plus grosses pièces de la console: la coque inférieure, le stockage des accus, et le couvercle supérieur. Presque six heures d'impression chacune!
 
 ![](/images/2021/01/img20-5.JPG) ![](/images/2021/01/img21-4.JPG)
 
 ---
+<h2 id="chap-2">2. Batterie &amp; Électronique interne</h2>
 
-#### Les batteries
+<h3 id="batteries">Les batteries</h3>
 
 Pour alimenter la bête, je décortique une Power Bank et je récupère les accumulateurs, la carte _(en rouge sur l'image)_ et l'affichage LCD _(en jaune sur l'image)_. Je désoude ce dernier pour pouvoir le déporter sur la coque supérieure. Je rallonge également les câbles entre les accus et la carte. C'est petit tous ces composants, je soude donc à la loupe!
 
-**_Modifier une power bank est déconseillé car particulièrement dangereux ! Ce type de batterie est relativement instable en cas de perforation ou de mauvaise utilisation. Quelques vidéos visionnées sur internet montrent qu'elles peuvent s'enflammer ou exploser... Bref, à manipuler avec beaucoup de précautions!!_**
+> **⚠ Attention : modifier une power bank est déconseillé car particulièrement dangereux ! Ce type de batterie est relativement instable en cas de perforation ou de mauvaise utilisation. Quelques vidéos visionnées sur internet montrent qu'elles peuvent s'enflammer ou exploser... Bref, à manipuler avec beaucoup de précautions!!**
 
 ![](/images/2021/01/img22-4.JPG)
 
 ---
-
-#### Le montage
+<h3 id="integration-electronique">Intégration de l'électronique</h3>
 
 Une fois la batterie dans son emplacement, je referme le couvercle et commence à installer l'électronique.
 
@@ -153,10 +168,14 @@ Je mets en place la prise jack casque et l'entrée DC pour le rechargement des b
 
 ![](/images/2021/01/mini32.JPG) ![](/images/2021/01/mini33.JPG) ![](/images/2021/01/mini34.JPG)
 
+<h2 id="chap-3">3. Contrôles, Écran &amp; Tests</h2>
+
+<h3 id="controles-hp-ecran">Contrôles, haut-parleurs et écran</h3>
+
 Coté supérieur de la console je positionne les hauts-parleurs.
 
 Pour les contrôles, je démonte deux manettes Super Nes et récupère la carte que je découpe en 3 parties : le D-Pad, les boutons Start et Select, et les quatre boutons.
-Je perce puis soude les fils sur les pistes... Une bonne galère, lors de la mise en place, car les soudures pètent les unes après les autres! Une fois toutes les soudures réparées, je fixe enfin chaque carte à l'emplacement prévu.
+Je perce puis soude les fils sur les pistes... Une bonne galère, lors de la mise en place, car les soudures pètent les unes après les autres! Une fois toutes les soudures réparées, je fixe enfin chaque carte à l'emplacement prévu. (Les PCB découpés servent uniquement de supports pour les gommes conductrices : les fils soudés sur les pistes — avec une masse commune — sont reliés directement aux entrées GPIO du Raspberry Pi, en activant `controllers.gpio.enabled=1` dans `recalbox.conf`.)
 Je mets en place l'écran LCD pour l'affichage batterie, et enfin l'écran LCD 8" !
 
 ![](/images/2021/01/mini35.JPG) ![](/images/2021/01/mini36.JPG) ![](/images/2021/01/mini37.JPG)
@@ -178,7 +197,9 @@ Son et molette = Ok
 
 ---
 
-#### Le bilan
+<h2 id="chap-4">4. Bilan &amp; Vidéo</h2>
+
+<h3 id="bilan">Le bilan</h3>
 
 Au final c'est un monstre! L'écran est gigantesque! C'est génial!
 
@@ -192,8 +213,7 @@ Pour moi, c'est un succès! Après deux mois de travail intensif, le résultat c
 ![](/images/2021/01/mini51-1.JPG) ![](/images/2021/01/mini52.JPG)
 
 ---
-
-#### La Vidéo
+<h3 id="video">La Vidéo</h3>
 
 <figure class="gm-embed"><iframe width="560" height="315" src="https://www.youtube.com/embed/MMy5dT1t47w" frameborder="0" allowfullscreen=""></iframe></figure>
 
