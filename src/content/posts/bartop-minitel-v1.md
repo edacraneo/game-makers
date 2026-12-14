@@ -48,16 +48,43 @@ watermark: true
 
 
 
-#### Le Projet
+Les fichiers .STL, les stickers, etc :
+
+<p class="gm-makerworld">BIENTÔT DISPONIBLE SUR MAKERWORLD !</p>
+
+---
+## Le Projet
 
 Nouveau projet: réaliser une mini borne (Bartop) à partir d'un minitel. Le concept n'est pas de moi, mais je trouve l'idée vraiment sympa, la forme du minitel rappelant les bornes Candy, notamment l'astro city.
 Hyperspin tournant sur PC, et vu la place disponible dans la carcasse du minitel, je bascule sur le duo Raspberry/RecalBox.
 
 Une nouvelle aventure quoi!
 
+Une version améliorée et autonome sur batterie a également été réalisée : [voir le Bartop Minitel (v2) →](/projets/bartop-minitel-v2/).
+
 ---
 
-#### La structure interne
+**Sommaire :**
+
+1. [Structure interne & Électronique](#chap-1)
+   - [La structure interne](#structure-interne)
+   - [L'alimentation](#alimentation)
+   - [Le Système](#systeme)
+   - [Le support des Haut-parleurs et le son](#support-hp-son)
+2. [Panel & Bezel](#chap-2)
+   - [Le panel](#panel)
+   - [Le bezel](#bezel)
+3. [Carrosserie, Écran & Finitions](#chap-3)
+   - [La carrosserie](#carrosserie)
+   - [L'écran et les finitions](#ecran-finitions)
+4. [Vidéos](#chap-4)
+   - [Vidéos](#videos)
+
+---
+
+<h2 id="chap-1">1. Structure interne &amp; Électronique</h2>
+
+<h3 id="structure-interne">La structure interne</h3>
 
 Je décide dans un premier temps, de réaliser une structure adaptée au minitel grâce à mon imprimante 3D, il sera plus facile de placer chaque élément sur une plateforme sur mesure.
 Il faudra caser le Raspberry Pi3, les alimentations, la carte du TFT et le Splitter HDMI, prévoir les passages de câble, anticiper les flux d'air pour une ventilation optimisée... Tout prend forme d'abord dans ma tête, puis dans l'application de modélisation 3D.
@@ -65,20 +92,20 @@ Il faudra caser le Raspberry Pi3, les alimentations, la carte du TFT et le Split
 J'imprime les différents éléments qui s'emboîtent tous parfaitement entre eux.
 
 ---
-
-#### L'alimentation
+<h3 id="alimentation">L'alimentation</h3>
 
 Je ne veux pas que la bête manque de jus. Alors je prends deux blocs d'alimentation 5V de qualité de 2.5A et 3A, même si un seul pourrait sûrement suffire! Et je les fixe sur les supports de montage.
 Le montage électrique est on ne peut plus simple, l'alimentation 220V arrive au bouton "ON/OFF" d'origine, et les alimentations balancent le 5V pour les 4 appareils.
 
 J'ai commandé des interrupteurs quasi identiques à ceux d'origine afin de pouvoir démarrer et éteindre le minitel, les vieux ne tenant plus la position "ON".
 
+> **⚠ Attention au 220V : ne reliez jamais le câble secteur pendant le câblage de l'interrupteur ON/OFF et des alimentations 5V.**
+
 ![](/images/2021/01/img02-9.JPG) ![](/images/2021/01/img03-7.JPG)
 ![](/images/2021/01/img04-6.JPG) ![](/images/2021/01/img05-6.JPG)
 
 ---
-
-#### Le Système
+<h3 id="systeme">Le Système</h3>
 
 Le PI3 est parfaitement fixé sur son socle, on aperçoit bien les passages de fils, et les grilles d'aération qui permettront une circulation de l'air de part en part de la structure.
 
@@ -86,8 +113,7 @@ Le PI3 est parfaitement fixé sur son socle, on aperçoit bien les passages de f
 ![](/images/2021/01/img08-6.JPG) ![](/images/2021/01/img09-6.JPG)
 
 ---
-
-#### Le support des Haut-parleurs et le son.
+<h3 id="support-hp-son">Le support des Haut-parleurs et le son</h3>
 
 Les haut-parleurs doivent se situer en haut de la structure. Je réalise donc le support adéquat qui se glissera dans la partie haute du minitel. Ce support accueillera également la télécommande de l'écran.
 Le trou au milieu permet de passer son tournevis et de laisser passer l'air. Pratique et accessible, j'ai pensé à tout!
@@ -98,21 +124,21 @@ Pour la gestion du volume, je voulais réutiliser la molette présente sur la ca
 ![](/images/2021/01/img13-6.JPG) ![](/images/2021/01/img14-5.JPG)
 
 ---
+<h2 id="chap-2">2. Panel &amp; Bezel</h2>
 
-#### Le panel
+<h3 id="panel">Le panel</h3>
 
 Ça sert à rien de réinventer la roue, alors je récupère le Panel que [Glook](https://forum.recalbox.com/user/glook) et Arkader ont réalisé. Mon imprimante n'étant pas assez grande pour le faire en une seule fois, je l'imprime en deux parties.
 Après réflexion, je décide de boucher les 2 trous 'hotkey' en façade: je les mettrai ailleurs.
 
 J'aime bien voir au fur et à mesure comment ça va rendre, alors je mets tout en place. Dans la plupart des projets que j'ai pu voir, le panel est fixé sur la partie basse de la coque. Moi, je choisis délibérément de fixer le panel sur la partie supérieure du minitel, pour avoir une surface plane et uniforme et du coup un aspect général du minitel encore amélioré! 
-Le câblage du joystick et des boutons sera réalisé avec des connecteurs AMP : si je dois séparer les deux parties pour une raison ou une autre, ça sera facile.
+Le câblage du joystick et des boutons sera réalisé avec des connecteurs AMP : si je dois séparer les deux parties pour une raison ou une autre, ça sera facile. Pensez également à activer les contrôles GPIO dans le fichier `recalbox.conf` (`controllers.gpio.enabled=1`).
 
 ![](/images/2021/01/img15-5.JPG) ![](/images/2021/01/img16-5.JPG)
 ![](/images/2021/01/img17-5.JPG) ![](/images/2021/01/img18-6.JPG)
 
 ---
-
-#### Le bezel
+<h3 id="bezel">Le bezel</h3>
 
 Le Bezel permettra d'adapter le TFT tout en respectant l'aspect Bombé du minitel, qui était équipé d'un écran cathodique à l'origine.
 Même principe, j'ai récupéré le Bezel créé par [Glook](https://forum.recalbox.com/user/glook). Je l'ai imprimé en deux étapes pour assurer le coup, et ai réussi à le faire en un seul bloc.
@@ -122,8 +148,9 @@ Je teste la mise en place sur le minitel, et tout est parfait !
 ![](/images/2021/01/img19-5.JPG) ![](/images/2021/01/img20-6.JPG)
 
 ---
+<h2 id="chap-3">3. Carrosserie, Écran &amp; Finitions</h2>
 
-#### La carrosserie
+<h3 id="carrosserie">La carrosserie</h3>
 
 Quelques adaptations sont nécessaires pour accueillir boutons, joystick et autres prises.
 Je joue donc du Dremel pour faire un peu de place dans la partie avant du minitel pour pouvoir placer le Panel, le Joystick et les Boutons.
@@ -136,8 +163,7 @@ Un petit nettoyage, une photo en vitesse, et les voila partis chez le carrossier
 ![](/images/2021/01/img23-4.JPG) ![](/images/2021/01/img24-5.JPG)
 
 ---
-
-#### L'écran et les finitions
+<h3 id="ecran-finitions">L'écran et les finitions</h3>
 
 Les écrans, les splitter HDMI et la carte du TFT ont mis pas mal de temps à arriver, mettant par la même occasion ma patience à rude épreuve! Dès leur arrivée, je les ai tous mis à leur place, complétant parfaitement le puzzle!
 
@@ -148,8 +174,9 @@ Les écrans, les splitter HDMI et la carte du TFT ont mis pas mal de temps à ar
 ![](/images/2021/01/img34-4.JPG)
 
 ---
+<h2 id="chap-4">4. Vidéos</h2>
 
-#### Vidéos
+<h3 id="videos">Vidéos</h3>
 
 <figure class="gm-embed"><iframe width="560" height="315" src="https://www.youtube.com/embed/ZzBUWbPvURo" frameborder="0" allowfullscreen=""></iframe></figure>
 
