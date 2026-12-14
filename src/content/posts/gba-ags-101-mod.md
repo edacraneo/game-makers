@@ -39,17 +39,37 @@ Maiiisss ! Son écran est loin d'être aussi top que celui des GBA SP équipées
 
 ---
 
-#### Le matériel
+**Sommaire :**
 
-Je commande les pièces suivantes sur Alie&#42;&#42;&#42;&#42; :
+1. [Le Matériel &amp; Compatibilité](#chap-1)
+   - [Le matériel](#materiel)
+2. [Préparation de la Coque &amp; Écran](#chap-2)
+   - [Ouverture de la Game Boy](#ouverture-gameboy)
+   - [Préparation de la coque](#preparation-coque)
+   - [Installation/fixation de l'écran](#installation-ecran)
+3. [Câblage, Soudure &amp; Remontage](#chap-3)
+   - [Ruban câble](#ruban-cable)
+   - [Soudure du câble d'alimentation rouge](#soudure-alim)
+   - [Micro switch](#micro-switch)
+   - [Vitre](#vitre)
+4. [Résultat](#chap-4)
+   - [Le résultat](#resultat)
 
-_**L'écran LCD AGS-101**_
+---
+
+<h2 id="chap-1">1. Le Matériel &amp; Compatibilité</h2>
+
+<h3 id="materiel">Le matériel</h3>
+
+Je commande les pièces suivantes sur AliExpress :
+
+- **L'écran LCD AGS-101**
 Il faut compter à peu près 35 euros, il n'y a qu'un modèle de ce type, on ne peut pas se tromper. Il faut noter tout de même que la qualité de celui-ci est un peu moins bonne que celle des véritables AGS-101.
 
-_**Ruban câble**_
+- **Ruban câble**
 40 ou 32 pins avec micro switch pour avoir deux niveaux de lumière.
 
-_**Une vitre GBA**_
+- **Une vitre GBA**
 Généralement, elles ont bien vécu...
 
 Il faut maintenant trouver de quel type est votre carte mère afin de commander le bon format de ruban câble (32 ou 40 pins), pour ça il suffit de retirer le cache piles et d'observer le numéro visible dans le trou juste en face comme ci-dessous :
@@ -57,10 +77,10 @@ Il faut maintenant trouver de quel type est votre carte mère afin de commander 
 ![](/images/2021/01/img03-10.JPG) ![](/images/2021/01/img04-8.JPG)
 
 ---
+<h2 id="chap-2">2. Préparation de la Coque &amp; Écran</h2>
 
-#### Le Montage
 
-_**Ouverture de la GameBoy**_
+<h3 id="ouverture-gameboy">Ouverture de la Game Boy</h3>
 
 Une fois le matériel reçu, on peut démonter la GBA avec les deux tournevis adaptés.
 On retire la carte mère et on la met de côté, idem pour l'écran d'origine, nous allons travailler la coque supérieure.
@@ -71,22 +91,20 @@ Le but est de pouvoir faire entrer notre AGS-101 dans l'emplacement de l'écran 
 
 ---
 
-#### _Préparation de la coque_
+<h3 id="preparation-coque">Préparation de la coque</h3>
 
 On place l'écran dans le logement et on se sert d'une carte (standard) pour le placer à égale distance du bord gauche et du haut, la carte me sert à positionner correctement l'écran en face de l'orifice de la coque dessous, c'est entièrement facultatif, vous pouvez très bien le positionner à la main.
-la carte me sert à positionner correctement l'écran en face de l'orifice de la coque dessous, c'est entièrement facultatif, vous pouvez très bien le positionner à la main.
 
 Une fois bien positionné, on prend un scalpel et on délimite les parties à conserver qui serviront à maintenir l'écran comme sur la photo ci-dessous, les parties à travailler sont entourées de rouge.
 Vous avez marqué les limites au scalpel ? Parfait ! Il faut maintenant couper le plastique inutile à l'aide du Dremel.
 
-vous devez limer tout ce qui est inutile et gênant pour le LCD, il doit pouvoir être bien à plat comme sur les photos :
+Vous devez limer tout ce qui est inutile et gênant pour le LCD, il doit pouvoir être bien à plat comme sur les photos :
 
 ![](/images/2021/01/img06-8.JPG) ![](/images/2021/01/img07-7.JPG)
 ![](/images/2021/01/img08-8.JPG) ![](/images/2021/01/img09-8.JPG)
 
 ---
-
-#### _Installation/fixation de l'écran_
+<h3 id="installation-ecran">Installation/fixation de l'écran</h3>
 
 Notre écran est prêt, il faut le positionner correctement en face de l'orifice en dessous, contrôlez bien que c'est le cas ! Personnellement, j'ai utilisé du ruban double face très fin pour le fixer pile-poil sur le cadre.
 
@@ -95,8 +113,9 @@ Saisissez votre pistolet à colle, et mettez une petite quantité de celle-ci su
 ![](/images/2021/01/img10-9.JPG)
 
 ---
+<h2 id="chap-3">3. Câblage, Soudure &amp; Remontage</h2>
 
-#### _Ruban câble_
+<h3 id="ruban-cable">Ruban câble</h3>
 
 Prenons à présent notre ruban et insérons le dans la nappe prévue sur la carte mère.
 Replacez sur la coque les silicones et les boutons, n'oubliez rien !
@@ -110,38 +129,36 @@ Une fois le ruban correctement plié et collé, vous pouvez refixer la carte mè
 ![](/images/2021/01/img13-9.JPG) ![](/images/2021/01/img14-8.JPG)
 
 ---
-
-#### _Soudure du câble d'alimentation rouge_
+<h3 id="soudure-alim">Soudure du câble d'alimentation rouge</h3>
 
 Prenons le câble rouge qui se situe au-dessus du ruban et placez-le de façon à ce qu'il ne soit pas écrasé par les supports de la coque supérieure ou par les composants de la CM.
 
-Placez un peu d'étain sur le bout du fil et soudez-le sur la diode comme sur les photos.
+Placez un peu d'étain sur le bout du fil et soudez-le uniquement sur la patte dédiée de la diode `DA1` (sans ponter les deux côtés de la diode) comme illustré sur les photos.
 
 Vérifiez qu'il n'y ait pas de faux-contact, que le fil ne touche rien et qu'il ne gêne rien pour l'assemblage, en faisant quelques essais.
 
 ![](/images/2021/01/img15-8.JPG) ![](/images/2021/01/img16-8.JPG)
 
 ---
-
-#### _Micro switch_
+<h3 id="micro-switch">Micro switch</h3>
 
 Placez la coque arrière sur la GBA, le but est de faire passer correctement le micro switch dans le trou du cache piles, n'hésitez pas à presser légèrement afin qu'il se loge parfaitement dans son emplacement.
 
 ![](/images/2021/01/img17-8.JPG)
 
 ---
-
-#### _Vitre_
+<h3 id="vitre">Vitre</h3>
 
 Nettoyez l'écran avec un chiffon doux SANS PRODUITS, puis retirez le film autocollant central qui se trouve sur la partie inférieure de la vitre puis nettoyez de nouveau au chiffon doux, le but est de nettoyer les traces résiduelles présentes sur le dessous de la vitre.
 
-Votre vitre est propre, le LCD aussi..retirez le reste du film protecteur de l'autocollant et placez la vitre sur la coque, dans l'emplacement prévu.
+Votre vitre est propre, le LCD aussi. Retirez le reste du film protecteur de l'autocollant et placez la vitre sur la coque, dans l'emplacement prévu.
 
 Voilà, il ne reste plus qu'à retirer le film qui protège la surface de la vitre !
 
 ---
+<h2 id="chap-4">4. Résultat</h2>
 
-#### Le résultat
+<h3 id="resultat">Le résultat</h3>
 
 On possède maintenant la Game Boy Advance ultime ! Le résultat est bluffant... Pour couronner le tout, l'autonomie de la console augmente légèrement !
 
