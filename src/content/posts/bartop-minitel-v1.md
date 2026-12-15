@@ -99,6 +99,8 @@ J'imprime les différents éléments qui s'emboîtent tous parfaitement entre eu
 Je ne veux pas que la bête manque de jus. Alors je prends deux blocs d'alimentation 5V de qualité de 2.5A et 3A, même si un seul pourrait sûrement suffire! Et je les fixe sur les supports de montage.
 Le montage électrique est on ne peut plus simple, l'alimentation 220V arrive au bouton "ON/OFF" d'origine, et les alimentations balancent le 5V pour les 4 appareils.
 
+> **💡 Amélioration :** j'utilise désormais une alimentation Mean Well RS-25-5 à la place des deux blocs d'alimentation 5V de 2,5A et 3A. Cet upgrade est pris en compte dans le [Kit Minitel →](/projets/kit-minitel/) !
+
 J'ai commandé des interrupteurs quasi identiques à ceux d'origine afin de pouvoir démarrer et éteindre le minitel, les vieux ne tenant plus la position "ON".
 
 > **⚠ Attention au 220V : ne reliez jamais le câble secteur pendant le câblage de l'interrupteur ON/OFF et des alimentations 5V.**
