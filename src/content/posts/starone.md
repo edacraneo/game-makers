@@ -230,6 +230,12 @@ Je mets en place boutons et Joystick.
 
 J'ai choisi la power bank IMUTO 30 000 mah car elle possède deux ports USB: un de 3,5A et un de 2,5A. C'est parfait pour alimenter le PI, l'écran, le ventilateur et l'ampli.
 
+> **Mise à jour — Disponibilité de la power bank iMuto X6 Pro :**
+> La batterie externe **iMuto X6 Pro 30 000 mAh** utilisée lors de la fabrication n'est plus commercialisée. Deux options s'offrent à vous pour monter le StarOne aujourd'hui :
+>
+> 1. **Fonctionnement sur secteur uniquement** : vous pouvez vous passer complètement de batterie et alimenter le bartop uniquement avec l'alimentation **Mean Well RS-25-5 (5 V / 5 A)** (l'interrupteur 3 positions et l'interrupteur batterie deviennent alors facultatifs, un simple interrupteur ON/OFF suffit).
+> 2. **Utiliser une autre power bank 30 000 mAh (sans déporter l'afficheur LCD)** : choisissez un modèle capable de fournir au moins **5 V / 3 A** (par exemple en 22,5 W ou plus) et n'installez pas le mini afficheur de pourcentage. Un **petit cache imprimé en 3D** sera ajouté aux fichiers STL sur MakerWorld pour masquer proprement l'emplacement prévu sur la coque supérieure.
+
 Je me lance encore une fois dans la dangereuse étape du démontage de celle-ci pour en récupérer les batteries, la carte de gestion d'énergie et le mini LCD.
 
 > **⚠ Attention : le démontage d'une batterie externe (accus Li-ion) comporte des risques de court-circuit et d'incendie — manipulez les cellules avec une extrême prudence sans jamais percer ni court-circuiter les pôles. De même, ne reliez jamais l'alimentation Mean Well au secteur 220V durant le câblage.**
