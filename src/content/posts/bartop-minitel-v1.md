@@ -22,6 +22,7 @@ watermark: true
 <details class="gm-bom"><summary>📋 Voir la liste détaillée du matériel (BOM)</summary>
 <table>
 <tr><th>Catégorie</th><th>Composant &amp; Descriptif précis</th><th>Qté</th><th>Rechercher</th></tr>
+<tr><td>Châssis</td><td><img src="/images/bom/minitel-radiotechnique.jpg" alt="Minitel La Radiotechnique"><strong>Minitel 9 NFZ 300/3 — La Radiotechnique</strong> — donneur obligatoire : châssis et coque d'origine</td><td>1</td><td><a href="https://www.google.com/search?q=minitel+la+radiotechnique+9+nfz" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Système</td><td><img src="/images/bom/raspberry-pi-3b.png" alt="Raspberry Pi 3"><strong>Raspberry Pi 3 modèle B</strong> — 1 Go RAM</td><td>1</td><td><a href="https://www.google.com/search?q=raspberry+pi+3+modele+B" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Système</td><td><img src="/images/bom/radiateurs-pi.png" alt="Kit radiateurs Raspberry Pi"><strong>Kit de radiateurs</strong> pour Raspberry Pi</td><td>1 lot</td><td><a href="https://www.google.com/search?q=kit+radiateurs+raspberry+pi" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Système</td><td><img src="/images/bom/ventilateur-40x40x20.png" alt="Ventilateur 40mm"><strong>Ventilateur 40×40×10mm 5V</strong> — extraction d'air support haut-parleurs</td><td>1</td><td><a href="https://www.google.com/search?q=ventilateur+40x40x10mm+5v" target="_blank" rel="noopener">Rechercher</a></td></tr>
@@ -43,6 +44,9 @@ watermark: true
 <tr><td>Visserie</td><td><img src="/images/bom/vis-metal.png" alt="Vis métal">Vis métal <strong>2×10mm</strong> et <strong>2×6mm</strong> + connecteurs rapides + colle sans solvant</td><td>—</td><td><a href="https://www.google.com/search?q=vis+metal+2x10mm+2x6mm" target="_blank" rel="noopener">Rechercher</a></td></tr>
 </table>
 </details>
+
+> **⚠ Prérequis indispensable — Minitel La Radiotechnique :**
+> Ce projet repose sur la coque d'un Minitel La Radiotechnique d'origine. Sans ce modèle précis sous la main, inutile de lancer les impressions : les pièces 3D, la vitre et le panel sont ajustés spécifiquement à son châssis et ne se montent pas sur un autre Minitel (Alcatel, Telic, Matra, etc.).
 
 > **À noter :** ce projet a été réalisé et testé avec un Raspberry Pi 2 ou 3 — les versions supérieures (Pi 4, Pi 5…) n'ont pas été testées.
 
