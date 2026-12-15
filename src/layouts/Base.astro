@@ -45,5 +45,29 @@ const ogImage = new URL(image || '/LogoImg.png', Astro.site);
       <slot />
     </main>
     <Footer />
+    <button
+      id="to-top"
+      type="button"
+      aria-label="Remonter en haut de la page"
+      title="Haut de page"
+      class="fixed bottom-5 right-5 z-40 hidden h-11 w-11 items-center justify-center rounded-full border border-ink-700 bg-ink-850/70 text-ink-300 backdrop-blur-sm transition-colors hover:border-neon-500/60 hover:text-neon-300"
+    >
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5" aria-hidden="true">
+        <path d="m18 15-6-6-6 6" />
+      </svg>
+    </button>
+    <script>
+      const btn = document.getElementById('to-top');
+      if (btn) {
+        const toggle = () => {
+          const show = window.scrollY >= 400;
+          btn.classList.toggle('hidden', !show);
+          btn.classList.toggle('flex', show);
+        };
+        window.addEventListener('scroll', toggle, { passive: true });
+        btn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+        toggle();
+      }
+    </script>
   </body>
 </html>
