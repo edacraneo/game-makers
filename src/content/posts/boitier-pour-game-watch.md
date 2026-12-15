@@ -15,7 +15,7 @@ license: false
 support: false
 watermark: false
 ---
-Nous vous proposons ce boitier de protection et son stand pour les consoles Game & Watch Mario 35ème anniversaire et originale.
+Ian57 propose ce boitier de protection et son stand pour les consoles Game & Watch Mario 35ème anniversaire et originale.
 Il permet d'emporter votre console partout tout en protégeant l'écran. Plusieurs coloris disponibles (Blanc, Noir, Bordeaux, Rouge, Vert, Bleu pour l'instant). Coulissement doux grâce à la feutrine (cf. Photos).
 
 ## Conception sous Fusion 360
