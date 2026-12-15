@@ -1,5 +1,5 @@
 const AUTHORS: Record<string, { icon: string; bio: string }> = {
-  ian57: { icon: '/logo/ian57.jpg', bio: 'MacGyver Hawkin' },
+  ian57: { icon: '/logo/ian57.jpg', bio: 'MacGyver Hawkin — <a href="https://www.morere.eu" target="_blank" rel="noopener" class="underline underline-offset-2">www.morere.eu</a>' },
   elluigi: { icon: '/logo/elluigi.jpg', bio: 'Créateur tout puissant' },
   buddevil: { icon: '/logo/buddevil.jpg', bio: 'Firmware 1.9.9.0' },
   frakasss: { icon: '/logo/frakasss.jpg', bio: 'Programmer ! Taper ! Plus marcher !' },
