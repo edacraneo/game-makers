@@ -84,7 +84,7 @@ Il ne me reste plus qu'à créer un boîtier pour faire revivre ce jeu légendai
 Je veux reprendre la forme de la console d'origine et la rendre plus moderne sans trop la dénigrer. Elle doit être au goût du jour mais rétro.
 Mon choix se porte sur le noir, le blanc et le bois que la marque ATAR.. a su si bien par la suite intégrer à ses consoles.
 
-![](/images/2021/01/img03-8.JPG) ![](/images/2021/01/img04-7.JPG)
+![](/images/2021/01/pong-new-1.jpg) ![](/images/2021/01/img04-7.JPG)
 
 ---
 <h3 id="cahier-des-charges">Le cahier des charges</h3>
@@ -107,7 +107,7 @@ Longueur: 115 mm
 
 <p><strong><em>Elements de la structure :</em></strong></p>
 
-![](/images/2021/01/img05-7.JPG)
+![](/images/2021/01/pong-new-7.jpg)
 
 ---
 <h3 id="structure-detail">La structure dans le détail</h3>
@@ -200,9 +200,9 @@ Je pense avoir réussi mon pari.. je trouve l'ensemble parfaitement harmonieux e
 
 ![](/images/2021/01/pong-atari-resultat.jpg)
 
-![](/images/2021/01/pong-new-1.jpg) ![](/images/2021/01/pong-new-2.jpg) ![](/images/2021/01/pong-new-3.jpg)
+![](/images/2021/01/img39-3.JPG) ![](/images/2021/01/pong-new-2.jpg) ![](/images/2021/01/pong-new-3.jpg)
 ![](/images/2021/01/pong-new-4.jpg) ![](/images/2021/01/pong-new-5.jpg) ![](/images/2021/01/pong-new-6.jpg)
-![](/images/2021/01/pong-new-7.jpg) ![](/images/2021/01/pong-new-8.jpg) ![](/images/2021/01/pong-new-9.jpg)
+![](/images/2021/01/img45-4.JPG) ![](/images/2021/01/pong-new-8.jpg) ![](/images/2021/01/pong-new-9.jpg)
 
 ---
 <h3 id="video">La vidéo</h3>
