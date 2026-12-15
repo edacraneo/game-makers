@@ -200,9 +200,9 @@ Je pense avoir réussi mon pari.. je trouve l'ensemble parfaitement harmonieux e
 
 ![](/images/2021/01/pong-atari-resultat.jpg)
 
-![](/images/2021/01/img39-3.JPG) ![](/images/2021/01/img40-3.JPG) ![](/images/2021/01/img41-3.JPG)
-![](/images/2021/01/img42-4.JPG) ![](/images/2021/01/img43-4.JPG) ![](/images/2021/01/img44-4.JPG)
-![](/images/2021/01/img45-4.JPG) ![](/images/2021/01/img46-4.JPG) ![](/images/2021/01/img47-4.JPG)
+![](/images/2021/01/pong-new-1.jpg) ![](/images/2021/01/pong-new-2.jpg) ![](/images/2021/01/pong-new-3.jpg)
+![](/images/2021/01/pong-new-4.jpg) ![](/images/2021/01/pong-new-5.jpg) ![](/images/2021/01/pong-new-6.jpg)
+![](/images/2021/01/pong-new-7.jpg) ![](/images/2021/01/pong-new-8.jpg) ![](/images/2021/01/pong-new-9.jpg)
 
 ---
 <h3 id="video">La vidéo</h3>
