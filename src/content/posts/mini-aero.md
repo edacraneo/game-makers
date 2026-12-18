@@ -307,13 +307,12 @@ Réalisez le câblage des différents boutons : "arcade" c'est simple, il suffit
 ![](/images/2021/01/aero-img50.JPG "support \"T\"")
 
 **Haut-parleurs :** Assembler les pièces du support HP, fixer les deux haut-parleurs dessous, souder les 4 fils venant de l'ampli PAM 8403, puis coller le support HP sur les 2 points de fixation prévus.
+
 - **Carter et fronton :**
     - Coller les aimants néodyme dans les emplacements prévus sur le carter arrière et sur le corps de la borne.
     - Coller le marquee (avec son sticker posé au préalable) sur le header de la borne.
 
 La borne est prête !
-
-
 
 ![](/images/2021/01/aero-img40.JPG) ![](/images/2021/01/aero-img41.JPG)
 
@@ -323,7 +322,7 @@ La borne est prête !
 
 ![](/images/2021/01/aero-img48.JPG) ![](/images/2021/01/aero-img49.JPG)
 
-![](/images/2021/01/aero-img50.JPG) ![](/images/2021/01/aero-img51.JPG) ![](/images/2021/01/aero-img52.JPG)
+ ![](/images/2021/01/aero-img51.JPG) ![](/images/2021/01/aero-img52.JPG)
 
 ![](/images/2021/01/aero-img53.JPG)
 
