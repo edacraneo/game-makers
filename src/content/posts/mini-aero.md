@@ -255,14 +255,11 @@ Les couleurs sont atténuées légèrement, ce qui donne un petit effet visuel s
 <h3 id="panel">Le panel</h3>
 
 Stickers réalisés sur mesure à partir des fichiers fournis par **["ATOMIC CITY"](https://www.facebook.com/Atomic.City/)** et **[ART'CAB](/partenaires#artcab)**, nous les remercions beaucoup pour ça.  
-Poseez le sticker, j'utilise un spary avec un peu d'eau avant de placer le sticker afin de pouvoir le reporitionner avant son collage définitif, ça me laisse un peu de temps pour ajuster.
-Placez les différents boutons sur le panel (type arcades, boutons métaliques start et select et enfin le bouton Power lumineux).
-Réalisez le câblage des différents boutons: arcade c'est simple, il suffit de brancher les cosses dessus, start et select (bouton métalliques) c'est aussi simple + et -.
+Posez le sticker, j'utilise un spray avec un peu d'eau avant de placer le sticker afin de pouvoir le repositionner avant son collage définitif, ça me laisse un peu de temps pour ajuster.
+Placez les différents boutons sur le panel (type arcades, boutons métalliques "start" et "select" et enfin le bouton Power lumineux).
+Réalisez le câblage des différents boutons : "arcade" c'est simple, il suffit de brancher les cosses dessus, "start" et "select" (bouton métalliques) c'est la même chose + et -.
 
-**Câblage du bouton Power lumineux en façade (4 broches) :** Ce bouton permet d'alimenter le raspberry pi. Il faut donc fixer un fil rouge depuis le +5V de l'alimentation jusqu'au bouton sur le bornier(`NO`) puis repartir avec un autre fil depuis le bornier com (`COM )` jusqu'au bornier +5V de la Bam Board (bornier bleu) et enfin repartir du bornier - de la BAM Board (bornier bleu)  jusqu'au -5v de l'alimentation. Si vous navez pas de BAM Board, ce n'est pas grave, vous pouvez utilisez un câble micro USB pour alimenter le raspberry pi ou bien vous brancher sur les GPIO +5V ET -5V du raspberry pi.
-
-**Branchement de la LED 5V du bouton lumineux :** relier le `+` de la LED au +**5V** de l'alimentation et le - de la LED au -**5V** de l'alimentation. 
-
+**Préparation du câblage du bouton Power lumineux sur le panel (4 broches) :** Ce bouton permet d'alimenter le Raspberry pi et possède un jolie LED Bleue. **A cette étape du montage, l'alimentation n'est pas encore fixée à l'intérieur de la borne**, il faut donc simplement préparer le câblage de ce bouton en soudant/vissant 4 fils dessus : 2 fils rouges  (+ 5v de la LED et le +5V sur le bornier(`NO`)) et 2 fils noirs pour les Ground (- de la LED et le (`COM )`).
  ![](/images/2021/01/aero-img35.JPG) ![](/images/2021/01/aero-img36.JPG) ![](/images/2021/01/aero-img37.JPG) ![](/images/2021/01/aero-img38.JPG) ![](/images/2021/01/aero-img39.JPG)
 
 ***
@@ -274,7 +271,7 @@ Réalisez le câblage des différents boutons: arcade c'est simple, il suffit de
 **1. Montage de l'écran, du bezel et du panel**
 
 - **Carte vidéo et écran :** Fixer la carte vidéo sur son support, puis installer la dalle LCD dans le bezel.
-- **Face avant :** Fixer le bezel sur la borne, puis coller la plaque de plexi fumé sur le bezel avec 4 petits points de colle dans chaque angle.
+- **Bezel + Ecran :** Fixer le bezel sur la borne avec les 6 vis, puis coller la plaque de plexi fumé sur le bezel avec 4 petits points de colle dans chaque angle.
 - **Panel :** Mettre en place et fixer le panel sur la borne en ayant pris soins de passer les différents fils dans les trous permettant d'atteindre l'intérieur de la borne car il faudra les relier au raspberry pi et à l'alimentation si ça n'a pas été fait.
 - **Liaisons vidéo et contrôles :**
     - Brancher la nappe entre l'écran et la carte vidéo.
@@ -285,9 +282,15 @@ Réalisez le câblage des différents boutons: arcade c'est simple, il suffit de
 **2. Branchements basse tension (5V et 12V)**
 
 - **Alimentation des modules :**
-    - Relier la carte vidéo au bornier **12V** de l'alimentation ( foile rouge + et fil noir -).
+    - Relier la carte vidéo au bornier **12V** de l'alimentation ( fils rouge + et fil noir -).
     - Branchez les câbles de l'amplificateur PAM 8403 : R (droite) G (ground)  L (Left) préalablement soudés sur la Bam Board sur le petit bornier 3 pins visible sur les photos aux même emplacements : R (droite) G (ground)  L (Left).
-    - Branchez eb suite le +5v et le -5v du PAM 8403 sur les +5v et -5v de l'alimentation générale.
+    - Branchez ensuite le +5v et le -5v du PAM 8403 sur les +5v et -5v de l'alimentation générale.
+
+- **Branchement du bouton Power lumineux en façade (4 broches) :** Ce bouton que nous avons préparé quelques étapes avant permet d'alimenter le raspberry pi. Il faut donc fixer le fil rouge +5v du bouton (`NO`) au +5v de l'alimentation, fixer ensuite le fil noir (`COM )` jusqu'au bornier +5V de la Bam Board (+ du bornier bleu) et enfin repartir du bornier - de la BAM Board (- du bornier bleu) jusqu'au -5v de l'alimentation.
+\- Si vous navez pas de BAM Board, ce n'est pas grave, vous pouvez utilisez un câble micro USB pour alimenter le raspberry pi ou bien vous brancher sur les GPIO +5V ET -5V du raspberry pi.
+
+- **Branchement de la LED 5V du bouton lumineux :** relier le `+` de la LED au +**5V** de l'alimentation et le - de la LED au -**5V** de l'alimentation. _Pour les fort en éléctricité Il est possible de faire des ponts directement entre les pins du boutons pour alimenter la LED 5V._
+
 
 **3. Câblage secteur 220V et test à blanc**
 
@@ -296,11 +299,11 @@ Réalisez le câblage des différents boutons: arcade c'est simple, il suffit de
 - **Câblage de la prise C14 :**
     - **Interrupteur KCD11 :** souder le fil de phase (**L**) venant de la prise C14 sur l'une des deux broches de l'interrupteur KCD11, puis faire partir un second fil depuis l'autre broche jusqu'à l'entrée **L** du bornier 220V de l'alimentation.
     - Relier le **neutre (N)** directement de la prise C14 à l'entrée **N** de l'alimentation (ainsi que la terre sur la borne **⏚ / FG**).
-- **Premier test hors châssis :** Une fois tous les branchements vérifiés, effectuer un test de mise sous tension **prudemment**, en laissant l'alimentation hors de la borne pour le moment (attention à ne rien toucher).
+- **Premier test hors châssis :** Une fois tous les branchements vérifiés, effectuer un test de mise sous tension **prudemment**, en laissant l'alimentation hors de la borne pour le moment (attention à ne rien toucher). **Pour réaliser ces tests, vous devez installer une carte SD dans la machine avec Recalbox.**
 
 **4. Finitions, audio et fermeture**
 
-- **Fixation de l'alimentation :** Si le test est concluant, débrancher le secteur, insérer l'alimentation dans son logement et la fixer avec 4 vis M3×6 mm (ou M2,5×6 mm selon le filetage de votre modèle d'alimentation arcade).
+- **Fixation de l'alimentation :** Si le test est concluant, débrancher l'alimentation, fixez celle-ci sur son support en forme de "T" avec 3 vis M3×6 mm (ou M2,5×6 mm selon le filetage de votre modèle d'alimentation arcade) puis insérer l'ensemble dans son logement. Fixer le support "T" à l'intérieur de la borne avec 4 vis.
 - **Haut-parleurs :** Assembler les pièces du support HP, fixer les deux haut-parleurs dessous, souder les 4 fils venant de l'ampli PAM 8403, puis coller le support HP sur les 2 points de fixation prévus.
 - **Carter et fronton :**
     - Coller les aimants néodyme dans les emplacements prévus sur le carter arrière et sur le corps de la borne.
