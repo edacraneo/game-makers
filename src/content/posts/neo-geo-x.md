@@ -10,7 +10,7 @@ featured: false
 feature: /images/2021/01/img01-5.JPG
 excerpt: "Une Neo Geo X, la console mythique, modernisée avec un Raspberry Pi 3 B+."
 visible: true
-license: true
+license: false
 support: true
 watermark: true
 ---
@@ -41,9 +41,6 @@ watermark: true
 > **À noter :** ce projet a été réalisé et testé avec un Raspberry Pi 2 ou 3 — les versions supérieures (Pi 4, Pi 5…) n'ont pas été testées.
 
 
-Les fichiers .STL, gabarits de découpe, etc :
-
-<p class="gm-makerworld">BIENTÔT DISPONIBLE SUR MAKERWORLD !</p>
 
 **Présentation**
 

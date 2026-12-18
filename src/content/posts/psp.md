@@ -11,7 +11,7 @@ featured: false
 feature: /images/2021/01/img59-4-1.JPG
 excerpt: "Une PlayStation SCPH-1001 sauvée de la déchetterie et modernisée au Raspberry Pi."
 visible: true
-license: true
+license: false
 support: true
 watermark: true
 ---
@@ -36,10 +36,6 @@ watermark: true
 > **À noter :** ce projet a été réalisé et testé avec un Raspberry Pi 2 ou 3 — les versions supérieures (Pi 4, Pi 5…) n'ont pas été testées.
 
 
-
-Les fichiers .STL (adaptés PS1 SCPH-1001), etc :
-
-<p class="gm-makerworld">BIENTÔT DISPONIBLE SUR MAKERWORLD !</p>
 
 ---
 
