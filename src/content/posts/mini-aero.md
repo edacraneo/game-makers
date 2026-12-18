@@ -149,7 +149,9 @@ Installer le raspberry Pi avec des vis sur le support dédié puis coller la tê
 
 <h3 id="bam-board">Montage de la BAM! Board</h3>
 
-Installation de la BAM! Board, elle permet le câblage rapide de tous les éléments importants du bartop.
+La [BAM! Board](https://game-makers.fr/projets/bam-board/) est une PCB ( circuit imprimé) faite par nos soins qui se plug sur les port gpio du Raspberry pi et permet le câblage rapide de tous les éléments importants du bartop sans effort.
+
+Si vous en avez une Insérez là sure le Raspberry Pi !
 
 **À noter : la BAM! Board n'est pas indispensable** pour réaliser ce projet — il est tout à fait possible de câbler directement le joystick, les boutons et le mini LCD I2C sur les broches GPIO du Raspberry Pi à l'aide de câbles Dupont femelles, en tenant compte du bus I2C sur les pins 3 et 5 et du remappage `customGPIO` pour les contrôles :
 
