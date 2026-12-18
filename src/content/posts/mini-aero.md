@@ -7,17 +7,18 @@ tags:
 authors:
   - Frakasss
   - BudDevil
-featured: false
 feature: /images/2021/01/img01.JPG
-excerpt: "Hommage à la mythique SEGA Aero City en version mini bartop."
-visible: true
+excerpt: Hommage à la mythique SEGA Aero City en version mini bartop.
+featured: false
 license: true
-support: true
 watermark: true
+support: true
+visible: true
 ---
+
 ![](/images/2021/03/img01-61.JPG)
 
----
+***
 
 <details class="gm-bom"><summary>📋 Voir la liste détaillée du matériel (BOM)</summary>
 <table>
@@ -52,8 +53,7 @@ watermark: true
 
 > **À noter :** ce projet a été réalisé et testé avec un Raspberry Pi 2 ou 3 — les versions supérieures (Pi 4, Pi 5…) n'ont pas été testées.
 
-
----
+***
 
 Les fichiers .STL, les stickers, etc :
 
@@ -63,34 +63,34 @@ Les fichiers .STL, les stickers, etc :
 
 Nous réalisons cette fois un hommage à la mythique **SEGA Aero City** sortie en juillet 1988 au Japon, en la transformant en version "mini bartop".
 
-Nous tenons à remercier [**Art'Cab**](/partenaires#artcab) pour nous avoir fourni le matériel "arcade" et bien plus encore, ainsi qu' [**Atomic City**](https://www.facebook.com/Atomic.City/) pour les fichiers d'excellente qualité qui nous ont permis de faire nos stickers.
+Nous tenons à remercier **[Art'Cab](/partenaires#artcab)** pour nous avoir fourni le matériel "arcade" et bien plus encore, ainsi qu' **[Atomic City](https://www.facebook.com/Atomic.City/)** pour les fichiers d'excellente qualité qui nous ont permis de faire nos stickers.
 
----
+***
 
 **Sommaire :**
 
 1. [Conception & Préparation](#chap-1)
-   - [Le Design](#design)
-   - [Châssis](#chassis)
-   - [Test d'assemblage](#test-assemblage)
-   - [Peinture](#peinture)
+    - [Le Design](#design)
+    - [Châssis](#chassis)
+    - [Test d'assemblage](#test-assemblage)
+    - [Peinture](#peinture)
 2. [Électronique & Audio](#chap-2)
-   - [Montage du Raspberry Pi](#montage-pi)
-   - [Montage de la BAM! Board](#bam-board)
-   - [L'amplificateur PAM 8403](#ampli)
-   - [La sortie Jack](#sortie-jack)
-   - [Mini LCD I2C](#mini-lcd)
-   - [Carte vidéo](#carte-video)
+    - [Montage du Raspberry Pi](#montage-pi)
+    - [Montage de la BAM! Board](#bam-board)
+    - [L'amplificateur PAM 8403](#ampli)
+    - [La sortie Jack](#sortie-jack)
+    - [Mini LCD I2C](#mini-lcd)
+    - [Carte vidéo](#carte-video)
 3. [Logiciel & Habillage](#chap-3)
-   - [Script Python de Frakasss](#script-frakasss)
-   - [Custom GPIO Recalbox](#custom-gpio)
-   - [Plexi fumé](#plexi)
-   - [Le panel](#panel)
+    - [Script Python de Frakasss](#script-frakasss)
+    - [Custom GPIO Recalbox](#custom-gpio)
+    - [Plexi fumé](#plexi)
+    - [Le panel](#panel)
 4. [Assemblage final & Résultat](#chap-4)
-   - [Assemblage final](#assemblage-final)
-   - [Résultat](#resultat)
+    - [Assemblage final](#assemblage-final)
+    - [Résultat](#resultat)
 
----
+***
 
 <h2 id="chap-1">1. Conception &amp; Préparation</h2>
 
@@ -100,20 +100,22 @@ Nous y avons mis tout notre cœur, notre but étant de la rendre la plus fidèle
 
 ![](/images/2021/01/img02-1.JPG) ![](/images/2021/01/img03-1.JPG) ![](/images/2021/01/img04-1.JPG)
 
----
+***
+
 <h3 id="chassis">Châssis</h3>
 
 C'est la plus grosse pièce de la borne, elle est imprimée sur une **Creality CR-10 S5** (grand plateau) d'un seul tenant ce qui permet d'avoir une plus jolie finition, sans raccords.
 
-*NB : pour les imprimantes à plateau standard (220×220 mm ou 256×256 mm), il est tout à fait possible de découper le châssis en plusieurs parties directement dans votre slicer (comme Bambu Studio ou OrcaSlicer) avant l'impression.*
+_NB : pour les imprimantes à plateau standard (220×220 mm ou 256×256 mm), il est tout à fait possible de découper le châssis en plusieurs parties directement dans votre slicer (comme Bambu Studio ou OrcaSlicer) avant l'impression._
 
-Il aura fallu plus de 72h en 0,12 mm, mais le résultat est plutôt satisfaisant !
+Il aura fallu beaucoup de ttemps pour l'impression, mais le résultat est plutôt top  !
 
 Il existe 2 versions du châssis : une version **séparée panel/châssis** (comme sur la Mini New Astro City, le panel est une pièce à part) et une version **intégrée** où le panel est directement intégré au châssis, imprimé en une seule pièce.
 
 ![](/images/2021/01/img05-1.JPG) ![](/images/2021/01/img06-1.JPG) ![](/images/2021/01/img07-1.JPG)
 
----
+***
+
 <h3 id="test-assemblage">Test d'assemblage</h3>
 
 Avant d'aller plus loin, je dois m'assurer que tout s'emboîte parfaitement, détecter les problèmes liés aux erreurs de conception et améliorer ce qui peut l'être encore...En l'occurrence tout va bien !
@@ -122,7 +124,8 @@ Pas de décalages disgracieux ou d'anomalies visibles.
 
 ![](/images/2021/01/img08-1.JPG) ![](/images/2021/01/img09-1.JPG) ![](/images/2021/01/img10-1.JPG)
 
----
+***
+
 <h3 id="peinture">Peinture</h3>
 
 Après une séance de ponçage intensive, on passe les pièces à la peinture.
@@ -132,16 +135,18 @@ Attention à l'excédent de peinture qui risque d'empêcher certains emboîtemen
 
 ![](/images/2021/01/img11-1.JPG) ![](/images/2021/01/img12-1.JPG)
 
----
+***
+
 <h2 id="chap-2">2. Électronique &amp; Audio</h2>
 
 <h3 id="montage-pi">Montage du Raspberry Pi</h3>
 
-Installation du Pi et de la rallonge SD sur les supports dédiés, en profiter pour fixer le ventilateur au châssis.
+Installer le raspberry Pi avec des vis sur le support dédié puis coller la tête de la rallonge SD (collée dans le trou du support avec de la colle forte), fixer également le ventilateur au châssis.
 
 ![](/images/2021/01/aero-img13.JPG) ![](/images/2021/01/aero-img14.JPG)
 
----
+***
+
 <h3 id="bam-board">Montage de la BAM! Board</h3>
 
 Installation de la BAM! Board, elle permet le câblage rapide de tous les éléments importants du bartop.
@@ -149,7 +154,7 @@ Installation de la BAM! Board, elle permet le câblage rapide de tous les élém
 **À noter : la BAM! Board n'est pas indispensable** pour réaliser ce projet — il est tout à fait possible de câbler directement le joystick, les boutons et le mini LCD I2C sur les broches GPIO du Raspberry Pi à l'aide de câbles Dupont femelles, en tenant compte du bus I2C sur les pins 3 et 5 et du remappage `customGPIO` pour les contrôles :
 
 | **Élément** | **Fonction** | **Broche physique (Pin)** | **GPIO (BCM)** |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | **Mini LCD 16×2 I2C** | VCC (5V) | Pin 2 | 5V Power |
 | **Mini LCD 16×2 I2C** | GND (Masse) | Pin 6 | Ground |
 | **Mini LCD 16×2 I2C** | SDA (Données) | Pin 3 | GPIO 2 |
@@ -160,28 +165,30 @@ Installation de la BAM! Board, elle permet le câblage rapide de tous les élém
 
 ![](/images/2021/01/aero-img15.JPG) ![](/images/2021/01/aero-img16.JPG) ![](/images/2021/01/aero-img17.JPG) ![](/images/2021/01/aero-img18.JPG) ![](/images/2021/01/aero-img19.JPG)
 
----
+***
+
 <h3 id="ampli">L'amplificateur PAM 8403</h3>
 
-Souder les fils directement sur la PCB du PAM 8403, le placer ensuite dans son logement. Les fils seront reliés dans les prochaines étapes.  
-Fixer ensuite le petit ampli à la structure avec l'écrou.
+Préparer le câblage du PAM 8403 en soudant des fils (avec un code couleur facilement repérable pour la suite directement) sur la PCB, une fois les fils soudés, placer le dans son logement (trou) puis le fixer ensuite à la structure avec l'écrou fourni. Les fils que nous venons de souder seront reliés dans les prochaines étapes à l'alimentation, à la prise casque et enfin aux haut parleurs.
 
 ![](/images/2021/01/aero-img20.JPG) ![](/images/2021/01/aero-img21.JPG) ![](/images/2021/01/aero-img22.JPG) ![](/images/2021/01/aero-img23.JPG) ![](/images/2021/01/aero-img24.JPG)
 
----
+***
+
 <h3 id="sortie-jack">La sortie Jack</h3>
 
 **Principe de fonctionnement :** le signal audio part du Raspberry Pi, passe par le connecteur jack à coupure placé en façade (qui bascule automatiquement le son dans le casque et coupe les haut-parleurs dès qu'on branche une prise), puis repart vers l'amplificateur **PAM 8403**.
 
-- **Avec la [BAM! Board](/projets/bam-board/) :** 3 fils audio (Left, Ground, Right) partent directement du bornier audio filtré de la BAM! Board (qui intègre un isolateur de boucle de masse) pour rejoindre le socle jack femelle 3,5 mm à coupure (réf. **CA017**) en façade, puis 3 autres fils repartent de ce connecteur vers l'entrée de l'amplificateur PAM 8403.
+- **Avec la** **[BAM! Board](/projets/bam-board/)** **:** 3 fils audio (Left, Ground, Right) partent directement du bornier audio filtré de la BAM! Board (qui intègre un isolateur de boucle de masse) pour rejoindre le socle jack femelle 3,5 mm à coupure (réf. **CA017**) en façade, puis 3 autres fils repartent de ce connecteur vers l'entrée de l'amplificateur PAM 8403.
 - **Sans la BAM! Board (câblage direct) :** cette carte n'est pas obligatoire. Il suffit de récupérer le signal audio directement sur les points de test du Raspberry Pi (**PP6** pour la masse/Ground, **PP25** pour Left, **PP26** pour Right) ou via sa sortie jack, d'aller vers le socle jack 3,5 mm à coupure (**CA017**), puis de repartir vers l'ampli PAM 8403. Vous pouvez retrouver le détail de ce branchement sur notre article dédié à la [Mini Vewlix v2.0](/projets/mini-vewlix-v2-0/).
-  - **Alternative sans soudure :** vous pouvez vous passer des soudures en reliant la sortie jack 3,5 mm du Raspberry Pi au socle jack à coupure (CA017), puis repartez de ce socle vers l'entrée de l'amplificateur PAM 8403.
+    - **Alternative sans soudure :** vous pouvez vous passer des soudures en reliant la sortie jack 3,5 mm du Raspberry Pi au socle jack à coupure (CA017), puis repartez de ce socle vers l'entrée de l'amplificateur PAM 8403.
 
 **Fixation du connecteur :** mettez de la colle à l'intérieur du trou de la face avant de la borne, puis insérez le pas de vis du connecteur jack dans ce trou — la colle le verrouille fermement en place.
 
 ![](/images/2021/01/aero-img25.JPG) ![](/images/2021/01/aero-img26.JPG) ![](/images/2021/01/aero-img27.JPG) ![](/images/2021/01/aero-img28.JPG) ![](/images/2021/01/aero-img29.JPG)
 
----
+***
+
 <h3 id="mini-lcd">Mini LCD I2C</h3>
 
 Le petit LCD permettra d'afficher fièrement notre logo Game Makers avec une petite animation mais sa principale fonction est de donner le nom des jeux, systèmes, genre, nombre de joueurs etc etc !  
@@ -192,25 +199,27 @@ Nous avons déjà réalisé cette étape sur notre [mini Vewlix 2.0](/projets/mi
 
 ![](/images/2021/01/aero-img30.JPG)
 
----
+***
+
 <h3 id="carte-video">Carte vidéo</h3>
 
-*NB : l'appellation « carte vidéo » désigne la carte contrôleur fournie avec la dalle LCD.*
+_NB : l'appellation « carte vidéo » désigne la carte contrôleur fournie avec la dalle LCD._
 
-\- Souder directement 2 fils sur la carte vidéo pour l'alimenter comme sur la photo ou utiliser un connecteur DC.
+\- Souder directement 2 fils (noir et rouge) sur la carte vidéo afin de l'alimenter directement sur l'alimentation 12v, comme sur la photo. Vous pouvez aussi utiliser le connecteur DC disponible sur cette carte.
 
-\- Placer ensuite la carte sur son support.
+\- fixez là ensuite sur son support.
 
-\- Brancher les fils (+ en rouge, neutre en noir) sur l'alimentation dans les **borniers 12V**.
+\- Brancher les fils (+ en rouge, - en noir) sur l'alimentation dans les **borniers 12V**.
 
 ![](/images/2021/01/aero-img31.JPG)
 
----
+***
+
 <h2 id="chap-3">3. Logiciel &amp; Habillage</h2>
 
 <h3 id="script-frakasss">Script Python de Frakasss</h3>
 
-Pour fonctionner, notre mini LCD a besoin aussi d'un script qui va chercher les informations (dans un fichier .XML) que nous souhaitons voir s'afficher sur le fronton. Pour ça, nous avons repris un script qui a été réalisé par [**CHOUM**](https://forum.recalbox.com/topic/8689/script-clcd-display-on-recalbox) du forum Recalbox, avec l'aide d'autres personnes. Il nous a servi de base pour réaliser le nôtre...
+Pour fonctionner, notre mini LCD a besoin aussi d'un script qui va chercher les informations (dans un fichier .XML) que nous souhaitons voir s'afficher sur le fronton. Pour ça, nous avons repris un script qui a été réalisé par **[CHOUM](https://forum.recalbox.com/topic/8689/script-clcd-display-on-recalbox)** du forum Recalbox, avec l'aide d'autres personnes. Il nous a servi de base pour réaliser le nôtre...
 
 Nous avons trié les informations que nous souhaitions garder, changé la vitesse de défilement, ajouté notre logo avec des petites animations sympathiques.  
 C'est **Frakasss** qui s'est coltiné tout le taff (en plus de l'étude du design !), le langage utilisé est le "Python", toutes les images et animations sont codées "en binaire" à partir de paint et d'un logiciel disponible sur le net.
@@ -220,7 +229,8 @@ J'ai suivi cette procédure afin d'installer et faire fonctionner celui-ci : [>>
 
 Le script de **Frakasss** est téléchargeable ici : [>>>>>>ici<<<<<<](/files/Scripts-Python-Frakasss.zip) — l'archive contient les versions Aero City et Vewlix, ainsi que le script original de CHOUM ayant servi de base.
 
----
+***
+
 <h3 id="custom-gpio">Custom GPIO Recalbox</h3>
 
 Pour faire fonctionner le mini LCD I2C en mode GPIO=1, il est nécessaire de faire quelques modifications dans recalbox. En effet, les PINs utilisés par le mini LCD sont en conflit avec les Hot Keys... Aïe, c'est un Big Trouble !
@@ -231,7 +241,8 @@ Cette nouvelle fonctionnalité me permet de libérer les 2 pins indispensables a
 
 Voici le post en question — mk_arcade_customGPIO : [>>>>>>ici<<<<<<](https://wiki.recalbox.com/fr/tutorials/controllers/gpio/gpio-controllers)
 
----
+***
+
 <h3 id="plexi">Plexi fumé</h3>
 
 Commander sur le net une plaque de plexi fumée sur mesure — **235 × 209 mm, épaisseur 3 mm** — elle cachera l'écran principal ainsi que le mini LCD.  
@@ -239,15 +250,23 @@ Les couleurs sont atténuées légèrement, ce qui donne un petit effet visuel s
 
 ![](/images/2021/01/aero-img32.JPG) ![](/images/2021/01/aero-img33.JPG)
 
----
+***
+
 <h3 id="panel">Le panel</h3>
 
-Stickers réalisés sur mesure à partir des fichiers fournis par [**"ATOMIC CITY"**](https://www.facebook.com/Atomic.City/) et [**ART'CAB**](/partenaires#artcab), nous les remercions beaucoup pour ça.  
-Pose du sticker, montage des boutons puis pour finir : le câblage.
+Stickers réalisés sur mesure à partir des fichiers fournis par **["ATOMIC CITY"](https://www.facebook.com/Atomic.City/)** et **[ART'CAB](/partenaires#artcab)**, nous les remercions beaucoup pour ça.  
+Poseez le sticker, j'utilise un spary avec un peu d'eau avant de placer le sticker afin de pouvoir le reporitionner avant son collage définitif, ça me laisse un peu de temps pour ajuster.
+Placez les différents boutons sur le panel (type arcades, boutons métaliques start et select et enfin le bouton Power lumineux).
+Réalisez le câblage des différents boutons: arcade c'est simple, il suffit de brancher les cosses dessus, start et select (bouton métalliques) c'est aussi simple + et -.
 
-![](/images/2021/01/aero-img34.JPG) ![](/images/2021/01/aero-img35.JPG) ![](/images/2021/01/aero-img36.JPG) ![](/images/2021/01/aero-img37.JPG) ![](/images/2021/01/aero-img38.JPG) ![](/images/2021/01/aero-img39.JPG)
+**Câblage du bouton Power lumineux en façade (4 broches) :** Ce bouton permet d'alimenter le raspberry pi. Il faut donc fixer un fil rouge depuis le +5V de l'alimentation jusqu'au bouton sur le bornier(`NO`) puis repartir avec un autre fil depuis le bornier com (`COM )` jusqu'au bornier +5V de la Bam Board (bornier bleu) et enfin repartir du bornier - de la BAM Board (bornier bleu)  jusqu'au -5v de l'alimentation. Si vous navez pas de BAM Board, ce n'est pas grave, vous pouvez utilisez un câble micro USB pour alimenter le raspberry pi ou bien vous brancher sur les GPIO +5V ET -5V du raspberry pi.
 
----
+**Branchement de la LED 5V du bouton lumineux :** relier le `+` de la LED au +**5V** de l'alimentation et le - de la LED au -**5V** de l'alimentation. 
+
+ ![](/images/2021/01/aero-img35.JPG) ![](/images/2021/01/aero-img36.JPG) ![](/images/2021/01/aero-img37.JPG) ![](/images/2021/01/aero-img38.JPG) ![](/images/2021/01/aero-img39.JPG)
+
+***
+
 <h2 id="chap-4">4. Assemblage final &amp; Résultat</h2>
 
 <h3 id="assemblage-final">Assemblage final</h3>
@@ -256,29 +275,27 @@ Pose du sticker, montage des boutons puis pour finir : le câblage.
 
 - **Carte vidéo et écran :** Fixer la carte vidéo sur son support, puis installer la dalle LCD dans le bezel.
 - **Face avant :** Fixer le bezel sur la borne, puis coller la plaque de plexi fumé sur le bezel avec 4 petits points de colle dans chaque angle.
-- **Panel :** Mettre en place et fixer le panel sur la borne.
+- **Panel :** Mettre en place et fixer le panel sur la borne en ayant pris soins de passer les différents fils dans les trous permettant d'atteindre l'intérieur de la borne car il faudra les relier au raspberry pi et à l'alimentation si ça n'a pas été fait.
 - **Liaisons vidéo et contrôles :**
-  - Brancher la nappe entre l'écran et la carte vidéo.
-  - Relier le câble HDMI entre le Raspberry Pi et la carte vidéo.
-  - Faire passer les câbles du panel et les brancher sur la BAM! Board (ou directement sur les broches GPIO du Pi).
+    - Brancher la nappe entre l'écran et la carte vidéo.
+    - Relier le câble HDMI entre le Raspberry Pi et la carte vidéo.
+    - Brancher les câbles du panel sur la BAM! Board (ou directement sur les broches GPIO du Pi).
 - **Connectique arrière :** Installer l'interrupteur général « Power » et l'embase secteur C14 femelle sur la face arrière de la borne.
 
 **2. Branchements basse tension (5V et 12V)**
 
 - **Alimentation des modules :**
-  - Relier la carte vidéo au bornier **12V** de l'alimentation.
-  - Relier l'amplificateur PAM 8403 (et le Raspberry Pi si vous n'alimentez pas par micro-USB) au bornier **5V** de l'alimentation.
-- **Câblage du bouton Power lumineux en façade (4 broches) :**
-  - **Anneau LED 5V :** relier la borne `+` de la LED au **5V** (via la BAM! Board ou le bornier 5V de l'alimentation) et la borne `-` à la **masse (GND)**.
-  - **Contact d'allumage/extinction :** relier les deux broches du contact (`NO` et `COM`) aux broches dédiées de la BAM! Board (ou directement sur le GPIO du Raspberry Pi configuré pour l'extinction propre sous Recalbox).
+    - Relier la carte vidéo au bornier **12V** de l'alimentation ( foile rouge + et fil noir -).
+    - Branchez les câbles de l'amplificateur PAM 8403 : R (droite) G (ground)  L (Left) préalablement soudés sur la Bam Board sur le petit bornier 3 pins visible sur les photos aux même emplacements : R (droite) G (ground)  L (Left).
+    - Branchez eb suite le +5v et le -5v du PAM 8403 sur les +5v et -5v de l'alimentation générale.
 
 **3. Câblage secteur 220V et test à blanc**
 
 > **⚠️ ATTENTION : L'alimentation ne doit en aucun cas être reliée au secteur durant ces opérations — du 220V circule sur les borniers et les manipulations peuvent s'avérer mortelles !**
 
 - **Câblage de la prise C14 :**
-  - **Interrupteur KCD11 :** souder le fil de phase (**L**) venant de la prise C14 sur l'une des deux broches de l'interrupteur KCD11, puis faire partir un second fil depuis l'autre broche jusqu'à l'entrée **L** du bornier 220V de l'alimentation.
-  - Relier le **neutre (N)** directement de la prise C14 à l'entrée **N** de l'alimentation (ainsi que la terre sur la borne **⏚ / FG**).
+    - **Interrupteur KCD11 :** souder le fil de phase (**L**) venant de la prise C14 sur l'une des deux broches de l'interrupteur KCD11, puis faire partir un second fil depuis l'autre broche jusqu'à l'entrée **L** du bornier 220V de l'alimentation.
+    - Relier le **neutre (N)** directement de la prise C14 à l'entrée **N** de l'alimentation (ainsi que la terre sur la borne **⏚ / FG**).
 - **Premier test hors châssis :** Une fois tous les branchements vérifiés, effectuer un test de mise sous tension **prudemment**, en laissant l'alimentation hors de la borne pour le moment (attention à ne rien toucher).
 
 **4. Finitions, audio et fermeture**
@@ -286,8 +303,8 @@ Pose du sticker, montage des boutons puis pour finir : le câblage.
 - **Fixation de l'alimentation :** Si le test est concluant, débrancher le secteur, insérer l'alimentation dans son logement et la fixer avec 4 vis M3×6 mm (ou M2,5×6 mm selon le filetage de votre modèle d'alimentation arcade).
 - **Haut-parleurs :** Assembler les pièces du support HP, fixer les deux haut-parleurs dessous, souder les 4 fils venant de l'ampli PAM 8403, puis coller le support HP sur les 2 points de fixation prévus.
 - **Carter et fronton :**
-  - Coller les aimants néodyme dans les emplacements prévus sur le carter arrière et sur le corps de la borne.
-  - Coller le marquee (avec son sticker posé au préalable) sur le header de la borne.
+    - Coller les aimants néodyme dans les emplacements prévus sur le carter arrière et sur le corps de la borne.
+    - Coller le marquee (avec son sticker posé au préalable) sur le header de la borne.
 
 La borne est prête !
 
@@ -303,7 +320,8 @@ La borne est prête !
 
 ![](/images/2021/01/aero-img53.JPG)
 
----
+***
+
 <h3 id="resultat">Résultat</h3>
 
 Je crois que c'est un de nos plus beaux projets !
