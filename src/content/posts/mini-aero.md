@@ -285,12 +285,11 @@ Réalisez le câblage des différents boutons : "arcade" c'est simple, il suffit
     - Relier la carte vidéo au bornier **12V** de l'alimentation ( fils rouge + et fil noir -).
     - Branchez les câbles de l'amplificateur PAM 8403 : R (droite) G (ground)  L (Left) préalablement soudés sur la Bam Board sur le petit bornier 3 pins visible sur les photos aux même emplacements : R (droite) G (ground)  L (Left).
     - Branchez ensuite le +5v et le -5v du PAM 8403 sur les +5v et -5v de l'alimentation générale.
-
 - **Branchement du bouton Power lumineux en façade (4 broches) :** Ce bouton que nous avons préparé quelques étapes avant permet d'alimenter le raspberry pi. Il faut donc fixer le fil rouge +5v du bouton (`NO`) au +5v de l'alimentation, fixer ensuite le fil noir (`COM )` jusqu'au bornier +5V de la Bam Board (+ du bornier bleu) et enfin repartir du bornier - de la BAM Board (- du bornier bleu) jusqu'au -5v de l'alimentation.
+
 \- Si vous navez pas de BAM Board, ce n'est pas grave, vous pouvez utilisez un câble micro USB pour alimenter le raspberry pi ou bien vous brancher sur les GPIO +5V ET -5V du raspberry pi.
 
 - **Branchement de la LED 5V du bouton lumineux :** relier le `+` de la LED au +**5V** de l'alimentation et le - de la LED au -**5V** de l'alimentation. _Pour les fort en éléctricité Il est possible de faire des ponts directement entre les pins du boutons pour alimenter la LED 5V._
-
 
 **3. Câblage secteur 220V et test à blanc**
 
@@ -303,13 +302,18 @@ Réalisez le câblage des différents boutons : "arcade" c'est simple, il suffit
 
 **4. Finitions, audio et fermeture**
 
-- **Fixation de l'alimentation :** Si le test est concluant, débrancher l'alimentation, fixez celle-ci sur son support en forme de "T" avec 3 vis M3×6 mm (ou M2,5×6 mm selon le filetage de votre modèle d'alimentation arcade) puis insérer l'ensemble dans son logement. Fixer le support "T" à l'intérieur de la borne avec 4 vis.
-- **Haut-parleurs :** Assembler les pièces du support HP, fixer les deux haut-parleurs dessous, souder les 4 fils venant de l'ampli PAM 8403, puis coller le support HP sur les 2 points de fixation prévus.
+- **Fixation de l'alimentation :** Si le test est concluant, débrancher l'alimentation, fixez celle-ci sur son support en forme de "T" (pièce bleue visible sur la photo ci-dessous) avec 3 vis M3×6 mm (ou M2,5×6 mm selon le filetage de votre modèle d'alimentation arcade) puis insérer l'ensemble dans son logement. Fixer le support "T" à l'intérieur de la borne avec 4 vis.
+
+![](/images/2021/01/aero-img50.JPG "support \"T\"")
+
+**Haut-parleurs :** Assembler les pièces du support HP, fixer les deux haut-parleurs dessous, souder les 4 fils venant de l'ampli PAM 8403, puis coller le support HP sur les 2 points de fixation prévus.
 - **Carter et fronton :**
     - Coller les aimants néodyme dans les emplacements prévus sur le carter arrière et sur le corps de la borne.
     - Coller le marquee (avec son sticker posé au préalable) sur le header de la borne.
 
 La borne est prête !
+
+
 
 ![](/images/2021/01/aero-img40.JPG) ![](/images/2021/01/aero-img41.JPG)
 
