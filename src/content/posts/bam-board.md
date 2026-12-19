@@ -135,6 +135,6 @@ Voici quelques exemples de montages réalisés avec :
 
 <h2 id="fabrication">Où la faire fabriquer ?</h2>
 
-La **BAM! Board** sera présentée sur **JLCPCB** : vous pourrez la faire fabriquer vous-même en passant commande directement auprès de leur service de fabrication — aucun composant n'est fourni (câbles JST, jumpers…).
+La **BAM! Board** est partagée en open hardware : vous pouvez la faire fabriquer vous-même en passant commande directement auprès du service de fabrication de votre choix (JLCPCB, PCBWay…) — aucun composant n'est fourni (câbles JST, jumpers…).
 
-<p class="gm-makerworld">BIENTÔT DISPONIBLE SUR JLCPCB !</p>
+<p class="gm-makerworld"><a href="https://oshwlab.com/edacraneo/bam-board-v3-0" target="_blank" rel="noopener">FICHIERS DE FABRICATION DISPONIBLES SUR OSHWLAB !</a></p>
