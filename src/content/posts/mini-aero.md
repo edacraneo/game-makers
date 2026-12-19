@@ -278,24 +278,25 @@ Réalisez le câblage des différents boutons : "arcade" c'est simple, il suffit
 - **Liaisons vidéo et contrôles :**
     - Brancher la nappe entre l'écran et la carte vidéo.
     - Relier le câble HDMI entre le Raspberry Pi et la carte vidéo.
-    - Brancher les câbles du panel sur la BAM! Board (ou directement sur les broches GPIO du Pi).
-- **Connectique arrière :** Installer l'interrupteur général « Power » et l'embase secteur C14 femelle sur la face arrière de la borne.
+    - Brancher les câbles des boutons de jeux du panel sur la BAM! Board (ou directement sur les broches GPIO du Pi).
 
 **2. Branchements basse tension (5V et 12V)**
 
 - **Alimentation des modules :**
     - Relier la carte vidéo au bornier **12V** de l'alimentation ( fils rouge + et fil noir -).
-    - Branchez les câbles de l'amplificateur PAM 8403 : R (droite) G (ground)  L (Left) préalablement soudés sur la Bam Board sur le petit bornier 3 pins visible sur les photos aux même emplacements : R (droite) G (ground)  L (Left).
+    - Branchez les 2 fils (+rouge et noir-) de l'amplificateur PAM 8403 : R (droite) G (ground)  L (Left)  sur la Bam Board sur le petit bornier 3 pins visible sur les photos aux mêmes emplacements : R (droite) G (ground)  L (Left).
     - Branchez ensuite le +5v et le -5v du PAM 8403 sur les +5v et -5v de l'alimentation générale.
 - **Branchement du bouton Power lumineux en façade (4 broches) :** Ce bouton que nous avons préparé quelques étapes avant permet d'alimenter le raspberry pi. Il faut donc fixer le fil rouge +5v du bouton (`NO`) au +5v de l'alimentation, fixer ensuite le fil noir (`COM )` jusqu'au bornier +5V de la Bam Board (+ du bornier bleu) et enfin repartir du bornier - de la BAM Board (- du bornier bleu) jusqu'au -5v de l'alimentation.
 
 \- Si vous navez pas de BAM Board, ce n'est pas grave, vous pouvez utilisez un câble micro USB pour alimenter le raspberry pi ou bien vous brancher sur les GPIO +5V ET -5V du raspberry pi.
 
-- **Branchement de la LED 5V du bouton lumineux :** relier le `+` de la LED au +**5V** de l'alimentation et le - de la LED au -**5V** de l'alimentation. _Pour les fort en éléctricité Il est possible de faire des ponts directement entre les pins du boutons pour alimenter la LED 5V._
+- **Branchement de la LED 5V du bouton lumineux :** relier le `+` de la LED au +**5V** de l'alimentation et le `-`de la LED au -**5V** de l'alimentation. _Pour les fort en éléctricité Il est possible de faire des ponts directement entre les pins du boutons pour alimenter la LED 5V._
 
 **3. Câblage secteur 220V et test à blanc**
 
 > **⚠️ ATTENTION : L'alimentation ne doit en aucun cas être reliée au secteur durant ces opérations — du 220V circule sur les borniers et les manipulations peuvent s'avérer mortelles !**
+
+- **Connectique arrière :** Installer l'interrupteur général « Power » (**KCD11)** et l'embase secteur C14 femelle sur la face arrière de la borne.
 
 - **Câblage de la prise C14 :**
     - **Interrupteur KCD11 :** souder le fil de phase (**L**) venant de la prise C14 sur l'une des deux broches de l'interrupteur KCD11, puis faire partir un second fil depuis l'autre broche jusqu'à l'entrée **L** du bornier 220V de l'alimentation.
