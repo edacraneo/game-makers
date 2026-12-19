@@ -290,14 +290,13 @@ Réalisez le câblage des différents boutons : "arcade" c'est simple, il suffit
 
 \- Si vous navez pas de BAM Board, ce n'est pas grave, vous pouvez utilisez un câble micro USB pour alimenter le raspberry pi ou bien vous brancher sur les GPIO +5V ET -5V du raspberry pi.
 
-- **Branchement de la LED 5V du bouton lumineux :** relier le `+` de la LED au +**5V** de l'alimentation et le `-`de la LED au -**5V** de l'alimentation. _Pour les fort en éléctricité Il est possible de faire des ponts directement entre les pins du boutons pour alimenter la LED 5V._
+- **Branchement de la LED 5V du bouton lumineux :** relier le `+` de la LED au +**5V** de l'alimentation et le `-`de la LED au -**5V** de l'alimentation. _Pour les personnes plus à l'aise en éléctricité Il est possible de faire des ponts directement entre les pins du boutons pour alimenter la LED 5V._
 
 **3. Câblage secteur 220V et test à blanc**
 
 > **⚠️ ATTENTION : L'alimentation ne doit en aucun cas être reliée au secteur durant ces opérations — du 220V circule sur les borniers et les manipulations peuvent s'avérer mortelles !**
 
 - **Connectique arrière :** Installer l'interrupteur général « Power » (**KCD11)** et l'embase secteur C14 femelle sur la face arrière de la borne.
-
 - **Câblage de la prise C14 :**
     - **Interrupteur KCD11 :** souder le fil de phase (**L**) venant de la prise C14 sur l'une des deux broches de l'interrupteur KCD11, puis faire partir un second fil depuis l'autre broche jusqu'à l'entrée **L** du bornier 220V de l'alimentation.
     - Relier le **neutre (N)** directement de la prise C14 à l'entrée **N** de l'alimentation (ainsi que la terre sur la borne **⏚ / FG**).
