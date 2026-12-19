@@ -262,7 +262,11 @@ Placez les différents boutons sur le panel (type arcades, boutons métalliques 
 Réalisez le câblage des différents boutons : "arcade" c'est simple, il suffit de brancher les cosses dessus, "start" et "select" (bouton métalliques) c'est la même chose + et -.
 
 **Préparation du câblage du bouton Power lumineux sur le panel (4 broches) :** Ce bouton permet d'alimenter le Raspberry pi et possède un jolie LED Bleue. **A cette étape du montage, l'alimentation n'est pas encore fixée à l'intérieur de la borne**, il faut donc simplement préparer le câblage de ce bouton en soudant/vissant 4 fils dessus : 2 fils rouges  (+ 5v de la LED et le +5V sur le bornier(`NO`)) et 2 fils noirs pour les Ground (- de la LED et le (`COM )`).
- ![](/images/2021/01/aero-img35.JPG) ![](/images/2021/01/aero-img36.JPG) ![](/images/2021/01/aero-img37.JPG) ![](/images/2021/01/aero-img38.JPG) ![](/images/2021/01/aero-img39.JPG)
+ ![](/images/2021/01/aero-img35.JPG) ![](/images/2021/01/aero-img36.JPG) ![](/images/2021/01/aero-img37.JPG) ![](/images/2021/01/aero-img38.JPG) 
+
+![](/images/2021/01/aero-img42.JPG)
+
+![](/images/2021/01/aero-img39.JPG)
 
 ***
 
@@ -316,11 +320,7 @@ Réalisez le câblage des différents boutons : "arcade" c'est simple, il suffit
     - Coller les aimants néodyme dans les emplacements prévus sur le carter arrière et sur le corps de la borne.
     - Coller le marquee (avec son sticker posé au préalable) sur le header de la borne.
 
-La borne est prête !
-
 ![](/images/2021/01/aero-img40.JPG) ![](/images/2021/01/aero-img41.JPG)
-
-![](/images/2021/01/aero-img42.JPG)
 
 ![](/images/2021/01/aero-img43.JPG) ![](/images/2021/01/aero-img44.JPG) ![](/images/2021/01/aero-img45.JPG) ![](/images/2021/01/aero-img46.JPG) ![](/images/2021/01/aero-img47.JPG)
 
