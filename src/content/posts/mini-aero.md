@@ -171,7 +171,7 @@ Si vous en avez une Insérez là sure le Raspberry Pi !
 
 <h3 id="ampli">L'amplificateur PAM 8403</h3>
 
-Préparer le câblage du PAM 8403 en soudant des fils (avec un code couleur facilement repérable pour la suite) directement sur la PCB, une fois les fils soudés, placer le dans son logement (trou) puis le fixer ensuite à la structure avec l'écrou fourni. Les fils que nous venons de souder seront reliés dans les prochaines étapes à l'alimentation, à la prise casque et enfin aux haut parleurs.
+Préparer le câblage du PAM 8403 en soudant des fils (avec un code couleur facilement repérable) directement sur la PCB, une fois les fils soudés, placer le dans le logement (trou) prévu dans la borne puis le fixer ensuite à la structure avec l'écrou fourni. Les fils que nous venons de souder seront reliés dans les prochaines étapes à l'alimentation, à la prise casque et enfin aux haut parleurs.
 
 ![](/images/2021/01/aero-img20.JPG) ![](/images/2021/01/aero-img21.JPG) ![](/images/2021/01/aero-img22.JPG) ![](/images/2021/01/aero-img23.JPG) ![](/images/2021/01/aero-img24.JPG)
 
