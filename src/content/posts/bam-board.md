@@ -16,6 +16,8 @@ watermark: true
 ---
 ![](/images/2021/03/img01-62.JPG)
 
+> **ℹ À noter :** cet article et ses photos illustrent la **version 3.1** de la BAM! Board. La dernière révision **V3.3**, disponible sur [OSHWLab](https://oshwlab.com/edacraneo/bam-board-v3-0), intègre en plus un port `ON/OFF` permettant l'extinction propre de Recalbox via script.
+
 ---
 
 ## Genèse
@@ -96,7 +98,7 @@ Vous l'aurez compris, notre **BAM! Board** est avant tout pratique, permet un c�
 
 Carte spécifique à **Recalbox©**, qui se branche sur les ports GPIO d'un Raspberry Pi modèles 2 et 3 (connecteur GPIO 40 broches), vous devez activer l'option GPIO=1 dans le fichier .conf disponible dans **Recalbox©**.
 
-\- 18 câbles doubles avec connecteurs rapides type JST pour les boutons (**non fournis**).
+\- 19 connecteurs rapides type JST-XH 2 broches : 18 pour les boutons joueurs + 1 port `ON/OFF` (**non fournis**).
 \- 2 jumpers (**non fournis**). (**Ne pas laisser les jumpers sur la carte si vous n'utilisez pas les sorties LED et FAN**).
 **\- Isolateur de boucle de masse intégré**.
 
@@ -135,7 +137,9 @@ Voici quelques exemples de montages réalisés avec :
 
 <h2 id="fabrication">Où la faire fabriquer ?</h2>
 
-La **BAM! Board** est partagée en open hardware : vous pouvez la faire fabriquer vous-même en passant commande directement auprès du service de fabrication de votre choix (JLCPCB, PCBWay…) — aucun composant n'est fourni (câbles JST, jumpers…).
+La **BAM! Board** est partagée en open hardware : le lien ci-dessous pointe vers la **dernière révision (V3.3)** sur [OSHWLab](https://oshwlab.com/edacraneo/bam-board-v3-0) — vous pouvez la faire fabriquer vous-même en passant commande directement auprès du service de fabrication de votre choix (JLCPCB, PCBWay…), aucun composant n'est fourni (câbles JST, jumpers…).
+
+*NB : conception réalisée par un amateur passionné — le circuit est testé et fonctionnel, mais sans prétention industrielle.*
 
 <p class="gm-makerworld"><a href="https://oshwlab.com/edacraneo/bam-board-v3-0" target="_blank" rel="noopener">FICHIERS DE FABRICATION DISPONIBLES SUR OSHWLAB !</a></p>
 
