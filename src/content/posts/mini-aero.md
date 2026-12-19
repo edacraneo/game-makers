@@ -141,7 +141,7 @@ Attention à l'excédent de peinture qui risque d'empêcher certains emboîtemen
 
 <h3 id="montage-pi">Montage du Raspberry Pi</h3>
 
-Installer le raspberry Pi avec des vis sur le support dédié puis coller la tête (là où on insère la carte SD) de la rallonge SD (collée dans le trou du support avec de la colle forte), fixer également le ventilateur au châssis.
+Installer le raspberry Pi avec des vis sur le support dédié puis coller la tête (là où on insère la carte SD) de la rallonge SD (collez la dans le trou du support avec de la colle forte), fixer également le ventilateur au châssis.
 
 ![](/images/2021/01/aero-img13.JPG) ![](/images/2021/01/aero-img14.JPG)
 
