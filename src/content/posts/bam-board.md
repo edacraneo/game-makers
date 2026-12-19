@@ -6,19 +6,20 @@ tags:
   - CIRCUITS IMPRIMÉS
 authors:
   - BudDevil
-featured: false
 feature: /images/2021/01/img06-3.JPG
-excerpt: "La BAM! Board V3.1 : notre carte de câblage rapide maison, sans soudure."
-visible: true
+excerpt: 'La BAM! Board V3.1 : notre carte de câblage rapide maison, sans soudure.'
+featured: false
 license: true
-support: false
 watermark: true
+support: false
+visible: true
 ---
+
 ![](/images/2021/03/img01-62.JPG)
 
 > **ℹ À noter :** cet article et ses photos illustrent la **version 3.1** de la BAM! Board. La dernière révision **V3.3**, disponible sur [OSHWLab](https://oshwlab.com/edacraneo/bam-board-v3-0), intègre en plus un port `ON/OFF` permettant l'extinction propre de Recalbox via script.
 
----
+***
 
 ## Genèse
 
@@ -42,7 +43,7 @@ Nous avons ensuite cherché un moyen de simplifier au maximum toutes ces étapes
 5. [Montage](#montage)
 6. [Où la faire fabriquer ?](#fabrication)
 
----
+***
 
 <h2 id="presentation">Présentation du projet</h2>
 
@@ -64,19 +65,19 @@ Cette petite carte est avant tout **pratique**, elle permet un câblage **simple
 
 Elle permet :
 
-**\- D'identifier clairement toutes les touches de fonctionnement de Recalbox© pour 1 ou 2 joueurs avec la configuration de base des GPIO (map1,2) de Recalbox©**. Plus besoin d'avoir le schéma de câblage des gpio sous les yeux, tout est écrit sur la carte, Il suffit de plug les connecteurs rapides sur les boutons correspondants. C'est simple, rapide et sans erreurs ! (PS: Si vous utilisez une configuration custom des gpio, certaines touches risquent de ne plus être aux emplacements indiqués sur la carte.)
+**- D'identifier clairement toutes les touches de fonctionnement de Recalbox© pour 1 ou 2 joueurs avec la configuration de base des GPIO (map1,2) de Recalbox©**. Plus besoin d'avoir le schéma de câblage des gpio sous les yeux, tout est écrit sur la carte, Il suffit de plug les connecteurs rapides sur les boutons correspondants. C'est simple, rapide et sans erreurs ! (PS: Si vous utilisez une configuration custom des gpio, certaines touches risquent de ne plus être aux emplacements indiqués sur la carte.)
 
-**\- De plugger facilement vos joysticks**. La carte dispose de 2 types de connecteurs pour brancher vos joys : des borniers à vis ou des pins. Peu importe le câblage que vous avez , vous pouvez le brancher facilement dessus. Les directions sont clairement identifiées, vous ne pouvez pas vous tromper lors des branchements.
+**- De plugger facilement vos joysticks**. La carte dispose de 2 types de connecteurs pour brancher vos joys : des borniers à vis ou des pins. Peu importe le câblage que vous avez , vous pouvez le brancher facilement dessus. Les directions sont clairement identifiées, vous ne pouvez pas vous tromper lors des branchements.
 
-**\- De brancher et gérer l'intensité de Leds**. Un emplacement est prévu pour le branchement de Leds (attention à la limitation du courant par pin imposée par le chipset du raspberry pi, sous peine d'endommager celui-ci), une résistance variable vous permet de régler facilement la luminosité, il suffit de tourner la vis de réglage à l'aide d'un tournevis jusqu'à l'intensité désirée et Hop! C'est fini !
+**- De brancher et gérer l'intensité de Leds**. Un emplacement est prévu pour le branchement de Leds (attention à la limitation du courant par pin imposée par le chipset du raspberry pi, sous peine d'endommager celui-ci), une résistance variable vous permet de régler facilement la luminosité, il suffit de tourner la vis de réglage à l'aide d'un tournevis jusqu'à l'intensité désirée et Hop! C'est fini !
 
-**\- De brancher et gérer la vitesse de rotation du ventilateur (bruit)**. Un emplacement est prévu pour le branchement d'un ventilateur 5v, une résistance variable vous permet de régler facilement la vitesse de rotation de celui-ci, il suffit de tourner la vis de réglage à l'aide d'un tournevis jusqu'à la vitesse désirée et Hop! C'est fini !
+**- De brancher et gérer la vitesse de rotation du ventilateur (bruit)**. Un emplacement est prévu pour le branchement d'un ventilateur 5v, une résistance variable vous permet de régler facilement la vitesse de rotation de celui-ci, il suffit de tourner la vis de réglage à l'aide d'un tournevis jusqu'à la vitesse désirée et Hop! C'est fini !
 
-**\- De disposer de 2 sorties audio (jack et bornier à vis) équipée de bobines qui filtrent les parasites dus à la boucle de masse**. Plus besoin de dénuder l'extrémité d'un câble jack pour récupérer les fils à mettre sur l'ampli (L.G.R), il suffit simplement de brancher votre câble jack sortant du Raspberry Pi dans l'entrée audio de la carte pour ressortir sur des borniers à vis ou une prise jack (la carte dispose de 2 sorties son), vous n'avez plus qu'à brancher 3 fils ou le câble jack dans la sortie dédiée jusqu'à votre amplificateur. le filtre GLI réduira de 80 à 90% les parasites, le son est légèrement atténué mais de meilleure qualité.
+**- De disposer de 2 sorties audio (jack et bornier à vis) équipée de bobines qui filtrent les parasites dus à la boucle de masse**. Plus besoin de dénuder l'extrémité d'un câble jack pour récupérer les fils à mettre sur l'ampli (L.G.R), il suffit simplement de brancher votre câble jack sortant du Raspberry Pi dans l'entrée audio de la carte pour ressortir sur des borniers à vis ou une prise jack (la carte dispose de 2 sorties son), vous n'avez plus qu'à brancher 3 fils ou le câble jack dans la sortie dédiée jusqu'à votre amplificateur. le filtre GLI réduira de 80 à 90% les parasites, le son est légèrement atténué mais de meilleure qualité.
 
-**\- De disposer de 2 ports : 5v et 3,3v.** Vous avez à disposition 2 borniers à vis qui délivrent du 5v et du 3,3v (attention à la limitation du courant par pin imposée par le chipset du raspberry pi, sous peine d'endommager celui-ci). ils peuvent être utilisés pour alimenter d'autres modules comme par exemple un mini LCD I2C en 5v.
+**- De disposer de 2 ports : 5v et 3,3v.** Vous avez à disposition 2 borniers à vis qui délivrent du 5v et du 3,3v (attention à la limitation du courant par pin imposée par le chipset du raspberry pi, sous peine d'endommager celui-ci). ils peuvent être utilisés pour alimenter d'autres modules comme par exemple un mini LCD I2C en 5v.
 
-**\- De choisir parmi 2 modes d'alimentation :**
+**- De choisir parmi 2 modes d'alimentation :**
 
 **1°) SOIT le Raspberry Pi alimente la BAM! board.** Si vous alimentez le Raspberry Pi via son port micro usb dédié (avec une alimentation 3 ampères), la BAM! Board et ses divers éléments seront alimentés également.
 
@@ -86,21 +87,20 @@ Elle permet :
 
 =&gt; Cette nouvelle version de la BAM! Board concentre **les 2 cartes de la V2 en une**, l'épaisseur des **pistes en cuivre est doublée** pour diminuer la production de chaleur, la carte dispose maintenant de **plusieurs perforations** qui permettent de dissiper la chaleur de manière plus efficace.
 
-
 Vous l'aurez compris, notre **BAM! Board** est avant tout pratique, permet un câblage propre et rapide, sans erreurs de branchement, vous dispense de certaines soudures, permet de changer de Raspberry Pi facilement (plug/deplug). Fabriquer un bartop 1 ou 2 joueurs devient alors plus facile pour ceux qui ne sont pas à l'aise avec certaines parties techniques.
 
 ![](/images/2021/01/img09-2.JPG) ![](/images/2021/01/img05-2.JPG) ![](/images/2021/01/img06-2.JPG)
 ![](/images/2021/01/img07-2.JPG) ![](/images/2021/01/img08-2.JPG)
 
----
+***
 
 <h2 id="caracteristiques">Caractéristiques</h2>
 
 Carte spécifique à **Recalbox©**, qui se branche sur les ports GPIO d'un Raspberry Pi modèles 2 et 3 (connecteur GPIO 40 broches), vous devez activer l'option GPIO=1 dans le fichier .conf disponible dans **Recalbox©**.
 
-\- 19 connecteurs rapides type JST-XH 2 broches : 18 pour les boutons joueurs + 1 port `ON/OFF` (**non fournis**).
+\- 18 connecteurs rapides type JST-XH 2 broches : 18 pour les boutons joueurs.
 \- 2 jumpers (**non fournis**). (**Ne pas laisser les jumpers sur la carte si vous n'utilisez pas les sorties LED et FAN**).
-**\- Isolateur de boucle de masse intégré**.
+**- Isolateur de boucle de masse intégré**.
 
 **Bam! Board n'est pas compatible avec les autres modèles de Raspberry Pi.**
 
@@ -108,7 +108,7 @@ Carte spécifique à **Recalbox©**, qui se branche sur les ports GPIO d'un Rasp
 ![](/images/2021/01/img13-2.JPG) ![](/images/2021/01/img14-2.JPG) ![](/images/2021/01/img15-2.JPG)
 ![](/images/2021/01/img16-2.JPG) ![](/images/2021/01/img17-2.JPG) ![](/images/2021/01/img18-3.JPG)
 
----
+***
 
 <h2 id="isolateur">Isolateur de boucle de masse (GLI) intégré</h2>
 
@@ -116,34 +116,35 @@ Le son analogique des raspberry Pi n'a pas très bonne réputation, des parasite
 
 Pour résoudre ce problème, nous avons réalisé notre propre **"Isolateur de boucle de masse"** qui filtre ces parasites, le son est légèrement atténué mais de meilleure qualité. Ce petit module est intégré directement dans notre **BAM! Board V3.1**.
 
----
+***
 
 <h2 id="montage">Montage</h2>
 
 Voici quelques exemples de montages réalisés avec :
 
-**\- Notre BAM! Board V2.0 :**
+**- Notre BAM! Board V2.0 :**
 
 ![](/images/2021/01/img19-2.JPG) ![](/images/2021/01/img20-3.JPG)
 ![](/images/2021/01/img21-2.JPG) ![](/images/2021/01/img22-2.JPG)
 
-**\- Notre BAM! Board V3.0 :** (prototype sans perforations)
+**- Notre BAM! Board V3.0 :** (prototype sans perforations)
 
-*(Le câblage de la V3.1 est strictement identique à celui de la V3.0 ci-dessous.)*
+_(Le câblage de la V3.1 est strictement identique à celui de la V3.0 ci-dessous.)_
 
 ![](/images/2021/01/img23-2.JPG) ![](/images/2021/01/img24-3.JPG) ![](/images/2021/01/img25-2.JPG)
 
----
+***
 
 <h2 id="fabrication">Où la faire fabriquer ?</h2>
 
-La **BAM! Board** est partagée en open hardware : le lien ci-dessous pointe vers la **dernière révision (V3.3)** sur [OSHWLab](https://oshwlab.com/edacraneo/bam-board-v3-0) — vous pouvez la faire fabriquer vous-même en passant commande directement auprès du service de fabrication de votre choix (JLCPCB, PCBWay…), aucun composant n'est fourni (câbles JST, jumpers…).
+La **BAM! Board** est partagée en open hardware : le lien ci-dessous pointe vers la **dernière révision (V3.3)** — vous pouvez la faire fabriquer vous-même en passant commande directement auprès du service de fabrication de votre choix (JLCPCB, PCBWay…), aucun composant n'est fourni (câbles JST, jumpers…).
 
-*NB : conception réalisée par un amateur passionné — le circuit est testé et fonctionnel, mais sans prétention industrielle.*
+_NB : conception réalisée par un amateur — le circuit est testé et fonctionnel, mais sans prétention industrielle et professionnelle._
 
 <p class="gm-makerworld"><a href="https://oshwlab.com/edacraneo/bam-board-v3-0" target="_blank" rel="noopener">FICHIERS DE FABRICATION DISPONIBLES SUR OSHWLAB !</a></p>
 
 **Matériel manquant dans la BOM (à commander séparément) :**
+
 - **2x Transformateurs audio EI14 600:600 Ohm (4 broches)** pour `U1` et `U2` : [Commander sur AliExpress](https://fr.aliexpress.com/item/1005005174765209.html)
 - **19x Connecteurs JST-XH 2 broches (embases mâles + câbles femelles)** pour les boutons et le port `ON/OFF` : [Commander sur Amazon](https://www.amazon.fr/HUAZIZ-Connecteur-Broches-Femelle-%C3%89lectrique/dp/B0CTLT39XH) — [version avec cosses sur AliExpress](https://fr.aliexpress.com/item/1005007627960342.html)
-- **2x Cavaliers (jumpers) pas 2,54 mm** pour activer `LED` et `FAN` *(à retirer impérativement si ces sorties ne sont pas utilisées)* : [Commander sur AliExpress](https://fr.aliexpress.com/item/1005004388282797.html)
+- **2x Cavaliers (jumpers) pas 2,54 mm** pour activer `LED` et `FAN` _(à retirer impérativement si ces sorties ne sont pas utilisées)_ : [Commander sur AliExpress](https://fr.aliexpress.com/item/1005004388282797.html)
