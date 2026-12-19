@@ -140,6 +140,6 @@ La **BAM! Board** est partagée en open hardware : vous pouvez la faire fabrique
 <p class="gm-makerworld"><a href="https://oshwlab.com/edacraneo/bam-board-v3-0" target="_blank" rel="noopener">FICHIERS DE FABRICATION DISPONIBLES SUR OSHWLAB !</a></p>
 
 **Matériel manquant dans la BOM (à commander séparément) :**
-- **2x Transformateurs audio EI14 600:600 Ohm (4 broches)** pour `U1` et `U2` : [Commander sur AliExpress](https://aliexpress.com)
-- **19x Connecteurs JST-XH 2 broches (embases mâles + câbles femelles)** pour les boutons et le port `ON/OFF` : [Commander sur AliExpress](https://aliexpress.com)
-- **2x Cavaliers (jumpers) pas 2,54 mm** pour activer `LED` et `FAN` *(à retirer impérativement si ces sorties ne sont pas utilisées)* : [Commander sur AliExpress](https://aliexpress.com)
+- **2x Transformateurs audio EI14 600:600 Ohm (4 broches)** pour `U1` et `U2` : [Commander sur AliExpress](https://fr.aliexpress.com/item/1005005174765209.html)
+- **19x Connecteurs JST-XH 2 broches (embases mâles + câbles femelles)** pour les boutons et le port `ON/OFF` : [Commander sur Amazon](https://www.amazon.fr/HUAZIZ-Connecteur-Broches-Femelle-%C3%89lectrique/dp/B0CTLT39XH)
+- **2x Cavaliers (jumpers) pas 2,54 mm** pour activer `LED` et `FAN` *(à retirer impérativement si ces sorties ne sont pas utilisées)* : [Commander sur AliExpress](https://fr.aliexpress.com/item/1005004388282797.html)
