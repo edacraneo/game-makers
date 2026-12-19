@@ -151,7 +151,7 @@ Installer le raspberry Pi avec des vis sur le support dédié puis coller la tê
 
 La [BAM! Board](https://game-makers.fr/projets/bam-board/) est une PCB (circuit imprimé) faite par nos soins qui se plug sur les pins gpio du Raspberry pi et permet le câblage rapide de tous les éléments importants du bartop sans effort.
 
-Si vous en avez une Insérez là sur led pin GPIO du Raspberry Pi !
+Si vous en avez une Insérez là sur led pin GPIO du Raspberry Pi ! _on la voit dans les photos en dessous du tableau._
 
 **À noter : la BAM! Board n'est pas indispensable** pour réaliser ce projet — il est tout à fait possible de câbler directement le joystick, les boutons et le mini LCD I2C sur les broches GPIO du Raspberry Pi à l'aide de câbles Dupont femelles, en tenant compte du bus I2C sur les pins 3 et 5 et du remappage `customGPIO` pour les contrôles :
 
@@ -274,7 +274,7 @@ Réalisez le câblage des différents boutons : "arcade" c'est simple, il suffit
 
 - **Carte vidéo et écran :** Fixer la carte vidéo sur son support, puis installer la dalle LCD dans le bezel.
 - **Bezel + Ecran :** Fixer le bezel sur la borne avec les 6 vis, puis coller la plaque de plexi fumé sur le bezel avec 4 petits points de colle dans chaque angle.
-- **Panel :** Mettre en place et fixer le panel sur la borne en ayant pris soins de passer les différents fils dans les trous permettant d'atteindre l'intérieur de la borne car il faudra les relier au raspberry pi et à l'alimentation si ça n'a pas été fait.
+- **Panel :** Mettre en place et fixer le panel sur la borne en ayant pris soins de passer les différents fils dans les trous permettant d'atteindre l'intérieur de la borne car il faudra les relier au raspberry pi et à l'alimentation.
 - **Liaisons vidéo et contrôles :**
     - Brancher la nappe entre l'écran et la carte vidéo.
     - Relier le câble HDMI entre le Raspberry Pi et la carte vidéo.
