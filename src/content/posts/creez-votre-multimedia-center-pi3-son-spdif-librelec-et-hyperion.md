@@ -8,7 +8,7 @@ tags:
 authors:
   - Ian57
 featured: false
-feature: /images/2022/02/IMG_9772.JPG
+feature: /images/_commun/IMG_9772.JPG
 excerpt: "Le multimedia center complet : Pi 3, son SPDIF, LibreElec et Hyperion."
 visible: true
 license: false
@@ -67,19 +67,19 @@ Le boitier est un remix de [https://www.thingiverse.com/thing:4073281](https://w
 
 La conception a été réalisée sous Fusion 360 en modifiant les STL du projet initial. Impression réalisée sur une imprimante Creality Ender 5, en 0.2 et PLA noir
 
-![](/images/2022/02/Capture_d--cran_2022-01-30_122717.jpg) ![](/images/2022/02/Capture_d--cran_2022-01-30_211737.jpg) ![](/images/2022/02/Capture_d--cran_2022-02-02_161757.jpg)
-![](/images/2022/02/Capture_d--cran_2022-01-30_211805.jpg) ![](/images/2022/02/Capture_d--cran_2022-01-30_122617.jpg) ![](/images/2022/02/IMG_20220116_123013_1024.jpg)
-![](/images/2022/02/IMG_20220130_211524_1024.jpg) ![](/images/2022/02/IMG_20220130_211547_1024.jpg) ![](/images/2022/02/IMG_20220202_162712_1024.jpg)
+![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/Capture_d--cran_2022-01-30_122717.jpg) ![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/Capture_d--cran_2022-01-30_211737.jpg) ![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/Capture_d--cran_2022-02-02_161757.jpg)
+![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/Capture_d--cran_2022-01-30_211805.jpg) ![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/Capture_d--cran_2022-01-30_122617.jpg) ![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/IMG_20220116_123013_1024.jpg)
+![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/IMG_20220130_211524_1024.jpg) ![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/IMG_20220130_211547_1024.jpg) ![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/IMG_20220202_162712_1024.jpg)
 
 <h2 id="chap-2">2. Montage des composants dans le boitier</h2>
 
 Installation et fixation du Raspberry Pi dans le boitier
 
-![](/images/2022/02/IMG_20220202_170306_1024.jpg)
+![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/IMG_20220202_170306_1024.jpg)
 
 Comme il faut ajouter une ventilation alimentée par le raspberry pi et que le Hat PiFi ne fournit pas de report du GPIO, il faut souder 5 fils Dupont femelles directement sur le GPIO comme décrit dans les images suivantes.
 
-![](/images/2022/02/pi3GPIOPinout.png)
+![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/pi3GPIOPinout.png)
 <figcaption>GPIO Pinout</figcaption>
 
 Pour alimenter le ventilateur
@@ -93,19 +93,19 @@ Pour piloter la bande de LEDs pour hyperion
 - Pin 20 Masse
 - Pin 23 SPI0 SCLK
 
-![](/images/2022/02/IMG_20220202_170356_1024.jpg) ![](/images/2022/02/IMG_20220202_170452_1024.jpg)
+![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/IMG_20220202_170356_1024.jpg) ![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/IMG_20220202_170452_1024.jpg)
 
 Voici le schéma de câblage global :
 
-![](/images/2022/02/hyperionAPA102SPI_Pi3_bb.png)
+![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/hyperionAPA102SPI_Pi3_bb.png)
 
 On insère ensuite le hat au-dessus du raspberry pi : Attention à bien mettre des entretoises sur le hat, sur le côté opposé au GPIO afin que la carte repose sur la carte du raspberry pi et ne soit pas en porte-à-faux. Ceci est matérialisé par les écrous en Teflon sur le bas de la photo suivante.
 
-![](/images/2022/02/IMG_20220202_170529_1024.jpg)
+![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/IMG_20220202_170529_1024.jpg)
 
 On peut ensuite positionner le ou les ventilateurs...
 
-![](/images/2022/02/IMG_20220202_172453_1024.jpg)
+![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/IMG_20220202_172453_1024.jpg)
 
 <h2 id="chap-3">3. Installation et configuration de LibreElec</h2>
 
@@ -113,7 +113,7 @@ On peut ensuite positionner le ou les ventilateurs...
 
 LibreELEC est une distribution Linux légère conçue pour Kodi pour tout type de matériel  actuel et populaire : PC, raspberry pi et clone etc...
 
-![](/images/2022/02/libreelecArch.png)
+![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/libreelecArch.png)
 
 La version pour Pi 3 est disponible à l'adresse [https://libreelec.tv/downloads/raspberry/](https://libreelec.tv/downloads/raspberry/)
 
@@ -137,7 +137,7 @@ On peut insérer la SD dans notre joli boitier, brancher la connectique : alimen
 
 L'installation est très rapide et les questions posées sont peu nombreuses et concernent principalement la sélection de la langue.
 
-![](/images/2022/02/screenshot012.png)
+![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/screenshot012.png)
 
 Dans un premier temps on passe l'interface de Kodi en mode "Expert" afin d'avoir l'ensemble des réglages à disposition.
 
@@ -151,19 +151,19 @@ Dans notre cas, il va nous falloir configurer plus finement LibreElec afin de po
 
 Pour cela on se rend dans la partie "Système -&gt; LibreELEC" puis dans le sous menu "services".
 
-![](/images/2022/02/raspberry-pi-libreelec-parametres-systeme-1024x572.jpg)
+![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/raspberry-pi-libreelec-parametres-systeme-1024x572.jpg)
 
 Vous pouvez alors activer le service SSH et configurer son mot de passe afin de pouvoir accéder à votre centre multimédia depuis un autre ordinateur. 
 
 Il est aussi possible de configurer Samba afin d'accéder aux disques des autres machines (Windows et Linux) qui se trouveraient sur votre réseau. 
 
-![](/images/2022/02/screenshot009.png)
+![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/screenshot009.png)
 
-![](/images/2022/02/screenshot010.png)
+![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/screenshot010.png)
 
 Une fois SSH activé, on récupère l'adresse IP de notre LibreElec grâce au menu "Infos du Système" et le sousmenu "Réseau"
 
-![](/images/2022/02/screenshot002.png)
+![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/screenshot002.png)
 
 On peut alors accéder à notre LibreElec depuis un autre ordinateur grâce à la commande suivante :
 
@@ -188,9 +188,9 @@ dtoverlay=lirc-rpi:gpio_in_pin=26
 
 Après un reboot, la carte son Pifi devrait apparaitre dans la liste des possibles configurations :
 
-![](/images/2022/02/screenshot006.png)
+![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/screenshot006.png)
 
-![](/images/2022/02/screenshot005.png)
+![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/screenshot005.png)
 
 Voilà vous pouvez maintenant utiliser votre sortie numérique coaxiale ou optique et profiter des multiples canaux audio proposés par votre home cinéma.
 
@@ -224,7 +224,7 @@ h264_freq=333
 
 On peut alors rebooter et profiter de la puissance supplémentaire :
 
-![](/images/2022/02/screenshot004.png)
+![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/screenshot004.png)
 
 Votre système est maintenant fonctionnel , nous allons maintenant ajouter l'Ambilight à votre télévision.
 
@@ -234,7 +234,7 @@ L'Ambilight (pour « ambient lighting » éclairage d’ambiance) est une techno
 
 L’intérêt d’Ambilight est de créer une meilleure immersion lors de l’affichage. Dans le noir, il crée une atmosphère qui vous implique encore davantage dans le film en transformant le mur derrière l’écran en une extension de l’image : elle semble plus large et plus haute. L’image semble alors sortir du cadre de l’écran, et les limites de celui-ci semblent disparaître. De plus ce halo lumineux permet de réduire l’agressivité de l’image et donc la fatigue oculaire. Ceci vous évitera d’allumer une lampe si vous regardez la TV dans une pièce plongée dans le noir.
 
-![](/images/2022/02/IMG_9782.JPG)
+![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/IMG_9782.JPG)
 
 Le projet Hyperion est une implémentation opensource de la technologie Ambilight et fonctionne sur de nombreuses plateformes matérielles et logicielles. Ces principales caractéristiques sont les suivantes :
 
@@ -255,11 +255,11 @@ Il nous faut une bande de LEDs qui soit compatible avec le logiciel Hyperion. Un
 
 La première à 3 connecteurs (+5V, GND et DATA) se pilotera en PWM ou SPI et utilise des LEDs WS2812B couplées à un contrôleur WS2811. 
 
-![](/images/2022/02/WS2812B-1.png)
+![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/WS2812B-1.png)
 
 La seconde version utilise 4 connecteurs (+5V, GND, DATA et CLOCK) et se pilotera exclusivement via le bus SPI, elle est référencée sous le nom APA102 « SuperLED ». Les principaux avantages par rapport aux LEDs WS2812B sont qu’elles permettent des fréquences de pilotage plus importantes et que leur refroidissement est meilleur. Elles sont cependant plus chères.
 
-![](/images/2022/02/APA102.png)
+![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/APA102.png)
 
 Il existe plusieurs possibilités pour connecter une bande de LEDs au Raspberry Pi. La meilleure connexion dépend du type de matériel et Hyperion prend en charge les connexions suivantes:
 
@@ -279,9 +279,9 @@ Le câblage est décrit dans la figure suivante. La broche 19 du GPIO est relié
 
 C'est ici que nos soudures sur le port GPIO de la carte PiFI nous permettent de connecter la bande de LEDs.
 
-![](/images/2022/02/hyperionAPA102SPI_Pi3_bb-1.png)
+![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/hyperionAPA102SPI_Pi3_bb-1.png)
 
-![](/images/2022/02/IMG_20220129_112944.jpg)
+![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/IMG_20220129_112944.jpg)
 
 <h3 id="hypercon">Hypercon pour la configuration</h3>
 
@@ -301,7 +301,7 @@ java -jar ./hypercon-LE.jar
 
 Vous obtenez l'interface suivante :
 
-![](/images/2022/02/hypercon1-1.png)
+![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/hypercon1-1.png)
 
 L’interface comporte 2 parties : la zone à gauche contient les 5 onglets qui vont nous permettre de configurer  notre système Ambilight et l’installer sur notre Raspberry Pi.
 
@@ -319,11 +319,11 @@ Sur le côté droit de l’interface on retrouve un exemple de la configuration 
 
 Dans un premier temps, j’ai positionné physiquement ma bande de LEDs autour de l’écran et câblé cette dernière sur le Raspberry Pi en utilisant la méthode de pilotage par bus SPI. J’ai utilisé un écran de TV en 16/9. Vues les dimensions de la télévision (42") j’ai utilisé une bande de LEDs APA201 de 5m avec une densité de 30 LEDS au mètre. Cette bande LEDs consomme 10W au mètre et j’ai donc utilisé un peu plus de 3,6m de bande ce qui correspond à 108 LEDS. La consommation totale sera donc de 36W, j’ai donc opté pour une alimentation 5V 10A.Pour un meilleur rendu, il est bien sûr préférable de positionner les LEDs à l’arrière de l’écran et non autour.
 
-![](/images/2022/02/IMG_2513.JPG)
+![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/IMG_2513.JPG)
 
-![](/images/2022/02/IMG_2515.JPG)
+![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/IMG_2515.JPG)
 
-![](/images/2022/02/IMG_2514.JPG)
+![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/IMG_2514.JPG)
 
 Une fois la bande positionnée (ici 108 LEDs sur 4 côté de l’écran), on repère et compte le nombre de LEDs par côté, cela est impératif pour la configuration et le bon fonctionnement du système Ambilight. Dans mon cas j’ai 18 LEDs de chaque côté, 22 au-dessus et 1 LED sur chaque coin supérieur (22 + 18+18 +2 =60, et les LEDs sont numérotées sur l’image de 0 à 107). J’ai donc configuré comme suis dans la partie Hardware (cf : les captures ci-dessous):
 
@@ -344,9 +344,9 @@ J’ai ensuite laissé la configuration par défaut dans les onglets « Process 
 
 On peut alors enregistrer nos paramètres à l’aide du bouton « save » (le fichier HyperCon\_settings.dat est alors créé) et générer le fichier de configuration pour Hyperion à l’aide du bouton « Create Hyperion Configuration ». Le fichier « hyperion.config.json » est alors créé à l’endroit de votre choix par l’intermédiaire d’une boite de dialogue.
 
-![](/images/2022/02/hypercon1.png)
+![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/hypercon1.png)
 
-![](/images/2022/02/hypercon2.png)
+![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/hypercon2.png)
 
 <h3 id="mise-en-oeuvre-libreelec">Mise en oeuvre dans LibreElec</h3>
 
@@ -365,9 +365,9 @@ dtparam=spi=on
 
 On reboote le raspberry pi puis on installe hyperion dans Kodi par l'intermédiaire du gestionnaire d'extensions :
 
-![](/images/2022/02/screenshot013.png)
+![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/screenshot013.png)
 
-![](/images/2022/02/screenshot014.png)
+![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/screenshot014.png)
 
 Normalement hyperion est activé, mais le fichier de configuration de votre installation n'est pas encore téléversé sur le système LibreElec.
 
@@ -381,23 +381,23 @@ On se rend dans l’onglet « SSH » et on configure comme suit :
 
 On clique ensuite sur le bouton « connect », et normalement les boutons permettant la gestion d’Hyperion grisés au départ sur la partie basse, deviennent actifs si la connexion a réussi.
 
-![](/images/2022/02/hypercon7.png)
+![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/hypercon7.png)
 
-![](/images/2022/02/hyperion108Config-2.png)
+![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/hyperion108Config-2.png)
 
 Pour l’instant, les LEDs ne s’allument pas, et c’est tout à fait normal, nous n’avons pas donné à Hyperion la configuration matérielle de notre installation (positions des LEDS et mode de pilotage). On commence par stopper Hyperion à l’aide du bouton idoine. Ensuite on téléverse le fichier de configuration généré dans la section précédente par l’intermédiaire du bouton « Send Config ». Ensuite on relance Hyperion à l’aide du bouton « Start ». Normalement vous devriez observer la séquence lumineuse de boot que vous avez choisie. Puis un éclairage statique bleuté si vous êtes dans l’interface de Kodi. Si ce n’est pas le cas vérifiez votre câblage ainsi que la fenêtre de log. L’erreur y est sûrement décrite.
 
 Afin de tester le bon fonctionnement de votre installation, il est préférable d’utiliser des vidéos de test comme celles présentes sur la page [http://insaneboard.de/blog/?page\_id=24](http://insaneboard.de/blog/?page_id=24). Elles vous permettront de vérifier que le système Ambilight est bien synchrone avec l’image de votre téléviseur.
 
-![](/images/2022/02/IMG_9773.JPG) ![](/images/2022/02/IMG_9774.JPG)
-![](/images/2022/02/IMG_9775.JPG) ![](/images/2022/02/IMG_9776.JPG)
+![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/IMG_9773.JPG) ![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/IMG_9774.JPG)
+![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/IMG_9775.JPG) ![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/IMG_9776.JPG)
 
-![](/images/2022/02/IMG_9776-1.JPG) ![](/images/2022/02/IMG_9777.JPG)
-![](/images/2022/02/IMG_9778-1.JPG) ![](/images/2022/02/IMG_9779.JPG)
+![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/IMG_9776-1.JPG) ![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/IMG_9777.JPG)
+![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/IMG_9778-1.JPG) ![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/IMG_9779.JPG)
 
 [/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/](/projets/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/)
 
-![](/images/2022/02/IMG_9780.JPG) ![](/images/2022/02/IMG_9781.JPG)
-![](/images/2022/02/IMG_9782-1.JPG) ![](/images/2022/02/IMG_9783.JPG)
+![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/IMG_9780.JPG) ![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/IMG_9781.JPG)
+![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/IMG_9782-1.JPG) ![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/IMG_9783.JPG)
 
-![](/images/2022/02/IMG_9785.JPG) ![](/images/2022/02/IMG_9786.JPG)
+![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/IMG_9785.JPG) ![](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/IMG_9786.JPG)

@@ -6,7 +6,7 @@ tags:
   - PROJETS
 authors:
   - BudDevil
-feature: /images/2021/03/30589312337_401f1b7c8b_b.jpg
+feature: /images/mini-sega-swing/30589312337_401f1b7c8b_b.jpg
 excerpt: La Sega Swing revisitée en mini bartop 2 joueurs.
 featured: false
 visible: false
@@ -19,6 +19,6 @@ watermark: true
 
 Humm celle-là me tient à cœur !
 
-![](/images/2021/03/dsc03076c.jpg)
+![](/images/mini-sega-swing/dsc03076c.jpg)
 
 En version 2 players ?  Je crois bien !

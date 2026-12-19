@@ -7,14 +7,14 @@ tags:
 authors:
   - BudDevil
 featured: false
-feature: /images/2021/01/mini01-11.JPG
+feature: /images/gba-ags-101-mod/mini01-11.JPG
 excerpt: "Le fameux mod écran AGS-101 : un Game Boy Advance enfin rétroéclairé."
 visible: true
 license: false
 support: false
 watermark: true
 ---
-![](/images/2021/03/img01-55.JPG)
+![](/images/gba-ags-101-mod/img01-55.JPG)
 
 ---
 
@@ -35,7 +35,7 @@ watermark: true
 La Game Boy Advance est la meilleure de la série grâce à son ergonomie exemplaire! Sa prise en main est naturelle et sa croix multidirectionnelle est fantastique.
 Maiiisss ! Son écran est loin d'être aussi top que celui des GBA SP équipées du fameux écran AGS-101...Heureusement, Il existe un mod pour perfectionner la console et la rendre "PERFECT"
 
-![](/images/2021/01/img02-1_1.PNG)
+![](/images/gba-ags-101-mod/img02-1_1.PNG)
 
 ---
 
@@ -74,7 +74,7 @@ Généralement, elles ont bien vécu...
 
 Il faut maintenant trouver de quel type est votre carte mère afin de commander le bon format de ruban câble (32 ou 40 pins), pour ça il suffit de retirer le cache piles et d'observer le numéro visible dans le trou juste en face comme ci-dessous :
 
-![](/images/2021/01/img03-10.JPG) ![](/images/2021/01/img04-8.JPG)
+![](/images/gba-ags-101-mod/img03-10.JPG) ![](/images/gba-ags-101-mod/img04-8.JPG)
 
 ---
 <h2 id="chap-2">2. Préparation de la Coque &amp; Écran</h2>
@@ -87,7 +87,7 @@ On retire la carte mère et on la met de côté, idem pour l'écran d'origine, n
 
 Le but est de pouvoir faire entrer notre AGS-101 dans l'emplacement de l'écran d'origine, pour ça, il va falloir limer les excès de plastique à l'aide d'un Dremel et d'un scalpel.
 
-![](/images/2021/01/img05-8.JPG)
+![](/images/gba-ags-101-mod/img05-8.JPG)
 
 ---
 
@@ -100,8 +100,8 @@ Vous avez marqué les limites au scalpel ? Parfait ! Il faut maintenant couper l
 
 Vous devez limer tout ce qui est inutile et gênant pour le LCD, il doit pouvoir être bien à plat comme sur les photos :
 
-![](/images/2021/01/img06-8.JPG) ![](/images/2021/01/img07-7.JPG)
-![](/images/2021/01/img08-8.JPG) ![](/images/2021/01/img09-8.JPG)
+![](/images/gba-ags-101-mod/img06-8.JPG) ![](/images/gba-ags-101-mod/img07-7.JPG)
+![](/images/gba-ags-101-mod/img08-8.JPG) ![](/images/gba-ags-101-mod/img09-8.JPG)
 
 ---
 <h3 id="installation-ecran">Installation/fixation de l'écran</h3>
@@ -110,7 +110,7 @@ Notre écran est prêt, il faut le positionner correctement en face de l'orifice
 
 Saisissez votre pistolet à colle, et mettez une petite quantité de celle-ci sur chaque angle sans faire de gros excès de colle, le but est d'en mettre dans les trous entre la coque et l'écran.
 
-![](/images/2021/01/img10-9.JPG)
+![](/images/gba-ags-101-mod/img10-9.JPG)
 
 ---
 <h2 id="chap-3">3. Câblage, Soudure &amp; Remontage</h2>
@@ -125,8 +125,8 @@ Insérez le connecteur de l'écran dans celui du Ruban puis retournez la carte m
 Placez la CM doucement sans l'enfoncer dans son emplacement, il faut plier le ruban câble de l'écran en 'Z' afin qu'il ne dépasse pas et soit proprement fixé.
 Une fois le ruban correctement plié et collé, vous pouvez refixer la carte mère avec les vis correspondantes.
 
-![](/images/2021/01/img11-8.JPG) ![](/images/2021/01/img12-9.JPG)
-![](/images/2021/01/img13-9.JPG) ![](/images/2021/01/img14-8.JPG)
+![](/images/gba-ags-101-mod/img11-8.JPG) ![](/images/gba-ags-101-mod/img12-9.JPG)
+![](/images/gba-ags-101-mod/img13-9.JPG) ![](/images/gba-ags-101-mod/img14-8.JPG)
 
 ---
 <h3 id="soudure-alim">Soudure du câble d'alimentation rouge</h3>
@@ -137,14 +137,14 @@ Placez un peu d'étain sur le bout du fil et soudez-le uniquement sur la patte d
 
 Vérifiez qu'il n'y ait pas de faux-contact, que le fil ne touche rien et qu'il ne gêne rien pour l'assemblage, en faisant quelques essais.
 
-![](/images/2021/01/img15-8.JPG) ![](/images/2021/01/img16-8.JPG)
+![](/images/gba-ags-101-mod/img15-8.JPG) ![](/images/gba-ags-101-mod/img16-8.JPG)
 
 ---
 <h3 id="micro-switch">Micro switch</h3>
 
 Placez la coque arrière sur la GBA, le but est de faire passer correctement le micro switch dans le trou du cache piles, n'hésitez pas à presser légèrement afin qu'il se loge parfaitement dans son emplacement.
 
-![](/images/2021/01/img17-8.JPG)
+![](/images/gba-ags-101-mod/img17-8.JPG)
 
 ---
 <h3 id="vitre">Vitre</h3>
@@ -162,4 +162,4 @@ Voilà, il ne reste plus qu'à retirer le film qui protège la surface de la vit
 
 On possède maintenant la Game Boy Advance ultime ! Le résultat est bluffant... Pour couronner le tout, l'autonomie de la console augmente légèrement !
 
-![](/images/2021/01/img18-8.JPG)
+![](/images/gba-ags-101-mod/img18-8.JPG)

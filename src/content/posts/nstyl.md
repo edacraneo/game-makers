@@ -7,14 +7,14 @@ tags:
 authors:
   - BudDevil
 featured: false
-feature: /images/2021/01/img01-37.JPG
+feature: /images/nstyl/img01-37.JPG
 excerpt: "Restauration d'une N'Styl, la borne cocktail française d'Automatic."
 visible: true
 license: false
 support: false
 watermark: false
 ---
-![](/images/2021/03/img01-38.JPG)
+![](/images/nstyl/img01-38.JPG)
 
 ---
 
@@ -38,8 +38,8 @@ Comme à chaque fois, c'est parti ... Changement des roulettes, résine, ponçag
 Une jolie couleur noire, et une série de stickers réalisés par mes soins, sur mesure, sur le thème de **Métal SLUG !**
 Je décide d'y mettre un slot MVS avec une 161 en 1.
 
-![](/images/2021/01/img02-33.JPG) ![](/images/2021/01/img03-32.JPG) ![](/images/2021/01/img04-28.JPG)
-![](/images/2021/01/img05-24.JPG) ![](/images/2021/01/img06-23.JPG)
+![](/images/nstyl/img02-33.JPG) ![](/images/nstyl/img03-32.JPG) ![](/images/nstyl/img04-28.JPG)
+![](/images/nstyl/img05-24.JPG) ![](/images/nstyl/img06-23.JPG)
 
 ---
 

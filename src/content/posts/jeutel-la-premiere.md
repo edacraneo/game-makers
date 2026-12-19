@@ -7,14 +7,14 @@ tags:
 authors:
   - BudDevil
 featured: false
-feature: /images/2021/01/img01-2.JPG
+feature: /images/jeutel-la-premiere/img01-2.JPG
 excerpt: "Notre première restauration de cocktail Jeutel : la borne qui a lancé la passion."
 visible: true
 license: false
 support: false
 watermark: false
 ---
-![](/images/2021/03/img01-1.JPG)
+![](/images/jeutel-la-premiere/img01-1.JPG)
 
 ---
 
@@ -30,7 +30,7 @@ J'arrive sur place et elle est là, juste dans le coin du salon. Street Fighter 
 _\- Je peux essayer ?_
 _\- Bien sûr, vas-y !_
 
-![](/images/2021/01/img02-3.JPG)
+![](/images/jeutel-la-premiere/img02-3.JPG)
 
 Je ne sais plus trop comment, mais je me retrouve quelques minutes après avec la borne à côté de la remorque. On n'est que deux, et il faut charger ce mastodonte. L'excitation décuple mes forces, et la voila bien calée, prête pour le voyage retour!
 Impatient comme je suis, la route va être loooongue! Et j'arrive devant chez moi. Déjà?!?? Je ne me souviens même plus de la route, plus aucune notion du temps, la tête dans les années 1980.

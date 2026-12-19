@@ -8,14 +8,14 @@ authors:
   - BudDevil
   - Frakasss
 featured: false
-feature: /images/2021/01/img01-4.JPG
+feature: /images/pc-zotac/img01-4.JPG
 excerpt: "Un mini PC Zotac comme cœur de borne : compact, silencieux et puissant."
 visible: true
 license: false
 support: false
 watermark: true
 ---
-![](/images/2021/03/img01-3.JPG)
+![](/images/pc-zotac/img01-3.JPG)
 
 L'objectif de ce projet est de créer l'équivalent système de la borne, mais en transportable, à l'image des consoles de salon.
 

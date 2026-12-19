@@ -8,14 +8,14 @@ authors:
   - BudDevil
   - Frakasss
 featured: false
-feature: /images/2021/01/img59-4-1.JPG
+feature: /images/psp/img59-4-1.JPG
 excerpt: "Une PlayStation SCPH-1001 sauvée de la déchetterie et modernisée au Raspberry Pi."
 visible: true
 license: false
 support: true
 watermark: true
 ---
-![](/images/2021/01/img59-4-1.JPG)
+![](/images/psp/img59-4-1.JPG)
 
 ---
 
@@ -47,7 +47,7 @@ Je ne crois pas, il est temps de lui donner une seconde vie.
 Je sais que Frakasss adore la PS1, qu'il en a déjà quelques unes originales, mais aucune reconditionnée. En plus j'ai déjà repéré un mod sympa de PS1 sur le net : Retro-Emulation propose un kit de composants qui contient toute la partie électronique. Je n'ai qu'à imprimer en 3D les différents supports dispos sur Thingiverse, assembler le tout et le tour est joué!
 En somme, un petit projet simple et rapide !
 
-![](/images/2021/01/img02-13.JPG)
+![](/images/psp/img02-13.JPG)
 
 ---
 
@@ -134,7 +134,7 @@ En 3 commandes sur Internet, j'ai tout ce qu'il me faut: le kit complet de compo
 \- micro USB câble
 \- Screws.
 
-![](/images/2021/01/img03-12.JPG) ![](/images/2021/01/img04-10.JPG) ![](/images/2021/01/img05-10.JPG)
+![](/images/psp/img03-12.JPG) ![](/images/psp/img04-10.JPG) ![](/images/psp/img05-10.JPG)
 
 ---
 <h3 id="preparation-coque">Préparation de la coque</h3>
@@ -144,11 +144,11 @@ Je vide la console complètement, et je coupe la patte du côté droit (cf Photo
 Je fais la même chose pour les 3 pattes du lecteur CD de la coque supérieure en faisant attention à ne couper que la partie supérieure.
 Dans ce qui reste des pattes, je perce des trous avec un forêt de 2mm.
 
-![](/images/2021/01/img06-10.JPG)
+![](/images/psp/img06-10.JPG)
 
-![](/images/2021/01/img07-10.JPG) ![](/images/2021/01/img08-11.JPG) ![](/images/2021/01/img09-11.JPG)
-![](/images/2021/01/img10-12.JPG) ![](/images/2021/01/img11-11.JPG) ![](/images/2021/01/img12-12.JPG)
-![](/images/2021/01/img13-12.JPG) ![](/images/2021/01/img14-11.JPG) ![](/images/2021/01/img15-11.JPG)
+![](/images/psp/img07-10.JPG) ![](/images/psp/img08-11.JPG) ![](/images/psp/img09-11.JPG)
+![](/images/psp/img10-12.JPG) ![](/images/psp/img11-11.JPG) ![](/images/psp/img12-12.JPG)
+![](/images/psp/img13-12.JPG) ![](/images/psp/img14-11.JPG) ![](/images/psp/img15-11.JPG)
 
 ---
 <h3 id="pieces-3d">Les pièces imprimées en 3D</h3>
@@ -168,9 +168,9 @@ La forme du trou étant un peu compliquée à reproduire à vue d'oeil, j'improv
 Je fixe le carter avec trois vis 6x2mm à mettre dans les trous percés lors de la préparation de la coque.
 j'ai rogné légèrement le bas du gros bloc USB de la rallonge double afin qu'il ne touche pas la coque inférieure lorsque j'assemblerai les deux coques. J'ai ensuite utilisé des serre-câbles pour bien maintenir les câbles ensemble.
 
-![](/images/2021/01/img16-11.JPG) ![](/images/2021/01/img17-11.JPG) ![](/images/2021/01/img18-11.JPG)
-![](/images/2021/01/img19-10.JPG) ![](/images/2021/01/img20-11.JPG)
-![](/images/2021/01/img21-10.JPG) ![](/images/2021/01/img22-10.JPG)
+![](/images/psp/img16-11.JPG) ![](/images/psp/img17-11.JPG) ![](/images/psp/img18-11.JPG)
+![](/images/psp/img19-10.JPG) ![](/images/psp/img20-11.JPG)
+![](/images/psp/img21-10.JPG) ![](/images/psp/img22-10.JPG)
 
 ---
 <h2 id="chap-2">2. Boutons &amp; Contrôles en façade</h2>
@@ -192,9 +192,9 @@ Le bouton Reset fonctionnera avec un script disponible dans la Recalbox (à acti
 
 Je mets enfin le support à sa place, dans la coque inférieure de la console.
 
-![](/images/2021/01/img23-9.JPG) ![](/images/2021/01/img24-10.JPG) ![](/images/2021/01/img25-10.JPG)
-![](/images/2021/01/img26-8.JPG) ![](/images/2021/01/img27-8.JPG) ![](/images/2021/01/img28-8.JPG)
-![](/images/2021/01/img29-8.JPG) ![](/images/2021/01/img30-9.JPG)
+![](/images/psp/img23-9.JPG) ![](/images/psp/img24-10.JPG) ![](/images/psp/img25-10.JPG)
+![](/images/psp/img26-8.JPG) ![](/images/psp/img27-8.JPG) ![](/images/psp/img28-8.JPG)
+![](/images/psp/img29-8.JPG) ![](/images/psp/img30-9.JPG)
 
 ---
 <h2 id="chap-3">3. Électronique, Ventilation &amp; Câblage</h2>
@@ -205,8 +205,8 @@ Je visse le raspberry sur son support et je pose l'ensemble dans la coque infér
 
 Après un passage en peinture, je prends les différents supports et j'y insére les câbles que je fixe ensuite sur la coque inférieure.
 
-![](/images/2021/01/img31-9.JPG) ![](/images/2021/01/img32-9.JPG)
-![](/images/2021/01/img33-8.JPG) ![](/images/2021/01/img34-9.JPG)
+![](/images/psp/img31-9.JPG) ![](/images/psp/img32-9.JPG)
+![](/images/psp/img33-8.JPG) ![](/images/psp/img34-9.JPG)
 
 ---
 <h3 id="pcb-alimentation">PCB d'alimentation</h3>
@@ -214,7 +214,7 @@ Après un passage en peinture, je prends les différents supports et j'y insére
 La PCB fournie avec le Kit est top car elle est équipée de résistances variables, on peut contrôler facilement la puissance des LEDs et la vitesse de ventilation.
 Le montage est simple avec les [instructions vidéo](https://www.youtube.com/watch?v=6eOFiuv2PGQ&t=1232s).
 
-![](/images/2021/01/img35-7.JPG) ![](/images/2021/01/img36-8.JPG)
+![](/images/psp/img35-7.JPG) ![](/images/psp/img36-8.JPG)
 
 ---
 <h3 id="led-interrupteur">LED et interrupteur du carter</h3>
@@ -231,14 +231,14 @@ L'autre bout du fil noir va sur la PCB, sur le slot _moins (-)_ réservé au ven
 
 _Pour mieux repérer les câbles, j'ai changé les couleurs: rouge devient violet, noir devient bleu._
 
-![](/images/2021/01/img37-8.JPG) ![](/images/2021/01/img38-6.JPG)
+![](/images/psp/img37-8.JPG) ![](/images/psp/img38-6.JPG)
 
 ---
 <h3 id="supports-amovibles">Fixer les supports amovibles</h3>
 
 Certains supports bougent encore. Je les immobilise à coup de pistolet à colle.
 
-![](/images/2021/01/img39-6.JPG) ![](/images/2021/01/img40-6.JPG) ![](/images/2021/01/img41-6.JPG)
+![](/images/psp/img39-6.JPG) ![](/images/psp/img40-6.JPG) ![](/images/psp/img41-6.JPG)
 
 ---
 <h3 id="slots-manettes">Les slots pour les manettes</h3>
@@ -246,12 +246,12 @@ Certains supports bougent encore. Je les immobilise à coup de pistolet à colle
 Une fois imprimés, j'insère les deux câbles USB dans les slots puis je visse les plaques de maintien derrière. 
 Je les fixe ensuite sur la coque inférieure puis je relie les câbles USB au Raspberry.
 
-![](/images/2021/01/img42-7.JPG) ![](/images/2021/01/img43-7.JPG) ![](/images/2021/01/img44-7.JPG)
+![](/images/psp/img42-7.JPG) ![](/images/psp/img43-7.JPG) ![](/images/psp/img44-7.JPG)
 
 Le ventilateur s'insère dans le double support qui permet de tenir à la fois la PCB et le ventilateur. Le flux d'air traverse la console. Il refroidit au passage les résistances variables et le Raspberry PI 3B+. L'air ressort enfin par les aérateurs latéraux.
 La console est parfaitement ventilée.
 
-![](/images/2021/01/img45-7.JPG) ![](/images/2021/01/img46-7.JPG)
+![](/images/psp/img45-7.JPG) ![](/images/psp/img46-7.JPG)
 
 ---
 <h3 id="colliers-serrage">Colliers de serrage</h3>
@@ -259,9 +259,9 @@ La console est parfaitement ventilée.
 J'utilise un maximum de colliers de serrage pour rendre solidaire les câbles entre eux.
 Le manque de place implique une organisation parfaite; tout doit être en ordre et à sa place.
 
-![](/images/2021/01/img47-7.JPG) ![](/images/2021/01/img48-6.JPG) ![](/images/2021/01/img49-6.JPG)
-![](/images/2021/01/img50-6.JPG) ![](/images/2021/01/img51-6.JPG)
-![](/images/2021/01/img52-5.JPG) ![](/images/2021/01/img53-5.JPG)
+![](/images/psp/img47-7.JPG) ![](/images/psp/img48-6.JPG) ![](/images/psp/img49-6.JPG)
+![](/images/psp/img50-6.JPG) ![](/images/psp/img51-6.JPG)
+![](/images/psp/img52-5.JPG) ![](/images/psp/img53-5.JPG)
 
 ---
 <h2 id="chap-4">4. Résultat</h2>
@@ -279,8 +279,8 @@ Tous les défis ont été relevés :
 
 La gestion de l'espace n'était pas une étape évidente, dans les différents 'Mod' PlayStation disponibles sur le net, le 'Capot' et le bouton 'Reset' étaient condamnés tout simplement. Nous avons étudié minutieusement la disposition des différents éléments afin de ne pas gêner les mécanismes d'ouverture et fermeture de la console. Je pense qu'on a réussi !
 
-![](/images/2021/01/img55-5.JPG) ![](/images/2021/01/img56-5.JPG) ![](/images/2021/01/img57-5.JPG)
-![](/images/2021/01/img58-4.JPG) ![](/images/2021/01/img59-4.JPG) ![](/images/2021/01/img60-4.JPG)
+![](/images/psp/img55-5.JPG) ![](/images/psp/img56-5.JPG) ![](/images/psp/img57-5.JPG)
+![](/images/psp/img58-4.JPG) ![](/images/psp/img59-4.JPG) ![](/images/psp/img60-4.JPG)
 
 ---
 

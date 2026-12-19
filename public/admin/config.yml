@@ -18,6 +18,8 @@ collections:
     folder: src/content/posts
     create: true
     slug: "{{slug}}"
+    media_folder: "public/images/{{slug}}"
+    public_folder: "/images/{{slug}}"
     fields:
       - { label: "Titre", name: title, widget: string }
       - { label: "Slug", name: slug, widget: string }
@@ -47,6 +49,8 @@ collections:
     folder: src/content/pages
     create: true
     slug: "{{slug}}"
+    media_folder: "public/images/{{slug}}"
+    public_folder: "/images/{{slug}}"
     fields:
       - { label: "Titre", name: title, widget: string }
       - { label: "Slug", name: slug, widget: string }

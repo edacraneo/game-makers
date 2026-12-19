@@ -7,14 +7,14 @@ tags:
 authors:
   - BudDevil
 featured: false
-feature: /images/2021/01/img01-35.JPG
+feature: /images/sega-blast-city/img01-35.JPG
 excerpt: "Restauration d'une Sega Blast City : écran Toshiba 29 pouces et tri-sync."
 visible: true
 license: false
 support: false
 watermark: false
 ---
-![](/images/2021/03/img01-36.JPG)
+![](/images/sega-blast-city/img01-36.JPG)
 
 ---
 
@@ -35,4 +35,4 @@ Quel bonheur ! Tout est optimisé à la perfection... On sent le travail de qual
 
 Elle est équipée d'une carte mère Naomi avec lecteur de compact flash me permettant de jouer à tous les jeux Naomi.
 
-![](/images/2021/01/img02-32.JPG) ![](/images/2021/01/img03-31.JPG)
+![](/images/sega-blast-city/img02-32.JPG) ![](/images/sega-blast-city/img03-31.JPG)

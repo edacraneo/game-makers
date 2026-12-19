@@ -6,7 +6,7 @@ tags:
   - BARTOPS
 authors:
   - BudDevil
-feature: /images/2021/01/img01-2.PNG
+feature: /images/kit-minitel/img01-2.PNG
 excerpt: Le kit complet pour transformer votre Minitel en borne d'arcade.
 featured: false
 license: true
@@ -63,7 +63,7 @@ Ce support vous permettra de fixer divers éléments :
 
 > **À noter :** ce projet a été réalisé et testé avec un Raspberry Pi 2 ou 3 — les versions supérieures (Pi 4, Pi 5…) n'ont pas été testées.
 
-![](/images/2021/01/img02-2.png)
+![](/images/kit-minitel/img02-2.png)
 
 ***
 
@@ -74,7 +74,7 @@ Fixé sous le support Raspberry Pi (côté gauche), deux variantes à imprimer s
 - **Variante Alimentation — `MODULE1_ALIM.stl`** : permet de visser directement une alimentation Mean Well RS-25-5 (celle utilisée dans notre [Bartop Minitel v2](/projets/bartop-minitel-v2/#alim)).
 - **Variante Universelle — `MODULE1_UNIV.stl`** : permet de fixer ce que vous voulez à l'aide de colliers de serrage (splitter HDMI différent, alim plus grande, …).
 
-![](/images/2021/01/img03-1_1.png) ![](/images/2021/01/img04-1.png)
+![](/images/kit-minitel/img03-1_1.png) ![](/images/kit-minitel/img04-1.png)
 
 ***
 
@@ -86,7 +86,7 @@ Fixé sous le support de la carte vidéo (côté droit), trois variantes à impr
 - **Variante Splitter — `MODULE2_SPLITTER.stl`** : permet de fixer le splitter HDMI.
 - **Variante Universelle — `MODULE2_UNIV.stl`** : permet de fixer ce que vous voulez à l'aide de colliers de serrage (splitter HDMI différent, alim plus grande, …).
 
-![](/images/2021/01/img05_1.png) ![](/images/2021/01/img06_1.png) ![](/images/2021/01/img07_1.png)
+![](/images/kit-minitel/img05_1.png) ![](/images/kit-minitel/img06_1.png) ![](/images/kit-minitel/img07_1.png)
 
 ***
 
@@ -97,7 +97,7 @@ Fixé sous le support de la carte vidéo (côté droit), trois variantes à impr
 Ce module sert de support aux haut-parleurs.
 *Une aération est prévue pour optimiser le refroidissement du système.*
 
-![](/images/2021/01/img08.png)
+![](/images/kit-minitel/img08.png)
 
 ***
 
@@ -110,7 +110,7 @@ Ce module sert de support aux haut-parleurs.
 Ce module permet de fixer l'écran plat tout en respectant parfaitement l'aspect bombé d'origine du Minitel.
 *Cette pièce a été conceptualisée par [**Glook**](https://forum.recalbox.com/user/glook).*
 
-![](/images/2021/01/img09_1.png)
+![](/images/kit-minitel/img09_1.png)
 
 ***
 
@@ -131,7 +131,7 @@ Trois variantes de panel à imprimer selon votre configuration :
   - 6 trous ø 30 mm
   - 2 trous ø 16 mm pour les boutons « start » et « select »
 
-![](/images/2021/01/img10_1.png) ![](/images/2021/01/img11_1.png) ![](/images/2021/01/img12.png)
+![](/images/kit-minitel/img10_1.png) ![](/images/kit-minitel/img11_1.png) ![](/images/kit-minitel/img12.png)
 
 ***
 
@@ -151,9 +151,9 @@ Neuf variantes de plaque arrière à imprimer selon la connectique souhaitée. *
 - `PLAQUE_DBLUSBx2.stl` — 2 emplacements port USB double
 - `PLAQUE_DBLUSBx2_NTRK.stl` — 2 emplacements port USB double + 1 emplacement Neutrik
 
-![](/images/2021/01/img13_1.png) ![](/images/2021/01/img14.png) ![](/images/2021/01/img15_1.png)
-![](/images/2021/01/img16_1.png) ![](/images/2021/01/img17.png) ![](/images/2021/01/img18_1.png)
-![](/images/2021/01/img19.png) ![](/images/2021/01/img20.png) ![](/images/2021/01/img21.png)
+![](/images/kit-minitel/img13_1.png) ![](/images/kit-minitel/img14.png) ![](/images/kit-minitel/img15_1.png)
+![](/images/kit-minitel/img16_1.png) ![](/images/kit-minitel/img17.png) ![](/images/kit-minitel/img18_1.png)
+![](/images/kit-minitel/img19.png) ![](/images/kit-minitel/img20.png) ![](/images/kit-minitel/img21.png)
 
 ***
 
@@ -167,5 +167,5 @@ Neuf variantes de plaque arrière à imprimer selon la connectique souhaitée. *
 - **`DIVERS_WHEEL.stl`** — molette audio pour remplacer la wheel d'origine
 - **`DIVERS_CACHE.stl`** — cache pour colmater le trou sous le Minitel (entre les grilles, à l'avant)
 
-![](/images/2021/01/img22.png) ![](/images/2021/01/img23.png) ![](/images/2021/01/img24.png)
-![](/images/2021/01/img25.png) ![](/images/2021/01/img26.png)
+![](/images/kit-minitel/img22.png) ![](/images/kit-minitel/img23.png) ![](/images/kit-minitel/img24.png)
+![](/images/kit-minitel/img25.png) ![](/images/kit-minitel/img26.png)

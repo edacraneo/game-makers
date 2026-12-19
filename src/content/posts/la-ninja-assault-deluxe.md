@@ -7,14 +7,14 @@ tags:
 authors:
   - BudDevil
 featured: false
-feature: /images/2021/01/img01-29.JPG
+feature: /images/la-ninja-assault-deluxe/img01-29.JPG
 excerpt: "Une Ninja Assault Deluxe restaurée : rétroprojecteur 50 pouces et gun Namco."
 visible: true
 license: false
 support: false
 watermark: false
 ---
-![](/images/2021/03/img01-30.JPG)
+![](/images/la-ninja-assault-deluxe/img01-30.JPG)
 
 ---
 
@@ -35,7 +35,7 @@ J'ai donc percé un trou de 5 cm, discret pour que l’expulsion de l'air se fas
 
 La NAOMI, soulagée, ronronne comme il faut.
 
-![](/images/2021/01/img02-29.JPG) ![](/images/2021/01/img03-28.JPG) ![](/images/2021/01/img04-26.JPG)
+![](/images/la-ninja-assault-deluxe/img02-29.JPG) ![](/images/la-ninja-assault-deluxe/img03-28.JPG) ![](/images/la-ninja-assault-deluxe/img04-26.JPG)
 
 ---
 

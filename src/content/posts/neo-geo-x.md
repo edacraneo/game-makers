@@ -7,14 +7,14 @@ tags:
 authors:
   - BudDevil
 featured: false
-feature: /images/2021/01/img01-5.JPG
+feature: /images/neo-geo-x/img01-5.JPG
 excerpt: "Une Neo Geo X, la console mythique, modernisée avec un Raspberry Pi 3 B+."
 visible: true
 license: false
 support: true
 watermark: true
 ---
-![](/images/2021/01/img01-5.JPG)
+![](/images/neo-geo-x/img01-5.JPG)
 
 ---
 
@@ -49,7 +49,7 @@ Malheureusement, les fans ont été déçus par l'émulation qui est loin d'êtr
 
 Tout n'est pas négatif dans cette histoire car des petits malins ont eu l'idée d'intégrer un Raspberry dans le boîtier plastique, on exploite alors tout le potentiel de la console avec ses deux sticks USB, La Classe !
 
-![](/images/2021/01/img02-14.JPG)
+![](/images/neo-geo-x/img02-14.JPG)
 
 ---
 
@@ -110,7 +110,7 @@ Bref, il est temps d'optimiser tout ça ! **Je vais donc tout faire pour essayer
 
 J'ai donc conçu de nouvelles pièces qui vont s'intégrer à la console afin d'améliorer la circulation de l'air à l'intérieur du boîtier et de fixer le Raspberry correctement.
 
-![](/images/2021/01/img03-13.JPG) ![](/images/2021/01/img04-11.JPG)
+![](/images/neo-geo-x/img03-13.JPG) ![](/images/neo-geo-x/img04-11.JPG)
 
 ---
 <h3 id="orifices">Les orifices</h3>
@@ -124,9 +124,9 @@ Découper la forme au dremel ou à la pince coupante proprement.
 Il faut à présent vérifier que chaque pièce entre parfaitement, si tout est OK, on peut coller celles-ci à la colle forte.
 Une fois que tout est collé, on peut glisser les 4 clips autour des cylindres sur lesquels le Raspberry sera vissé.
 
-![](/images/2021/01/img05-11.JPG) ![](/images/2021/01/img06-11.JPG) ![](/images/2021/01/img07-11.JPG)
-![](/images/2021/01/img08-12.JPG) ![](/images/2021/01/img09-13.JPG) ![](/images/2021/01/img10-13.JPG)
-![](/images/2021/01/img11-12.JPG) ![](/images/2021/01/img12-13.JPG)
+![](/images/neo-geo-x/img05-11.JPG) ![](/images/neo-geo-x/img06-11.JPG) ![](/images/neo-geo-x/img07-11.JPG)
+![](/images/neo-geo-x/img08-12.JPG) ![](/images/neo-geo-x/img09-13.JPG) ![](/images/neo-geo-x/img10-13.JPG)
+![](/images/neo-geo-x/img11-12.JPG) ![](/images/neo-geo-x/img12-13.JPG)
 
 ---
 <h2 id="chap-2">2. Modifications internes &amp; Refroidissement</h2>
@@ -140,9 +140,9 @@ Ce câble a pour fonction de récupérer les ports USB du boitier (dans lesquels
 
 **Hop, un problème de moins !**
 
-![](/images/2021/01/img19-11.JPG) ![](/images/2021/01/img13-13.JPG) ![](/images/2021/01/img14-12.JPG)
-![](/images/2021/01/img15-12.JPG) ![](/images/2021/01/img16-12.JPG)
-![](/images/2021/01/img17-12.JPG) ![](/images/2021/01/img18-12.JPG)
+![](/images/neo-geo-x/img19-11.JPG) ![](/images/neo-geo-x/img13-13.JPG) ![](/images/neo-geo-x/img14-12.JPG)
+![](/images/neo-geo-x/img15-12.JPG) ![](/images/neo-geo-x/img16-12.JPG)
+![](/images/neo-geo-x/img17-12.JPG) ![](/images/neo-geo-x/img18-12.JPG)
 
 ---
 <h3 id="ventilation">La ventilation</h3>
@@ -156,9 +156,9 @@ Pour régler le flux d'air et réduire le bruit du ventilateur, j'utilise une r�
 Je soude ensuite le fil + de mon ventilateur au + de la résistance variable puis soude le fil - sur la masse de la carte d'alimentation de la console.
 Je dois maintenant régler le flux d'air du ventilo, pour ça, je branche une alimentation de sony PSP sur la console et à l'aide de mon tournevis, je tourne sur la vis de réglage sur la résistance variable jusqu'à satisfaction. Je précise que le ventilateur sera dans une position qui lui permettra d'extraire l'air.
 
-![](/images/2021/01/img26-9.JPG) ![](/images/2021/01/img20-12.JPG) ![](/images/2021/01/img21-11.JPG)
-![](/images/2021/01/img22-11.JPG) ![](/images/2021/01/img23-10.JPG) ![](/images/2021/01/img24-11.JPG)
-![](/images/2021/01/img25-11.JPG) ![](/images/2021/01/img27-9.JPG)
+![](/images/neo-geo-x/img26-9.JPG) ![](/images/neo-geo-x/img20-12.JPG) ![](/images/neo-geo-x/img21-11.JPG)
+![](/images/neo-geo-x/img22-11.JPG) ![](/images/neo-geo-x/img23-10.JPG) ![](/images/neo-geo-x/img24-11.JPG)
+![](/images/neo-geo-x/img25-11.JPG) ![](/images/neo-geo-x/img27-9.JPG)
 
 ---
 <h3 id="cable-alim">Câble d'alimentation</h3>
@@ -174,17 +174,17 @@ Je soude et tire une seconde ligne qui part du + et du - de la carte USB du boî
 Pour intégrer un port RJ45 à la console, je découpe proprement un rectangle dans la coque, aux dimensions légèrement inférieures au port RJ45 du Raspberry puis je perce un trou bien centré de 5,5mm, à l'arrière.
 Je prends et coupe ma rallonge RJ45 de façon à garder une dizaine de cm de longueur, je passe le câble dans le trou et dénude celui-ci afin de rendre visibles les fils qui sont à l'intérieur.
 
-![](/images/2021/01/img28-9.JPG) ![](/images/2021/01/img29-9.JPG) ![](/images/2021/01/img30-10.JPG)
-![](/images/2021/01/img31-10.JPG) ![](/images/2021/01/img32-10.JPG)
+![](/images/neo-geo-x/img28-9.JPG) ![](/images/neo-geo-x/img29-9.JPG) ![](/images/neo-geo-x/img30-10.JPG)
+![](/images/neo-geo-x/img31-10.JPG) ![](/images/neo-geo-x/img32-10.JPG)
 
 Je prends ensuite un connecteur RJ45 à sertir, plug les fils en respectant l'ordre des couleurs de la norme standard T568B puis sertir le connecteur.
 Je plug ensuite mon câble RJ45 au Raspberry pi.
 
-![](/images/2021/01/img33-9.JPG) ![](/images/2021/01/img34-10.JPG) ![](/images/2021/01/img35-8.JPG)
-![](/images/2021/01/img36-9.JPG) ![](/images/2021/01/img37-9.JPG) ![](/images/2021/01/img38-7.JPG)
-![](/images/2021/01/img39-7.JPG) ![](/images/2021/01/img40-7.JPG) ![](/images/2021/01/img41-7.JPG)
+![](/images/neo-geo-x/img33-9.JPG) ![](/images/neo-geo-x/img34-10.JPG) ![](/images/neo-geo-x/img35-8.JPG)
+![](/images/neo-geo-x/img36-9.JPG) ![](/images/neo-geo-x/img37-9.JPG) ![](/images/neo-geo-x/img38-7.JPG)
+![](/images/neo-geo-x/img39-7.JPG) ![](/images/neo-geo-x/img40-7.JPG) ![](/images/neo-geo-x/img41-7.JPG)
 
-![](/images/2021/01/img42-8.JPG) ![](/images/2021/01/img43-8.JPG) ![](/images/2021/01/img44-8.JPG)
+![](/images/neo-geo-x/img42-8.JPG) ![](/images/neo-geo-x/img43-8.JPG) ![](/images/neo-geo-x/img44-8.JPG)
 
 ---
 <h2 id="chap-3">3. Assemblage &amp; Alimentation</h2>
@@ -201,9 +201,9 @@ Je pose et fixe mon ventilateur sur le support avec 4 vis courtes et je rentre, 
 Je rajoute des patins plus épais sous la console pour la surélever un peu afin que l'air passe plus facilement.
 Voilà, tout est en place, la console est prête !
 
-![](/images/2021/01/img45-9.JPG) ![](/images/2021/01/img46-9.JPG) ![](/images/2021/01/img47-9.JPG)
-![](/images/2021/01/img48-7.JPG) ![](/images/2021/01/img49-7.JPG)
-![](/images/2021/01/img50-7.JPG) ![](/images/2021/01/img51-7.JPG)
+![](/images/neo-geo-x/img45-9.JPG) ![](/images/neo-geo-x/img46-9.JPG) ![](/images/neo-geo-x/img47-9.JPG)
+![](/images/neo-geo-x/img48-7.JPG) ![](/images/neo-geo-x/img49-7.JPG)
+![](/images/neo-geo-x/img50-7.JPG) ![](/images/neo-geo-x/img51-7.JPG)
 
 ---
 <h3 id="alimentation">L'alimentation</h3>
@@ -213,7 +213,7 @@ Je dénude les fils et les soude en respectant les polarités sur mon connecteur
 
 Mon alim est prête elle aussi, c'est le moment de réaliser quelques tests !
 
-![](/images/2021/01/img52-6.JPG) ![](/images/2021/01/img53-6.JPG)
+![](/images/neo-geo-x/img52-6.JPG) ![](/images/neo-geo-x/img53-6.JPG)
 
 ---
 <h3 id="bonus-power">Bonus Power ON/OFF</h3>
@@ -224,12 +224,12 @@ Un peu de réflexion ... et je conçois un support qui s'emboîte dans le suppor
 Je vais maintenant dans le `recalbox.conf` de ma Recalbox afin d'activer le script permettant le power OFF et ON : `system.power.switch=PIN356ONOFFRESET`.
 Lorsque l'on presse ce bouton, la console s'allume ou s'éteint, c'est plutôt pratique !
 
-![](/images/2021/01/img54-4.JPG) ![](/images/2021/01/img55-6.JPG) ![](/images/2021/01/img56-6.JPG)
-![](/images/2021/01/img57-6.JPG) ![](/images/2021/01/img58-5.JPG) ![](/images/2021/01/img59-5.JPG)
-![](/images/2021/01/img60-5.JPG) ![](/images/2021/01/img61-4.JPG)
+![](/images/neo-geo-x/img54-4.JPG) ![](/images/neo-geo-x/img55-6.JPG) ![](/images/neo-geo-x/img56-6.JPG)
+![](/images/neo-geo-x/img57-6.JPG) ![](/images/neo-geo-x/img58-5.JPG) ![](/images/neo-geo-x/img59-5.JPG)
+![](/images/neo-geo-x/img60-5.JPG) ![](/images/neo-geo-x/img61-4.JPG)
 
-![](/images/2021/01/img67-3.JPG) ![](/images/2021/01/img62-4.JPG) ![](/images/2021/01/img63-4.JPG)
-![](/images/2021/01/img64-4.JPG) ![](/images/2021/01/img65-4.JPG) ![](/images/2021/01/img66-4.JPG)
+![](/images/neo-geo-x/img67-3.JPG) ![](/images/neo-geo-x/img62-4.JPG) ![](/images/neo-geo-x/img63-4.JPG)
+![](/images/neo-geo-x/img64-4.JPG) ![](/images/neo-geo-x/img65-4.JPG) ![](/images/neo-geo-x/img66-4.JPG)
 
 ---
 <h2 id="chap-4">4. Tests &amp; Résultat</h2>
@@ -239,13 +239,13 @@ Lorsque l'on presse ce bouton, la console s'allume ou s'éteint, c'est plutôt p
 Je branche mon alimentation, j'appuie sur 'ON', le ventilateur tourne, le Raspberry fonctionne, je vois le logo Recalbox apparaître sur ma TV. J'arrive à naviguer dans les menus, donc mon câble USB ↔ micro USB fait maison fonctionne !
 La température interne est de 46°c, l'éclair de sous-alimentation a disparu, le pi est donc parfaitement alimenté ! (contrôlé à 5,10v). Je plug ensuite mon câble RJ45, parfait j'ai bien le net !
 
-![](/images/2021/01/img68-3.JPG) ![](/images/2021/01/img69-3.JPG) ![](/images/2021/01/img70-3.JPG)
-![](/images/2021/01/img71-3.JPG) ![](/images/2021/01/img72-3.JPG) ![](/images/2021/01/img73-3.JPG)
+![](/images/neo-geo-x/img68-3.JPG) ![](/images/neo-geo-x/img69-3.JPG) ![](/images/neo-geo-x/img70-3.JPG)
+![](/images/neo-geo-x/img71-3.JPG) ![](/images/neo-geo-x/img72-3.JPG) ![](/images/neo-geo-x/img73-3.JPG)
 
 Je teste à présent mon bouton power off-on, il fonctionne parfaitement !
 Je peux donc affirmer que tous les problèmes ont été résolus !
 
 Ma Neo Geo est opérationnelle pour de longues heures de netplay, dans de bonnes conditions ! Comme à la bonne époque ...
 
-![](/images/2021/01/img74-3.JPG)
+![](/images/neo-geo-x/img74-3.JPG)
 

@@ -7,14 +7,14 @@ tags:
 authors:
   - Frakasss
 featured: false
-feature: /images/2021/01/mini00.JPG
+feature: /images/kowdog/mini00.JPG
 excerpt: "Un petit jeu web maison pour travailler le code et le fun."
 visible: true
 license: false
 support: false
 watermark: true
 ---
-![](/images/2021/01/img00-2.JPG)
+![](/images/kowdog/img00-2.JPG)
 
 ---
 
@@ -28,9 +28,9 @@ Encore une fois, je me suis arrêté avant de finir complètement le jeu... Mais
 Comme toujours, je vais chercher une partie de mes images sur internet. Je les retravaille ensuite pour que tout corresponde à ce dont j'ai besoin.
 Je complète ces éléments par les personnages que je dessine moi-même.
 
-![](/images/2021/01/img01.PNG) ![](/images/2021/01/img02.PNG) ![](/images/2021/01/img03-1.PNG)
+![](/images/kowdog/img01.PNG) ![](/images/kowdog/img02.PNG) ![](/images/kowdog/img03-1.PNG)
 
-![](/images/2021/01/img04-1_1.PNG)
+![](/images/kowdog/img04-1_1.PNG)
 
 ---
 
@@ -45,23 +45,23 @@ Du côté des vaches, celles qui sont les plus proches du chien lorsqu'il aboie 
 
 Le but est, au final, d'amener toutes les vaches au camion...
 
-![](/images/2021/01/img05-1.PNG)
+![](/images/kowdog/img05-1.PNG)
 
-![](/images/2021/01/img06-2.PNG)
+![](/images/kowdog/img06-2.PNG)
 
-![](/images/2021/01/img07-2.PNG)
+![](/images/kowdog/img07-2.PNG)
 
-![](/images/2021/01/img08-2.PNG)
+![](/images/kowdog/img08-2.PNG)
 
-![](/images/2021/01/img09-2.PNG)
+![](/images/kowdog/img09-2.PNG)
 
-![](/images/2021/01/img10-1.PNG)
+![](/images/kowdog/img10-1.PNG)
 
-![](/images/2021/01/img11-2.PNG)
+![](/images/kowdog/img11-2.PNG)
 
-![](/images/2021/01/img12-2.PNG)
+![](/images/kowdog/img12-2.PNG)
 
-![](/images/2021/01/img13-2.PNG)
+![](/images/kowdog/img13-2.PNG)
 
 ---
 
@@ -77,6 +77,6 @@ J'ai encore des idées, mais trop peu de temps pour les développer :
 
 Bref, encore beaucoup de choses à faire!
 
-![](/images/2021/01/img14-1.PNG)
+![](/images/kowdog/img14-1.PNG)
 
-![](/images/2021/01/img15-2.PNG)
+![](/images/kowdog/img15-2.PNG)

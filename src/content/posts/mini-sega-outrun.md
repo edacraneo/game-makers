@@ -9,7 +9,7 @@ authors:
   - Frakasss
   - Ian57
   - eLLuiGi
-feature: /images/2021/01/IMG_20210108_215400-1.jpg
+feature: /images/mini-sega-outrun/IMG_20210108_215400-1.jpg
 excerpt: "Hommage à la borne SEGA OutRun : spinner, pédales, levier de vitesse et compteurs."
 featured: false
 visible: true
@@ -18,7 +18,7 @@ support: true
 watermark: true
 ---
 
-![](/images/2021/01/IMG_20210108_215400.jpg)
+![](/images/mini-sega-outrun/IMG_20210108_215400.jpg)
 
 ***
 
@@ -76,7 +76,7 @@ Les fichiers .STL, les stickers, etc :
 La borne originale OutRun a fait un véritable carton à sa sortie en 1986 au japon !
 Ce jeu mythique nous a toujours passionné et reste indémodable ! C'était donc normal de lui rendre un hommage digne de ce nom en réalisant une version "mini" équipée de quelques gadgets plutôt sympa !
 
-![](/images/2021/01/The-proposed-OutRun-cabinet-car.png)
+![](/images/mini-sega-outrun/The-proposed-OutRun-cabinet-car.png)
 
 Nous tenons à remercier **[Art'Cab](/partenaires#artcab)** pour nous avoir fourni une partie du matériel "arcade".
 
@@ -132,8 +132,8 @@ Un volant, une boîte de vitesses et 2 pédales, tous les ingrédients sont là 
 
 _Quelques esquisses lors de la conception :_
 
-![](/images/2021/01/118891950_316996536392085_5271924129227419090_n.png) ![](/images/2021/01/118989134_316996636392075_2446723675487059411_n.png) ![](/images/2021/01/uhwn.png)
-![](/images/2021/01/118901595_316996873058718_4816131958026644737_o.jpg) ![](/images/2021/01/118875857_316996773058728_4587502347773123324_o.jpg) ![](/images/2021/01/118915855_316996963058709_7082512252174723488_o.jpg)
+![](/images/mini-sega-outrun/118891950_316996536392085_5271924129227419090_n.png) ![](/images/mini-sega-outrun/118989134_316996636392075_2446723675487059411_n.png) ![](/images/mini-sega-outrun/uhwn.png)
+![](/images/mini-sega-outrun/118901595_316996873058718_4816131958026644737_o.jpg) ![](/images/mini-sega-outrun/118875857_316996773058728_4587502347773123324_o.jpg) ![](/images/mini-sega-outrun/118915855_316996963058709_7082512252174723488_o.jpg)
 
 ***
 
@@ -148,8 +148,8 @@ Une des nouveautés que nous avons voulu absolument ajouter ! Mais c'est quoi la
 
 À noter : cette appellation vient de l'invention de **Mister X** et **Olivier WahWah** lors de leur projet de restauration de la borne OutRun — du vent sortait de la borne proportionnellement à l'accélération et à la vitesse ! [Nous ici, on ne fera que déclencher le vent après quelques secondes d'appui sur la pédale : nous avons simplement repris le nom, sans copier le fonctionnement ingénieux de Mister X.](https://www.youtube.com/watch?v=3ayW7PL-lg0&t=3667s)
 
-![](/images/2021/01/118936239_316996699725402_7463597922935286672_o-1.png) ![](/images/2021/01/118889114_316996593058746_2392723968081668172_o-1.png)
-![](/images/2021/01/51T8mKkhrwL._AC_.jpg) ![](/images/2021/01/41pzLLPoN-L._AC_.jpg)
+![](/images/mini-sega-outrun/118936239_316996699725402_7463597922935286672_o-1.png) ![](/images/mini-sega-outrun/118889114_316996593058746_2392723968081668172_o-1.png)
+![](/images/mini-sega-outrun/51T8mKkhrwL._AC_.jpg) ![](/images/mini-sega-outrun/41pzLLPoN-L._AC_.jpg)
 
 ***
 
@@ -157,7 +157,7 @@ Une des nouveautés que nous avons voulu absolument ajouter ! Mais c'est quoi la
 
 \- Afin d'augmenter encore l'immersion ! Un moteur "petit mais costaud" assurera des vibrations lors des freinages !
 
-![](/images/2021/01/51Cuv-YWenL._SL1001_.jpg)
+![](/images/mini-sega-outrun/51Cuv-YWenL._SL1001_.jpg)
 
 ***
 
@@ -167,12 +167,12 @@ Une des nouveautés que nous avons voulu absolument ajouter ! Mais c'est quoi la
 
 _Le Corps ci-dessous :_
 
-![](/images/2021/01/IMG_20201108_210303-1.jpg)
+![](/images/mini-sega-outrun/IMG_20201108_210303-1.jpg)
 
 > Ce n'est pas la bouteille qu'il faut regarder ! C'est la pièce juste à côté !
 
-![](/images/2021/01/IMG_20201108_220829.jpg) ![](/images/2021/01/IMG_20201108_220842.jpg)
-![](/images/2021/01/IMG_20201108_220858_1.jpg) ![](/images/2021/01/IMG_20201108_220906.jpg)
+![](/images/mini-sega-outrun/IMG_20201108_220829.jpg) ![](/images/mini-sega-outrun/IMG_20201108_220842.jpg)
+![](/images/mini-sega-outrun/IMG_20201108_220858_1.jpg) ![](/images/mini-sega-outrun/IMG_20201108_220906.jpg)
 
 ***
 
@@ -182,9 +182,9 @@ _Le Corps ci-dessous :_
 
  Au total il faut compter presque deux semaines pour imprimer la totalité des pièces !
 
-![](/images/2021/01/20201109_135743.jpg) ![](/images/2021/01/20201111_144205.jpg) ![](/images/2021/01/20201111_144237.jpg)
-![](/images/2021/01/20201111_144249.jpg) ![](/images/2021/01/20201111_144310.jpg)
-![](/images/2021/01/20201111_144333.jpg) ![](/images/2021/01/20201111_144412.jpg)
+![](/images/mini-sega-outrun/20201109_135743.jpg) ![](/images/mini-sega-outrun/20201111_144205.jpg) ![](/images/mini-sega-outrun/20201111_144237.jpg)
+![](/images/mini-sega-outrun/20201111_144249.jpg) ![](/images/mini-sega-outrun/20201111_144310.jpg)
+![](/images/mini-sega-outrun/20201111_144333.jpg) ![](/images/mini-sega-outrun/20201111_144412.jpg)
 
 ***
 
@@ -202,12 +202,12 @@ _Le Corps ci-dessous :_
 
 Nous avons réalisé et reproduit des stickers sur adobe Illustrator, avec l'aide de **Ian57**, nous avons réussi à sortir des planches de grande qualité voici quelques exemples et tests que nous avons réalisé :
 
-![](/images/2021/01/OR.jpg) ![](/images/2021/01/gfdown.png)
-![](/images/2021/01/unknfdsdfsown.png) ![](/images/2021/01/sdfown.png)
+![](/images/mini-sega-outrun/OR.jpg) ![](/images/mini-sega-outrun/gfdown.png)
+![](/images/mini-sega-outrun/unknfdsdfsown.png) ![](/images/mini-sega-outrun/sdfown.png)
 
-![](/images/2021/01/unkgghtnown.png) ![](/images/2021/01/unknhgown.png) ![](/images/2021/01/20201204_fdsfsd114229.jpg)
-![](/images/2021/01/20210105_140657.jpg) ![](/images/2021/01/130123524_38733842fdsfsdf9357895_7061346701317877764_o.jpg) ![](/images/2021/01/IMG_20201221_142849.jpg)
-![](/images/2021/01/IMG_20201230_170843.jpg) ![](/images/2021/01/unkfdnown.png)
+![](/images/mini-sega-outrun/unkgghtnown.png) ![](/images/mini-sega-outrun/unknhgown.png) ![](/images/mini-sega-outrun/20201204_fdsfsd114229.jpg)
+![](/images/mini-sega-outrun/20210105_140657.jpg) ![](/images/mini-sega-outrun/130123524_38733842fdsfsdf9357895_7061346701317877764_o.jpg) ![](/images/mini-sega-outrun/IMG_20201221_142849.jpg)
+![](/images/mini-sega-outrun/IMG_20201230_170843.jpg) ![](/images/mini-sega-outrun/unkfdnown.png)
 
 Le but est de couvrir intégralement la borne sur les faces visibles.
 Certains stickers sont laminés afin d'être encore plus résistant.
@@ -222,9 +222,9 @@ Certains stickers sont laminés afin d'être encore plus résistant.
 
 \- Pas de décalages disgracieux ou d'anomalies visibles.
 
-![](/images/2021/01/IMG_20201213_141614.jpg) ![](/images/2021/01/IMG_20201213_141619.jpg) ![](/images/2021/01/IMG_20201213_141646.jpg)
-![](/images/2021/01/IMG_20201213_141745_1.jpg) ![](/images/2021/01/IMG_20201213_141807.jpg) ![](/images/2021/01/IMG_20201213_141810.jpg)
-![](/images/2021/01/IMG_20201213_141822.jpg) ![](/images/2021/01/IMG_20201213_141831.jpg)
+![](/images/mini-sega-outrun/IMG_20201213_141614.jpg) ![](/images/mini-sega-outrun/IMG_20201213_141619.jpg) ![](/images/mini-sega-outrun/IMG_20201213_141646.jpg)
+![](/images/mini-sega-outrun/IMG_20201213_141745_1.jpg) ![](/images/mini-sega-outrun/IMG_20201213_141807.jpg) ![](/images/mini-sega-outrun/IMG_20201213_141810.jpg)
+![](/images/mini-sega-outrun/IMG_20201213_141822.jpg) ![](/images/mini-sega-outrun/IMG_20201213_141831.jpg)
 
 ***
 
@@ -242,8 +242,8 @@ _La seule pièce concernée par cette étape est le "Corps", les autres pièces 
 - Poncer à nouveau avec du papier à l'eau de grain 800.
 - A cette étape la borne doit être parfaitement lisse. **La matière utilisée est du PLA, au-dessus de 60°c il fond et n'aime pas les UV! Je vous conseille fortement de faire attention avec la ponceuse, le séchage au soleil est à proscrire !**
 
-![](/images/2021/01/20201117_202401.jpg) ![](/images/2021/01/IMG_20201118_151104.jpg) ![](/images/2021/01/IMG_20201118_151110.jpg)
-![](/images/2021/01/IMG_20201118_151114.jpg) ![](/images/2021/01/IMG_20201118_174459.jpg) ![](/images/2021/01/IMG_20201118_174503.jpg)
+![](/images/mini-sega-outrun/20201117_202401.jpg) ![](/images/mini-sega-outrun/IMG_20201118_151104.jpg) ![](/images/mini-sega-outrun/IMG_20201118_151110.jpg)
+![](/images/mini-sega-outrun/IMG_20201118_151114.jpg) ![](/images/mini-sega-outrun/IMG_20201118_174459.jpg) ![](/images/mini-sega-outrun/IMG_20201118_174503.jpg)
 
 ***
 
@@ -257,7 +257,7 @@ Après une séance de ponçage intensive, un coup d'apprêt, ponçage de nouveau
 
 \- Une fois sèche, vous pouvez poser les 4 pâtins.
 
-![](/images/2021/01/20201129_171751-1.jpg) ![](/images/2021/01/20201129_171846-1.jpg) ![](/images/2021/01/20201129_171920-1.jpg)
+![](/images/mini-sega-outrun/20201129_171751-1.jpg) ![](/images/mini-sega-outrun/20201129_171846-1.jpg) ![](/images/mini-sega-outrun/20201129_171920-1.jpg)
 
 ***
 
@@ -265,8 +265,8 @@ Après une séance de ponçage intensive, un coup d'apprêt, ponçage de nouveau
 
 On pose les différents stickers sur le corps de la borne **uniquement**, certains nécessitent d'être retouchés au scalpel comme ici pour réaliser les orifices du Raspberry Pi et du Neiman :
 
-![](/images/2021/01/20201207_114714.jpg) ![](/images/2021/01/IMG_20201221_205847.jpg) ![](/images/2021/01/IMG_20201221_205851.jpg)
-![](/images/2021/01/IMG_20201221_205856.jpg) ![](/images/2021/01/IMG_20201221_205901.jpg)
+![](/images/mini-sega-outrun/20201207_114714.jpg) ![](/images/mini-sega-outrun/IMG_20201221_205847.jpg) ![](/images/mini-sega-outrun/IMG_20201221_205851.jpg)
+![](/images/mini-sega-outrun/IMG_20201221_205856.jpg) ![](/images/mini-sega-outrun/IMG_20201221_205901.jpg)
 
 Les stickers des Sides sont à mettre à la fin, lorsque la borne sera terminée afin de cacher les trous.
 
@@ -284,7 +284,7 @@ Afin de faciliter la fabrication de notre mini OutRun, nous avons réalisé 5 PC
 - **D-Sub IN** : Qui se fixe à l'intérieur de la borne et permet de communiquer avec le pédalier avec un câble DB-9 (rs232).
 - **D-Sub OUT** : Qui se fixe à l'intérieur du pédalier et permet de communiquer avec la borne et les différents éléments (pédales, Leds, Breeze, etc).
 
-![](/images/2021/03/IMG_20201023_173702.jpg) ![](/images/2021/01/IMG_20201023_173712-1.jpg)
+![](/images/_commun/IMG_20201023_173702.jpg) ![](/images/_commun/IMG_20201023_173712-1.jpg)
 
 ***
 
@@ -294,10 +294,10 @@ La simplicité même ! Il suffit de plug les nappes de câbles JST sur les diff�
 
 On active ensuite l'option GPIO=1 dans le Recalbox.conf et le tour est joué !
 
-![](/images/2021/01/IMG_20201023_174308.jpg) ![](/images/2021/01/IMG_20201023_174310.jpg)
-![](/images/2021/01/IMG_20201023_174314.jpg) ![](/images/2021/01/IMG_20201023_174318.jpg)
+![](/images/_commun/IMG_20201023_174308.jpg) ![](/images/_commun/IMG_20201023_174310.jpg)
+![](/images/_commun/IMG_20201023_174314.jpg) ![](/images/_commun/IMG_20201023_174318.jpg)
 
-![](/images/2021/01/IMG_20201023_174926-1.jpg) ![](/images/2021/01/IMG_20201023_174943-1.jpg) ![](/images/2021/01/IMG_20201023_174949-1.jpg)
+![](/images/mini-sega-outrun/IMG_20201023_174926-1.jpg) ![](/images/mini-sega-outrun/IMG_20201023_174943-1.jpg) ![](/images/mini-sega-outrun/IMG_20201023_174949-1.jpg)
 
 ***
 
@@ -315,7 +315,7 @@ C'est la PCB principale, la **Master Board** est alimentée par du 5V à travers
 
 \- Vous pouvez à partir d'un bouton branché sur le slot ON/OFF de la carte, utiliser la fonction Shut down présente dans Recalbox. En appuyant sur celui-ci, la borne s'éteint. ( il faut activer cette option dans le recalbox.conf)
 
-![](/images/2021/01/IMG_20201023_173841-2.jpg) ![](/images/2021/01/IMG_20201023_173846-2.jpg)
+![](/images/_commun/IMG_20201023_173841-2.jpg) ![](/images/_commun/IMG_20201023_173846-2.jpg)
 
 ***
 
@@ -323,13 +323,13 @@ C'est la PCB principale, la **Master Board** est alimentée par du 5V à travers
 
 Ne pas oublier que le Raspberry Pi est alimenté par la pcb **OMB** !
 
-![](/images/2021/07/Breeze-1.png)
+![](/images/mini-sega-outrun/Breeze-1.png)
 
 ***
 
 <h3 id="schema-pedalier">Schéma électrique simplifié du pédalier :</h3>
 
-![](/images/2021/07/P-dalier.png)
+![](/images/mini-sega-outrun/P-dalier.png)
 
 ***
 
@@ -337,8 +337,8 @@ Ne pas oublier que le Raspberry Pi est alimenté par la pcb **OMB** !
 
 Le montage commence en fixant les différentes PCB à l'intérieur de la borne :
 
-![](/images/2021/01/20201130_205941-1.jpg) ![](/images/2021/01/20201130_210023-1.jpg) ![](/images/2021/01/IMG_20201130_205912-1.jpg)
-![](/images/2021/01/IMG_20201201_160721-1.jpg) ![](/images/2021/01/IMG_20201201_160740-1.jpg)
+![](/images/mini-sega-outrun/20201130_205941-1.jpg) ![](/images/mini-sega-outrun/20201130_210023-1.jpg) ![](/images/mini-sega-outrun/IMG_20201130_205912-1.jpg)
+![](/images/mini-sega-outrun/IMG_20201201_160721-1.jpg) ![](/images/mini-sega-outrun/IMG_20201201_160740-1.jpg)
 
 \- J'utilise des vis 2x6mm,  je place et visse la **PCB de contrôle** sur la face de la borne en ayant pris soin avant de mettre en place les boutons cylindriques.
 
@@ -351,7 +351,7 @@ Le montage commence en fixant les différentes PCB à l'intérieur de la borne :
 \- Je fixe ma rallonge SD dans l'orifice prévu à l'arrière avec un peu de colle.
 \- Je place ensuite mon Raspberry Pi, mon ventilateur 40X40X10 avec sa grille qui assurera la ventilation dans la borne.
 
-![](/images/2021/01/IMG_20201221_210856-1.jpg) ![](/images/2021/01/IMG_20201221_210900-1.jpg) ![](/images/2021/01/IMG_20201222_145900-1.jpg)
+![](/images/mini-sega-outrun/IMG_20201221_210856-1.jpg) ![](/images/mini-sega-outrun/IMG_20201221_210900-1.jpg) ![](/images/mini-sega-outrun/IMG_20201222_145900-1.jpg)
 
 ***
 
@@ -360,8 +360,8 @@ Le montage commence en fixant les différentes PCB à l'intérieur de la borne :
 \- Je branche mon câble HDMI.
 \- Je branche 1 câble Jack du PI à l'**OMB** puis un autre qui repart de la sortie de mon **OMB** jusqu'à la prise jack de l'amplificateur.
 
-![](/images/2021/01/IMG_20201222_153227.jpg) ![](/images/2021/01/IMG_20201222_154449.jpg) ![](/images/2021/01/IMG_20201222_153353.jpg)
-![](/images/2021/01/IMG_20201222_153802-1.jpg) ![](/images/2021/01/IMG_20201222_154524-1.jpg) ![](/images/2021/01/IMG_20201222_154530-1.jpg)
+![](/images/mini-sega-outrun/IMG_20201222_153227.jpg) ![](/images/mini-sega-outrun/IMG_20201222_154449.jpg) ![](/images/mini-sega-outrun/IMG_20201222_153353.jpg)
+![](/images/mini-sega-outrun/IMG_20201222_153802-1.jpg) ![](/images/mini-sega-outrun/IMG_20201222_154524-1.jpg) ![](/images/mini-sega-outrun/IMG_20201222_154530-1.jpg)
 
 ***
 
@@ -381,8 +381,8 @@ La première étape consiste à brancher le relais sur une alimentation 5v afin 
 
 \- Fixer ensuite le relais dans la borne avec le support prévu.
 
-![](/images/2021/01/IMG_20201222_145842.jpg) ![](/images/2021/01/IMG_20201222_145845.jpg) ![](/images/2021/01/IMG_20201222_160945.jpg)
-![](/images/2021/01/IMG_20201222_161004.jpg) ![](/images/2021/01/IMG_20201222_161009.jpg)
+![](/images/mini-sega-outrun/IMG_20201222_145842.jpg) ![](/images/mini-sega-outrun/IMG_20201222_145845.jpg) ![](/images/mini-sega-outrun/IMG_20201222_160945.jpg)
+![](/images/mini-sega-outrun/IMG_20201222_161004.jpg) ![](/images/mini-sega-outrun/IMG_20201222_161009.jpg)
 
 \- Brancher ensuite la phase du ventilateur (fil rouge) sur le deuxième slot du bornier du relais côté ventilateur breeze (connecteur 3 pins).
 \- Brancher un fil (rouge)  sur le premier slot du bornier (juste à côté de l'autre) qui sera relié au +12v de l'alimentation.
@@ -410,9 +410,9 @@ La première étape consiste à brancher le relais sur une alimentation 5v afin 
 
 \- Réaliser ensuite les branchements de la phase, neutre et terre.
 
-![](/images/2021/01/IMG_20201226_230916.jpg) ![](/images/2021/01/IMG_20201226_230925.jpg) ![](/images/2021/01/IMG_20201226_230958.jpg)
-![](/images/2021/01/IMG_20201226_231148.jpg) ![](/images/2021/01/IMG_20201226_231156.jpg)
-![](/images/2021/01/IMG_20201226_232600.jpg) ![](/images/2021/01/IMG_20201226_232611.jpg)
+![](/images/mini-sega-outrun/IMG_20201226_230916.jpg) ![](/images/mini-sega-outrun/IMG_20201226_230925.jpg) ![](/images/mini-sega-outrun/IMG_20201226_230958.jpg)
+![](/images/mini-sega-outrun/IMG_20201226_231148.jpg) ![](/images/mini-sega-outrun/IMG_20201226_231156.jpg)
+![](/images/mini-sega-outrun/IMG_20201226_232600.jpg) ![](/images/mini-sega-outrun/IMG_20201226_232611.jpg)
 
 ***
 
@@ -436,7 +436,7 @@ La première étape consiste à brancher le relais sur une alimentation 5v afin 
 
 \- Brancher les câbles d'alimentation de l'amplificateur sur le 12v et le neutre de l'alimentation.
 
-![](/images/2021/01/IMG_20201227_183340-3.jpg)
+![](/images/mini-sega-outrun/IMG_20201227_183340-3.jpg)
 
 ***
 
@@ -448,8 +448,8 @@ La première étape consiste à brancher le relais sur une alimentation 5v afin 
 
 Le - (GND) de la pcb **OMB** va directement à la masse (- / COM) de l'alimentation.
 
-![](/images/2021/01/IMG_20201221_210010.jpg) ![](/images/2021/01/IMG_20201221_210015.jpg) ![](/images/2021/01/IMG_20201221_210101.jpg)
-![](/images/2021/01/IMG_20201221_210116.jpg) ![](/images/2021/01/IMG_20201221_210120-1.jpg)
+![](/images/mini-sega-outrun/IMG_20201221_210010.jpg) ![](/images/mini-sega-outrun/IMG_20201221_210015.jpg) ![](/images/mini-sega-outrun/IMG_20201221_210101.jpg)
+![](/images/mini-sega-outrun/IMG_20201221_210116.jpg) ![](/images/mini-sega-outrun/IMG_20201221_210120-1.jpg)
 
 ***
 
@@ -463,8 +463,8 @@ Le - (GND) de la pcb **OMB** va directement à la masse (- / COM) de l'alimentat
 
 Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornier gauche "L" de l'ampli avec un des HP de la borne. Il y aura donc une sortie de l'ampli qui alimentera 2 haut-parleurs en même temps.
 
-![](/images/2021/01/IMG_20201227_183329.jpg) ![](/images/2021/01/IMG_20201227_183335.jpg)
-![](/images/2021/01/IMG_20201227_184916.jpg) ![](/images/2021/01/IMG_20201227_184922.jpg)
+![](/images/mini-sega-outrun/IMG_20201227_183329.jpg) ![](/images/mini-sega-outrun/IMG_20201227_183335.jpg)
+![](/images/mini-sega-outrun/IMG_20201227_184916.jpg) ![](/images/mini-sega-outrun/IMG_20201227_184922.jpg)
 
 ***
 
@@ -480,9 +480,9 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 
 \- Vous verrez quelques photos supplémentaires dans les prochaines étapes.
 
-![](/images/2021/01/IMG_20201226_164253-1.jpg) ![](/images/2021/01/IMG_20201226_164301-1.jpg) ![](/images/2021/01/IMG_20201226_164309-1.jpg)
-![](/images/2021/01/IMG_20201226_164645-1.jpg) ![](/images/2021/01/IMG_20201226_164652-1.jpg) ![](/images/2021/01/IMG_20201226_164901-1.jpg)
-![](/images/2021/01/IMG_20201226_164947-2.jpg) ![](/images/2021/01/IMG_20201226_165417.jpg)
+![](/images/mini-sega-outrun/IMG_20201226_164253-1.jpg) ![](/images/mini-sega-outrun/IMG_20201226_164301-1.jpg) ![](/images/mini-sega-outrun/IMG_20201226_164309-1.jpg)
+![](/images/mini-sega-outrun/IMG_20201226_164645-1.jpg) ![](/images/mini-sega-outrun/IMG_20201226_164652-1.jpg) ![](/images/mini-sega-outrun/IMG_20201226_164901-1.jpg)
+![](/images/mini-sega-outrun/IMG_20201226_164947-2.jpg) ![](/images/mini-sega-outrun/IMG_20201226_165417.jpg)
 
 ***
 
@@ -494,18 +494,18 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 
 \- Fixer le Cover ( le truc qui ressemble à des lunettes Zarby !) sur les compteurs et le panel avec 4 vis 2x6mm et 2 vis 11x6mm.
 
-![](/images/2021/01/IMG_20201226_134653.jpg) ![](/images/2021/01/IMG_20201226_134646.jpg) ![](/images/2021/01/IMG_20201226_134650.jpg)
-![](/images/2021/01/IMG_20201226_134935.jpg) ![](/images/2021/01/IMG_20201226_134640.jpg) ![](/images/2021/01/IMG_20201226_134657.jpg)
-![](/images/2021/01/IMG_20201226_135005.jpg) ![](/images/2021/01/IMG_20201226_134951.jpg)
+![](/images/mini-sega-outrun/IMG_20201226_134653.jpg) ![](/images/mini-sega-outrun/IMG_20201226_134646.jpg) ![](/images/mini-sega-outrun/IMG_20201226_134650.jpg)
+![](/images/mini-sega-outrun/IMG_20201226_134935.jpg) ![](/images/mini-sega-outrun/IMG_20201226_134640.jpg) ![](/images/mini-sega-outrun/IMG_20201226_134657.jpg)
+![](/images/mini-sega-outrun/IMG_20201226_135005.jpg) ![](/images/mini-sega-outrun/IMG_20201226_134951.jpg)
 
 \- Fixer le levier de vitesse avec deux vis type ventilateur (photos ci-dessous) et poser les "2 caches" qui cacheront les trous.
 
-![](/images/2021/01/d3dc55ac-7f83-487b-8e7b-61bd693aebad.jpg) ![](/images/2021/01/SLUE_5X10_50ERSW_01.png)
+![](/images/mini-sega-outrun/d3dc55ac-7f83-487b-8e7b-61bd693aebad.jpg) ![](/images/mini-sega-outrun/SLUE_5X10_50ERSW_01.png)
 
 \- Fixer le spinner : "Spin Trak"
 
-![](/images/2021/01/IMG_20201226_165422.jpg) ![](/images/2021/01/IMG_20201226_135130.jpg) ![](/images/2021/01/IMG_20201226_135134-1.jpg)
-![](/images/2021/01/IMG_20201226_135138-1.jpg) ![](/images/2021/01/IMG_20201226_165408.jpg) ![](/images/2021/01/IMG_20201226_165417-1.jpg)
+![](/images/mini-sega-outrun/IMG_20201226_165422.jpg) ![](/images/mini-sega-outrun/IMG_20201226_135130.jpg) ![](/images/mini-sega-outrun/IMG_20201226_135134-1.jpg)
+![](/images/mini-sega-outrun/IMG_20201226_135138-1.jpg) ![](/images/mini-sega-outrun/IMG_20201226_165408.jpg) ![](/images/mini-sega-outrun/IMG_20201226_165417-1.jpg)
 
 \- Le levier de vitesse aura comme commandes : X et Y, les fils de celui-ci sont reliés aux bornes prévues sur la **PCB contrôle** (photos ci-dessous).
 
@@ -513,14 +513,14 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 
 \- Brancher le câble usb du spinner sur le Raspberry Pi.
 
-![](/images/2021/01/IMG_20201228_212217.jpg) ![](/images/2021/01/IMG_20201228_212204.jpg) ![](/images/2021/01/IMG_20201226_194928.jpg)
-![](/images/2021/01/IMG_20201226_194939.jpg) ![](/images/2021/01/IMG_20201226_165631-1.jpg)
-![](/images/2021/01/IMG_20201226_165635.jpg) ![](/images/2021/01/IMG_20201226_165700.jpg)
+![](/images/mini-sega-outrun/IMG_20201228_212217.jpg) ![](/images/mini-sega-outrun/IMG_20201228_212204.jpg) ![](/images/mini-sega-outrun/IMG_20201226_194928.jpg)
+![](/images/mini-sega-outrun/IMG_20201226_194939.jpg) ![](/images/mini-sega-outrun/IMG_20201226_165631-1.jpg)
+![](/images/mini-sega-outrun/IMG_20201226_165635.jpg) ![](/images/mini-sega-outrun/IMG_20201226_165700.jpg)
 
 \- Fixer le panel avec 3 vis 2X20mm que vous placerez dans les orifices prévus, ceux-ci se trouvent dans l'encastrement où sera logé le Bezel un peu plus tard.
 
-![](/images/2021/01/IMG_20201226_233435.jpg) ![](/images/2021/01/IMG_20201226_233439.jpg) ![](/images/2021/01/IMG_20201226_233548.jpg)
-![](/images/2021/01/IMG_20201226_233552.jpg) ![](/images/2021/01/IMG_20201226_233603.jpg)
+![](/images/mini-sega-outrun/IMG_20201226_233435.jpg) ![](/images/mini-sega-outrun/IMG_20201226_233439.jpg) ![](/images/mini-sega-outrun/IMG_20201226_233548.jpg)
+![](/images/mini-sega-outrun/IMG_20201226_233552.jpg) ![](/images/mini-sega-outrun/IMG_20201226_233603.jpg)
 
 ***
 
@@ -536,7 +536,7 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 
 \- Approcher l'ensemble et brancher le câble HDMI à la carte.
 
-![](/images/2021/01/IMG_20201221_145542.jpg) ![](/images/2021/01/IMG_20201228_213008.jpg) ![](/images/2021/01/IMG_20201228_212142-1.jpg)
+![](/images/mini-sega-outrun/IMG_20201221_145542.jpg) ![](/images/mini-sega-outrun/IMG_20201228_213008.jpg) ![](/images/mini-sega-outrun/IMG_20201228_212142-1.jpg)
 
 \- Tirer ensuite un câble (rouge-noir) qui part du bornier LED de l'**OMB** (pcb branchée sur le Raspberry pi), il servira à alimenter les Leds du Topper.
 
@@ -546,7 +546,7 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 
 \- Placer ensuite le bezel dans la borne en le glissant par le haut, attention à ne pas trop tirer sur les câbles :
 
-![](/images/2021/01/IMG_20201228_213116.jpg)
+![](/images/mini-sega-outrun/IMG_20201228_213116.jpg)
 
 ***
 
@@ -576,8 +576,8 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 
 \- Poser les stickers sur les 2 Sides et le Header.
 
-![](/images/2021/01/IMG_20201228_213120.jpg) ![](/images/2021/01/IMG_20201228_213147-1.jpg) ![](/images/2021/01/IMG_20201228_213251.jpg)
-![](/images/2021/01/IMG_20201228_213259.jpg) ![](/images/2021/01/IMG_20201228_213440.jpg) ![](/images/2021/01/IMG_20201228_213618.jpg)
+![](/images/mini-sega-outrun/IMG_20201228_213120.jpg) ![](/images/mini-sega-outrun/IMG_20201228_213147-1.jpg) ![](/images/mini-sega-outrun/IMG_20201228_213251.jpg)
+![](/images/mini-sega-outrun/IMG_20201228_213259.jpg) ![](/images/mini-sega-outrun/IMG_20201228_213440.jpg) ![](/images/mini-sega-outrun/IMG_20201228_213618.jpg)
 
 ***
 
@@ -591,8 +591,8 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 
 \- Installer le HP sur la partie supérieure.
 
-![](/images/2021/01/IMG_20210101_143157.jpg) ![](/images/2021/01/IMG_20210101_143226.jpg) ![](/images/2021/01/IMG_20210101_015509.jpg)
-![](/images/2021/01/IMG_20210101_015502.jpg) ![](/images/2021/01/IMG_20210101_015522.jpg) ![](/images/2021/01/IMG_20210101_015529.jpg)
+![](/images/mini-sega-outrun/IMG_20210101_143157.jpg) ![](/images/mini-sega-outrun/IMG_20210101_143226.jpg) ![](/images/mini-sega-outrun/IMG_20210101_015509.jpg)
+![](/images/mini-sega-outrun/IMG_20210101_015502.jpg) ![](/images/mini-sega-outrun/IMG_20210101_015522.jpg) ![](/images/mini-sega-outrun/IMG_20210101_015529.jpg)
 
 \- Installer la grille de protection du HP avec les 4 vis 2x6mm
 
@@ -624,9 +624,9 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 >
 >  Même principe pour la pédale de droite sans le moteur bien sûr :-)
 
-![](/images/2021/01/IMG_20210101_151726.jpg) ![](/images/2021/01/IMG_20210101_152429.jpg) ![](/images/2021/01/IMG_20210101_151321.jpg)
-![](/images/2021/01/IMG_20210101_144704.jpg) ![](/images/2021/01/IMG_20210101_152959.jpg)
-![](/images/2021/01/IMG_20210101_153216.jpg) ![](/images/2021/01/IMG_20210101_164322-1.jpg)
+![](/images/mini-sega-outrun/IMG_20210101_151726.jpg) ![](/images/mini-sega-outrun/IMG_20210101_152429.jpg) ![](/images/mini-sega-outrun/IMG_20210101_151321.jpg)
+![](/images/mini-sega-outrun/IMG_20210101_144704.jpg) ![](/images/mini-sega-outrun/IMG_20210101_152959.jpg)
+![](/images/mini-sega-outrun/IMG_20210101_153216.jpg) ![](/images/mini-sega-outrun/IMG_20210101_164322-1.jpg)
 
 \- Il faut maintenant installer les interrupteurs sur la partie supérieure du pédalier,  la poignée, les caches fils ainsi que le OutRun transparent (vis 2x6mm).
 
@@ -634,8 +634,8 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 
 \- Préparer le câblage des différents interrupteurs, il n'y a pas d'ordre précis pour les fonctions à respecter, à vous de choisir ! Pour ça, vous devez souder ou fixer les câbles sur les interrupteurs que vous relierez par la suite à ceux des pédales.
 
-![](/images/2021/01/IMG_20210101_155631.jpg) ![](/images/2021/01/IMG_20210101_155634.jpg)
-![](/images/2021/01/IMG_20210101_155639.jpg) ![](/images/2021/01/IMG_20210101_155643.jpg)
+![](/images/mini-sega-outrun/IMG_20210101_155631.jpg) ![](/images/mini-sega-outrun/IMG_20210101_155634.jpg)
+![](/images/mini-sega-outrun/IMG_20210101_155639.jpg) ![](/images/mini-sega-outrun/IMG_20210101_155643.jpg)
 
 \- Relier ensuite les différents fils à la PCB en respectant les fonctions qui sont inscrites dessus.
 
@@ -649,7 +649,7 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 
 Une fois les tests concluants, vous pouvez fermer le boîtier avec des vis 2x6mm.
 
-![](/images/2021/01/IMG_20210101_175609-1.jpg) ![](/images/2021/01/IMG_20210101_175614-1.jpg) ![](/images/2021/01/IMG_20210101_175605-1.jpg)
+![](/images/mini-sega-outrun/IMG_20210101_175609-1.jpg) ![](/images/mini-sega-outrun/IMG_20210101_175614-1.jpg) ![](/images/mini-sega-outrun/IMG_20210101_175605-1.jpg)
 
 ***
 
@@ -663,7 +663,7 @@ Pour vérifier votre câble, utilisez un multimètre en mode continuité : chaqu
 
 Câble droit — pins reliés 1 à 1 : OK !
 
-![](/images/2021/01/cable.gif)
+![](/images/mini-sega-outrun/cable.gif)
 
 ***
 
@@ -674,20 +674,20 @@ Le pédalier est plutôt agréable si l'on se positionne bien au-dessus.
 
 Cette petite borne est une réussite, elle est toute aussi jolie qu'agréable à jouer !
 
-![](/images/2021/01/20210104_131231.jpg) ![](/images/2021/01/IMG_20201230_134421.jpg) ![](/images/2021/01/IMG_20201230_134429.jpg)
-![](/images/2021/01/IMG_20201230_134440.jpg) ![](/images/2021/01/IMG_20201230_134447.jpg)
+![](/images/mini-sega-outrun/20210104_131231.jpg) ![](/images/mini-sega-outrun/IMG_20201230_134421.jpg) ![](/images/mini-sega-outrun/IMG_20201230_134429.jpg)
+![](/images/mini-sega-outrun/IMG_20201230_134440.jpg) ![](/images/mini-sega-outrun/IMG_20201230_134447.jpg)
 
-![](/images/2021/01/IMG_20201230_134553.jpg) ![](/images/2021/01/IMG_20201230_134557.jpg) ![](/images/2021/01/IMG_20201230_134614.jpg)
-![](/images/2021/01/IMG_20201230_134622.jpg) ![](/images/2021/01/IMG_20210108_215257.jpg)
-![](/images/2021/01/IMG_20210108_215400-2.jpg) ![](/images/2021/01/IMG_20210108_215409_1.jpg)
+![](/images/mini-sega-outrun/IMG_20201230_134553.jpg) ![](/images/mini-sega-outrun/IMG_20201230_134557.jpg) ![](/images/mini-sega-outrun/IMG_20201230_134614.jpg)
+![](/images/mini-sega-outrun/IMG_20201230_134622.jpg) ![](/images/mini-sega-outrun/IMG_20210108_215257.jpg)
+![](/images/mini-sega-outrun/IMG_20210108_215400-2.jpg) ![](/images/mini-sega-outrun/IMG_20210108_215409_1.jpg)
 
-![](/images/2021/01/IMG_20210108_215416_1.jpg) ![](/images/2021/01/IMG_20210108_215433.jpg) ![](/images/2021/01/IMG_20210108_215437_1.jpg)
-![](/images/2021/01/IMG_20210108_215457_1.jpg) ![](/images/2021/01/IMG_20210108_215520.jpg)
-![](/images/2021/01/IMG_20210108_215526.jpg) ![](/images/2021/01/IMG_20210108_215531.jpg)
+![](/images/mini-sega-outrun/IMG_20210108_215416_1.jpg) ![](/images/mini-sega-outrun/IMG_20210108_215433.jpg) ![](/images/mini-sega-outrun/IMG_20210108_215437_1.jpg)
+![](/images/mini-sega-outrun/IMG_20210108_215457_1.jpg) ![](/images/mini-sega-outrun/IMG_20210108_215520.jpg)
+![](/images/mini-sega-outrun/IMG_20210108_215526.jpg) ![](/images/mini-sega-outrun/IMG_20210108_215531.jpg)
 
-![](/images/2021/01/IMG_20210108_215648.jpg) ![](/images/2021/01/IMG_20210108_215728_1.jpg) ![](/images/2021/01/IMG_20210108_215743_1.jpg)
-![](/images/2021/01/IMG_20210108_215928.jpg) ![](/images/2021/01/IMG_20210108_215618_1.jpg) ![](/images/2021/01/IMG_20210108_215629.jpg)
-![](/images/2021/01/IMG_20210108_215634.jpg) ![](/images/2021/01/IMG_20210108_215637.jpg)
+![](/images/mini-sega-outrun/IMG_20210108_215648.jpg) ![](/images/mini-sega-outrun/IMG_20210108_215728_1.jpg) ![](/images/mini-sega-outrun/IMG_20210108_215743_1.jpg)
+![](/images/mini-sega-outrun/IMG_20210108_215928.jpg) ![](/images/mini-sega-outrun/IMG_20210108_215618_1.jpg) ![](/images/mini-sega-outrun/IMG_20210108_215629.jpg)
+![](/images/mini-sega-outrun/IMG_20210108_215634.jpg) ![](/images/mini-sega-outrun/IMG_20210108_215637.jpg)
 
 ***
 

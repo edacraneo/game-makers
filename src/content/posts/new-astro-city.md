@@ -7,14 +7,14 @@ tags:
 authors:
   - BudDevil
 featured: false
-feature: /images/2021/01/img01-31.JPG
+feature: /images/new-astro-city/img01-31.JPG
 excerpt: "Restauration d'une vraie New Astro City : écran Toshiba 29 pouces et slot MVS."
 visible: true
 license: false
 support: false
 watermark: false
 ---
-![](/images/2021/03/img01-32.JPG)
+![](/images/new-astro-city/img01-32.JPG)
 
 ---
 
@@ -32,4 +32,4 @@ watermark: false
 
 Je l'équipe d'un slot MVS et d'une 161 en 1 qui est vraiment une des meilleures cartes de ce type.
 
-![](/images/2021/01/img02-30.JPG) ![](/images/2021/01/img03-29.JPG)
+![](/images/new-astro-city/img02-30.JPG) ![](/images/new-astro-city/img03-29.JPG)

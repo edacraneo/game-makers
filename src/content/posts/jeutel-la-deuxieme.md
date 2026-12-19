@@ -7,14 +7,14 @@ tags:
 authors:
   - BudDevil
 featured: false
-feature: /images/2021/01/img01-41.JPG
+feature: /images/jeutel-la-deuxieme/img01-41.JPG
 excerpt: "Une seconde cocktail Jeutel restaurée, avec un budget plus conséquent."
 visible: true
 license: false
 support: false
 watermark: false
 ---
-![](/images/2021/03/img01-42.JPG)
+![](/images/jeutel-la-deuxieme/img01-42.JPG)
 
 ---
 
@@ -27,7 +27,7 @@ Elle est bien abîmée par le temps et l’humidité...
 Résine, ponçage, peinture résine, roulettes, PC, panels, joysticks, boutons, écran 24", caisson de basses..autocollants sur mesure bien laminés pour résister aux terreurs ! Tout y passe, tout est neuf...
 Ipac, Pac Led, Ledblinky, boutons led multicolores.. Hyperspin
 
-![](/images/2021/01/img03-34.JPG) ![](/images/2021/01/img04-30.JPG)
+![](/images/jeutel-la-deuxieme/img03-34.JPG) ![](/images/jeutel-la-deuxieme/img04-30.JPG)
 
 Elle est terminée, et elle tourne du feu de Dieu...
 La deuxième...

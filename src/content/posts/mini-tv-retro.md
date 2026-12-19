@@ -8,14 +8,14 @@ authors:
   - BudDevil
   - Frakasss
 featured: false
-feature: /images/2021/01/img66-2-1.JPG
+feature: /images/mini-tv-retro/img66-2-1.JPG
 excerpt: "Une mini TV rétro pleine de surprises : jeux, LEDs et multimédia."
 visible: true
 license: true
 support: true
 watermark: true
 ---
-![](/images/2021/01/img66-2-1.JPG)
+![](/images/mini-tv-retro/img66-2-1.JPG)
 
 ---
 
@@ -99,7 +99,7 @@ La miniaturisation est de rigueur en cette « rétro-période », je pense à la
 
 Nous sommes partis sur les modèles année 70-80, époque Kiiiiitch, La vraie ! Avec quelques anachronismes pour qu’elle soit moderne !
 
-![](/images/2021/01/img02-8.JPG)
+![](/images/mini-tv-retro/img02-8.JPG)
 
 ---
 <h3 id="cahier-des-charges">Le cahier des charges</h3>
@@ -160,8 +160,8 @@ En jaune le bloc central qui contient toute l’électronique.
 
 <p><strong><em>Aperçu :</em></strong></p>
 
-![](/images/2021/01/img03-2_1.PNG) ![](/images/2021/01/img04-2.PNG) ![](/images/2021/01/img05-2.PNG)
-![](/images/2021/01/img06-3.PNG) ![](/images/2021/01/img07-3.PNG) ![](/images/2021/01/img08-3.PNG)
+![](/images/mini-tv-retro/img03-2_1.PNG) ![](/images/mini-tv-retro/img04-2.PNG) ![](/images/mini-tv-retro/img05-2.PNG)
+![](/images/mini-tv-retro/img06-3.PNG) ![](/images/mini-tv-retro/img07-3.PNG) ![](/images/mini-tv-retro/img08-3.PNG)
 
 ---
 <h2 id="chap-2">2. Structure &amp; Pièces 3D</h2>
@@ -172,7 +172,7 @@ Il aura fallu réaliser bon nombre de pièces pour avoir des finitions parfaites
 
 J’ai donc divisé la TV en plusieurs parties :
 
-![](/images/2021/01/img09-3.PNG)
+![](/images/mini-tv-retro/img09-3.PNG)
 
 ---
 <h3 id="facade">En façade</h3>
@@ -181,8 +181,8 @@ On distingue dans l’angle la partie où sera logé le petit LCD et la led infr
 Plus bas la prise casque et la double prise USB.
 Ces prises seront masquées par les portes qu'on clipsera à l'aide des charnières qui les équipent.
 
-![](/images/2021/01/img10-2.PNG) ![](/images/2021/01/img11-3.PNG)
-![](/images/2021/01/img12-3.PNG) ![](/images/2021/01/img13-3.PNG)
+![](/images/mini-tv-retro/img10-2.PNG) ![](/images/mini-tv-retro/img11-3.PNG)
+![](/images/mini-tv-retro/img12-3.PNG) ![](/images/mini-tv-retro/img13-3.PNG)
 
 ---
 <h3 id="corps">Le corps</h3>
@@ -191,7 +191,7 @@ Là c’est la big impression : pratiquement 24 heures d’impression et un roul
 Ce bloc est l'élément principal sur lequel seront fixés tous les autres modules, à l'aide de petites vis de 10X2mm et 6X2mm.
 Les aérations sont placées stratégiquement: le flux d’air doit passer sur le Raspberry, la carte de l’écran et la carte d’alimentation des batteries..
 
-![](/images/2021/01/img14-2.PNG) ![](/images/2021/01/img15-3.PNG)
+![](/images/mini-tv-retro/img14-2.PNG) ![](/images/mini-tv-retro/img15-3.PNG)
 
 ---
 <h3 id="arriere">L'arrière</h3>
@@ -200,7 +200,7 @@ Le panneau arrière est imprimé en deux parties pour faciliter l'impression et 
 On retrouve une aération en haut au centre qui correspond à la position du ventilateur responsable de l'extraction de l'air.
 Les connectiques vidéo sont regroupées à gauche, la prise secteur et les boutons ON/OFF à droite.
 
-![](/images/2021/01/img16-1.PNG) ![](/images/2021/01/img17-1.PNG)
+![](/images/mini-tv-retro/img16-1.PNG) ![](/images/mini-tv-retro/img17-1.PNG)
 
 ---
 <h3 id="support-composant">Le support composant</h3>
@@ -217,7 +217,7 @@ On trouve sur le support les composants suivants :
 
 Ce bloc sera logé au centre de la TV, l’espace de travail est petit, chaud pour tout placer !
 
-![](/images/2021/01/img19-1.PNG) ![](/images/2021/01/img20-1.PNG) ![](/images/2021/01/img18-1.PNG)
+![](/images/mini-tv-retro/img19-1.PNG) ![](/images/mini-tv-retro/img20-1.PNG) ![](/images/mini-tv-retro/img18-1.PNG)
 
 ---
 <h3 id="finitions">Finitions</h3>
@@ -225,8 +225,8 @@ Ce bloc sera logé au centre de la TV, l’espace de travail est petit, chaud po
 Et pour une finition parfaite, j'ajoute les bezels imprimés en bois, et une antenne factice sur le dessus de la télé.
 J’ai placé aussi deux pieds, en dessous, qui permettent le réglage en hauteur vers l’avant à l'aide d’un pas de vis. Il suffit de les faire tourner pour monter ou descendre
 
-![](/images/2021/01/img21-1.PNG) ![](/images/2021/01/img22-1.PNG)
-![](/images/2021/01/img23_1.PNG) ![](/images/2021/01/img24_1.PNG)
+![](/images/mini-tv-retro/img21-1.PNG) ![](/images/mini-tv-retro/img22-1.PNG)
+![](/images/mini-tv-retro/img23_1.PNG) ![](/images/mini-tv-retro/img24_1.PNG)
 
 ---
 <h2 id="chap-3">3. Impressions, Électronique &amp; Assemblage</h2>
@@ -236,9 +236,9 @@ J’ai placé aussi deux pieds, en dessous, qui permettent le réglage en hauteu
 Je commence les impressions par la face avec les portes et les éléments frontaux. Les portes sont clipsées, les trous en haut à droite sont prévus pour installer la led infrarouge et le mini LCD.
 L'écran est ensuite mis en place et fixé avec les pièces prévues. Je finalise la façade en mettant en place les éléments de la façade (rallonge SD, rallonge USB, prise Jack).
 
-![](/images/2021/01/img25-4.JPG) ![](/images/2021/01/img26-3.JPG) ![](/images/2021/01/img27-3.JPG)
-![](/images/2021/01/img28-3.JPG) ![](/images/2021/01/img29-3.JPG)
-![](/images/2021/01/img30-3.JPG) ![](/images/2021/01/img31-3.JPG)
+![](/images/mini-tv-retro/img25-4.JPG) ![](/images/mini-tv-retro/img26-3.JPG) ![](/images/mini-tv-retro/img27-3.JPG)
+![](/images/mini-tv-retro/img28-3.JPG) ![](/images/mini-tv-retro/img29-3.JPG)
+![](/images/mini-tv-retro/img30-3.JPG) ![](/images/mini-tv-retro/img31-3.JPG)
 
 <h3 id="panneau-arriere">Panneau arrière et connectique</h3>
 
@@ -249,8 +249,8 @@ Les deux petits boutons en bas à gauche servent à couper le jus sur le port US
 On voit aussi les 5 petits micro switchs de la télécommande filaire. J'ai remplacé ceux d'origine par des plus longs afin qu’ils traversent correctement la coque de la TV.
 Le bouton principal permet de sélectionner le mode secteur ou batterie.
 
-![](/images/2021/01/img32-3.JPG) ![](/images/2021/01/img33-2.JPG) ![](/images/2021/01/img34-3.JPG)
-![](/images/2021/01/img35.PNG) ![](/images/2021/01/img36-3.JPG)
+![](/images/mini-tv-retro/img32-3.JPG) ![](/images/mini-tv-retro/img33-2.JPG) ![](/images/mini-tv-retro/img34-3.JPG)
+![](/images/mini-tv-retro/img35.PNG) ![](/images/mini-tv-retro/img36-3.JPG)
 
 <h3 id="bloc-composants">Bloc composants, batterie et audio</h3>
 
@@ -264,9 +264,9 @@ Enfin, j'installe les deux filtres de terre pour supprimer les parasites sur les
 
 L'interrupteur 3 positions ON-OFF-ON (DPDT 6 broches) permet d'isoler totalement les deux sources (position centrale OFF) afin que le 5V de l'alimentation secteur Mean Well et le 5V de la batterie ne soient jamais reliés ensemble en parallèle.
 
-![](/images/2021/01/img37-3.JPG) ![](/images/2021/01/img38-2.JPG) ![](/images/2021/01/img39-2.JPG)
-![](/images/2021/01/img40-2.JPG) ![](/images/2021/01/img41-2.JPG)
-![](/images/2021/01/img42-3.JPG) ![](/images/2021/01/img43-3.JPG)
+![](/images/mini-tv-retro/img37-3.JPG) ![](/images/mini-tv-retro/img38-2.JPG) ![](/images/mini-tv-retro/img39-2.JPG)
+![](/images/mini-tv-retro/img40-2.JPG) ![](/images/mini-tv-retro/img41-2.JPG)
+![](/images/mini-tv-retro/img42-3.JPG) ![](/images/mini-tv-retro/img43-3.JPG)
 
 <h3 id="assemblage-final">Assemblage final et tests</h3>
 
@@ -278,12 +278,12 @@ Puis je glisse le support des composants dans la caisse, et je branche tout.
 Dans ces cas-là, les minutes se transforment en heures… Et une demi-heure après, je constate que tout fonctionne correctement. **Wooot!**
 Il est 2h du mat, il me reste 4 heures de sommeil… Les finitions ( Bezels imprimés en bois et protections HP ) attendront le lendemain!
 
-![](/images/2021/01/img44-3.JPG) ![](/images/2021/01/img45-3.JPG) ![](/images/2021/01/img46-3.JPG)
-![](/images/2021/01/img47-3.JPG) ![](/images/2021/01/img48-3.JPG) ![](/images/2021/01/img49-3.JPG)
-![](/images/2021/01/img50-3.JPG) ![](/images/2021/01/img51-3.JPG) ![](/images/2021/01/img52-3.JPG)
+![](/images/mini-tv-retro/img44-3.JPG) ![](/images/mini-tv-retro/img45-3.JPG) ![](/images/mini-tv-retro/img46-3.JPG)
+![](/images/mini-tv-retro/img47-3.JPG) ![](/images/mini-tv-retro/img48-3.JPG) ![](/images/mini-tv-retro/img49-3.JPG)
+![](/images/mini-tv-retro/img50-3.JPG) ![](/images/mini-tv-retro/img51-3.JPG) ![](/images/mini-tv-retro/img52-3.JPG)
 
-![](/images/2021/01/img53-3.JPG) ![](/images/2021/01/img54-2.JPG)
-![](/images/2021/01/img55-3.JPG) ![](/images/2021/01/img56-3.JPG)
+![](/images/mini-tv-retro/img53-3.JPG) ![](/images/mini-tv-retro/img54-2.JPG)
+![](/images/mini-tv-retro/img55-3.JPG) ![](/images/mini-tv-retro/img56-3.JPG)
 
 ---
 
@@ -295,11 +295,11 @@ Encore un gros projet mené à bien et quelques challenges relevés. Quelques ph
 
 Pour mieux visualiser la taille 'mini' de la TV, elle a à peu près les mêmes dimensions que deux NES empilées.
 
-![](/images/2021/01/img57-3.JPG) ![](/images/2021/01/img58-2.JPG) ![](/images/2021/01/img59-2.JPG)
-![](/images/2021/01/img60-2.JPG) ![](/images/2021/01/img61-2.JPG) ![](/images/2021/01/img62-2.JPG)
-![](/images/2021/01/img63-2.JPG) ![](/images/2021/01/img64-2.JPG) ![](/images/2021/01/img65-2.JPG)
+![](/images/mini-tv-retro/img57-3.JPG) ![](/images/mini-tv-retro/img58-2.JPG) ![](/images/mini-tv-retro/img59-2.JPG)
+![](/images/mini-tv-retro/img60-2.JPG) ![](/images/mini-tv-retro/img61-2.JPG) ![](/images/mini-tv-retro/img62-2.JPG)
+![](/images/mini-tv-retro/img63-2.JPG) ![](/images/mini-tv-retro/img64-2.JPG) ![](/images/mini-tv-retro/img65-2.JPG)
 
-![](/images/2021/01/img66-2.JPG)
+![](/images/mini-tv-retro/img66-2.JPG)
 
 ---
 <h3 id="video">La vidéo</h3>

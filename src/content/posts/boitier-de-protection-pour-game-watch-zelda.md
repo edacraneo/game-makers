@@ -7,7 +7,7 @@ tags:
 authors:
   - Ian57
 featured: false
-feature: /images/2021/12/zeldahead.png
+feature: /images/boitier-de-protection-pour-game-watch-zelda/zeldahead.png
 excerpt: "Boitier de protection imprimé en 3D et son stand pour la Game & Watch Zelda."
 visible: true
 license: false
@@ -19,24 +19,24 @@ Il permet d'emporter votre console partout tout en protégeant l'écran. Le colo
 
 ## Modification du boitier GnW pour la console Zelda
 
-![](/images/2021/12/support4.png) ![](/images/2021/12/support3.png) ![](/images/2021/12/support2.png)
-![](/images/2021/12/support.png) ![](/images/2021/12/unknown.png) ![](/images/2021/12/Capture_decran_2021-12-20_180013.png)
+![](/images/boitier-de-protection-pour-game-watch-zelda/support4.png) ![](/images/boitier-de-protection-pour-game-watch-zelda/support3.png) ![](/images/boitier-de-protection-pour-game-watch-zelda/support2.png)
+![](/images/boitier-de-protection-pour-game-watch-zelda/support.png) ![](/images/boitier-de-protection-pour-game-watch-zelda/unknown.png) ![](/images/boitier-de-protection-pour-game-watch-zelda/Capture_decran_2021-12-20_180013.png)
 
 Le boitier et le support ont été modifiés. En effet Nintendo n'a rien trouvé de mieux que de déplacer le port USB C par rapport à la Mario 35th anniversaire.
 
 Le boitier est donc disponible avec une large ouverture pour le port USB afin de permettre la recharge boitier ouvert ou fermé. Il est aussi disponible sans ouverture car il est possible de recharger sans par le côté non fermé. 
 
-![](/images/2021/12/20211220_153828.jpg) ![](/images/2021/12/20211220_102617.jpg)
+![](/images/boitier-de-protection-pour-game-watch-zelda/20211220_153828.jpg) ![](/images/boitier-de-protection-pour-game-watch-zelda/20211220_102617.jpg)
 
 Le support possède un insert en PLA fluorescent qui diffuse une légère lumière bleue dans l'obscurité.
 
-![](/images/2021/12/IMG_20211220_163512.jpg) ![](/images/2021/12/IMG_20211220_174429.jpg)
-![](/images/2021/12/IMG_20211220_174442.jpg) ![](/images/2021/12/IMG_20211220_174546.jpg)
+![](/images/boitier-de-protection-pour-game-watch-zelda/IMG_20211220_163512.jpg) ![](/images/boitier-de-protection-pour-game-watch-zelda/IMG_20211220_174429.jpg)
+![](/images/boitier-de-protection-pour-game-watch-zelda/IMG_20211220_174442.jpg) ![](/images/boitier-de-protection-pour-game-watch-zelda/IMG_20211220_174546.jpg)
 
 Le boitier possède toujours les patins de feutrine afin de protéger la console et obtenir un coulissement doux.
 
-![](/images/2021/12/20211221_184046.jpg) ![](/images/2021/12/20211221_184107.jpg)
-![](/images/2021/12/IMG_20211220_173722.jpg) ![](/images/2021/12/IMG_20211220_173730.jpg)
+![](/images/boitier-de-protection-pour-game-watch-zelda/20211221_184046.jpg) ![](/images/boitier-de-protection-pour-game-watch-zelda/20211221_184107.jpg)
+![](/images/boitier-de-protection-pour-game-watch-zelda/IMG_20211220_173722.jpg) ![](/images/boitier-de-protection-pour-game-watch-zelda/IMG_20211220_173730.jpg)
 
 ---
 

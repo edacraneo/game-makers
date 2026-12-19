@@ -2,7 +2,7 @@
 title: "Montage des pièces : mini Borne OutRun"
 slug: "montage-global-borne-outrun"
 date: 2021-02-02
-feature: "/images/2021/02/IMG_20210201_090631-1.jpg"
+feature: "/images/montage-global-borne-outrun/IMG_20210201_090631-1.jpg"
 excerpt: "Matériel requis : * Tournevis cruciforme * Clef BTR * Vis de 2x6mm * Vis de 2x11mm * Vis de 2x20mm à têtes hexagonales * Vis de 2.5x20mm avec rondelles et écrous. -----------------…"
 ---
 ### Matériel requis :
@@ -18,10 +18,10 @@ excerpt: "Matériel requis : * Tournevis cruciforme * Clef BTR * Vis de 2x6mm * 
 
 ### Composition du kit :
 
-![](/images/2021/03/IMG_20210201_090631-4.jpg) ![](/images/2021/03/IMG_20210201_090712-2.jpg)
+![](/images/montage-global-borne-outrun/IMG_20210201_090631-4.jpg) ![](/images/montage-global-borne-outrun/IMG_20210201_090712-2.jpg)
 
-![](/images/2021/02/IMG_20210201_090723.jpg) ![](/images/2021/02/IMG_20210201_090728.jpg) ![](/images/2021/02/IMG_20210201_090732.jpg)
-![](/images/2021/02/IMG_20210201_090738.jpg) ![](/images/2021/02/IMG_20210201_090745.jpg) ![](/images/2021/02/IMG_20210201_090756.jpg)
+![](/images/montage-global-borne-outrun/IMG_20210201_090723.jpg) ![](/images/montage-global-borne-outrun/IMG_20210201_090728.jpg) ![](/images/montage-global-borne-outrun/IMG_20210201_090732.jpg)
+![](/images/montage-global-borne-outrun/IMG_20210201_090738.jpg) ![](/images/montage-global-borne-outrun/IMG_20210201_090745.jpg) ![](/images/montage-global-borne-outrun/IMG_20210201_090756.jpg)
 
 ---
 
@@ -29,7 +29,7 @@ excerpt: "Matériel requis : * Tournevis cruciforme * Clef BTR * Vis de 2x6mm * 
 
 - Utiliser des vis de 11x2mm et ne pas oublier celle qui va dans l'axe
 
-![](/images/2021/02/IMG_20210201_091354-2.jpg) ![](/images/2021/02/IMG_20210201_091848-1.jpg) ![](/images/2021/02/IMG_20210201_091903-1.jpg)
+![](/images/montage-global-borne-outrun/IMG_20210201_091354-2.jpg) ![](/images/montage-global-borne-outrun/IMG_20210201_091848-1.jpg) ![](/images/montage-global-borne-outrun/IMG_20210201_091903-1.jpg)
 
 ---
 
@@ -38,23 +38,23 @@ excerpt: "Matériel requis : * Tournevis cruciforme * Clef BTR * Vis de 2x6mm * 
 - Fixer le "Cover" avec 4 vis de 6x2mm et 2 vis de 11x2mm
 - Insérer les compteurs transparents en prennant garde de bien placer les encoches au bon endroit.
 
-![](/images/2021/02/IMG_20210201_092012.jpg) ![](/images/2021/02/IMG_20210201_092043.jpg) ![](/images/2021/02/IMG_20210201_092125.jpg)
+![](/images/montage-global-borne-outrun/IMG_20210201_092012.jpg) ![](/images/montage-global-borne-outrun/IMG_20210201_092043.jpg) ![](/images/montage-global-borne-outrun/IMG_20210201_092125.jpg)
 
 - Insérer le support Leds (attention aux encoches, elles doivent être alignées)
 - Visser avec des vis 2x6mm
 
-![](/images/2021/02/IMG_20210201_092157.jpg) ![](/images/2021/02/IMG_20210201_092821.jpg)
+![](/images/montage-global-borne-outrun/IMG_20210201_092157.jpg) ![](/images/montage-global-borne-outrun/IMG_20210201_092821.jpg)
 
 - à l'intérieur de la borne, où l'écran se tiendra par la suite, se trouve 3 trous permettant de fixer le tableau de bord.
 - Utiliser 3 vis 11x2mm et fixer le Tableau de bord
 
-![](/images/2021/02/IMG_20210201_092940-1.jpg) ![](/images/2021/02/IMG_20210201_093448.jpg) ![](/images/2021/02/IMG_20210201_093621.jpg)
-![](/images/2021/02/IMG_20210201_093635.jpg) ![](/images/2021/02/IMG_20210201_093641.jpg) ![](/images/2021/02/IMG_20210201_093647.jpg)
-![](/images/2021/02/IMG_20210201_093651.jpg) ![](/images/2021/02/IMG_20210201_093659.jpg)
+![](/images/montage-global-borne-outrun/IMG_20210201_092940-1.jpg) ![](/images/montage-global-borne-outrun/IMG_20210201_093448.jpg) ![](/images/montage-global-borne-outrun/IMG_20210201_093621.jpg)
+![](/images/montage-global-borne-outrun/IMG_20210201_093635.jpg) ![](/images/montage-global-borne-outrun/IMG_20210201_093641.jpg) ![](/images/montage-global-borne-outrun/IMG_20210201_093647.jpg)
+![](/images/montage-global-borne-outrun/IMG_20210201_093651.jpg) ![](/images/montage-global-borne-outrun/IMG_20210201_093659.jpg)
 
 Il ne doit plus bouger.
 
-![](/images/2021/02/IMG_20210201_093843.jpg)
+![](/images/montage-global-borne-outrun/IMG_20210201_093843.jpg)
 
 ---
 
@@ -62,7 +62,7 @@ Il ne doit plus bouger.
 
 - Fixer le support HP dans la borne avec 4 vis de 11x2mm
 
-![](/images/2021/02/IMG_20210201_110355.jpg) ![](/images/2021/02/IMG_20210201_110817.jpg) ![](/images/2021/02/IMG_20210201_110820.jpg)
+![](/images/montage-global-borne-outrun/IMG_20210201_110355.jpg) ![](/images/montage-global-borne-outrun/IMG_20210201_110817.jpg) ![](/images/montage-global-borne-outrun/IMG_20210201_110820.jpg)
 
 ---
 
@@ -70,7 +70,7 @@ Il ne doit plus bouger.
 
 Fixer le 2 support relai avec 2 vis de 11x2mm
 
-![](/images/2021/02/IMG_20210201_094608.jpg) ![](/images/2021/02/IMG_20210201_094418.jpg) ![](/images/2021/02/IMG_20210201_094602.jpg)
+![](/images/montage-global-borne-outrun/IMG_20210201_094608.jpg) ![](/images/montage-global-borne-outrun/IMG_20210201_094418.jpg) ![](/images/montage-global-borne-outrun/IMG_20210201_094602.jpg)
 
 ---
 
@@ -81,8 +81,8 @@ Fixer le 2 support relai avec 2 vis de 11x2mm
 - Visser le SANS FORCER avec des vis de 2x6mm
 - Glisser le Bezel dans la borne par le haut, il doit s'encaster sans problème jusqu'au fond.
 
-![](/images/2021/02/IMG_20210201_093919.jpg) ![](/images/2021/02/IMG_20210201_094005.jpg) ![](/images/2021/02/IMG_20210201_094230.jpg)
-![](/images/2021/02/IMG_20210201_094631.jpg) ![](/images/2021/02/IMG_20210201_094637.jpg)
+![](/images/montage-global-borne-outrun/IMG_20210201_093919.jpg) ![](/images/montage-global-borne-outrun/IMG_20210201_094005.jpg) ![](/images/montage-global-borne-outrun/IMG_20210201_094230.jpg)
+![](/images/montage-global-borne-outrun/IMG_20210201_094631.jpg) ![](/images/montage-global-borne-outrun/IMG_20210201_094637.jpg)
 
 ---
 
@@ -96,9 +96,9 @@ Fixer le 2 support relai avec 2 vis de 11x2mm
 - Placer l'ensemble sur la borne SANS FORCER, les encoches doivent être parfaitement alignées, vous pouvez tirer lègérement sur le bezel pour créer du jeu et faciliter l'emboîtement.
 - Mettre une vis de 11x2mm de chaque coté.
 
-![](/images/2021/02/IMG_20210201_094701.jpg) ![](/images/2021/02/IMG_20210201_094720.jpg) ![](/images/2021/02/IMG_20210201_095529.jpg)
-![](/images/2021/02/IMG_20210201_095551.jpg) ![](/images/2021/02/IMG_20210201_095559.jpg)
-![](/images/2021/02/IMG_20210201_095632.jpg) ![](/images/2021/02/IMG_20210201_095642.jpg)
+![](/images/montage-global-borne-outrun/IMG_20210201_094701.jpg) ![](/images/montage-global-borne-outrun/IMG_20210201_094720.jpg) ![](/images/montage-global-borne-outrun/IMG_20210201_095529.jpg)
+![](/images/montage-global-borne-outrun/IMG_20210201_095551.jpg) ![](/images/montage-global-borne-outrun/IMG_20210201_095559.jpg)
+![](/images/montage-global-borne-outrun/IMG_20210201_095632.jpg) ![](/images/montage-global-borne-outrun/IMG_20210201_095642.jpg)
 
 ---
 
@@ -107,19 +107,19 @@ Fixer le 2 support relai avec 2 vis de 11x2mm
 - Placer la première Side sur la borne, des encoches permettent de les positionner correctement
 - Utiliser des vis 20x2 mm à têtes hexagonales et une clef BTR pour fixer la side.
 
-![](/images/2021/02/IMG_20210201_095715.jpg) ![](/images/2021/02/IMG_20210201_095740.jpg) ![](/images/2021/02/IMG_20210201_095745.jpg)
-![](/images/2021/02/IMG_20210201_095800.jpg) ![](/images/2021/02/IMG_20210201_100129.jpg)
+![](/images/montage-global-borne-outrun/IMG_20210201_095715.jpg) ![](/images/montage-global-borne-outrun/IMG_20210201_095740.jpg) ![](/images/montage-global-borne-outrun/IMG_20210201_095745.jpg)
+![](/images/montage-global-borne-outrun/IMG_20210201_095800.jpg) ![](/images/montage-global-borne-outrun/IMG_20210201_100129.jpg)
 
 - Encastrer le Header dans les encoches
 - Il doit pouvoir parfaitement s'emboîter
 
-![](/images/2021/02/IMG_20210201_100156.jpg) ![](/images/2021/02/IMG_20210201_100206.jpg) ![](/images/2021/02/IMG_20210201_100217.jpg)
+![](/images/montage-global-borne-outrun/IMG_20210201_100156.jpg) ![](/images/montage-global-borne-outrun/IMG_20210201_100206.jpg) ![](/images/montage-global-borne-outrun/IMG_20210201_100217.jpg)
 
 - Placer l'autre side en s'assurant qu'elle entre parfaitement dans les encoches du header et de la borne
 - Utiliser des vis 20x2 mm à tête hexagonales et une clef BTR pour fixer la side.
 - La borne est prête !
 
-![](/images/2021/02/IMG_20210201_100543.jpg) ![](/images/2021/02/IMG_20210201_100558.jpg)
+![](/images/montage-global-borne-outrun/IMG_20210201_100543.jpg) ![](/images/montage-global-borne-outrun/IMG_20210201_100558.jpg)
 
 ---
 
@@ -127,7 +127,7 @@ Fixer le 2 support relai avec 2 vis de 11x2mm
 
 - Emboîter l'aérateur dans son logement sans trop forcer, il est impératif que cette pièce soit parfaitement alignée avec l'orifice sinon.. rique de blocage et/ou d'abîmer les pièces.
 
-![](/images/2021/02/IMG_20210201_110422.jpg) ![](/images/2021/02/IMG_20210201_110503.jpg)
+![](/images/montage-global-borne-outrun/IMG_20210201_110422.jpg) ![](/images/montage-global-borne-outrun/IMG_20210201_110503.jpg)
 
 ---
 
@@ -136,31 +136,31 @@ Fixer le 2 support relai avec 2 vis de 11x2mm
 - Placer et fixer la pcb D-sub Outside
 - Fixer la avec 2 vis de 2x6mm
 
-![](/images/2021/02/IMG_20210201_100855.jpg) ![](/images/2021/02/IMG_20210201_100933.jpg) ![](/images/2021/02/IMG_20210201_103214.jpg)
+![](/images/montage-global-borne-outrun/IMG_20210201_100855.jpg) ![](/images/montage-global-borne-outrun/IMG_20210201_100933.jpg) ![](/images/montage-global-borne-outrun/IMG_20210201_103214.jpg)
 
 ---
 
 - Fixer le HP et la protection HP avec des vis de 2x6mm sur la partie supérieure
 
-![](/images/2021/02/IMG_20210201_103230.jpg) ![](/images/2021/02/IMG_20210201_103800.jpg)
+![](/images/montage-global-borne-outrun/IMG_20210201_103230.jpg) ![](/images/montage-global-borne-outrun/IMG_20210201_103800.jpg)
 
 ---
 
 - Fixer le OutRun transparent avec des vis de 2x6mm
 
-![](/images/2021/02/IMG_20210201_103909-1.jpg) ![](/images/2021/02/IMG_20210201_104041.jpg) ![](/images/2021/02/IMG_20210201_104626.jpg)
+![](/images/montage-global-borne-outrun/IMG_20210201_103909-1.jpg) ![](/images/montage-global-borne-outrun/IMG_20210201_104041.jpg) ![](/images/montage-global-borne-outrun/IMG_20210201_104626.jpg)
 
 ---
 
 - Fixer la poigneé avec des vis de 2.5 ou 3mm X 20mm et des rondelles
 
-![](/images/2021/02/IMG_20210201_105000.jpg) ![](/images/2021/02/IMG_20210201_105112.jpg) ![](/images/2021/02/IMG_20210201_105427.jpg)
+![](/images/montage-global-borne-outrun/IMG_20210201_105000.jpg) ![](/images/montage-global-borne-outrun/IMG_20210201_105112.jpg) ![](/images/montage-global-borne-outrun/IMG_20210201_105427.jpg)
 
 ---
 
 - Emboîter la partie inférieur avec la partie supérieure
 - Visser avec des vis de 2x6mm
 
-![](/images/2021/02/IMG_20210201_105512.jpg) ![](/images/2021/02/IMG_20210201_110251.jpg)
+![](/images/montage-global-borne-outrun/IMG_20210201_105512.jpg) ![](/images/montage-global-borne-outrun/IMG_20210201_110251.jpg)
 
 ---

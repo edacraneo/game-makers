@@ -7,14 +7,14 @@ tags:
 authors:
   - Frakasss
 featured: false
-feature: /images/2021/01/mini02-4.PNG
+feature: /images/zombie-escape-meta/mini02-4.PNG
 excerpt: "Zombie Escape META : notre beat'em all de zombies pour la console META."
 visible: true
 license: false
 support: false
 watermark: true
 ---
-![](/images/2021/03/img02-4.PNG)
+![](/images/zombie-escape-meta/img02-4.PNG)
 
 ---
 
@@ -23,19 +23,19 @@ watermark: true
 Zombie Escape a été le premier jeu que j'ai développé sur la GAMEBUINO. Et avec la sortie de la GAMEBUINO META (la version "color" de la GAMEBUINO), je me suis dit que ça pourrait être chouette de reprendre mon code, de le nettoyer un peu, et de faire la version color de mon propre jeu!
 Ça devrait être rapide et pas trop compliqué...
 
-![](/images/2021/01/img03-9.PNG)
+![](/images/zombie-escape-meta/img03-9.PNG)
 
-![](/images/2021/01/img04-9.PNG)
+![](/images/zombie-escape-meta/img04-9.PNG)
 
-![](/images/2021/01/img05-10.PNG)
+![](/images/zombie-escape-meta/img05-10.PNG)
 
-![](/images/2021/01/img06-10.PNG)
+![](/images/zombie-escape-meta/img06-10.PNG)
 
-![](/images/2021/01/img07-9.PNG)
+![](/images/zombie-escape-meta/img07-9.PNG)
 
-![](/images/2021/01/img08-8.PNG)
+![](/images/zombie-escape-meta/img08-8.PNG)
 
-![](/images/2021/01/img09-7.PNG)
+![](/images/zombie-escape-meta/img09-7.PNG)
 
 ---
 
@@ -50,8 +50,8 @@ J'en profite pour ajouter d'autres trucs:
 \- je donne la possibilité de continuer le jeu, même après être mort (mais en tant que zombie!)
 \- j'ajoute enfin une petite vidéo de fin de jeu (plusieurs fins possibles! :) )
 
-![](/images/2021/01/img10-4.PNG) ![](/images/2021/01/img11-6.PNG) ![](/images/2021/01/img12-5.PNG)
-![](/images/2021/01/img13-7.PNG) ![](/images/2021/01/img14-6.PNG)
+![](/images/zombie-escape-meta/img10-4.PNG) ![](/images/zombie-escape-meta/img11-6.PNG) ![](/images/zombie-escape-meta/img12-5.PNG)
+![](/images/zombie-escape-meta/img13-7.PNG) ![](/images/zombie-escape-meta/img14-6.PNG)
 
 ---
 
@@ -59,7 +59,7 @@ J'en profite pour ajouter d'autres trucs:
 
 Un [émulateur](https://gamebuino.com/fr/creations/zombi-escape) sur le site de Gamebuino permet de jouer au jeu. Mais c'est encore mieux sur la vraie (il y a le son et les lumières à l'arrière!)
 
-![](/images/2021/01/img15-1.GIF)
+![](/images/zombie-escape-meta/img15-1.GIF)
 
 ---
 
@@ -69,4 +69,4 @@ La GAMEBUINO META (qui succède à la GAMEBUINO Classique) est une petite consol
 Pas de jeux 4K, beaucoup de pixels, mais c'est fun!
 Pour encore plus d'infos, il suffit de se rendre directement sur le site [Gamebuino.com](https://gamebuino.com/fr), voire de s'inscrire à la [newsletter](https://gamebuino.com/fr/r/5c1d066c6c30f).
 
-![](/images/2021/01/mini16.JPG)
+![](/images/_commun/mini16.JPG)

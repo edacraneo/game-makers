@@ -7,7 +7,7 @@ tags:
 authors:
   - eLLuiGi
   - BudDevil
-feature: /images/2021/01/img01-8.JPG
+feature: /images/rpi2dmd-framekit-p5/img01-8.JPG
 excerpt: 'Une DMD-Clock : horloge évoluée affichant des animations rétro sur panneau P5.'
 featured: false
 license: true
@@ -16,7 +16,7 @@ watermark: true
 visible: true
 ---
 
-![](/images/2021/03/img01-48.JPG)
+![](/images/rpi2dmd-framekit-p5/img01-48.JPG)
 
 <details class="gm-bom"><summary>📋 Voir la liste détaillée du matériel (BOM)</summary>
 <table>
@@ -41,7 +41,7 @@ Les fichiers .STL, les stickers, etc :
 
 <p class="gm-makerworld">BIENTÔT DISPONIBLE SUR MAKERWORLD !</p>
 
-![](/images/2021/01/img01-7.JPG)
+![](/images/_commun/img01-7.JPG)
 
 
 
@@ -67,7 +67,7 @@ Mais malgré cet excellent travail, nous n'avons pas pu résister à l'idée de 
 
 Il garde plus ou moins la même forme que ceux proposés sur le site avec les mêmes options, il sera donc :
 
-![](/images/2021/01/img02-17.JPG) ![](/images/2021/01/img03-16.JPG)
+![](/images/rpi2dmd-framekit-p5/img02-17.JPG) ![](/images/rpi2dmd-framekit-p5/img03-16.JPG)
 
 
 \- Equipé d'un port RJ45.
@@ -79,8 +79,8 @@ Il garde plus ou moins la même forme que ceux proposés sur le site avec les m�
 
 Le rendu final sera très proche du Framekit acrylique, c'est une solution alternative pour ceux qui possèdent une imprimante 3D de grosse taille.
 
-![](/images/2021/01/img04-14.JPG) ![](/images/2021/01/img05-14.JPG) ![](/images/2021/01/img06-14.JPG)
-![](/images/2021/01/img07-14.JPG) ![](/images/2021/01/img08-15.JPG) ![](/images/2021/01/img09-16.JPG)
+![](/images/rpi2dmd-framekit-p5/img04-14.JPG) ![](/images/rpi2dmd-framekit-p5/img05-14.JPG) ![](/images/rpi2dmd-framekit-p5/img06-14.JPG)
+![](/images/rpi2dmd-framekit-p5/img07-14.JPG) ![](/images/rpi2dmd-framekit-p5/img08-15.JPG) ![](/images/rpi2dmd-framekit-p5/img09-16.JPG)
 
 ---
 
@@ -90,8 +90,8 @@ J'ai choisi de déporter l'alimentation du boîtier principal pour réduire la c
 
 Il sera toujours possible de régler la tension de l'alimentation à découpage, un orifice est prévu à cet effet sur la partie supérieure du boîtier. Cette démarche permet aussi d'avoir un fil un peu plus fin de l'horloge jusqu'à la prise électrique. Les aérations sur la partie inférieure et supérieure assurent une bonne ventilation naturelle, celle du dessus est un petit clin d'œil au projet.
 
-![](/images/2021/01/img10-16.JPG) ![](/images/2021/01/img11-15.JPG)
-![](/images/2021/01/img12-16.JPG) ![](/images/2021/01/img13-16.JPG)
+![](/images/rpi2dmd-framekit-p5/img10-16.JPG) ![](/images/rpi2dmd-framekit-p5/img11-15.JPG)
+![](/images/rpi2dmd-framekit-p5/img12-16.JPG) ![](/images/rpi2dmd-framekit-p5/img13-16.JPG)
 
 ---
 
@@ -101,7 +101,7 @@ Le framekit est composé de 5 pièces imprimées dont 3 sur une CR-10 S5, 2 autr
 
 J'ai commandé, "sur mesure", une plaque de protection en acrylique transparent fumée. Elle est arrivée avec les trous déjà percés. Elle permettra de cacher et de protéger les dalles tout en leurs donnant un aspect esthétique classe et sobre. FULL Black, c'est la classe !
 
-![](/images/2021/01/img14-14.JPG) ![](/images/2021/01/img15-14.JPG)
+![](/images/rpi2dmd-framekit-p5/img14-14.JPG) ![](/images/rpi2dmd-framekit-p5/img15-14.JPG)
 
 ---
 
@@ -116,8 +116,8 @@ Cette interface est disponible en tapant //rpi2DMD sur votre navigateur sous pei
 J'ai placé ensuite les 2 panneaux Game Makers à l'arrière. L'horloge peut être fixée au mur ou tout simplement posée sur une étagère, une table ou toute surface plate.
 La dernière étape consiste à poser la protection en acrylique sur la face de l'horloge, 6 vis "M3" à mettre avec 6 entretoises adaptées (ici elles ont été imprimées).
 
-![](/images/2021/01/img16-14.JPG) ![](/images/2021/01/img17-14.JPG) ![](/images/2021/01/img18-14.JPG)
-![](/images/2021/01/img19-13.JPG) ![](/images/2021/01/img20-14.JPG) ![](/images/2021/01/img21-13.JPG)
+![](/images/rpi2dmd-framekit-p5/img16-14.JPG) ![](/images/rpi2dmd-framekit-p5/img17-14.JPG) ![](/images/rpi2dmd-framekit-p5/img18-14.JPG)
+![](/images/rpi2dmd-framekit-p5/img19-13.JPG) ![](/images/rpi2dmd-framekit-p5/img20-14.JPG) ![](/images/rpi2dmd-framekit-p5/img21-13.JPG)
 
 ---
 
@@ -128,9 +128,9 @@ A ma grande surprise, l'horloge n'est pas si lourde que ça ! Elle se fixe facil
 
 Je réalise un petit test de fonctionnement pour vérifier la température interne: 39°c après une heure d'utilisation, les aérateurs ventilent parfaitement la bête ! L'air circule donc bien.
 
-![](/images/2021/01/img28-11.JPG) ![](/images/2021/01/img22-13.JPG) ![](/images/2021/01/img23-12.JPG)
-![](/images/2021/01/img24-13.JPG) ![](/images/2021/01/img25-13.JPG)
-![](/images/2021/01/img26-11.JPG) ![](/images/2021/01/img27-11.JPG)
+![](/images/rpi2dmd-framekit-p5/img28-11.JPG) ![](/images/rpi2dmd-framekit-p5/img22-13.JPG) ![](/images/rpi2dmd-framekit-p5/img23-12.JPG)
+![](/images/rpi2dmd-framekit-p5/img24-13.JPG) ![](/images/rpi2dmd-framekit-p5/img25-13.JPG)
+![](/images/rpi2dmd-framekit-p5/img26-11.JPG) ![](/images/rpi2dmd-framekit-p5/img27-11.JPG)
 
 ---
 
@@ -154,11 +154,11 @@ ainsi qu'à toutes les personnes qui ont participé à ce super projet.
 
 Vous pouvez les soutenir et leur faire un don via Paypal "en gift" à cette adresse : **rpi2jamma@gmail.com**.
 
-![](/images/2021/01/img33-11.JPG) ![](/images/2021/01/img29-11.JPG) ![](/images/2021/01/img30-12.JPG)
-![](/images/2021/01/img31-12.JPG) ![](/images/2021/01/img32-12.JPG)
+![](/images/rpi2dmd-framekit-p5/img33-11.JPG) ![](/images/rpi2dmd-framekit-p5/img29-11.JPG) ![](/images/rpi2dmd-framekit-p5/img30-12.JPG)
+![](/images/rpi2dmd-framekit-p5/img31-12.JPG) ![](/images/rpi2dmd-framekit-p5/img32-12.JPG)
 
-![](/images/2021/01/img33-13.JPG) ![](/images/2021/01/img34-13.JPG) ![](/images/2021/01/img35-11.JPG)
-![](/images/2021/01/img36-12.JPG) ![](/images/2021/01/img37-12.JPG)
+![](/images/rpi2dmd-framekit-p5/img33-13.JPG) ![](/images/rpi2dmd-framekit-p5/img34-13.JPG) ![](/images/rpi2dmd-framekit-p5/img35-11.JPG)
+![](/images/rpi2dmd-framekit-p5/img36-12.JPG) ![](/images/rpi2dmd-framekit-p5/img37-12.JPG)
 
 ---
 

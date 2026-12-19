@@ -7,14 +7,14 @@ tags:
 authors:
   - BudDevil
 featured: false
-feature: /images/2021/01/img45-5.JPG
+feature: /images/bartop-ng/img45-5.JPG
 excerpt: "Notre version XXL de la mini Neo G' officielle avec un écran 8 pouces 4/3 !"
 visible: true
 license: true
 support: true
 watermark: true
 ---
-![](/images/2021/03/img01-54.JPG)
+![](/images/bartop-ng/img01-54.JPG)
 
 ---
 
@@ -91,7 +91,7 @@ Nous attendons de pied ferme le mini Bartop Neo Geo annoncé par SNK, nous avons
 
 Nous avons voulu respecter au maximum la forme que les designers de chez SNK ont choisie, nous nous sommes aussi inspirés d'autres projets comme le design réalisé par Max7th, puis nous avons ajouté notre grain de sel.
 
-![](/images/2021/01/img02-2_1.PNG)
+![](/images/bartop-ng/img02-2_1.PNG)
 
 ---
 <h3 id="cahier">Le cahier des charges</h3>
@@ -120,16 +120,16 @@ Poids: 2kg
 
 A l'aide de photos et du cahier des charges, j'ai réalisé en 3D la structure à construire avec mon imprimante 3D. J'ai même modélisé les différents éléments (Rasp, cartes diverses) pour ajuster les dimensions au mieux. Pour optimiser, j'ai réduit le nombre de pièces au maximum! Je précise qu'il y a les pièces pour la version EU et JAP dans la première photo
 
-![](/images/2021/01/img03-3.PNG) ![](/images/2021/01/img04-3.PNG)
-![](/images/2021/01/img05-4.PNG) ![](/images/2021/01/img06-5.PNG)
+![](/images/bartop-ng/img03-3.PNG) ![](/images/bartop-ng/img04-3.PNG)
+![](/images/bartop-ng/img05-4.PNG) ![](/images/bartop-ng/img06-5.PNG)
 
 ---
 <h3 id="impression">L'impression</h3>
 
 Les pièces sont longues à imprimer, il faut compter 2 jours pour le 'Header', 3 jours pour le 'Corps', 9 heures pour le 'Panel' et 1j 1/2 pour le 'Bezel'.L'avantage est que le rendu est nettement plus joli.
 
-![](/images/2021/01/img07-8.JPG) ![](/images/2021/01/img08-9.JPG)
-![](/images/2021/01/img09-9.JPG) ![](/images/2021/01/img10-10.JPG)
+![](/images/bartop-ng/img07-8.JPG) ![](/images/bartop-ng/img08-9.JPG)
+![](/images/bartop-ng/img09-9.JPG) ![](/images/bartop-ng/img10-10.JPG)
 
 ---
 <h2 id="chap-2">2. Électronique &amp; Alimentation</h2>
@@ -148,8 +148,8 @@ Notez que sur l'alim, les indications L,N et // vous permettront de trouver faci
 Une fois ces étapes réalisées, vous pouvez faire un test en branchant celle-ci sur secteur, un voyant vert s'allumera vous confirmant son bon fonctionnement.
 il faut à présent régler le "5V", l'alimentation dispose d'une vis de réglage blanche en plastique qui permet d'ajuster le voltage j'ai personnellement réglé sur 5.15v (MAX), il vous faudra un multimètre pour cette étape.
 
-![](/images/2021/01/img11-9.JPG) ![](/images/2021/01/img12-10.JPG) ![](/images/2021/01/img13-10.JPG)
-![](/images/2021/01/img14-9.JPG) ![](/images/2021/01/img15-9.JPG) ![](/images/2021/01/img16-9.JPG)
+![](/images/bartop-ng/img11-9.JPG) ![](/images/bartop-ng/img12-10.JPG) ![](/images/bartop-ng/img13-10.JPG)
+![](/images/bartop-ng/img14-9.JPG) ![](/images/bartop-ng/img15-9.JPG) ![](/images/bartop-ng/img16-9.JPG)
 <h3 id="pi-audio">Raspberry Pi 3 et Audio</h3>
 
 Penchons-nous à présent sur le raspberry PI3 et la carte TfT qui gère l'écran :
@@ -162,8 +162,8 @@ Maintenant, on s'occupe de la partie 'AUDIO'.
 3 soudures à faire sur PP6 (ground), PP26 et PP25.
 On soude ensuite les fils sur notre ampli PAM8403 sur les emplacements prévus, on soude ensuite le '+', le '-' pour alimenter l'ampli puis les 4 sorties qui vont être reliées aux HP.
 
-![](/images/2021/01/img17-9.JPG) ![](/images/2021/01/img18-9.JPG) ![](/images/2021/01/img19-8.JPG)
-![](/images/2021/01/img20-9.JPG) ![](/images/2021/01/img21-8.JPG) ![](/images/2021/01/img22-8.JPG)
+![](/images/bartop-ng/img17-9.JPG) ![](/images/bartop-ng/img18-9.JPG) ![](/images/bartop-ng/img19-8.JPG)
+![](/images/bartop-ng/img20-9.JPG) ![](/images/bartop-ng/img21-8.JPG) ![](/images/bartop-ng/img22-8.JPG)
 
 Ensuite on place le raspberry PI dans le corps du bartop (bien centré) et on le fixe à l'aide des vis 2×6mm, on emboîte la rallonge micro SD et on relie l'extrémité au PI.
 
@@ -172,11 +172,11 @@ Au tour de l'ampli de prendre sa place, légèrement incliné.
 
 C'est l'heure de réaliser un test, afin de s'assurer que tout fonctionne correctement ! apparemment c'est good !
 
-![](/images/2021/01/img23-7.JPG) ![](/images/2021/01/img24-8.JPG) ![](/images/2021/01/img25-8.JPG)
-![](/images/2021/01/img26-6.JPG) ![](/images/2021/01/img27-6.JPG) ![](/images/2021/01/img28-6.JPG)
-![](/images/2021/01/img29-6.JPG) ![](/images/2021/01/img30-7.JPG) ![](/images/2021/01/img31-7.JPG)
+![](/images/bartop-ng/img23-7.JPG) ![](/images/bartop-ng/img24-8.JPG) ![](/images/bartop-ng/img25-8.JPG)
+![](/images/bartop-ng/img26-6.JPG) ![](/images/bartop-ng/img27-6.JPG) ![](/images/bartop-ng/img28-6.JPG)
+![](/images/bartop-ng/img29-6.JPG) ![](/images/bartop-ng/img30-7.JPG) ![](/images/bartop-ng/img31-7.JPG)
 
-![](/images/2021/01/img32-7.JPG) ![](/images/2021/01/img33-6.JPG)
+![](/images/bartop-ng/img32-7.JPG) ![](/images/bartop-ng/img33-6.JPG)
 <h2 id="chap-3">3. Panel, Bezel &amp; Assemblage final</h2>
 
 <h3 id="panel-controles">Panel et contrôles</h3>
@@ -187,8 +187,8 @@ On réalise une masse commune entre les boutons et le joystick puis on relie tou
 
 Pour les boutons en façade, on passe simplement les fils dans les trous prévus, on les fixera à la dernière étape.
 
-![](/images/2021/01/img34-7.JPG) ![](/images/2021/01/img35-5.JPG) ![](/images/2021/01/img36-6.JPG)
-![](/images/2021/01/img37-6.JPG) ![](/images/2021/01/img38-4.JPG)
+![](/images/bartop-ng/img34-7.JPG) ![](/images/bartop-ng/img35-5.JPG) ![](/images/bartop-ng/img36-6.JPG)
+![](/images/bartop-ng/img37-6.JPG) ![](/images/bartop-ng/img38-4.JPG)
 <h3 id="bezel-fermeture">Bezel, écran et fermeture</h3>
 
 Prenons notre Bezel et fixons l'écran à l'aide des clips avec les vis 2×6mm.
@@ -198,8 +198,8 @@ Il faut maintenant brancher la nappe reliée à la carte TfT à l'écran ainsi q
 
 Emboitez simplement les HP dans les logements prévus, vous pouvez maintenant enfoncer le Bezel dans le corps du Bartop en faisant attention aux fils. Vous pouvez le rendre solidaire au corps du bartop en ajoutant au préalable 2 vis que vous serrerez après.
 
-![](/images/2021/01/img39-4.JPG) ![](/images/2021/01/img40-4.JPG) ![](/images/2021/01/img41-4.JPG)
-![](/images/2021/01/img42-5.JPG) ![](/images/2021/01/img43-5.JPG)
+![](/images/bartop-ng/img39-4.JPG) ![](/images/bartop-ng/img40-4.JPG) ![](/images/bartop-ng/img41-4.JPG)
+![](/images/bartop-ng/img42-5.JPG) ![](/images/bartop-ng/img43-5.JPG)
 
 Le bezel est en place, il faut maintenant utiliser quelques colliers de serrage pour que les fils soient regroupés et que notre panel s'emboîte lui aussi parfaitement.
 
@@ -215,9 +215,9 @@ Fixez 2 vis sous l'avant du bartop qui serviront à maintenir aussi le panel en 
 
 Ahhhh !, je pense qu'il est réussi ! J'ai préparé une version du panel en 6 boutons pour ceux qui souhaiteraient exploiter tout le potentiel du bartop!
 
-![](/images/2021/01/img45-5.JPG) ![](/images/2021/01/img46-5.JPG) ![](/images/2021/01/img47-5.JPG)
-![](/images/2021/01/img48-4.JPG) ![](/images/2021/01/img49-4.JPG)
-![](/images/2021/01/img50-4.JPG) ![](/images/2021/01/img51-4.JPG)
+![](/images/bartop-ng/img45-5.JPG) ![](/images/bartop-ng/img46-5.JPG) ![](/images/bartop-ng/img47-5.JPG)
+![](/images/bartop-ng/img48-4.JPG) ![](/images/bartop-ng/img49-4.JPG)
+![](/images/bartop-ng/img50-4.JPG) ![](/images/bartop-ng/img51-4.JPG)
 
 ---
 <h3 id="video">Vidéo!</h3>

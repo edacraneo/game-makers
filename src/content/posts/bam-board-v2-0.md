@@ -6,7 +6,7 @@ tags:
   - CIRCUITS IMPRIMÉS
 authors:
   - BudDevil
-feature: /images/2021/01/img01-9.JPG
+feature: /images/bam-board-v2-0/img01-9.JPG
 excerpt: "La BAM! Board V2.0 : notre carte maison pour câbler boutons et joysticks en USB."
 featured: false
 visible: true
@@ -14,7 +14,7 @@ license: true
 support: false
 watermark: true
 ---
-![](/images/2021/03/img01-47.JPG)
+![](/images/bam-board-v2-0/img01-47.JPG)
 
 > **Version obsolète :** cette V2.0 est remplacée par la [**BAM! Board V3.1**](/projets/bam-board/) — elle ne sera pas disponible sur JLCPCB.
 
@@ -53,7 +53,7 @@ Nous avons soumis notre projet à l'équipe de **Recalbox©** qui a trouvé l'id
 
 Maisss concrètement, il fait quoi ce **PCB** !?
 
-![](/images/2021/01/img02-18.JPG) ![](/images/2021/01/img03-17.JPG) ![](/images/2021/01/img04-15.JPG)
+![](/images/bam-board-v2-0/img02-18.JPG) ![](/images/bam-board-v2-0/img03-17.JPG) ![](/images/bam-board-v2-0/img04-15.JPG)
 
 ---
 
@@ -79,8 +79,8 @@ Elle permet :
 
 Vous l'aurez compris, notre **BAM! Board** est avant tout pratique, permet un câblage propre et rapide, sans erreurs de branchement, vous dispense de certaines soudures, permet de changer de Raspberry Pi facilement (plug/deplug). Fabriquer un bartop 1 ou 2 joueurs devient alors plus facile pour ceux qui ne sont pas à l'aise avec certaines parties techniques.
 
-![](/images/2021/01/img05-15.JPG) ![](/images/2021/01/img06-15.JPG) ![](/images/2021/01/img07-15.JPG)
-![](/images/2021/01/img08-16.JPG) ![](/images/2021/01/img09-17.JPG)
+![](/images/bam-board-v2-0/img05-15.JPG) ![](/images/bam-board-v2-0/img06-15.JPG) ![](/images/bam-board-v2-0/img07-15.JPG)
+![](/images/bam-board-v2-0/img08-16.JPG) ![](/images/bam-board-v2-0/img09-17.JPG)
 
 ---
 
@@ -95,9 +95,9 @@ Carte spécifique à **Recalbox©**, qui se branche sur les ports GPIO d'un Rasp
 
 **Bam! Board n'est pas compatible avec les autres modèles de Raspberry Pi.**
 
-![](/images/2021/01/img16-15.JPG) ![](/images/2021/01/img10-17.JPG) ![](/images/2021/01/img11-16.JPG)
-![](/images/2021/01/img12-17.JPG) ![](/images/2021/01/img13-17.JPG)
-![](/images/2021/01/img14-15.JPG) ![](/images/2021/01/img15-15.JPG)
+![](/images/bam-board-v2-0/img16-15.JPG) ![](/images/bam-board-v2-0/img10-17.JPG) ![](/images/bam-board-v2-0/img11-16.JPG)
+![](/images/bam-board-v2-0/img12-17.JPG) ![](/images/bam-board-v2-0/img13-17.JPG)
+![](/images/bam-board-v2-0/img14-15.JPG) ![](/images/bam-board-v2-0/img15-15.JPG)
 
 ---
 
@@ -108,5 +108,5 @@ Le son analogique des raspberry Pi n'a pas très bonne réputation, des parasite
 Pour résoudre ce problème, nous avons réalisé notre propre [**"Isolateur de boucle de masse"**](/projets/isolateur-de-boucle-de-masse/) qui filtre ces parasites, le son est légèrement atténué mais de meilleure qualité. Ce petit module est complémentaire à notre carte et se branche directement de la sortie jack du Raspberry Pi à l'entrée jack de la **BAM! Board**.
 Vous pouvez aussi le brancher directement entre le Raspberry Pi et l'amplificateur.
 
-![](/images/2021/01/img17-15.JPG) ![](/images/2021/01/img18-15.JPG) ![](/images/2021/01/img19-14.JPG)
-![](/images/2021/01/img20-15.JPG) ![](/images/2021/01/img21-14.JPG) ![](/images/2021/01/img22-14.JPG)
+![](/images/bam-board-v2-0/img17-15.JPG) ![](/images/bam-board-v2-0/img18-15.JPG) ![](/images/bam-board-v2-0/img19-14.JPG)
+![](/images/bam-board-v2-0/img20-15.JPG) ![](/images/bam-board-v2-0/img21-14.JPG) ![](/images/bam-board-v2-0/img22-14.JPG)

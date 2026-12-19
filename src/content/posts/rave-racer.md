@@ -7,14 +7,14 @@ tags:
 authors:
   - BudDevil
 featured: false
-feature: /images/2021/01/img01-25.JPG
+feature: /images/rave-racer/img01-25.JPG
 excerpt: "Restauration d'une Rave Racer : écran Sony Trinitron 76 cm et PCB d'époque."
 visible: true
 license: false
 support: false
 watermark: false
 ---
-![](/images/2021/03/img01-24.JPG)
+![](/images/rave-racer/img01-24.JPG)
 
 ---
 
@@ -40,7 +40,7 @@ Je m'occupe enfin de refaire un beau Bezel et des stickers. Et la voilà prête 
 
 Mon pote Frakasss n'est jamais loin dans ces cas-là :-)
 
-![](/images/2021/01/img02-26.JPG) ![](/images/2021/01/img03-25.JPG) ![](/images/2021/01/img04-23.JPG)
+![](/images/rave-racer/img02-26.JPG) ![](/images/rave-racer/img03-25.JPG) ![](/images/rave-racer/img04-23.JPG)
 
 ---
 

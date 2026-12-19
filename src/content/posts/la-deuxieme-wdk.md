@@ -7,14 +7,14 @@ tags:
 authors:
   - BudDevil
 featured: false
-feature: /images/2021/01/img01-18.JPG
+feature: /images/la-deuxieme-wdk/img01-18.JPG
 excerpt: "WDK, la deuxième : nouvelle borne pour la soirée arcade."
 visible: true
 license: false
 support: false
 watermark: false
 ---
-![](/images/2021/03/img01-19.JPG)
+![](/images/la-deuxieme-wdk/img01-19.JPG)
 
 ---
 
@@ -39,5 +39,5 @@ Mais enfin, elle est prête !
 
 Il ne lui restera que la déco à faire : le Bezel, le Marquee et les Sides.
 
-![](/images/2021/01/img03-22.JPG) ![](/images/2021/01/img04-20.JPG)
-![](/images/2021/01/img05-20.JPG) ![](/images/2021/01/img06-19.JPG)
+![](/images/la-deuxieme-wdk/img03-22.JPG) ![](/images/la-deuxieme-wdk/img04-20.JPG)
+![](/images/la-deuxieme-wdk/img05-20.JPG) ![](/images/la-deuxieme-wdk/img06-19.JPG)

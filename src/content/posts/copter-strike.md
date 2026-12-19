@@ -7,14 +7,14 @@ tags:
 authors:
   - Frakasss
 featured: false
-feature: /images/2021/01/img01-26.JPG
+feature: /images/copter-strike/img01-26.JPG
 excerpt: "Un shoot d'hélico façon Choplifter pour Gamebuino : sauvez les otages !"
 visible: true
 license: false
 support: false
 watermark: true
 ---
-![](/images/2021/01/img01-28.JPG)
+![](/images/copter-strike/img01-28.JPG)
 
 ---
 
@@ -46,21 +46,21 @@ Les tanks sont produits dans les forts, les soldats dans les camps.
 
 Deux maps sont disponibles, avec des dispositions de bâtiments et d'unités différentes.
 
-![](/images/2021/01/img02-28.JPG)
+![](/images/copter-strike/img02-28.JPG)
 
-![](/images/2021/01/img03-27.JPG)
+![](/images/copter-strike/img03-27.JPG)
 
-![](/images/2021/01/img04-25.JPG)
+![](/images/copter-strike/img04-25.JPG)
 
-![](/images/2021/01/img05-22.JPG)
+![](/images/copter-strike/img05-22.JPG)
 
-![](/images/2021/01/img06-21.JPG)
+![](/images/copter-strike/img06-21.JPG)
 
 ---
 
 On retrouve ainsi le désert, et la forêt.
 
-![](/images/2021/01/img07-21.JPG) ![](/images/2021/01/img08-20.JPG)
+![](/images/copter-strike/img07-21.JPG) ![](/images/copter-strike/img08-20.JPG)
 
   
 
@@ -82,16 +82,16 @@ Si votre compte est à zéro, c'est pas grave! Tout sera payé par le contribuab
 
 ### Les Contrôles
 
-![](/images/2021/01/img09-21.JPG)
+![](/images/copter-strike/img09-21.JPG)
 
-![](/images/2021/01/img10-20.JPG)
+![](/images/copter-strike/img10-20.JPG)
 
 ---
 
 Voici quelques conseils en image pour bien commencer :
 
-![](/images/2021/01/img11-17.JPG)
+![](/images/copter-strike/img11-17.JPG)
 
-![](/images/2021/01/img12-18.JPG)
+![](/images/copter-strike/img12-18.JPG)
 
-![](/images/2021/01/img13-18.JPG)
+![](/images/copter-strike/img13-18.JPG)

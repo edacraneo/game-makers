@@ -8,7 +8,7 @@ authors:
   - Ian57
   - eLLuiGi
 featured: false
-feature: /images/2021/09/GnWs.jpg
+feature: /images/boitier-pour-game-watch/GnWs.jpg
 excerpt: "Boitier de protection imprimé en 3D et son stand pour les Game & Watch 35th."
 visible: true
 license: false
@@ -20,28 +20,28 @@ Il permet d'emporter votre console partout tout en protégeant l'écran. Plusieu
 
 ## Conception sous Fusion 360
 
-![](/images/2021/09/Capture-d--cran-2021-09-16-094810.png) ![](/images/2021/09/Capture-d--cran-2021-09-16-084620.png)
-![](/images/2021/09/Capture-d--cran-2021-09-16-084445.png) ![](/images/2021/09/Capture-d--cran-2021-09-16-084358.png)
+![](/images/boitier-pour-game-watch/Capture-d--cran-2021-09-16-094810.png) ![](/images/boitier-pour-game-watch/Capture-d--cran-2021-09-16-084620.png)
+![](/images/boitier-pour-game-watch/Capture-d--cran-2021-09-16-084445.png) ![](/images/boitier-pour-game-watch/Capture-d--cran-2021-09-16-084358.png)
 
 ## Premier test d'impression pour la finalisation des dimensions
 
-![](/images/2021/09/20210917_100316.jpg) ![](/images/2021/09/20210917_100258.jpg) ![](/images/2021/09/20210917_100134.jpg)
-![](/images/2021/09/20210917_095959.jpg) ![](/images/2021/09/20210917_095921.jpg)
-![](/images/2021/09/20210917_095903.jpg) ![](/images/2021/09/20210917_095843.jpg)
+![](/images/boitier-pour-game-watch/20210917_100316.jpg) ![](/images/boitier-pour-game-watch/20210917_100258.jpg) ![](/images/boitier-pour-game-watch/20210917_100134.jpg)
+![](/images/boitier-pour-game-watch/20210917_095959.jpg) ![](/images/boitier-pour-game-watch/20210917_095921.jpg)
+![](/images/boitier-pour-game-watch/20210917_095903.jpg) ![](/images/boitier-pour-game-watch/20210917_095843.jpg)
 
 ## Version finale en plusieurs couleurs (Noir, Blanc, Bleu aussi)
 
-![](/images/2021/09/IMG_20210925_153214-1.jpg)
+![](/images/boitier-pour-game-watch/IMG_20210925_153214-1.jpg)
 
 Passage de câble USB, ergot de positionnement et feutrine de protection/maintien
 
-![](/images/2021/09/IMG_20210925_152854-1.jpg) ![](/images/2021/09/IMG_20210925_152845-1.jpg) ![](/images/2021/09/IMG_20210925_152839-1.jpg)
-![](/images/2021/09/IMG_20210925_152323-1.jpg) ![](/images/2021/09/IMG_20210925_152318-1.jpg)
-![](/images/2021/09/IMG_20210925_152237.jpg) ![](/images/2021/09/IMG_20210925_152230.jpg)
+![](/images/boitier-pour-game-watch/IMG_20210925_152854-1.jpg) ![](/images/boitier-pour-game-watch/IMG_20210925_152845-1.jpg) ![](/images/boitier-pour-game-watch/IMG_20210925_152839-1.jpg)
+![](/images/boitier-pour-game-watch/IMG_20210925_152323-1.jpg) ![](/images/boitier-pour-game-watch/IMG_20210925_152318-1.jpg)
+![](/images/boitier-pour-game-watch/IMG_20210925_152237.jpg) ![](/images/boitier-pour-game-watch/IMG_20210925_152230.jpg)
 
 Boitier en version spécifique pour les G&W d'origine (pas de trous pour l'USB C et le HP)
 
-![](/images/2021/09/IMG_20210925_152440-1.jpg) ![](/images/2021/09/IMG_20210925_152429-1.jpg)
+![](/images/boitier-pour-game-watch/IMG_20210925_152440-1.jpg) ![](/images/boitier-pour-game-watch/IMG_20210925_152429-1.jpg)
 
 ---
 

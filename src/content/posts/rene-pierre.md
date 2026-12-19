@@ -7,14 +7,14 @@ tags:
 authors:
   - BudDevil
 featured: false
-feature: /images/2021/01/img01-22.JPG
+feature: /images/rene-pierre/img01-22.JPG
 excerpt: "René Pierre : une borne française vintage remise en état de A à Z."
 visible: true
 license: false
 support: false
 watermark: false
 ---
-![](/images/2021/03/img01-23.JPG)
+![](/images/rene-pierre/img01-23.JPG)
 
 ## Restauration d'une René PIERRE
 
@@ -27,4 +27,4 @@ Particularité de la 'commande', effectuer un minimum de modifications de la car
 Un mois plus tard (quelques instants plus tard à mes yeux), la voici terminée!
 Il ne reste qu'à ajouter les stickers d'origine, et elle est prête à être livrée!!!
 
-![](/images/2021/01/img02-25.JPG) ![](/images/2021/01/img03-24.JPG) ![](/images/2021/01/img04-22.JPG)
+![](/images/rene-pierre/img02-25.JPG) ![](/images/rene-pierre/img03-24.JPG) ![](/images/rene-pierre/img04-22.JPG)

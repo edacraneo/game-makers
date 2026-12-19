@@ -14,6 +14,7 @@ Contenu éditable via le CMS (Sveltia) sur `/admin`.
 
 - `src/content/posts/*.md`, `src/content/pages/*.md` — sources du contenu (frontmatter YAML + corps **Markdown** ; les blocs HTML bruts — embeds YouTube `gm-embed`, cartes partenaires — passent tels quels).
 - `src/data/site.json` — contenu compilé. **Généré, ne pas éditer à la main.**
+- `public/images/<slug-article>/` — photos d'un article (le CMS y envoie les uploads via `media_folder: public/images/{{slug}}`) ; `_commun/` = photos partagées entre articles, `_archive/` = orphelines conservées, `bom/` = vignettes BOM (pas de filigrane).
 - `src/pages/projets/[slug].astro` — articles
 - `src/pages/projets/index.astro` — galerie avec filtres `?tag=` (client-side)
 - `src/pages/a-propos|contact|partenaires|montage-global-borne-outrun.astro` — pages

@@ -8,14 +8,14 @@ authors:
   - Ian57
   - BudDevil
 featured: false
-feature: /images/2021/01/img105-1.JPG
+feature: /images/mini-new-astro-city/img105-1.JPG
 excerpt: "La mythique SEGA New Astro City de 1993 miniaturisée en bartop imprimé en 3D."
 visible: true
 license: true
 support: true
 watermark: true
 ---
-![](/images/2021/03/img105-2.JPG)
+![](/images/mini-new-astro-city/img105-2.JPG)
 
 ---
 
@@ -112,8 +112,8 @@ Nous gardons les traits spécifiques de notre Candy préférée en y ajoutant un
 
 Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'original.
 
-![](/images/2021/01/img02.JPG) ![](/images/2021/01/img03.JPG) ![](/images/2021/01/img04.JPG)
-![](/images/2021/01/img05.JPG) ![](/images/2021/01/img06.JPG)
+![](/images/mini-new-astro-city/img02.JPG) ![](/images/mini-new-astro-city/img03.JPG) ![](/images/mini-new-astro-city/img04.JPG)
+![](/images/mini-new-astro-city/img05.JPG) ![](/images/mini-new-astro-city/img06.JPG)
 
 ---
 <h3 id="chassis">Le châssis</h3>
@@ -126,11 +126,11 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- Il existe aussi une version du châssis avec le **panel directement intégré**, imprimé en une seule pièce.
 
-![](/images/2021/01/img07.JPG) ![](/images/2021/01/img08.JPG)
-![](/images/2021/01/img09.JPG) ![](/images/2021/01/img10.JPG)
+![](/images/mini-new-astro-city/img07.JPG) ![](/images/mini-new-astro-city/img08.JPG)
+![](/images/mini-new-astro-city/img09.JPG) ![](/images/mini-new-astro-city/img10.JPG)
 
-![](/images/2021/01/img11.JPG) ![](/images/2021/01/img12.JPG)
-![](/images/2021/01/img13.JPG) ![](/images/2021/01/img14.JPG)
+![](/images/mini-new-astro-city/img11.JPG) ![](/images/mini-new-astro-city/img12.JPG)
+![](/images/mini-new-astro-city/img13.JPG) ![](/images/mini-new-astro-city/img14.JPG)
 
 ---
 <h3 id="montage-a-blanc">Montage à blanc</h3>
@@ -141,9 +141,9 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 **\- \[IMPORTANT\] Il faudra utiliser de la colle flexible (genre silicone) que vous déposerez dans les orifices pour fixer le Support panel au Corps en plus des vis.**
 
-![](/images/2021/01/img15.JPG) ![](/images/2021/01/img16.JPG) ![](/images/2021/01/img17.JPG)
-![](/images/2021/01/img18.JPG) ![](/images/2021/01/img19.JPG)
-![](/images/2021/01/img20.JPG) ![](/images/2021/01/img21.JPG)
+![](/images/mini-new-astro-city/img15.JPG) ![](/images/mini-new-astro-city/img16.JPG) ![](/images/mini-new-astro-city/img17.JPG)
+![](/images/mini-new-astro-city/img18.JPG) ![](/images/mini-new-astro-city/img19.JPG)
+![](/images/mini-new-astro-city/img20.JPG) ![](/images/mini-new-astro-city/img21.JPG)
 
 ---
 <h3 id="demo-assemblage">Démonstration de l'assemblage des pièces du KIT</h3>
@@ -170,9 +170,9 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- Je ne m'en suis pas trop mal sorti, nan ?
 
-![](/images/2021/01/img22.JPG) ![](/images/2021/01/img23.JPG) ![](/images/2021/01/img24.JPG)
-![](/images/2021/01/img25.JPG) ![](/images/2021/01/img26.JPG)
-![](/images/2021/01/img27.JPG) ![](/images/2021/01/img28.JPG)
+![](/images/mini-new-astro-city/img22.JPG) ![](/images/mini-new-astro-city/img23.JPG) ![](/images/mini-new-astro-city/img24.JPG)
+![](/images/mini-new-astro-city/img25.JPG) ![](/images/mini-new-astro-city/img26.JPG)
+![](/images/mini-new-astro-city/img27.JPG) ![](/images/mini-new-astro-city/img28.JPG)
 
 ---
 <h2 id="chap-2">2. Alimentation &amp; Électronique interne</h2>
@@ -185,7 +185,7 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- La colle doit être déposée en passant par l'intérieur de la borne afin qu'elle coule légèrement dans l'orifice sans pour autant sortir de l'autre côté.
 
-![](/images/2021/01/img29.JPG) ![](/images/2021/01/img30.JPG)
+![](/images/mini-new-astro-city/img29.JPG) ![](/images/mini-new-astro-city/img30.JPG)
 
 ---
 <h3 id="alimentation">Alimentation</h3>
@@ -194,8 +194,8 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- Positionner l'alimentation dans son logement et visser raisonnablement.
 
-![](/images/2021/01/img31.JPG) ![](/images/2021/01/img32.JPG)
-![](/images/2021/01/img33.JPG) ![](/images/2021/01/img34.JPG)
+![](/images/mini-new-astro-city/img31.JPG) ![](/images/mini-new-astro-city/img32.JPG)
+![](/images/mini-new-astro-city/img33.JPG) ![](/images/mini-new-astro-city/img34.JPG)
 
 ---
 <h3 id="ventilateur">Ventilateur</h3>
@@ -204,7 +204,7 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- Si les câbles du ventilateur ne sont pas assez longs, il faut souder/ajouter une extension de façon à ce qu'ils puissent atteindre les borniers à vis de l'alimentation.
 
-![](/images/2021/01/img35.JPG) ![](/images/2021/01/img36.JPG) ![](/images/2021/01/img37.JPG)
+![](/images/mini-new-astro-city/img35.JPG) ![](/images/mini-new-astro-city/img36.JPG) ![](/images/mini-new-astro-city/img37.JPG)
 
 ---
 <h3 id="prise-c14">La prise C14</h3>
@@ -231,9 +231,9 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- Mettre les écrous et visser raisonnablement.
 
-![](/images/2021/01/img38.JPG) ![](/images/2021/01/img39.JPG) ![](/images/2021/01/img40.JPG)
-![](/images/2021/01/img41.JPG) ![](/images/2021/01/img42.JPG)
-![](/images/2021/01/img43.JPG) ![](/images/2021/01/img44.JPG)
+![](/images/mini-new-astro-city/img38.JPG) ![](/images/mini-new-astro-city/img39.JPG) ![](/images/mini-new-astro-city/img40.JPG)
+![](/images/mini-new-astro-city/img41.JPG) ![](/images/mini-new-astro-city/img42.JPG)
+![](/images/mini-new-astro-city/img43.JPG) ![](/images/mini-new-astro-city/img44.JPG)
 
 ---
 <h3 id="interrupteur">Interrupteur général</h3>
@@ -252,7 +252,7 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- Brancher ensuite les 3 fils sur les borniers de l'alimentation.
 
-![](/images/2021/01/img45.JPG) ![](/images/2021/01/img46.JPG) ![](/images/2021/01/img47.JPG)
+![](/images/mini-new-astro-city/img45.JPG) ![](/images/mini-new-astro-city/img46.JPG) ![](/images/mini-new-astro-city/img47.JPG)
 
 ---
 <h3 id="tests-alim">Tests et réglage de l'alimentation</h3>
@@ -266,7 +266,7 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- Le 12V est prédéfini, pas de réglage à faire mais ça ne vous empêche pas de contrôler la valeur de celle-ci.
 
-![](/images/2021/01/img48.JPG) ![](/images/2021/01/img49.JPG)
+![](/images/mini-new-astro-city/img48.JPG) ![](/images/mini-new-astro-city/img49.JPG)
 
 ---
 <h3 id="cablage-alim">Câblage de l'alimentation</h3>
@@ -280,7 +280,7 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- Seule la carte qui contrôle le LCD 9,7" se branche sur le 12v.
 
-![](/images/2021/01/img50.JPG)
+![](/images/mini-new-astro-city/img50.JPG)
 
 ---
 <h2 id="chap-3">3. Contrôles, Audio &amp; Écrans</h2>
@@ -305,9 +305,9 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- Mettre les 2 vis de maintien sous la borne afin de fixer le panel.
 
-![](/images/2021/01/img51.JPG) ![](/images/2021/01/img52.JPG) ![](/images/2021/01/img53.JPG)
-![](/images/2021/01/img54.JPG) ![](/images/2021/01/img55.JPG)
-![](/images/2021/01/img56.JPG) ![](/images/2021/01/img57.JPG)
+![](/images/mini-new-astro-city/img51.JPG) ![](/images/mini-new-astro-city/img52.JPG) ![](/images/mini-new-astro-city/img53.JPG)
+![](/images/mini-new-astro-city/img54.JPG) ![](/images/mini-new-astro-city/img55.JPG)
+![](/images/mini-new-astro-city/img56.JPG) ![](/images/mini-new-astro-city/img57.JPG)
 
 ---
 <h3 id="ampli">Amplificateur</h3>
@@ -332,9 +332,9 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- Placer ensuite le Raspberry Pi sur son emplacement puis vissez-le à l'aide de 4 vis M2×6mm.
 
-![](/images/2021/01/img58.JPG) ![](/images/2021/01/img59.JPG) ![](/images/2021/01/img60.JPG)
-![](/images/2021/01/img61.JPG) ![](/images/2021/01/img61a.JPG)
-![](/images/2021/01/img61b.JPG) ![](/images/2021/01/img61c.JPG)
+![](/images/mini-new-astro-city/img58.JPG) ![](/images/mini-new-astro-city/img59.JPG) ![](/images/mini-new-astro-city/img60.JPG)
+![](/images/mini-new-astro-city/img61.JPG) ![](/images/mini-new-astro-city/img61a.JPG)
+![](/images/mini-new-astro-city/img61b.JPG) ![](/images/mini-new-astro-city/img61c.JPG)
 
 ---
 <h3 id="carte-video">Carte vidéo</h3>
@@ -347,7 +347,7 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- Brancher les fils ( + et -) sur l'alimentation dans les **borniers 12v**.
 
-![](/images/2021/01/img62.JPG) ![](/images/2021/01/img62a.JPG)
+![](/images/mini-new-astro-city/img62.JPG) ![](/images/mini-new-astro-city/img62a.JPG)
 
 ---
 <h3 id="topper">Topper</h3>
@@ -362,8 +362,8 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- **Rectificatif :** j'ai remarqué durant le montage que les plots qui maintiennent le bas du mini TFT peuvent éventuellement gêner la mise en place du topper — il faudra peut-être retirer la tête du plot après collage.
 
-![](/images/2021/01/img63.JPG) ![](/images/2021/01/img64.JPG) ![](/images/2021/01/img65.JPG)
-![](/images/2021/01/img66.JPG) ![](/images/2021/01/img67.JPG)
+![](/images/mini-new-astro-city/img63.JPG) ![](/images/mini-new-astro-city/img64.JPG) ![](/images/mini-new-astro-city/img65.JPG)
+![](/images/mini-new-astro-city/img66.JPG) ![](/images/mini-new-astro-city/img67.JPG)
 
 ---
 <h3 id="pi3">Raspberry Pi3 B+</h3>
@@ -374,16 +374,16 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- Brancher le câble HDMI sur le Pi et la carte vidéo.
 
-![](/images/2021/01/img68.JPG) ![](/images/2021/01/img69.JPG) ![](/images/2021/01/img70.JPG)
-![](/images/2021/01/img71.JPG) ![](/images/2021/01/img72.JPG)
-![](/images/2021/01/img73.JPG) ![](/images/2021/01/img74.JPG)
+![](/images/mini-new-astro-city/img68.JPG) ![](/images/mini-new-astro-city/img69.JPG) ![](/images/mini-new-astro-city/img70.JPG)
+![](/images/mini-new-astro-city/img71.JPG) ![](/images/mini-new-astro-city/img72.JPG)
+![](/images/mini-new-astro-city/img73.JPG) ![](/images/mini-new-astro-city/img74.JPG)
 
 ---
 <h3 id="cablage-gpio">Câblage du panel sur les GPIO</h3>
 
 \- Bien suivre ce schéma (photo) pour réaliser le câblage du panel sur votre Raspberry Pi.
 
-![](/images/2021/01/img74a.JPG) ![](/images/2021/01/img74b.JPG)
+![](/images/mini-new-astro-city/img74a.JPG) ![](/images/mini-new-astro-city/img74b.JPG)
 
 ---
 <h3 id="cablage-tft">Câblage du mini TFT</h3>
@@ -402,8 +402,8 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- **Solution au problème des plots** (voir le rectificatif de la section « Topper ») : on la voit d'ailleurs sur les photos de cette section — les têtes des plots qui maintiennent le bas du mini TFT ont été retirées après collage, ce qui libère le passage lors de la mise en place du topper.
 
-![](/images/2021/01/img75.JPG) ![](/images/2021/01/img76.JPG) ![](/images/2021/01/img77.JPG)
-![](/images/2021/01/img78.JPG) ![](/images/2021/01/img78a.JPG)
+![](/images/mini-new-astro-city/img75.JPG) ![](/images/mini-new-astro-city/img76.JPG) ![](/images/mini-new-astro-city/img77.JPG)
+![](/images/mini-new-astro-city/img78.JPG) ![](/images/mini-new-astro-city/img78a.JPG)
 
 ---
 <h2 id="chap-4">4. Assemblage final, Logiciel &amp; Résultat</h2>
@@ -414,7 +414,7 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- Poser ensuite le support HP à côté de la borne.
 
-![](/images/2021/01/img79.JPG) ![](/images/2021/01/img80.JPG)
+![](/images/mini-new-astro-city/img79.JPG) ![](/images/mini-new-astro-city/img80.JPG)
 
 ---
 <h3 id="grilles-hp">Grilles Protection HP</h3>
@@ -429,8 +429,8 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- Laisser sécher.
 
-![](/images/2021/01/img81.JPG) ![](/images/2021/01/img82.JPG)
-![](/images/2021/01/img83.JPG) ![](/images/2021/01/img84.JPG)
+![](/images/mini-new-astro-city/img81.JPG) ![](/images/mini-new-astro-city/img82.JPG)
+![](/images/mini-new-astro-city/img83.JPG) ![](/images/mini-new-astro-city/img84.JPG)
 
 ---
 <h3 id="bezel">Bezel</h3>
@@ -447,7 +447,7 @@ Il existe 2 versions du bezel (fichiers .stl nommés « Bezel » et « Bezel no 
 
 \- Il faut impérativement utiliser les plots de serrage au risque de traverser le Bezel.
 
-![](/images/2021/01/img85.JPG) ![](/images/2021/01/img86.JPG)
+![](/images/mini-new-astro-city/img85.JPG) ![](/images/mini-new-astro-city/img86.JPG)
 
 ---
 <h3 id="test-fonctionnel">Test fonctionnel</h3>
@@ -511,8 +511,8 @@ Si toutes les étapes ont été respectées et que vous êtes sûr de vous, il e
 
 <figure class="gm-embed"><iframe width="560" height="315" src="https://www.youtube.com/embed/NXn8aXkX5GQ" frameborder="0" allowfullscreen=""></iframe></figure>
 
-![](/images/2021/01/img87.JPG) ![](/images/2021/01/img88.JPG)
-![](/images/2021/01/img89.JPG) ![](/images/2021/01/img90.JPG)
+![](/images/mini-new-astro-city/img87.JPG) ![](/images/mini-new-astro-city/img88.JPG)
+![](/images/mini-new-astro-city/img89.JPG) ![](/images/mini-new-astro-city/img90.JPG)
 
 ---
 <h3 id="montage-topper">Montage du Topper</h3>
@@ -523,9 +523,9 @@ Si toutes les étapes ont été respectées et que vous êtes sûr de vous, il e
 
 \- Mettre en place les 4 vis à l'arrière qui fixeront la tête du bartop puis enfoncer les deux tiges métalliques de chaque côté, à l'intérieur de la tête de la borne.
 
-![](/images/2021/01/img91.JPG) ![](/images/2021/01/img92.JPG) ![](/images/2021/01/img93.JPG)
-![](/images/2021/01/img94.JPG) ![](/images/2021/01/img95.JPG)
-![](/images/2021/01/img96.JPG) ![](/images/2021/01/img97.JPG)
+![](/images/mini-new-astro-city/img91.JPG) ![](/images/mini-new-astro-city/img92.JPG) ![](/images/mini-new-astro-city/img93.JPG)
+![](/images/mini-new-astro-city/img94.JPG) ![](/images/mini-new-astro-city/img95.JPG)
+![](/images/mini-new-astro-city/img96.JPG) ![](/images/mini-new-astro-city/img97.JPG)
 
 ---
 <h3 id="parametrage-tft">Paramétrage du mini TFT marquee et des customs GPIO</h3>
@@ -539,18 +539,18 @@ Il faut maintenant réaliser un test de fonctionnement pour vérifier que le min
 
 \- Brancher les deux boutons et les clipser dans les 2 trous en façade de la borne.
 
-![](/images/2021/01/img95-1.JPG) ![](/images/2021/01/img100d.JPG)
+![](/images/mini-new-astro-city/img95-1.JPG) ![](/images/mini-new-astro-city/img100d.JPG)
 
 ---
 <h3 id="resultat">Résultat</h3>
 
 \- Alors comment la trouvez-vous ?
 
-![](/images/2021/01/img101.JPG) ![](/images/2021/01/img102.JPG) ![](/images/2021/01/img103.JPG)
-![](/images/2021/01/img104.JPG) ![](/images/2021/01/img105.JPG) ![](/images/2021/01/img106.JPG)
-![](/images/2021/01/img107.JPG) ![](/images/2021/01/img108.JPG) ![](/images/2021/01/img109.JPG)
+![](/images/mini-new-astro-city/img101.JPG) ![](/images/mini-new-astro-city/img102.JPG) ![](/images/mini-new-astro-city/img103.JPG)
+![](/images/mini-new-astro-city/img104.JPG) ![](/images/mini-new-astro-city/img105.JPG) ![](/images/mini-new-astro-city/img106.JPG)
+![](/images/mini-new-astro-city/img107.JPG) ![](/images/mini-new-astro-city/img108.JPG) ![](/images/mini-new-astro-city/img109.JPG)
 
-![](/images/2021/01/img110.JPG) ![](/images/2021/01/img111.JPG)
+![](/images/mini-new-astro-city/img110.JPG) ![](/images/mini-new-astro-city/img111.JPG)
 
 ---
 <h3 id="video">Vidéo</h3>

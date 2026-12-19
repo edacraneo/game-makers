@@ -7,7 +7,7 @@ tags:
 authors:
   - Ian57
 featured: false
-feature: /images/2021/09/NaomiNetBootNBanniere-1.png
+feature: /images/pidimmboot-naomi/NaomiNetBootNBanniere-1.png
 excerpt: "Naomi NetBoot : lancez vos jeux Naomi depuis un Raspberry Pi, sans GD-ROM."
 visible: true
 license: false
@@ -101,13 +101,13 @@ J'ai ajouté un "sleep mode" qui éteint l'écran après un temps fixe, et une s
 voir section "Activation du mode veille".
 <h3 id="nouvelle-interface">Nouvelle interface</h3>
 
-![](/images/2021/10/screen9.png) ![](/images/2021/10/screen8.png) ![](/images/2021/10/screen7.png)
-![](/images/2021/10/screen6.png) ![](/images/2021/10/screen5.png) ![](/images/2021/10/screen4.png)
-![](/images/2021/10/screen3.png) ![](/images/2021/10/screen2.png) ![](/images/2021/10/screen1.png)
+![](/images/pidimmboot-naomi/screen9.png) ![](/images/pidimmboot-naomi/screen8.png) ![](/images/pidimmboot-naomi/screen7.png)
+![](/images/pidimmboot-naomi/screen6.png) ![](/images/pidimmboot-naomi/screen5.png) ![](/images/pidimmboot-naomi/screen4.png)
+![](/images/pidimmboot-naomi/screen3.png) ![](/images/pidimmboot-naomi/screen2.png) ![](/images/pidimmboot-naomi/screen1.png)
 
-![](/images/2021/10/screen18.png) ![](/images/2021/10/screen17.png) ![](/images/2021/10/screen16.png)
-![](/images/2021/10/screen15.png) ![](/images/2021/10/screen14.png) ![](/images/2021/10/screen13.png)
-![](/images/2021/10/screen12.png) ![](/images/2021/10/screen11.png) ![](/images/2021/10/screen10.png)
+![](/images/pidimmboot-naomi/screen18.png) ![](/images/pidimmboot-naomi/screen17.png) ![](/images/pidimmboot-naomi/screen16.png)
+![](/images/pidimmboot-naomi/screen15.png) ![](/images/pidimmboot-naomi/screen14.png) ![](/images/pidimmboot-naomi/screen13.png)
+![](/images/pidimmboot-naomi/screen12.png) ![](/images/pidimmboot-naomi/screen11.png) ![](/images/pidimmboot-naomi/screen10.png)
 <h3 id="videos">Vidéos</h3>
 
 <p><strong>Boot</strong></p>
@@ -138,13 +138,13 @@ Vous aurez besoin des éléments détaillés dans la liste de matériel (BOM) ci
 
 Notez que la Netdimm devra être configurée et que l'écran tactile fera l'objet d'un paragraphe de configuration dédié plus bas.
 
-![](/images/2021/10/naomieeprompic.jpg) ![](/images/2021/10/naomieeprom4.02.jpg) ![](/images/2021/10/naomizerokey.jpg)
-![](/images/2021/10/naomiCheck.jpg) ![](/images/2021/10/netdimm.jpg)
+![](/images/pidimmboot-naomi/naomieeprompic.jpg) ![](/images/pidimmboot-naomi/naomieeprom4.02.jpg) ![](/images/pidimmboot-naomi/naomizerokey.jpg)
+![](/images/pidimmboot-naomi/naomiCheck.jpg) ![](/images/pidimmboot-naomi/netdimm.jpg)
 <h2 id="chap-2">2. Installation rapide (Image prête à l'emploi)</h2>
 
 <h3 id="installation">Installation</h3>
 
-![](/images/2021/10/warning.png)
+![](/images/pidimmboot-naomi/warning.png)
 
 **_Pour éviter un repartitionnement et déplacement hasardeux des FAT32 et EXT4 pour permettre la dépose des roms depuis un OS Windows, sur mon image, les roms sont à déposer sur la partition EXT4. Vous ne pourrez pas donc le faire directement depuis un poste Windows en insérant la carte SD dans votre lecteur. Vous devrez soit utiliser un poste Linux pour effectuer votre copie, ou encore connecter votre Raspberry à votre réseau personnel et téléverser les roms comme décrit plus bas._** 
 <h3 id="installation-img">Installation facile avec le fichier img</h3>
@@ -152,7 +152,7 @@ Notez que la Netdimm devra être configurée et que l'écran tactile fera l'obje
 
 Voici un lien vers une image avec Naomi Netboot  déjà installée, basée sur RaspbianOS Lite (Debian10) :
 
-![](/images/2021/10/sdNaomiNetboot.png)
+![](/images/pidimmboot-naomi/sdNaomiNetboot.png)
 
 [https://mega.nz/file/o5UxXAzI#9PnPvnSd2mBdtCQsdxuxhTX19hvLYNJiyKRTCyd6jQM](https://mega.nz/file/o5UxXAzI#9PnPvnSd2mBdtCQsdxuxhTX19hvLYNJiyKRTCyd6jQM)
 
@@ -184,7 +184,7 @@ sudo dd if=2021-05-07-raspios-buster-armhf-lite.img of=/dev/mmcblk0 bs=1M status
 
 **En fait, vous devriez connecter un écran et un clavier à votre pi ou utiliser SSH depuis un autre ordinateur pour effectuer toutes les configurations avant de mettre en place l'écran tft.**
 
-![](/images/2021/10/bothscreens.jpg)
+![](/images/pidimmboot-naomi/bothscreens.jpg)
 <h3 id="paquets-utiles">Installation de paquets utiles</h3>
 
 
@@ -425,8 +425,8 @@ Calibration constants: 33830192 -190 -8534 -2038672 6219 -37 65536
 
 Les valeurs de calibrage sont stockées dans le fichier `/etc/pointercal`
 
-![](/images/2021/10/screenCal5.png) ![](/images/2021/10/screenCal4.png) ![](/images/2021/10/screenCal3.png)
-![](/images/2021/10/screenCal2.png) ![](/images/2021/10/screenCal.png)
+![](/images/pidimmboot-naomi/screenCal5.png) ![](/images/pidimmboot-naomi/screenCal4.png) ![](/images/pidimmboot-naomi/screenCal3.png)
+![](/images/pidimmboot-naomi/screenCal2.png) ![](/images/pidimmboot-naomi/screenCal.png)
 
 Vous pouvez tester la bonne calibration avec le programme `ts_test`.
 
@@ -447,7 +447,7 @@ sudo -s
 TSLIB_FBDEVICE=/dev/fb1 TSLIB_TSDEVICE=/dev/input/touchscreen ts_test
 ```
 
-![](/images/2021/10/screenTest2.png) ![](/images/2021/10/screenTest.png)
+![](/images/pidimmboot-naomi/screenTest2.png) ![](/images/pidimmboot-naomi/screenTest.png)
 <h3 id="logging-ram">Logging en Ram</h3>
 
 Pour éviter de nombreux Read/Write sur la carte SD, ce qui n'est pas bon pour sa durée de vie, il est préférable de mettre les logs dans la RAM.
@@ -499,15 +499,15 @@ Pour installer des roms sur votre SD, vous aurez besoin d'un OS linux pour pouvo
 
 Depuis un ordinateur windows dans le même réseau, vous pouvez transférer avec SSH à travers le réseau avec `winscp` grâce au protocole SFTP.
 
-![](/images/2021/10/winscp.png)
+![](/images/pidimmboot-naomi/winscp.png)
 
 Utilisez l'IP de raspberry pi `192.168.1.99` identifiant `pi` mot de passe  `raspberry`.
 
-![](/images/2021/10/winscp2.png)
+![](/images/pidimmboot-naomi/winscp2.png)
 
 Acceptez la connexion
 
-![](/images/2021/10/winscp3.png)
+![](/images/pidimmboot-naomi/winscp3.png)
 
 Maintenant vous pouvez transférer simplement vos roms dans le répertoire `/home/pi/pidimboot/roms`.
 <h3 id="lancement-auto">Lancement automatique de l'application Naomi Netboot au démarrage</h3>
@@ -580,7 +580,7 @@ Cette fonctionnalité a été développée pour les écrans tft Waveshare 3.5 re
 
 Selon le wiki Waveshare, pour permettre la gestion du rétro-éclairage, il faut souder une résistance 0R sur ce pad ou souder directement pour le connecter (voir ci-dessous).
 
-![](/images/2021/10/waveshareRevCSoldering.jpg)
+![](/images/pidimmboot-naomi/waveshareRevCSoldering.jpg)
 
 Ensuite il suffit de configurer la variable `timeout` dans le fichier `/opt/pidimboot/consts.py` en passant de :
 
@@ -614,9 +614,9 @@ Vous obtiendrez un écran noir après 1m30s d'inactivité.
 
 <h3 id="projet-fonctionnement">Projet en fonctionnement</h3>
 
-![](/images/2021/10/netboot2Gens.jpg) ![](/images/2021/10/netbootUploadBorderDown.jpg) ![](/images/2021/10/netbootUploadDOA3.jpg)
-![](/images/2021/10/netbootUploadDOA2.jpg) ![](/images/2021/10/netbootUploadDOA.jpg)
-![](/images/2021/10/netbootUploadMS6.jpg) ![](/images/2021/10/netbootUpload.jpg)
+![](/images/pidimmboot-naomi/netboot2Gens.jpg) ![](/images/pidimmboot-naomi/netbootUploadBorderDown.jpg) ![](/images/pidimmboot-naomi/netbootUploadDOA3.jpg)
+![](/images/pidimmboot-naomi/netbootUploadDOA2.jpg) ![](/images/pidimmboot-naomi/netbootUploadDOA.jpg)
+![](/images/pidimmboot-naomi/netbootUploadMS6.jpg) ![](/images/pidimmboot-naomi/netbootUpload.jpg)
 <h3 id="credits">Credits</h3>
 
 - Thanks ezechiel for his great job on pidimboot [https://gitlab.com/ezechiel/pidimboot](https://gitlab.com/ezechiel/pidimboot)

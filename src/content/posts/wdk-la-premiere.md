@@ -7,14 +7,14 @@ tags:
 authors:
   - BudDevil
 featured: false
-feature: /images/2021/01/img01-20.JPG
+feature: /images/wdk-la-premiere/img01-20.JPG
 excerpt: "WDK, la première : la borne surprise offerte à mon frère."
 visible: true
 license: false
 support: false
 watermark: false
 ---
-![](/images/2021/03/img01-21.JPG)
+![](/images/wdk-la-premiere/img01-21.JPG)
 
 ---
 
@@ -29,4 +29,4 @@ Maintenant la partie résinage! Ponçage! Peinturage! Roulage! J'en perds mon la
 Et enfin la partie PC!
 La voilà prête, budget tenu!
 
-![](/images/2021/01/img02-24.JPG) ![](/images/2021/01/img03-23.JPG) ![](/images/2021/01/img04-21.JPG)
+![](/images/wdk-la-premiere/img02-24.JPG) ![](/images/wdk-la-premiere/img03-23.JPG) ![](/images/wdk-la-premiere/img04-21.JPG)

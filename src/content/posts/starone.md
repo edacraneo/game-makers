@@ -8,14 +8,14 @@ authors:
   - BudDevil
   - Frakasss
 featured: false
-feature: /images/2021/01/mini01-9.JPG
+feature: /images/starone/mini01-9.JPG
 excerpt: "Mini bartop Star Wars autonome : Raspberry Pi 3, écran tactile 5 pouces et Recalbox."
 visible: true
 license: true
 support: true
 watermark: true
 ---
-![](/images/2021/03/img01-53.JPG)
+![](/images/starone/img01-53.JPG)
 
 ---
 
@@ -95,7 +95,7 @@ Du coup, quoi de plus logique que de nous lancer, à notre niveau, dans un nouve
 
 Les codes de l'Empire sont clairs: pas de fioritures, le design sera sobre et épuré. Deux couleurs représentatives, des formes simples et fonctionnelles, une sensation de robustesse et d'invulnérabilité.
 
-![](/images/2021/01/img02-12.JPG)
+![](/images/starone/img02-12.JPG)
 
 ---
 <h3 id="cahier-des-charges">Le cahier des charges</h3>
@@ -125,7 +125,7 @@ Afin d'être certain de ne pas manquer de place, j'ai commencé par simuler en 3
 
 Ensuite, à l'aide de photos du StarForce, j'ai modélisé les éléments à imprimer à l'imprimante 3D. Pour optimiser la qualité du rendu final, j'ai limité le nombre de pièces au stricte minimum.
 
-![](/images/2021/01/img03-11.JPG) ![](/images/2021/01/img04-9.JPG)
+![](/images/starone/img03-11.JPG) ![](/images/starone/img04-9.JPG)
 
 ---
 <h3 id="impression-3d">Impression 3D</h3>
@@ -138,8 +138,8 @@ Le fait de réduire le nombre de pièce implique que les différentes parties so
 
 Mais le rendu final sera à la fois plus solide et beaucoup plus beau!
 
-![](/images/2021/01/img05-9.JPG) ![](/images/2021/01/img06-9.JPG) ![](/images/2021/01/img07-9.JPG)
-![](/images/2021/01/img08-10.JPG) ![](/images/2021/01/img09-10.JPG) ![](/images/2021/01/img10-11.JPG)
+![](/images/starone/img05-9.JPG) ![](/images/starone/img06-9.JPG) ![](/images/starone/img07-9.JPG)
+![](/images/starone/img08-10.JPG) ![](/images/starone/img09-10.JPG) ![](/images/starone/img10-11.JPG)
 
 ---
 <h2 id="chap-2">2. Préparation &amp; Finitions</h2>
@@ -151,9 +151,9 @@ C'est donc parti pour une multitude d'heures de ponçage, de masticage, de véri
 
 <p><strong>- #Test 01 - Assemblage de toutes les pièces. - #Test 01 - OK</strong></p>
 
-![](/images/2021/01/img11-10.JPG) ![](/images/2021/01/img12-11.JPG) ![](/images/2021/01/img13-11.JPG)
-![](/images/2021/01/img14-10.JPG) ![](/images/2021/01/img15-10.JPG) ![](/images/2021/01/img16-10.JPG)
-![](/images/2021/01/img17-10.JPG) ![](/images/2021/01/img18-10.JPG) ![](/images/2021/01/img19-9.JPG)
+![](/images/starone/img11-10.JPG) ![](/images/starone/img12-11.JPG) ![](/images/starone/img13-11.JPG)
+![](/images/starone/img14-10.JPG) ![](/images/starone/img15-10.JPG) ![](/images/starone/img16-10.JPG)
+![](/images/starone/img17-10.JPG) ![](/images/starone/img18-10.JPG) ![](/images/starone/img19-9.JPG)
 
 ---
 <h3 id="coque-superieure">Coque supérieure</h3>
@@ -162,7 +162,7 @@ La coque supérieure sera la plus visible et la plus sollicitée par les manipul
 
 Pas moins de 15 couches de blanc satiné et 5 couches de vernis pour que j'estime le rendu parfait. Oui, je suis perfectionniste...
 
-![](/images/2021/01/img20-10.JPG) ![](/images/2021/01/img21-9.JPG) ![](/images/2021/01/img22-9.JPG)
+![](/images/starone/img20-10.JPG) ![](/images/starone/img21-9.JPG) ![](/images/starone/img22-9.JPG)
 
 ---
 <h3 id="bezel-ecran">Bezel et Ecran</h3>
@@ -172,9 +172,9 @@ Le Bezel est imprimé en deux parties : la partie visible en façade, et une sec
 Je clipse tout de suite le câble HDMI dans l'écran : il faut absolument effectuer cette étape avant de fixer le Bezel à la coque supérieure.
 Ces deux éléments s'emboîtent au dixième de millimètre près et seront fixés à la colle forte un peu plus tard.
 
-![](/images/2021/01/img23-8.JPG) ![](/images/2021/01/img24-9.JPG) ![](/images/2021/01/img25-9.JPG)
-![](/images/2021/01/img26-7.JPG) ![](/images/2021/01/img27-7.JPG) ![](/images/2021/01/img28-7.JPG)
-![](/images/2021/01/img29-7.JPG) ![](/images/2021/01/img30-8.JPG)
+![](/images/starone/img23-8.JPG) ![](/images/starone/img24-9.JPG) ![](/images/starone/img25-9.JPG)
+![](/images/starone/img26-7.JPG) ![](/images/starone/img27-7.JPG) ![](/images/starone/img28-7.JPG)
+![](/images/starone/img29-7.JPG) ![](/images/starone/img30-8.JPG)
 
 ---
 <h2 id="chap-3">3. Électronique, Batterie &amp; Câblage</h2>
@@ -190,8 +190,8 @@ Pour gérer l'audio, 3 soudures de 3 fils supplémentaires sur PP6 (ground), PP2
 
 A l'autre extrémité de ces 3 fils se trouve l'ampli PAM8403. Sur ce dernier, je soude l'alimentation (le + et le -) ainsi que les 4 sorties qui seront reliées aux Haut-parleurs.
 
-![](/images/2021/01/img31-8.JPG) ![](/images/2021/01/img32-8.JPG) ![](/images/2021/01/img33-7.JPG)
-![](/images/2021/01/img34-8.JPG) ![](/images/2021/01/img35-6.JPG) ![](/images/2021/01/img36-7.JPG)
+![](/images/starone/img31-8.JPG) ![](/images/starone/img32-8.JPG) ![](/images/starone/img33-7.JPG)
+![](/images/starone/img34-8.JPG) ![](/images/starone/img35-6.JPG) ![](/images/starone/img36-7.JPG)
 
 ---
 <h3 id="coque-inferieure">Coque inférieure</h3>
@@ -208,11 +208,11 @@ Tout se place comme je l'ai prévu.
 
 <p><strong>- #Test 02 - Test sur secteur : je branche l'écran qui ne nécessite pas d'alimentation particulière (tout passe par le câble HDMI) et j'allume le tout. - #Test 02 - OK</strong></p>
 
-![](/images/2021/01/img37-7.JPG) ![](/images/2021/01/img38-5.JPG) ![](/images/2021/01/img39-5.JPG)
-![](/images/2021/01/img40-5.JPG) ![](/images/2021/01/img41-5.JPG) ![](/images/2021/01/img42-6.JPG)
-![](/images/2021/01/img43-6.JPG) ![](/images/2021/01/img44-6.JPG) ![](/images/2021/01/img45-6.JPG)
+![](/images/starone/img37-7.JPG) ![](/images/starone/img38-5.JPG) ![](/images/starone/img39-5.JPG)
+![](/images/starone/img40-5.JPG) ![](/images/starone/img41-5.JPG) ![](/images/starone/img42-6.JPG)
+![](/images/starone/img43-6.JPG) ![](/images/starone/img44-6.JPG) ![](/images/starone/img45-6.JPG)
 
-![](/images/2021/01/img46-6.JPG)
+![](/images/starone/img46-6.JPG)
 
 ---
 <h3 id="boutons-joystick">Boutons et Joystick</h3>
@@ -223,7 +223,7 @@ Je procède au collage du Bezel dans la coque supérieure.
 
 Je mets en place boutons et Joystick.
 
-![](/images/2021/01/img47-6.JPG)
+![](/images/starone/img47-6.JPG)
 
 ---
 <h3 id="alimentation">Alimentation electrique</h3>
@@ -249,9 +249,9 @@ Les tests étant concluants, je fixe la carte de gestion d'énergie sur la coque
 
 Pour recharger ou pour jouer sur secteur, je préfère réaliser ma propre alimentation avec la Meanwell RS-25-5. Elle fournit 5A, ce qui est top pour faire fonctionner le bartop ET recharger la batterie en même temps.
 
-![](/images/2021/01/img48-5.JPG) ![](/images/2021/01/img49-5.JPG) ![](/images/2021/01/img50-5.JPG)
-![](/images/2021/01/img51-5.JPG) ![](/images/2021/01/img52-4.JPG) ![](/images/2021/01/img53-4.JPG)
-![](/images/2021/01/img54-3.JPG) ![](/images/2021/01/img55-4.JPG) ![](/images/2021/01/img56-4.JPG)
+![](/images/starone/img48-5.JPG) ![](/images/starone/img49-5.JPG) ![](/images/starone/img50-5.JPG)
+![](/images/starone/img51-5.JPG) ![](/images/starone/img52-4.JPG) ![](/images/starone/img53-4.JPG)
+![](/images/starone/img54-3.JPG) ![](/images/starone/img55-4.JPG) ![](/images/starone/img56-4.JPG)
 
 ---
 <h3 id="cablage">Câblage</h3>
@@ -263,13 +263,13 @@ Je relie l'interrupteur 3 positions à 2 ports USB de la carte de gestion de l'�
 Après ça je câble les boutons avec des connecteurs DUPONT qui iront se loger sur les ports GPIO du RaspberryPI3 suivant le schéma de cablage dispo sur le site Recalbox.
 Et pour avoir un câblage impeccable, je fixe les fils entre eux à l'aide de collier de serrage. La perfection réside dans les détails!
 
-![](/images/2021/01/img57-4.JPG) ![](/images/2021/01/img58-3.JPG) ![](/images/2021/01/img59-3.JPG)
-![](/images/2021/01/img60-3.JPG) ![](/images/2021/01/img61-3.JPG) ![](/images/2021/01/img62-3.JPG)
-![](/images/2021/01/img63-3.JPG) ![](/images/2021/01/img64-3.JPG) ![](/images/2021/01/img65-3.JPG)
+![](/images/starone/img57-4.JPG) ![](/images/starone/img58-3.JPG) ![](/images/starone/img59-3.JPG)
+![](/images/starone/img60-3.JPG) ![](/images/starone/img61-3.JPG) ![](/images/starone/img62-3.JPG)
+![](/images/starone/img63-3.JPG) ![](/images/starone/img64-3.JPG) ![](/images/starone/img65-3.JPG)
 
-![](/images/2021/01/img66-3.JPG) ![](/images/2021/01/img67-2.JPG) ![](/images/2021/01/img68-2.JPG)
-![](/images/2021/01/img69-2.JPG) ![](/images/2021/01/img70-2.JPG) ![](/images/2021/01/img71-2.JPG)
-![](/images/2021/01/img72-2.JPG) ![](/images/2021/01/img73-2.JPG)
+![](/images/starone/img66-3.JPG) ![](/images/starone/img67-2.JPG) ![](/images/starone/img68-2.JPG)
+![](/images/starone/img69-2.JPG) ![](/images/starone/img70-2.JPG) ![](/images/starone/img71-2.JPG)
+![](/images/starone/img72-2.JPG) ![](/images/starone/img73-2.JPG)
 
 ---
 <h3 id="support-batteries">Support batteries</h3>
@@ -279,8 +279,8 @@ Je passe les fils des accus dans le trou que j'ai prévu à cet effet, et je les
 
 Une fois les batteries en place, je referme le boitier pour les maintenir bien en place.
 
-![](/images/2021/01/img74-2.JPG) ![](/images/2021/01/img75-2.JPG)
-![](/images/2021/01/img76-2.JPG) ![](/images/2021/01/img77-2.JPG)
+![](/images/starone/img74-2.JPG) ![](/images/starone/img75-2.JPG)
+![](/images/starone/img76-2.JPG) ![](/images/starone/img77-2.JPG)
 
 ---
 <h2 id="chap-4">4. Audio, Tests finaux &amp; Bilan</h2>
@@ -290,7 +290,7 @@ Une fois les batteries en place, je referme le boitier pour les maintenir bien e
 J'ai prévu deux supports pour réhausser les hauts-parleurs pour qu'ils soient bien en face des sorties prévues sur la coque supérieure.
 Une fois ces supports fixés sur le capot du compartiment batteries, il suffit d'emboîter les haut-parleurs à leur place.
 
-![](/images/2021/01/img78-2.JPG) ![](/images/2021/01/img79-1.JPG) ![](/images/2021/01/img80-1.JPG)
+![](/images/starone/img78-2.JPG) ![](/images/starone/img79-1.JPG) ![](/images/starone/img80-1.JPG)
 
 ---
 <h3 id="derniers-tests">Derniers Tests</h3>
@@ -301,7 +301,7 @@ Je fixe enfin la coque supérieure et la coque inférieure à l'aide de vis 10x2
 
 Le StarOne est prêt!
 
-![](/images/2021/01/img81-1.JPG)
+![](/images/starone/img81-1.JPG)
 
 ---
 <h3 id="bilan">Bilan</h3>
@@ -312,9 +312,9 @@ Sa taille et son autonomie de 8h en font un bartop transportable partout! Le pan
 
 Nous allons maintenant présenter le résultat de notre travail à Dark Vador... Espérons qu'il soit clément... Que la Force soit avec nous!
 
-![](/images/2021/01/img82-1.JPG) ![](/images/2021/01/img83-1.JPG) ![](/images/2021/01/img84-1.JPG)
-![](/images/2021/01/img85-1.JPG) ![](/images/2021/01/img86-1.JPG) ![](/images/2021/01/img87-1.JPG)
-![](/images/2021/01/img88-1.JPG) ![](/images/2021/01/img89-1.JPG)
+![](/images/starone/img82-1.JPG) ![](/images/starone/img83-1.JPG) ![](/images/starone/img84-1.JPG)
+![](/images/starone/img85-1.JPG) ![](/images/starone/img86-1.JPG) ![](/images/starone/img87-1.JPG)
+![](/images/starone/img88-1.JPG) ![](/images/starone/img89-1.JPG)
 
 ---
 <h3 id="video">Vidéo!</h3>

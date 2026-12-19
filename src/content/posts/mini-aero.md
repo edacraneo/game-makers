@@ -7,7 +7,7 @@ tags:
 authors:
   - Frakasss
   - BudDevil
-feature: /images/2021/01/img01.JPG
+feature: /images/mini-aero/img01.JPG
 excerpt: Hommage à la mythique SEGA Aero City en version mini bartop.
 featured: false
 license: true
@@ -16,7 +16,7 @@ support: true
 visible: true
 ---
 
-![](/images/2021/03/img01-61.JPG)
+![](/images/mini-aero/img01-61.JPG)
 
 ***
 
@@ -98,7 +98,7 @@ Nous tenons à remercier **[Art'Cab](/partenaires#artcab)** pour nous avoir four
 
 Nous y avons mis tout notre cœur, notre but étant de la rendre la plus fidèle possible à l'originale.
 
-![](/images/2021/01/img02-1.JPG) ![](/images/2021/01/img03-1.JPG) ![](/images/2021/01/img04-1.JPG)
+![](/images/mini-aero/img02-1.JPG) ![](/images/mini-aero/img03-1.JPG) ![](/images/mini-aero/img04-1.JPG)
 
 ***
 
@@ -112,7 +112,7 @@ Il aura fallu beaucoup de ttemps pour l'impression, mais le résultat est plutô
 
 Il existe 2 versions du châssis : une version **séparée panel/châssis** (comme sur la Mini New Astro City, le panel est une pièce à part) et une version **intégrée** où le panel est directement intégré au châssis, imprimé en une seule pièce.
 
-![](/images/2021/01/img05-1.JPG) ![](/images/2021/01/img06-1.JPG) ![](/images/2021/01/img07-1.JPG)
+![](/images/mini-aero/img05-1.JPG) ![](/images/mini-aero/img06-1.JPG) ![](/images/mini-aero/img07-1.JPG)
 
 ***
 
@@ -122,7 +122,7 @@ Avant d'aller plus loin, je dois m'assurer que tout s'emboîte parfaitement, dé
 
 Pas de décalages disgracieux ou d'anomalies visibles.
 
-![](/images/2021/01/img08-1.JPG) ![](/images/2021/01/img09-1.JPG) ![](/images/2021/01/img10-1.JPG)
+![](/images/mini-aero/img08-1.JPG) ![](/images/mini-aero/img09-1.JPG) ![](/images/mini-aero/img10-1.JPG)
 
 ***
 
@@ -133,7 +133,7 @@ J'utilise de l'apprêt, de la peinture et du vernis en bombe de qualité.
 
 Attention à l'excédent de peinture qui risque d'empêcher certains emboîtements.
 
-![](/images/2021/01/img11-1.JPG) ![](/images/2021/01/img12-1.JPG)
+![](/images/mini-aero/img11-1.JPG) ![](/images/mini-aero/img12-1.JPG)
 
 ***
 
@@ -143,7 +143,7 @@ Attention à l'excédent de peinture qui risque d'empêcher certains emboîtemen
 
 Installer le raspberry Pi avec des vis sur le support dédié puis coller la tête (là où on insère la carte SD) de la rallonge SD (collez la dans le trou du support avec de la colle forte), fixer également le ventilateur au châssis.
 
-![](/images/2021/01/aero-img13.JPG) ![](/images/2021/01/aero-img14.JPG)
+![](/images/mini-aero/aero-img13.JPG) ![](/images/mini-aero/aero-img14.JPG)
 
 ***
 
@@ -165,7 +165,7 @@ Si vous en avez une Insérez là sur led pin GPIO du Raspberry Pi ! _on la voit 
 | **Boutons (Custom GPIO)** | A, B, X, Y, L, R, Start, Select | Pins libres au choix (ex. Pins 38, 40, 26, 32, 8, 36, 35, 37) | À définir dans `mk_arcade_customGPIO` |
 | **Masses communes** | GND Joystick & Boutons | Pin 9, 14, 20, 25, 30, 34 ou 39 | Ground |
 
-![](/images/2021/01/aero-img15.JPG) ![](/images/2021/01/aero-img16.JPG) ![](/images/2021/01/aero-img17.JPG) ![](/images/2021/01/aero-img18.JPG) ![](/images/2021/01/aero-img19.JPG)
+![](/images/mini-aero/aero-img15.JPG) ![](/images/mini-aero/aero-img16.JPG) ![](/images/mini-aero/aero-img17.JPG) ![](/images/mini-aero/aero-img18.JPG) ![](/images/mini-aero/aero-img19.JPG)
 
 ***
 
@@ -173,7 +173,7 @@ Si vous en avez une Insérez là sur led pin GPIO du Raspberry Pi ! _on la voit 
 
 Préparer le câblage du PAM 8403 en soudant des fils (avec un code couleur facilement repérable) directement sur la PCB, une fois les fils soudés, placer le dans le logement (trou) prévu dans la borne puis le fixer ensuite à la structure avec l'écrou fourni. Les fils que nous venons de souder seront reliés dans les prochaines étapes à l'alimentation, à la prise casque et enfin aux haut parleurs.
 
-![](/images/2021/01/aero-img20.JPG) ![](/images/2021/01/aero-img21.JPG) ![](/images/2021/01/aero-img22.JPG) ![](/images/2021/01/aero-img23.JPG) ![](/images/2021/01/aero-img24.JPG)
+![](/images/mini-aero/aero-img20.JPG) ![](/images/mini-aero/aero-img21.JPG) ![](/images/mini-aero/aero-img22.JPG) ![](/images/mini-aero/aero-img23.JPG) ![](/images/mini-aero/aero-img24.JPG)
 
 ***
 
@@ -187,7 +187,7 @@ Préparer le câblage du PAM 8403 en soudant des fils (avec un code couleur faci
 
 **Fixation du connecteur :** mettez de la colle à l'intérieur du trou de la face avant de la borne, puis insérez le pas de vis du connecteur jack dans ce trou — la colle le verrouille fermement en place.
 
-![](/images/2021/01/aero-img25.JPG) ![](/images/2021/01/aero-img26.JPG) ![](/images/2021/01/aero-img27.JPG) ![](/images/2021/01/aero-img28.JPG) ![](/images/2021/01/aero-img29.JPG)
+![](/images/mini-aero/aero-img25.JPG) ![](/images/mini-aero/aero-img26.JPG) ![](/images/mini-aero/aero-img27.JPG) ![](/images/mini-aero/aero-img28.JPG) ![](/images/mini-aero/aero-img29.JPG)
 
 ***
 
@@ -199,7 +199,7 @@ Il est relié aux pins 2 (5v), 6 (ground), 3 (SDA), 5 (SCL) mais grâce à la BA
 Pour fixer celui-ci à la pièce imprimée : 2 vis 2X6mm.  
 Nous avons déjà réalisé cette étape sur notre [mini Vewlix 2.0](/projets/mini-vewlix-v2-0/).
 
-![](/images/2021/01/aero-img30.JPG)
+![](/images/mini-aero/aero-img30.JPG)
 
 ***
 
@@ -213,7 +213,7 @@ _NB : l'appellation « carte vidéo » désigne la carte contrôleur fournie ave
 
 \- Brancher les fils (+ en rouge, - en noir) sur l'alimentation dans les **borniers 12V**.
 
-![](/images/2021/01/aero-img31.JPG)
+![](/images/mini-aero/aero-img31.JPG)
 
 ***
 
@@ -250,7 +250,7 @@ Voici le post en question — mk_arcade_customGPIO : [>>>>>>ici<<<<<<](https://w
 Commander sur le net une plaque de plexi fumée sur mesure — **235 × 209 mm, épaisseur 3 mm** — elle cachera l'écran principal ainsi que le mini LCD.  
 Les couleurs sont atténuées légèrement, ce qui donne un petit effet visuel sympa et un super look à la borne !
 
-![](/images/2021/01/aero-img32.JPG) ![](/images/2021/01/aero-img33.JPG)
+![](/images/mini-aero/aero-img32.JPG) ![](/images/mini-aero/aero-img33.JPG)
 
 ***
 
@@ -262,11 +262,11 @@ Placez les différents boutons sur le panel (type arcades, boutons métalliques 
 Réalisez le câblage des différents boutons : "arcade" c'est simple, il suffit de brancher les cosses dessus, "start" et "select" (bouton métalliques) c'est la même chose + et -.
 
 **Préparation du câblage du bouton Power lumineux sur le panel (4 broches) :** Ce bouton permet d'alimenter le Raspberry pi et possède un jolie LED Bleue. **A cette étape du montage, l'alimentation n'est pas encore fixée à l'intérieur de la borne**, il faut donc simplement préparer le câblage de ce bouton en soudant/vissant 4 fils dessus : 2 fils rouges  (+ 5v de la LED et le +5V sur le bornier(`NO`)) et 2 fils noirs pour les Ground (- de la LED et le (`COM )`).
- ![](/images/2021/01/aero-img35.JPG) ![](/images/2021/01/aero-img36.JPG) ![](/images/2021/01/aero-img37.JPG) ![](/images/2021/01/aero-img38.JPG) 
+ ![](/images/mini-aero/aero-img35.JPG) ![](/images/mini-aero/aero-img36.JPG) ![](/images/mini-aero/aero-img37.JPG) ![](/images/mini-aero/aero-img38.JPG) 
 
-![](/images/2021/01/aero-img42.JPG)
+![](/images/mini-aero/aero-img42.JPG)
 
-![](/images/2021/01/aero-img39.JPG)
+![](/images/mini-aero/aero-img39.JPG)
 
 ***
 
@@ -310,9 +310,9 @@ Réalisez le câblage des différents boutons : "arcade" c'est simple, il suffit
 
 - **Fixation de l'alimentation :** Si le test est concluant, débrancher l'alimentation, fixez celle-ci sur son support en forme de "T" (pièce bleue visible sur la photo ci-dessous) avec 3 vis M3×6 mm (ou M2,5×6 mm selon le filetage de votre modèle d'alimentation arcade) puis insérer l'ensemble dans son logement. Fixer le support "T" à l'intérieur de la borne avec 4 vis.
 
-![](/images/2021/01/aero-img50.JPG "support \"T\"")
+![](/images/mini-aero/aero-img50.JPG "support \"T\"")
 
-![](/images/2021/01/aero-img51.JPG)
+![](/images/mini-aero/aero-img51.JPG)
 
 **Haut-parleurs :** Assembler les pièces du support HP, fixer les deux haut-parleurs dessous, souder les 4 fils venant de l'ampli PAM 8403, puis coller le support HP sur les 2 points de fixation prévus.
 
@@ -320,15 +320,15 @@ Réalisez le câblage des différents boutons : "arcade" c'est simple, il suffit
     - Coller les aimants néodyme dans les emplacements prévus sur le carter arrière et sur le corps de la borne.
     - Coller le marquee (avec son sticker posé au préalable) sur le header de la borne.
 
-![](/images/2021/01/aero-img40.JPG) ![](/images/2021/01/aero-img41.JPG)
+![](/images/mini-aero/aero-img40.JPG) ![](/images/mini-aero/aero-img41.JPG)
 
-![](/images/2021/01/aero-img43.JPG) ![](/images/2021/01/aero-img44.JPG) ![](/images/2021/01/aero-img45.JPG) ![](/images/2021/01/aero-img46.JPG) ![](/images/2021/01/aero-img47.JPG)
+![](/images/mini-aero/aero-img43.JPG) ![](/images/mini-aero/aero-img44.JPG) ![](/images/mini-aero/aero-img45.JPG) ![](/images/mini-aero/aero-img46.JPG) ![](/images/mini-aero/aero-img47.JPG)
 
-![](/images/2021/01/aero-img48.JPG) ![](/images/2021/01/aero-img49.JPG)
+![](/images/mini-aero/aero-img48.JPG) ![](/images/mini-aero/aero-img49.JPG)
 
-  ![](/images/2021/01/aero-img52.JPG)
+  ![](/images/mini-aero/aero-img52.JPG)
 
-![](/images/2021/01/aero-img53.JPG)
+![](/images/mini-aero/aero-img53.JPG)
 
 ***
 
@@ -336,18 +336,18 @@ Réalisez le câblage des différents boutons : "arcade" c'est simple, il suffit
 
 Je crois que c'est un de nos plus beaux projets !
 
-![](/images/2021/01/aero-img54.JPG) ![](/images/2021/01/aero-img55.JPG) ![](/images/2021/01/aero-img56.JPG) ![](/images/2021/01/aero-img57.JPG) ![](/images/2021/01/aero-img58.JPG) ![](/images/2021/01/aero-img59.JPG)
+![](/images/mini-aero/aero-img54.JPG) ![](/images/mini-aero/aero-img55.JPG) ![](/images/mini-aero/aero-img56.JPG) ![](/images/mini-aero/aero-img57.JPG) ![](/images/mini-aero/aero-img58.JPG) ![](/images/mini-aero/aero-img59.JPG)
 
-![](/images/2021/01/aero-img60.JPG)
+![](/images/mini-aero/aero-img60.JPG)
 
-![](/images/2021/01/aero-img61.JPG) ![](/images/2021/01/aero-img62.JPG)
+![](/images/mini-aero/aero-img61.JPG) ![](/images/mini-aero/aero-img62.JPG)
 
-![](/images/2021/01/aero-img63.JPG)
+![](/images/mini-aero/aero-img63.JPG)
 
-![](/images/2021/01/aero-img64.JPG)
+![](/images/mini-aero/aero-img64.JPG)
 
-![](/images/2021/01/aero-img65.JPG) ![](/images/2021/01/aero-img66.JPG) ![](/images/2021/01/aero-img67.JPG) ![](/images/2021/01/aero-img68.JPG) ![](/images/2021/01/aero-img69.JPG) ![](/images/2021/01/aero-img70.JPG)
+![](/images/mini-aero/aero-img65.JPG) ![](/images/mini-aero/aero-img66.JPG) ![](/images/mini-aero/aero-img67.JPG) ![](/images/mini-aero/aero-img68.JPG) ![](/images/mini-aero/aero-img69.JPG) ![](/images/mini-aero/aero-img70.JPG)
 
-![](/images/2021/01/aero-img71.JPG) ![](/images/2021/01/aero-img72.JPG) ![](/images/2021/01/aero-img73.JPG) ![](/images/2021/01/aero-img74.JPG)
+![](/images/mini-aero/aero-img71.JPG) ![](/images/mini-aero/aero-img72.JPG) ![](/images/mini-aero/aero-img73.JPG) ![](/images/mini-aero/aero-img74.JPG)
 
-![](/images/2021/01/aero-img75.JPG) ![](/images/2021/01/aero-img76.JPG) ![](/images/2021/01/aero-img77.JPG) ![](/images/2021/01/aero-img78.JPG)
+![](/images/mini-aero/aero-img75.JPG) ![](/images/mini-aero/aero-img76.JPG) ![](/images/mini-aero/aero-img77.JPG) ![](/images/mini-aero/aero-img78.JPG)

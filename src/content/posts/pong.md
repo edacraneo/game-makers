@@ -8,7 +8,7 @@ authors:
   - BudDevil
   - Frakasss
 featured: false
-feature: /images/2021/01/pong-atari-resultat.jpg
+feature: /images/pong/pong-atari-resultat.jpg
 excerpt: "Notre PONG : électronique, impression 3D et code réunis en hommage au premier jeu vidéo."
 visible: true
 license: true
@@ -55,7 +55,7 @@ Il est donc temps de rendre un hommage à la première console sur laquelle j'ai
 
 Il ne me reste plus qu'à créer un boîtier pour faire revivre ce jeu légendaire! Les puristes diront: "C'est pas l'vrai PONG !" Ils auront raison mais encore une fois mon but est de rendre hommage à la console.
 
-![](/images/2021/01/img02-10.JPG)
+![](/images/pong/img02-10.JPG)
 
 ---
 
@@ -84,7 +84,7 @@ Il ne me reste plus qu'à créer un boîtier pour faire revivre ce jeu légendai
 Je veux reprendre la forme de la console d'origine et la rendre plus moderne sans trop la dénigrer. Elle doit être au goût du jour mais rétro.
 Mon choix se porte sur le noir, le blanc et le bois que la marque ATAR.. a su si bien par la suite intégrer à ses consoles.
 
-![](/images/2021/01/pong-new-1.jpg) ![](/images/2021/01/img04-7.JPG)
+![](/images/pong/pong-new-1.jpg) ![](/images/pong/img04-7.JPG)
 
 ---
 <h3 id="cahier-des-charges">Le cahier des charges</h3>
@@ -107,7 +107,7 @@ Longueur: 115 mm
 
 <p><strong><em>Elements de la structure :</em></strong></p>
 
-![](/images/2021/01/pong-new-7.jpg)
+![](/images/pong/pong-new-7.jpg)
 
 ---
 <h3 id="structure-detail">La structure dans le détail</h3>
@@ -116,7 +116,7 @@ Il aura fallu réaliser bon nombre de pièces pour avoir des finitions parfaites
 
 J’ai donc divisé la console en plusieurs parties :
 
-![](/images/2021/01/img06-7.JPG)
+![](/images/pong/img06-7.JPG)
 
 ---
 <h2 id="chap-2">2. Kit Velleman, Coques &amp; Alimentation</h2>
@@ -125,15 +125,15 @@ J’ai donc divisé la console en plusieurs parties :
 
 Je commence par monter les composants du [kit VELLEMAN MK 191](https://www.velleman.eu/products/view/?country=fr&lang=fr&id=408380) (acheté sur la toile pour environ 30 euros) et réalise les soudures, rien de bien difficile. ce kit DIY est livré avec un mode d'emploi, il suffit de le suivre tout simplement et souder les composants avec de l'étain..
 
-![](/images/2021/01/img07-6.JPG)
+![](/images/pong/img07-6.JPG)
 
 Je m'occupe ensuite de l'impression des manettes : la partie supérieure et le socle.
 J'enchaine ensuite avec le boîtier supérieur qui sera le "haut" de la console.
 J'en profite ensuite pour incruster les Leds que je fixe avec de la colle chaude. Les Leds en façade servent à montrer le niveau de la batterie:
 Rouge qui clignotte = Niveau batterie faible, Verte = batterie rechargée. La led qui se trouve sur la partie supérieure de la coque s'allume lorsque la console est sous tension.
 
-![](/images/2021/01/img08-7.JPG) ![](/images/2021/01/img09-7.JPG) ![](/images/2021/01/img10-7.JPG)
-![](/images/2021/01/img11-7.JPG) ![](/images/2021/01/img12-7.JPG) ![](/images/2021/01/img13-7.JPG)
+![](/images/pong/img08-7.JPG) ![](/images/pong/img09-7.JPG) ![](/images/pong/img10-7.JPG)
+![](/images/pong/img11-7.JPG) ![](/images/pong/img12-7.JPG) ![](/images/pong/img13-7.JPG)
 
 <h3 id="coque-inferieure">Coque inférieure et électronique d'alimentation</h3>
 
@@ -141,7 +141,7 @@ Je m'attaque ensuite à la coque inférieure et à la pièce qui servira de supp
 Les deux pièces se fixent avec des vis 6X2mm, je mets en place l'interrupteur général (ON/OFF) pour voir s'il rentre bien.
 J'imprime aussi les serre-câble des manettes.
 
-![](/images/2021/01/img14-6.JPG) ![](/images/2021/01/img15-6.JPG) ![](/images/2021/01/img16-6.JPG)
+![](/images/pong/img14-6.JPG) ![](/images/pong/img15-6.JPG) ![](/images/pong/img16-6.JPG)
 
 Je continue ensuite avec la PCB du Kit, je soude 2 fils partants des slots + et - qui sont dédiés à la Led de fonctionnement de la carte et les relie à la Led rouge du boîtier supérieur.
 Je m'occupe ensuite du POWERBOOST, je souhaite supprimer les Leds indicatrices de 'charge' et 'décharge' de la carte et déporter celles-ci sur la façade où j'ai déjà placé mes Leds.
@@ -151,13 +151,13 @@ Je m'occupe ensuite du régulateur de tension, je le branche sur mon Powerboost 
 Les branchements sont faits, je peux glisser les fils dans les trous et mettre la PCB dans sa boite.
 Je passe les fils 'mamba' destinés aux manettes dans le boîtier et soude les fils sur la PCB à l'emplacement prévu.
 
-![](/images/2021/01/img17-6.JPG) ![](/images/2021/01/img18-7.JPG) ![](/images/2021/01/img19-6.JPG)
-![](/images/2021/01/img20-7.JPG) ![](/images/2021/01/img21-6.JPG) ![](/images/2021/01/img22-6.JPG)
-![](/images/2021/01/img23-5.JPG) ![](/images/2021/01/img24-6.JPG)
+![](/images/pong/img17-6.JPG) ![](/images/pong/img18-7.JPG) ![](/images/pong/img19-6.JPG)
+![](/images/pong/img20-7.JPG) ![](/images/pong/img21-6.JPG) ![](/images/pong/img22-6.JPG)
+![](/images/pong/img23-5.JPG) ![](/images/pong/img24-6.JPG)
 
 En résumé, voici le schéma global du câblage de la console (alimentation Li-Ion 3,7V et connexions du kit Velleman MK191) :
 
-![](/images/2021/01/pong-schema-cablage.jpg)
+![](/images/pong/pong-schema-cablage.jpg)
 
 <h2 id="chap-3">3. Manettes &amp; Assemblage final</h2>
 
@@ -169,9 +169,9 @@ On met en place le micro switch, le bouton dans le boîtier et on referme le tou
 On enfonce le bouton rond dédié au potentiomètre et le tour est joué.
 Pour que les manettes ne bougent pas lorsqu'elles sont placées sur le socle de la console j'y ai fixé des aimants, même chose derrière les manettes. (Veillez à bien vérifier le sens des pôles de vos aimants avant de les coller afin qu'ils s'attirent !) On les pose et ça ne bouge plus, quel inventeur je suis ! C'est bon, ne rigolez-pas !
 
-![](/images/2021/01/img25-6.JPG) ![](/images/2021/01/img26-5.JPG) ![](/images/2021/01/img27-5.JPG)
-![](/images/2021/01/img28-5.JPG) ![](/images/2021/01/img29-5.JPG) ![](/images/2021/01/img30-5.JPG)
-![](/images/2021/01/img31-5.JPG) ![](/images/2021/01/img32-5.JPG) ![](/images/2021/01/img33-4.JPG)
+![](/images/pong/img25-6.JPG) ![](/images/pong/img26-5.JPG) ![](/images/pong/img27-5.JPG)
+![](/images/pong/img28-5.JPG) ![](/images/pong/img29-5.JPG) ![](/images/pong/img30-5.JPG)
+![](/images/pong/img31-5.JPG) ![](/images/pong/img32-5.JPG) ![](/images/pong/img33-4.JPG)
 
 <h3 id="socle-assemblage">Socle batterie et assemblage final</h3>
 
@@ -181,14 +181,14 @@ Je passe ensuite au socle de la console, je place les différents éléments des
 \- Régulateur de tension
 Je les fixe soigneusement, je souhaite pouvoir me passer des piles et jouer sur batterie/secteur. j'ai fait quelques tests théoriques sur l'autonomie, d'après mes calculs on arrive à + de 20 jours non stop.....WTF ?!
 
-![](/images/2021/01/img34-5.JPG)
+![](/images/pong/img34-5.JPG)
 
 J'assemble maintenant le partie supérieure de la console avec la partie inférieure, j'ai placé mon bouton 'Selection' et mon bouton rond pour le 'contraste'. j'ai lancé pendant ce temps l'impression du Socle de la console. J'assemble ensuite le socle et le boîtier complet. Je place mes aimants 10x2mm dans les orifices afin de maintenir les manettes en place lorsque je veux les ranger.
 J'imprime en "bois" les logos qui iront sur le capot de la console et les manettes.
 J'utilise des vis de 6X2mm et 10x2mm
 Il ne reste plus qu'à brancher les connecteurs du support batterie/secteur au socle de la console et de fixer l'ensemble.
 
-![](/images/2021/01/img35-3.JPG) ![](/images/2021/01/img36-4.JPG) ![](/images/2021/01/img37-4.JPG)
+![](/images/pong/img35-3.JPG) ![](/images/pong/img36-4.JPG) ![](/images/pong/img37-4.JPG)
 
 ---
 
@@ -198,11 +198,11 @@ Il ne reste plus qu'à brancher les connecteurs du support batterie/secteur au s
 
 Je pense avoir réussi mon pari.. je trouve l'ensemble parfaitement harmonieux et fonctionel. L'alliage du bois, du noir et du blanc font un mélange plutôt sympathique.
 
-![](/images/2021/01/pong-atari-resultat.jpg)
+![](/images/pong/pong-atari-resultat.jpg)
 
-![](/images/2021/01/img39-3.JPG) ![](/images/2021/01/pong-new-2.jpg) ![](/images/2021/01/pong-new-3.jpg)
-![](/images/2021/01/pong-new-4.jpg) ![](/images/2021/01/pong-new-5.jpg) ![](/images/2021/01/pong-new-6.jpg)
-![](/images/2021/01/pong-new-8.jpg) ![](/images/2021/01/pong-new-9.jpg)
+![](/images/pong/img39-3.JPG) ![](/images/pong/pong-new-2.jpg) ![](/images/pong/pong-new-3.jpg)
+![](/images/pong/pong-new-4.jpg) ![](/images/pong/pong-new-5.jpg) ![](/images/pong/pong-new-6.jpg)
+![](/images/pong/pong-new-8.jpg) ![](/images/pong/pong-new-9.jpg)
 
 ---
 <h3 id="video">La vidéo</h3>

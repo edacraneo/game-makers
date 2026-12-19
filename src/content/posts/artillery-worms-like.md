@@ -7,14 +7,14 @@ tags:
 authors:
   - Frakasss
 featured: false
-feature: /images/2021/01/img01-33.JPG
+feature: /images/artillery-worms-like/img01-33.JPG
 excerpt: "Un jeu d'artillerie au tour par tour façon Worms, pour s'affronter entre potes."
 visible: true
 license: false
 support: false
 watermark: true
 ---
-![](/images/2021/03/img01-34.JPG)
+![](/images/artillery-worms-like/img01-34.JPG)
 
 ---
 
@@ -40,9 +40,9 @@ Avant de commencer une partie, il est possible de la paramétrer dans le menu 'S
 \- **NbCPU** : nombre d'équipes dirigées par la console (au moins une équipe doit être dirigée par un humain)
 \- **Gravity** : influence la trajectoire des projectiles
 
-![](/images/2021/01/img02-31.JPG)
+![](/images/artillery-worms-like/img02-31.JPG)
 
-![](/images/2021/01/img03-30.JPG)
+![](/images/artillery-worms-like/img03-30.JPG)
 
 ---
 
@@ -56,17 +56,17 @@ Une fois le développement des fonctions de jeu terminé (déplacement, tir, IA,
 
 C'est ainsi que l'on peut choisir parmi 26 cartes destructibles à souhait!
 
-![](/images/2021/01/img04-27.JPG) ![](/images/2021/01/img05-23.JPG) ![](/images/2021/01/img06-22.JPG)
-![](/images/2021/01/img07-22.JPG) ![](/images/2021/01/img08-21.JPG) ![](/images/2021/01/img09-22.JPG)
-![](/images/2021/01/img10-21.JPG) ![](/images/2021/01/img11-18.JPG)
+![](/images/artillery-worms-like/img04-27.JPG) ![](/images/artillery-worms-like/img05-23.JPG) ![](/images/artillery-worms-like/img06-22.JPG)
+![](/images/artillery-worms-like/img07-22.JPG) ![](/images/artillery-worms-like/img08-21.JPG) ![](/images/artillery-worms-like/img09-22.JPG)
+![](/images/artillery-worms-like/img10-21.JPG) ![](/images/artillery-worms-like/img11-18.JPG)
 
-![](/images/2021/01/img12-19.JPG) ![](/images/2021/01/img13-19.JPG) ![](/images/2021/01/img14-16.JPG)
-![](/images/2021/01/img15-16.JPG) ![](/images/2021/01/img16-16.JPG) ![](/images/2021/01/img17-16.JPG)
-![](/images/2021/01/img18-16.JPG) ![](/images/2021/01/img19-15.JPG) ![](/images/2021/01/img29-13.JPG)
+![](/images/artillery-worms-like/img12-19.JPG) ![](/images/artillery-worms-like/img13-19.JPG) ![](/images/artillery-worms-like/img14-16.JPG)
+![](/images/artillery-worms-like/img15-16.JPG) ![](/images/artillery-worms-like/img16-16.JPG) ![](/images/artillery-worms-like/img17-16.JPG)
+![](/images/artillery-worms-like/img18-16.JPG) ![](/images/artillery-worms-like/img19-15.JPG) ![](/images/artillery-worms-like/img29-13.JPG)
 
-![](/images/2021/01/img20-16.JPG) ![](/images/2021/01/img21-15.JPG) ![](/images/2021/01/img22-15.JPG)
-![](/images/2021/01/img23-13.JPG) ![](/images/2021/01/img24-14.JPG) ![](/images/2021/01/img25-14.JPG)
-![](/images/2021/01/img26-12.JPG) ![](/images/2021/01/img27-12.JPG) ![](/images/2021/01/img28-12.JPG)
+![](/images/artillery-worms-like/img20-16.JPG) ![](/images/artillery-worms-like/img21-15.JPG) ![](/images/artillery-worms-like/img22-15.JPG)
+![](/images/artillery-worms-like/img23-13.JPG) ![](/images/artillery-worms-like/img24-14.JPG) ![](/images/artillery-worms-like/img25-14.JPG)
+![](/images/artillery-worms-like/img26-12.JPG) ![](/images/artillery-worms-like/img27-12.JPG) ![](/images/artillery-worms-like/img28-12.JPG)
 
 ---
 
@@ -74,11 +74,11 @@ C'est ainsi que l'on peut choisir parmi 26 cartes destructibles à souhait!
 
 ### Les Contrôles
 
-![](/images/2021/01/img33-14.JPG) ![](/images/2021/01/img32-14.JPG)
+![](/images/artillery-worms-like/img33-14.JPG) ![](/images/artillery-worms-like/img32-14.JPG)
 
 ---
 
 Voici quelques conseils en image pour bien commencer :
 
-![](/images/2021/01/img30-14.JPG) ![](/images/2021/01/img31-14.JPG)
+![](/images/artillery-worms-like/img30-14.JPG) ![](/images/artillery-worms-like/img31-14.JPG)
 

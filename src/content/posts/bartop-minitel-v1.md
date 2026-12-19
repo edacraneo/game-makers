@@ -8,14 +8,14 @@ authors:
   - BudDevil
   - Frakasss
 featured: false
-feature: /images/2021/01/img34-4-1.JPG
+feature: /images/bartop-minitel-v1/img34-4-1.JPG
 excerpt: "Un Minitel détourné en borne d'arcade : écran N&B d'origine, Recalbox et Sanwa."
 visible: true
 license: true
 support: true
 watermark: true
 ---
-![](/images/2021/03/img01-63-1.JPG)
+![](/images/bartop-minitel-v1/img01-63-1.JPG)
 
 ---
 
@@ -109,16 +109,16 @@ J'ai commandé des interrupteurs quasi identiques à ceux d'origine afin de pouv
 
 > **⚠ Attention au 220V : ne reliez jamais le câble secteur pendant le câblage de l'interrupteur ON/OFF et des alimentations 5V.**
 
-![](/images/2021/01/img02-9.JPG) ![](/images/2021/01/img03-7.JPG)
-![](/images/2021/01/img04-6.JPG) ![](/images/2021/01/img05-6.JPG)
+![](/images/bartop-minitel-v1/img02-9.JPG) ![](/images/bartop-minitel-v1/img03-7.JPG)
+![](/images/bartop-minitel-v1/img04-6.JPG) ![](/images/bartop-minitel-v1/img05-6.JPG)
 
 ---
 <h3 id="systeme">Le Système</h3>
 
 Le PI3 est parfaitement fixé sur son socle, on aperçoit bien les passages de fils, et les grilles d'aération qui permettront une circulation de l'air de part en part de la structure.
 
-![](/images/2021/01/img06-6.JPG) ![](/images/2021/01/img07-5.JPG)
-![](/images/2021/01/img08-6.JPG) ![](/images/2021/01/img09-6.JPG)
+![](/images/bartop-minitel-v1/img06-6.JPG) ![](/images/bartop-minitel-v1/img07-5.JPG)
+![](/images/bartop-minitel-v1/img08-6.JPG) ![](/images/bartop-minitel-v1/img09-6.JPG)
 
 ---
 <h3 id="support-hp-son">Le support des Haut-parleurs et le son</h3>
@@ -128,8 +128,8 @@ Le trou au milieu permet de passer son tournevis et de laisser passer l'air. Pra
 
 Pour la gestion du volume, je voulais réutiliser la molette présente sur la carcasse originale. Endommagée et inutilisable en l'état, je décide d'en réimprimer une avec l'imprimante 3D.
 
-![](/images/2021/01/img10-6.JPG) ![](/images/2021/01/img11-6.JPG) ![](/images/2021/01/img12-6.JPG)
-![](/images/2021/01/img13-6.JPG) ![](/images/2021/01/img14-5.JPG)
+![](/images/bartop-minitel-v1/img10-6.JPG) ![](/images/bartop-minitel-v1/img11-6.JPG) ![](/images/bartop-minitel-v1/img12-6.JPG)
+![](/images/bartop-minitel-v1/img13-6.JPG) ![](/images/bartop-minitel-v1/img14-5.JPG)
 
 ---
 <h2 id="chap-2">2. Panel &amp; Bezel</h2>
@@ -142,8 +142,8 @@ Après réflexion, je décide de boucher les 2 trous 'hotkey' en façade: je les
 J'aime bien voir au fur et à mesure comment ça va rendre, alors je mets tout en place. Dans la plupart des projets que j'ai pu voir, le panel est fixé sur la partie basse de la coque. Moi, je choisis délibérément de fixer le panel sur la partie supérieure du minitel, pour avoir une surface plane et uniforme et du coup un aspect général du minitel encore amélioré! 
 Le câblage du joystick et des boutons sera réalisé avec des connecteurs AMP : si je dois séparer les deux parties pour une raison ou une autre, ça sera facile. Pensez également à activer les contrôles GPIO dans le fichier `recalbox.conf` (`controllers.gpio.enabled=1`).
 
-![](/images/2021/01/img15-5.JPG) ![](/images/2021/01/img16-5.JPG)
-![](/images/2021/01/img17-5.JPG) ![](/images/2021/01/img18-6.JPG)
+![](/images/bartop-minitel-v1/img15-5.JPG) ![](/images/bartop-minitel-v1/img16-5.JPG)
+![](/images/bartop-minitel-v1/img17-5.JPG) ![](/images/bartop-minitel-v1/img18-6.JPG)
 
 ---
 <h3 id="bezel">Le bezel</h3>
@@ -153,7 +153,7 @@ Même principe, j'ai récupéré le Bezel créé par [Glook](https://forum.recal
 
 Je teste la mise en place sur le minitel, et tout est parfait !
 
-![](/images/2021/01/img19-5.JPG) ![](/images/2021/01/img20-6.JPG)
+![](/images/bartop-minitel-v1/img19-5.JPG) ![](/images/bartop-minitel-v1/img20-6.JPG)
 
 ---
 <h2 id="chap-3">3. Carrosserie, Écran &amp; Finitions</h2>
@@ -167,19 +167,19 @@ A l'arrière, j'adapte la plaque pour recevoir la prise d'alimentation et le con
 
 Un petit nettoyage, une photo en vitesse, et les voila partis chez le carrossier!
 
-![](/images/2021/01/img21-5.JPG) ![](/images/2021/01/img22-5.JPG)
-![](/images/2021/01/img23-4.JPG) ![](/images/2021/01/img24-5.JPG)
+![](/images/bartop-minitel-v1/img21-5.JPG) ![](/images/bartop-minitel-v1/img22-5.JPG)
+![](/images/bartop-minitel-v1/img23-4.JPG) ![](/images/bartop-minitel-v1/img24-5.JPG)
 
 ---
 <h3 id="ecran-finitions">L'écran et les finitions</h3>
 
 Les écrans, les splitter HDMI et la carte du TFT ont mis pas mal de temps à arriver, mettant par la même occasion ma patience à rude épreuve! Dès leur arrivée, je les ai tous mis à leur place, complétant parfaitement le puzzle!
 
-![](/images/2021/01/img25-5.JPG) ![](/images/2021/01/img26-4.JPG) ![](/images/2021/01/img27-4.JPG)
-![](/images/2021/01/img28-4.JPG) ![](/images/2021/01/img29-4.JPG) ![](/images/2021/01/img30-4.JPG)
-![](/images/2021/01/img31-4.JPG) ![](/images/2021/01/img32-4.JPG) ![](/images/2021/01/img33-3.JPG)
+![](/images/bartop-minitel-v1/img25-5.JPG) ![](/images/bartop-minitel-v1/img26-4.JPG) ![](/images/bartop-minitel-v1/img27-4.JPG)
+![](/images/bartop-minitel-v1/img28-4.JPG) ![](/images/bartop-minitel-v1/img29-4.JPG) ![](/images/bartop-minitel-v1/img30-4.JPG)
+![](/images/bartop-minitel-v1/img31-4.JPG) ![](/images/bartop-minitel-v1/img32-4.JPG) ![](/images/bartop-minitel-v1/img33-3.JPG)
 
-![](/images/2021/01/img34-4.JPG)
+![](/images/bartop-minitel-v1/img34-4.JPG)
 
 ---
 <h2 id="chap-4">4. Vidéos</h2>

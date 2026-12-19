@@ -7,7 +7,7 @@ tags:
 authors:
   - BudDevil
 featured: false
-feature: /images/2021/01/IMG_20201023_173712.jpg
+feature: /images/kit-outrun/IMG_20201023_173712.jpg
 excerpt: "Le kit de fabrication de la Mini OutRun : PCB maison et pièces pour monter la vôtre."
 visible: true
 license: true
@@ -24,7 +24,7 @@ Afin de faciliter la fabrication de notre [Mini OutRun](/projets/mini-sega-outru
 
 > **À noter :** ce projet a été réalisé et testé avec un Raspberry Pi 2 ou 3 — les versions supérieures (Pi 4, Pi 5…) n'ont pas été testées.
 
-![](/images/2021/03/IMG_20201023_173702.jpg) ![](/images/2021/01/IMG_20201023_173712-1.jpg)
+![](/images/_commun/IMG_20201023_173702.jpg) ![](/images/_commun/IMG_20201023_173712-1.jpg)
 
 ---
 
@@ -46,10 +46,10 @@ La simplicité même ! Il suffit de plugger les nappes de câbles JST sur les di
 On active ensuite l'option GPIO=1 dans le Recalbox.conf et c'est terminé !
 
 
-![](/images/2021/01/IMG_20201023_174308.jpg) ![](/images/2021/01/IMG_20201023_174310.jpg)
-![](/images/2021/01/IMG_20201023_174314.jpg) ![](/images/2021/01/IMG_20201023_174318.jpg)
+![](/images/_commun/IMG_20201023_174308.jpg) ![](/images/_commun/IMG_20201023_174310.jpg)
+![](/images/_commun/IMG_20201023_174314.jpg) ![](/images/_commun/IMG_20201023_174318.jpg)
 
-![](/images/2021/01/IMG_20201023_173846-1.jpg) ![](/images/2021/01/IMG_20201023_173841-1.jpg)
+![](/images/kit-outrun/IMG_20201023_173846-1.jpg) ![](/images/kit-outrun/IMG_20201023_173841-1.jpg)
 
 ---
 
@@ -62,24 +62,24 @@ C'est la PCB principale, la Master Board est alimentée par du 5V à travers les
 \- De brancher et d'alimenter directement les leds de la borne (Topper)
 \- De supprimer les parasites sonores grâce aux filtres incorporés, il suffit de brancher la prise jack sortie du Raspberry Pi à la Master Board puis repartir vers l'amplificateur. Le son sera atténué mais pur !
 
-![](/images/2021/01/IMG_20201023_173841-2.jpg) ![](/images/2021/01/IMG_20201023_173846-2.jpg)
+![](/images/_commun/IMG_20201023_173841-2.jpg) ![](/images/_commun/IMG_20201023_173846-2.jpg)
 
 ---
 
 <h2 id="chap-3">3. Quelques photos supplémentaires</h2>
 
-![](/images/2021/01/IMG_20210111_122635.jpg) ![](/images/2021/01/IMG_20210111_122544.jpg)
+![](/images/kit-outrun/IMG_20210111_122635.jpg) ![](/images/kit-outrun/IMG_20210111_122544.jpg)
 
 ---
 
 <h2 id="chap-4">4. PCB à l'intérieur de la borne</h2>
 
-![](/images/2021/01/IMG_20201222_145900.jpg) ![](/images/2021/01/20201130_205941.jpg) ![](/images/2021/01/20201130_210023.jpg)
-![](/images/2021/01/IMG_20201130_205912.jpg) ![](/images/2021/01/IMG_20201201_160721.jpg) ![](/images/2021/01/IMG_20201201_160740.jpg)
-![](/images/2021/01/IMG_20201221_210856.jpg) ![](/images/2021/01/IMG_20201221_210900.jpg)
+![](/images/kit-outrun/IMG_20201222_145900.jpg) ![](/images/kit-outrun/20201130_205941.jpg) ![](/images/kit-outrun/20201130_210023.jpg)
+![](/images/kit-outrun/IMG_20201130_205912.jpg) ![](/images/kit-outrun/IMG_20201201_160721.jpg) ![](/images/kit-outrun/IMG_20201201_160740.jpg)
+![](/images/kit-outrun/IMG_20201221_210856.jpg) ![](/images/kit-outrun/IMG_20201221_210900.jpg)
 
-![](/images/2021/01/IMG_20201227_183340.jpg) ![](/images/2021/01/IMG_20201222_153802.jpg) ![](/images/2021/01/IMG_20201221_210120.jpg)
-![](/images/2021/01/IMG_20201226_135134.jpg) ![](/images/2021/01/IMG_20201226_135138.jpg)
+![](/images/kit-outrun/IMG_20201227_183340.jpg) ![](/images/kit-outrun/IMG_20201222_153802.jpg) ![](/images/kit-outrun/IMG_20201221_210120.jpg)
+![](/images/kit-outrun/IMG_20201226_135134.jpg) ![](/images/kit-outrun/IMG_20201226_135138.jpg)
 
 ---
 

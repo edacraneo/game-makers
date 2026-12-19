@@ -8,14 +8,14 @@ authors:
   - Frakasss
   - BudDevil
 featured: false
-feature: /images/2021/01/img01-7.JPG
+feature: /images/_commun/img01-7.JPG
 excerpt: "La mini Vewlix v2.0 : écran 9,7 pouces, mini LCD au fronton et sides lumineuses."
 visible: true
 license: true
 support: true
 watermark: true
 ---
-![](/images/2021/01/img01-7.JPG)
+![](/images/_commun/img01-7.JPG)
 
 ---
 
@@ -93,7 +93,7 @@ Je vous laisse découvrir les améliorations que nous lui avons apportées....!
 
 Sobre et épurée, elle doit conserver les traits spécifiques à la Vewlix, avec un peu de Light Fun !
 
-![](/images/2021/01/vewlix2-img02.JPG) ![](/images/2021/01/vewlix2-img03.JPG) ![](/images/2021/01/vewlix2-img04.JPG)
+![](/images/mini-vewlix-v2-0/vewlix2-img02.JPG) ![](/images/mini-vewlix-v2-0/vewlix2-img03.JPG) ![](/images/mini-vewlix-v2-0/vewlix2-img04.JPG)
 
 ---
 <h3 id="chassis">Châssis</h3>
@@ -101,7 +101,7 @@ Sobre et épurée, elle doit conserver les traits spécifiques à la Vewlix, ave
 Contrairement à la V1.0, il nous faut gagner beaucoup de place afin de pouvoir intégrer un écran 9,7", tout en conservant le châssis initialement conçu avec en plus : une alimentation 12/5v ainsi qu'un Solid State Relay (SSR)....Un nouveau challenge sur la gestion de l'espace.
 Certaines pièces de la structure sont collées définitivement, d'autres sont aimantées comme la porte arrière, qui permet un accès rapide pour certains réglages
 
-![](/images/2021/01/vewlix2-img05.JPG) ![](/images/2021/01/vewlix2-img06.JPG) ![](/images/2021/01/vewlix2-img07.JPG) ![](/images/2021/01/vewlix2-img08.JPG) ![](/images/2021/01/vewlix2-img09.JPG) ![](/images/2021/01/vewlix2-img10.JPG)
+![](/images/mini-vewlix-v2-0/vewlix2-img05.JPG) ![](/images/mini-vewlix-v2-0/vewlix2-img06.JPG) ![](/images/mini-vewlix-v2-0/vewlix2-img07.JPG) ![](/images/mini-vewlix-v2-0/vewlix2-img08.JPG) ![](/images/mini-vewlix-v2-0/vewlix2-img09.JPG) ![](/images/mini-vewlix-v2-0/vewlix2-img10.JPG)
 
 ---
 <h3 id="sides">Sides Lumineuses</h3>
@@ -111,14 +111,14 @@ J'utilise 1 Led bleue de 5V avec 1 résistance de 180 ohms que j'ai fixé avec d
 
 J'imprime les petites plaques de protection avec de la "matière translucide/transparente" permettant de laisser passer la lumière de façon discrète. Les leds sont reliées directement aux gpio du Pi.
 
-![](/images/2021/01/vewlix2-img11.JPG) ![](/images/2021/01/vewlix2-img12.JPG) ![](/images/2021/01/vewlix2-img13.JPG) ![](/images/2021/01/vewlix2-img14.JPG) ![](/images/2021/01/vewlix2-img15.JPG) ![](/images/2021/01/vewlix2-img16.JPG) ![](/images/2021/01/vewlix2-img17.JPG) ![](/images/2021/01/vewlix2-img18.JPG) ![](/images/2021/01/vewlix2-img19.JPG) ![](/images/2021/01/vewlix2-img20.JPG) ![](/images/2021/01/vewlix2-img21.JPG) ![](/images/2021/01/vewlix2-img22.JPG) ![](/images/2021/01/vewlix2-img23.JPG) ![](/images/2021/01/vewlix2-img24.JPG) ![](/images/2021/01/vewlix2-img25.JPG)
+![](/images/mini-vewlix-v2-0/vewlix2-img11.JPG) ![](/images/mini-vewlix-v2-0/vewlix2-img12.JPG) ![](/images/mini-vewlix-v2-0/vewlix2-img13.JPG) ![](/images/mini-vewlix-v2-0/vewlix2-img14.JPG) ![](/images/mini-vewlix-v2-0/vewlix2-img15.JPG) ![](/images/mini-vewlix-v2-0/vewlix2-img16.JPG) ![](/images/mini-vewlix-v2-0/vewlix2-img17.JPG) ![](/images/mini-vewlix-v2-0/vewlix2-img18.JPG) ![](/images/mini-vewlix-v2-0/vewlix2-img19.JPG) ![](/images/mini-vewlix-v2-0/vewlix2-img20.JPG) ![](/images/mini-vewlix-v2-0/vewlix2-img21.JPG) ![](/images/mini-vewlix-v2-0/vewlix2-img22.JPG) ![](/images/mini-vewlix-v2-0/vewlix2-img23.JPG) ![](/images/mini-vewlix-v2-0/vewlix2-img24.JPG) ![](/images/mini-vewlix-v2-0/vewlix2-img25.JPG)
 
 ---
 <h3 id="test-assemblage">Test d'assemblage</h3>
 
 Avant d'aller plus loin, je dois m'assurer que tout s'emboîte parfaitement, détecter les problèmes liés aux erreurs de conception et améliorer ce qui peut l'être encore...En l'occurrence tout va bien !
 
-![](/images/2021/01/vewlix2-img26.JPG) ![](/images/2021/01/vewlix2-img27.JPG)
+![](/images/mini-vewlix-v2-0/vewlix2-img26.JPG) ![](/images/mini-vewlix-v2-0/vewlix2-img27.JPG)
 
 ---
 <h2 id="chap-2">2. Contrôles &amp; Mini LCD</h2>
@@ -131,7 +131,7 @@ Je vous rassure, les câbles sont triés et fixés avec des colliers de serrage 
 Le panel repose sur la structure et est fixé avec 6 vis 2X10mm et 2X6mm, le bouton power est muni d'une led de 5V, pas besoin d'ajouter une résistance, c'est d'origine.
 Les planches de stickers seront disponibles avec les fichiers du projet sur MakerWorld.
 
-![](/images/2021/01/vewlix2-img28.JPG) ![](/images/2021/01/vewlix2-img29.JPG) ![](/images/2021/01/vewlix2-img30.JPG) ![](/images/2021/01/vewlix2-img31.JPG) ![](/images/2021/01/vewlix2-img32.JPG) ![](/images/2021/01/vewlix2-img33.JPG) ![](/images/2021/01/vewlix2-img34.JPG) ![](/images/2021/01/vewlix2-img35.JPG)
+![](/images/mini-vewlix-v2-0/vewlix2-img28.JPG) ![](/images/mini-vewlix-v2-0/vewlix2-img29.JPG) ![](/images/mini-vewlix-v2-0/vewlix2-img30.JPG) ![](/images/mini-vewlix-v2-0/vewlix2-img31.JPG) ![](/images/mini-vewlix-v2-0/vewlix2-img32.JPG) ![](/images/mini-vewlix-v2-0/vewlix2-img33.JPG) ![](/images/mini-vewlix-v2-0/vewlix2-img34.JPG) ![](/images/mini-vewlix-v2-0/vewlix2-img35.JPG)
 
 ---
 <h3 id="mini-lcd">Mini LCD I2C</h3>
@@ -142,9 +142,9 @@ Il est relié aux pins 2 (5v), 6 (ground), 3 (SDA), 5 (SCL). Il faut bien penser
 Pour fixer celui-ci à la pièce imprimée (fronton) : 4 vis 2X6mm.
 C'est un peu la nouveauté, notre nouveau challenge d'intégrer ce mini LCD car il nous impose des modifications dans Recalbox : driver, script etc.
 
-![](/images/2021/01/vewlix2-img36.JPG) ![](/images/2021/01/vewlix2-img37.JPG) ![](/images/2021/01/vewlix2-img38.JPG) ![](/images/2021/01/vewlix2-img39.JPG) ![](/images/2021/01/vewlix2-img40.JPG) ![](/images/2021/01/vewlix2-img41.JPG)
+![](/images/mini-vewlix-v2-0/vewlix2-img36.JPG) ![](/images/mini-vewlix-v2-0/vewlix2-img37.JPG) ![](/images/mini-vewlix-v2-0/vewlix2-img38.JPG) ![](/images/mini-vewlix-v2-0/vewlix2-img39.JPG) ![](/images/mini-vewlix-v2-0/vewlix2-img40.JPG) ![](/images/mini-vewlix-v2-0/vewlix2-img41.JPG)
 
-![](/images/2021/01/vewlix2-img42.JPG) ![](/images/2021/01/vewlix2-img43.JPG)
+![](/images/mini-vewlix-v2-0/vewlix2-img42.JPG) ![](/images/mini-vewlix-v2-0/vewlix2-img43.JPG)
 
 ---
 <h3 id="script-frakasss">Script Python de Frakasss</h3>
@@ -185,7 +185,7 @@ Ce relais permet à partir d'une basse tension de laisser passer une tension plu
 
 **Câblage polarisé du SSR-25 DD :** côté commande (Input 3-32V DC), reliez le **+** au 5V commuté par le bouton Power et le **-** à la masse (GND) ; côté puissance (Output 5-60V DC), faites passer le fil **+12V** de l'alimentation vers la carte contrôleur de l'écran (en respectant les bornes + et -).
 
-![](/images/2021/01/img44-9.JPG)
+![](/images/mini-vewlix-v2-0/img44-9.JPG)
 
 ---
 <h3 id="bezel">Bezel</h3>
@@ -195,8 +195,8 @@ Mettre ensuite 2 vis dans les 2 pattes restantes et déposer de la colle chaude 
 
 Le bezel sera fixé un peu plus tard sur le bartop.
 
-![](/images/2021/01/img45-10.JPG) ![](/images/2021/01/img46-10.JPG) ![](/images/2021/01/img47-10.JPG)
-![](/images/2021/01/img48-8.JPG) ![](/images/2021/01/img49-8.JPG) ![](/images/2021/01/img50-8.JPG)
+![](/images/mini-vewlix-v2-0/img45-10.JPG) ![](/images/mini-vewlix-v2-0/img46-10.JPG) ![](/images/mini-vewlix-v2-0/img47-10.JPG)
+![](/images/mini-vewlix-v2-0/img48-8.JPG) ![](/images/mini-vewlix-v2-0/img49-8.JPG) ![](/images/mini-vewlix-v2-0/img50-8.JPG)
 
 ---
 <h3 id="pi-audio">Raspberry PI et Audio</h3>
@@ -208,8 +208,8 @@ On repart ensuite du connecteur jusqu'au PAM8403 (l'ampli) puis on soude 4 fils 
 On soude ensuite les fils qui vont alimenter le PI 'rouge et noir', PP2 et PP5. Même chose pour la carte de gestion de l'écran.
 Je ne rentre pas plus dans les détails de cette étape car c'est la même procédure que pour nos autres créations, je vous laisse donc le soin d'aller y jeter un œil.
 
-![](/images/2021/01/img53-7.JPG) ![](/images/2021/01/img54-5.JPG)
-![](/images/2021/01/img51-8.JPG) ![](/images/2021/01/img52-7.JPG)
+![](/images/mini-vewlix-v2-0/img53-7.JPG) ![](/images/mini-vewlix-v2-0/img54-5.JPG)
+![](/images/mini-vewlix-v2-0/img51-8.JPG) ![](/images/mini-vewlix-v2-0/img52-7.JPG)
 
 ---
 <h2 id="chap-4">4. Assemblage final &amp; Résultat</h2>
@@ -223,9 +223,9 @@ Je prépare ensuite la prise C14 qui se sera connectée à l'alimentation.
 
 Je place chaque élément sur leurs emplacements respectifs.
 
-![](/images/2021/01/img55-8.JPG) ![](/images/2021/01/img56-7.JPG) ![](/images/2021/01/img57-7.JPG)
-![](/images/2021/01/img58-6.JPG) ![](/images/2021/01/img60-6.JPG) ![](/images/2021/01/img61-5.JPG)
-![](/images/2021/01/img59-6.JPG) ![](/images/2021/01/img62-5.JPG)
+![](/images/mini-vewlix-v2-0/img55-8.JPG) ![](/images/mini-vewlix-v2-0/img56-7.JPG) ![](/images/mini-vewlix-v2-0/img57-7.JPG)
+![](/images/mini-vewlix-v2-0/img58-6.JPG) ![](/images/mini-vewlix-v2-0/img60-6.JPG) ![](/images/mini-vewlix-v2-0/img61-5.JPG)
+![](/images/mini-vewlix-v2-0/img59-6.JPG) ![](/images/mini-vewlix-v2-0/img62-5.JPG)
 
 Je mets en place mon écran en fixant le bezel proprement, 2 vis de chaque côté puis 2 en bas, qui rendront solidaire le panel et le bezel.
 
@@ -237,15 +237,15 @@ Je règle bien mon alimentation sur 5.15 V et relie les différents câbles dess
 
 C'est le moment de tester ! POWER ON !
 
-![](/images/2021/01/img63-6.JPG) ![](/images/2021/01/img64-6.JPG) ![](/images/2021/01/img65-6.JPG)
-![](/images/2021/01/img66-6.JPG) ![](/images/2021/01/img67-7.JPG) ![](/images/2021/01/img68-6.JPG)
-![](/images/2021/01/img69-5.JPG) ![](/images/2021/01/img70-5.JPG) ![](/images/2021/01/img71-4.JPG)
+![](/images/mini-vewlix-v2-0/img63-6.JPG) ![](/images/mini-vewlix-v2-0/img64-6.JPG) ![](/images/mini-vewlix-v2-0/img65-6.JPG)
+![](/images/mini-vewlix-v2-0/img66-6.JPG) ![](/images/mini-vewlix-v2-0/img67-7.JPG) ![](/images/mini-vewlix-v2-0/img68-6.JPG)
+![](/images/mini-vewlix-v2-0/img69-5.JPG) ![](/images/mini-vewlix-v2-0/img70-5.JPG) ![](/images/mini-vewlix-v2-0/img71-4.JPG)
 
 L'écran est **"de toute beauté"** et bien lumineux ! Le son est top et puissant, la commutation se fait correctement lorsque je branche un casque.
 
 Après un rapide check =&gt; Tout est OK !
 
-![](/images/2021/01/img72-4.JPG)
+![](/images/mini-vewlix-v2-0/img72-4.JPG)
 
 ---
 <h3 id="resultat">Résultat</h3>
@@ -257,14 +257,14 @@ Le mini LCD en jette un max, il ne pollue pas la visibilité de l'écran princip
 
 Allez, c'est à vous de juger !
 
-![](/images/2021/01/img80-2.JPG) ![](/images/2021/01/img73-4.JPG) ![](/images/2021/01/img74-4.JPG)
-![](/images/2021/01/img75-3.JPG) ![](/images/2021/01/img76-3.JPG) ![](/images/2021/01/img77-3.JPG)
-![](/images/2021/01/img78-3.JPG) ![](/images/2021/01/img79-2.JPG)
+![](/images/mini-vewlix-v2-0/img80-2.JPG) ![](/images/mini-vewlix-v2-0/img73-4.JPG) ![](/images/mini-vewlix-v2-0/img74-4.JPG)
+![](/images/mini-vewlix-v2-0/img75-3.JPG) ![](/images/mini-vewlix-v2-0/img76-3.JPG) ![](/images/mini-vewlix-v2-0/img77-3.JPG)
+![](/images/mini-vewlix-v2-0/img78-3.JPG) ![](/images/mini-vewlix-v2-0/img79-2.JPG)
 
-![](/images/2021/01/img80-3.JPG) ![](/images/2021/01/img81-2.JPG) ![](/images/2021/01/img82-2.JPG)
-![](/images/2021/01/img83-2.JPG) ![](/images/2021/01/img84-2.JPG) ![](/images/2021/01/img85-2.JPG)
+![](/images/mini-vewlix-v2-0/img80-3.JPG) ![](/images/mini-vewlix-v2-0/img81-2.JPG) ![](/images/mini-vewlix-v2-0/img82-2.JPG)
+![](/images/mini-vewlix-v2-0/img83-2.JPG) ![](/images/mini-vewlix-v2-0/img84-2.JPG) ![](/images/mini-vewlix-v2-0/img85-2.JPG)
 
-![](/images/2021/01/mini01-25.JPG) ![](/images/2021/01/img86-2.JPG) ![](/images/2021/01/img87-2.JPG)
-![](/images/2021/01/img88-2.JPG) ![](/images/2021/01/img89-2.JPG)
+![](/images/mini-vewlix-v2-0/mini01-25.JPG) ![](/images/mini-vewlix-v2-0/img86-2.JPG) ![](/images/mini-vewlix-v2-0/img87-2.JPG)
+![](/images/mini-vewlix-v2-0/img88-2.JPG) ![](/images/mini-vewlix-v2-0/img89-2.JPG)
 
 ---
