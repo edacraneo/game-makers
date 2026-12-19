@@ -11,7 +11,7 @@ excerpt: 'La BAM! Board V3.1 : notre carte de câblage rapide maison, sans soudu
 featured: false
 license: true
 watermark: true
-support: false
+support: true
 visible: true
 ---
 
