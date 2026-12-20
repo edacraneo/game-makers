@@ -201,7 +201,7 @@ Préparer le câblage du **PAM 8403** en soudant des fils (avec un code couleur 
 - **Sans la `BAM! Board` (câblage direct) :** cette carte n'est pas obligatoire. Il suffit de récupérer le signal audio directement sur les points de test du Raspberry Pi (`PP6` pour la masse/`GND`, `PP25` pour `Left`, `PP26` pour `Right`) ou via sa sortie jack, d'aller vers le socle jack 3,5 mm à coupure (**PJ-307C**), puis de repartir vers l'ampli **PAM 8403**. Vous pouvez retrouver le détail de ce branchement sur notre article dédié à la [Mini Vewlix v2.0](/projets/mini-vewlix-v2-0/).
     - **Alternative sans soudure :** vous pouvez vous passer des soudures en reliant la sortie jack 3,5 mm du Raspberry Pi au socle jack à coupure (**PJ-307C**), puis repartir de ce socle vers l'entrée de l'amplificateur **PAM 8403**.
 
-**Branchement du socle PJ-307C :** ce socle a 5 cosses (numérotation de la fiche technique, modèle de type PJ-307C) :
+**Branchement du socle PJ-307C :** ce socle a 5 cosses (numérotation de la fiche technique) :
 - `1` : la masse (`G`, fil bleu), commune à l'entrée et à la sortie ;
 - `2` et `5` : les deux voies entrantes, qui touchent la fiche quand on branche un casque ;
 - `3` et `4` : les contacts à coupure. La cosse `3` est reliée à la `2`, et la `4` à la `5`, tant qu'aucune fiche n'est insérée.
