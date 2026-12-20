@@ -262,7 +262,7 @@ Pour faire fonctionner le mini LCD `I2C` en mode `GPIO=1`, il est nécessaire de
 
 Pour résoudre ce problème, la team RB a ajouté la possibilité de customiser les `GPIO` pour nos joysticks et boutons.
 
-Cette nouvelle fonctionnalité me permet de libérer les 2 pins indispensables au fonctionnement du mini LCD... Elle est décrite sur le forum et est disponible sur la R6 **"DragonBlaze"**.
+Cette nouvelle fonctionnalité me permet de libérer les 2 pins indispensables au fonctionnement du mini LCD... Elle est décrite sur le forum et est disponible sur la R6 **"DragonBlaze"**. Version de Recalbox testée pour ce montage : R6 « DragonBlaze ».
 
 Voici le post en question — mk_arcade_customGPIO : [>>>>>>ici<<<<<<](https://wiki.recalbox.com/fr/tutorials/controllers/gpio/gpio-controllers)
 
@@ -311,7 +311,7 @@ Attention, le `COM` n'est pas une masse : c'est le `+5V` commuté par le bouton,
     - Relier le câble HDMI entre le Raspberry Pi et la carte vidéo.
     - Brancher les câbles des boutons de jeux du panel sur la `BAM! Board` (ou directement sur les broches `GPIO` du Pi).
 
-_NB : la dalle LCD se monte **tête en bas** dans le bezel — la nappe qui la relie à la carte vidéo est trop courte pour l'installer dans le bon sens. À l'allumage, l'image apparaîtra donc à l'envers : c'est normal. La carte contrôleur ne permettant pas de rotation, il faudra activer une **rotation de 180° dans la configuration de Recalbox** pour corriger l'affichage._
+_NB : la dalle LCD se monte **tête en bas** dans le bezel — la nappe qui la relie à la carte vidéo est trop courte pour l'installer dans le bon sens. À l'allumage, l'image apparaîtra donc à l'envers : c'est normal. La carte contrôleur ne permettant pas de rotation, il faut corriger l'affichage côté Recalbox : se connecter en SSH, puis éditer le fichier `/boot/recalbox-user-config.txt` et y ajouter la ligne `display_rotate=2` (ou modifier la ligne `display_rotate` si elle existe déjà). Si le fichier est en lecture seule, exécuter d'abord la commande `mount -o remount,rw /boot`. Enregistrer, puis redémarrer. Testé avec Recalbox R6 « DragonBlaze »._
 
 **2. Branchements basse tension (`5V` et `12V`)**
 
