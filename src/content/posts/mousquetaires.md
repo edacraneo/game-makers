@@ -14,7 +14,7 @@ license: false
 support: false
 watermark: true
 ---
-![](/images/mousquetaires/img02-6.PNG)
+![Mousquetaires](/images/mousquetaires/img02-6.PNG)
 
 ---
 
@@ -25,7 +25,7 @@ J'ai beaucoup hésité sur l'aspect graphique: jeu de combat à la StreetFighter
 J'ai hésité jusqu'au jour où, au détour d'une conversation, je me suis rappelé du générique du dessin animé "Albert le 5e Mousquetaire".
 Avec ce générique dans la tête, impossible de choisir autre chose!
 
-![](/images/mousquetaires/img03-4.PNG) ![](/images/mousquetaires/img04-4.PNG)
+![Mousquetaires – photo 1](/images/mousquetaires/img03-4.PNG) ![Mousquetaires – photo 2](/images/mousquetaires/img04-4.PNG)
 
 ---
 
@@ -35,7 +35,7 @@ J'ai eu envie de mettre le paquet sur les décors. Je suis allé voir ce que je 
 La longueur du décor m'a amené à ajouter un élément de Gameplay: le scrolling. En cas de victoire ou de défaite, le vainqueur progresse vers le camp de son ennemi. Ainsi, le jeu se joue en plusieurs manches: le premier arrivé à la base de l'autre a gagné!
 J'ai enfin ajouté plusieurs niveaux de difficulté pour pimenter le jeu!
 
-![](/images/mousquetaires/img05-5.PNG) ![](/images/mousquetaires/img06-6.PNG) ![](/images/mousquetaires/img07-5.PNG)
+![Mousquetaires – photo 3](/images/mousquetaires/img05-5.PNG) ![Mousquetaires – photo 4](/images/mousquetaires/img06-6.PNG) ![Mousquetaires – photo 5](/images/mousquetaires/img07-5.PNG)
 
 ---
 
@@ -43,7 +43,7 @@ J'ai enfin ajouté plusieurs niveaux de difficulté pour pimenter le jeu!
 
 Un [émulateur](https://gamebuino.com/fr/creations/mousquetaires) sur le site de Gamebuino permet de jouer au jeu. Mais c'est encore mieux sur la vraie (il y a le son et les lumières à l'arrière!)
 
-![](/images/mousquetaires/img08.GIF)
+![Mousquetaires – photo 6](/images/mousquetaires/img08.GIF)
 
 ---
 
@@ -53,4 +53,4 @@ La GAMEBUINO META (qui succède à la GAMEBUINO Classique) est une petite consol
 Pas de jeux 4K, beaucoup de pixels, mais c'est fun!
 Pour encore plus d'infos, il suffit de se rendre directement sur le site Gamebuino.com, voire de s'inscrire à la newsletter.
 
-![](/images/mousquetaires/img09-12.JPG)
+![Mousquetaires – photo 7](/images/mousquetaires/img09-12.JPG)

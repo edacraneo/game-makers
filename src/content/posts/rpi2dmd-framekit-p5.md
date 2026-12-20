@@ -16,7 +16,7 @@ watermark: true
 visible: true
 ---
 
-![](/images/rpi2dmd-framekit-p5/img01-48.JPG)
+![Rpi2DMD Framekit P5](/images/rpi2dmd-framekit-p5/img01-48.JPG)
 
 <details class="gm-bom"><summary>📋 Voir la liste détaillée du matériel (BOM)</summary>
 <table>
@@ -41,7 +41,7 @@ Les fichiers .STL, les stickers, etc :
 
 <p class="gm-makerworld">BIENTÔT DISPONIBLE SUR MAKERWORLD !</p>
 
-![](/images/_commun/img01-7.JPG)
+![Rpi2DMD Framekit P5 – photo 1](/images/_commun/img01-7.JPG)
 
 
 
@@ -67,7 +67,7 @@ Mais malgré cet excellent travail, nous n'avons pas pu résister à l'idée de 
 
 Il garde plus ou moins la même forme que ceux proposés sur le site avec les mêmes options, il sera donc :
 
-![](/images/rpi2dmd-framekit-p5/img02-17.JPG) ![](/images/rpi2dmd-framekit-p5/img03-16.JPG)
+![Rpi2DMD Framekit P5 – photo 2](/images/rpi2dmd-framekit-p5/img02-17.JPG) ![Rpi2DMD Framekit P5 – photo 3](/images/rpi2dmd-framekit-p5/img03-16.JPG)
 
 
 \- Equipé d'un port RJ45.
@@ -79,8 +79,8 @@ Il garde plus ou moins la même forme que ceux proposés sur le site avec les m�
 
 Le rendu final sera très proche du Framekit acrylique, c'est une solution alternative pour ceux qui possèdent une imprimante 3D de grosse taille.
 
-![](/images/rpi2dmd-framekit-p5/img04-14.JPG) ![](/images/rpi2dmd-framekit-p5/img05-14.JPG) ![](/images/rpi2dmd-framekit-p5/img06-14.JPG)
-![](/images/rpi2dmd-framekit-p5/img07-14.JPG) ![](/images/rpi2dmd-framekit-p5/img08-15.JPG) ![](/images/rpi2dmd-framekit-p5/img09-16.JPG)
+![Rpi2DMD Framekit P5 – photo 4](/images/rpi2dmd-framekit-p5/img04-14.JPG) ![Rpi2DMD Framekit P5 – photo 5](/images/rpi2dmd-framekit-p5/img05-14.JPG) ![Rpi2DMD Framekit P5 – photo 6](/images/rpi2dmd-framekit-p5/img06-14.JPG)
+![Rpi2DMD Framekit P5 – photo 7](/images/rpi2dmd-framekit-p5/img07-14.JPG) ![Rpi2DMD Framekit P5 – photo 8](/images/rpi2dmd-framekit-p5/img08-15.JPG) ![Rpi2DMD Framekit P5 – photo 9](/images/rpi2dmd-framekit-p5/img09-16.JPG)
 
 ---
 
@@ -90,8 +90,8 @@ J'ai choisi de déporter l'alimentation du boîtier principal pour réduire la c
 
 Il sera toujours possible de régler la tension de l'alimentation à découpage, un orifice est prévu à cet effet sur la partie supérieure du boîtier. Cette démarche permet aussi d'avoir un fil un peu plus fin de l'horloge jusqu'à la prise électrique. Les aérations sur la partie inférieure et supérieure assurent une bonne ventilation naturelle, celle du dessus est un petit clin d'œil au projet.
 
-![](/images/rpi2dmd-framekit-p5/img10-16.JPG) ![](/images/rpi2dmd-framekit-p5/img11-15.JPG)
-![](/images/rpi2dmd-framekit-p5/img12-16.JPG) ![](/images/rpi2dmd-framekit-p5/img13-16.JPG)
+![Rpi2DMD Framekit P5 – photo 10](/images/rpi2dmd-framekit-p5/img10-16.JPG) ![Rpi2DMD Framekit P5 – photo 11](/images/rpi2dmd-framekit-p5/img11-15.JPG)
+![Rpi2DMD Framekit P5 – photo 12](/images/rpi2dmd-framekit-p5/img12-16.JPG) ![Rpi2DMD Framekit P5 – photo 13](/images/rpi2dmd-framekit-p5/img13-16.JPG)
 
 ---
 
@@ -101,7 +101,7 @@ Le framekit est composé de 5 pièces imprimées dont 3 sur une CR-10 S5, 2 autr
 
 J'ai commandé, "sur mesure", une plaque de protection en acrylique transparent fumée. Elle est arrivée avec les trous déjà percés. Elle permettra de cacher et de protéger les dalles tout en leurs donnant un aspect esthétique classe et sobre. FULL Black, c'est la classe !
 
-![](/images/rpi2dmd-framekit-p5/img14-14.JPG) ![](/images/rpi2dmd-framekit-p5/img15-14.JPG)
+![Rpi2DMD Framekit P5 – photo 14](/images/rpi2dmd-framekit-p5/img14-14.JPG) ![Rpi2DMD Framekit P5 – photo 15](/images/rpi2dmd-framekit-p5/img15-14.JPG)
 
 ---
 
@@ -116,8 +116,8 @@ Cette interface est disponible en tapant //rpi2DMD sur votre navigateur sous pei
 J'ai placé ensuite les 2 panneaux Game Makers à l'arrière. L'horloge peut être fixée au mur ou tout simplement posée sur une étagère, une table ou toute surface plate.
 La dernière étape consiste à poser la protection en acrylique sur la face de l'horloge, 6 vis "M3" à mettre avec 6 entretoises adaptées (ici elles ont été imprimées).
 
-![](/images/rpi2dmd-framekit-p5/img16-14.JPG) ![](/images/rpi2dmd-framekit-p5/img17-14.JPG) ![](/images/rpi2dmd-framekit-p5/img18-14.JPG)
-![](/images/rpi2dmd-framekit-p5/img19-13.JPG) ![](/images/rpi2dmd-framekit-p5/img20-14.JPG) ![](/images/rpi2dmd-framekit-p5/img21-13.JPG)
+![Rpi2DMD Framekit P5 – photo 16](/images/rpi2dmd-framekit-p5/img16-14.JPG) ![Rpi2DMD Framekit P5 – photo 17](/images/rpi2dmd-framekit-p5/img17-14.JPG) ![Rpi2DMD Framekit P5 – photo 18](/images/rpi2dmd-framekit-p5/img18-14.JPG)
+![Rpi2DMD Framekit P5 – photo 19](/images/rpi2dmd-framekit-p5/img19-13.JPG) ![Rpi2DMD Framekit P5 – photo 20](/images/rpi2dmd-framekit-p5/img20-14.JPG) ![Rpi2DMD Framekit P5 – photo 21](/images/rpi2dmd-framekit-p5/img21-13.JPG)
 
 ---
 
@@ -128,9 +128,9 @@ A ma grande surprise, l'horloge n'est pas si lourde que ça ! Elle se fixe facil
 
 Je réalise un petit test de fonctionnement pour vérifier la température interne: 39°c après une heure d'utilisation, les aérateurs ventilent parfaitement la bête ! L'air circule donc bien.
 
-![](/images/rpi2dmd-framekit-p5/img28-11.JPG) ![](/images/rpi2dmd-framekit-p5/img22-13.JPG) ![](/images/rpi2dmd-framekit-p5/img23-12.JPG)
-![](/images/rpi2dmd-framekit-p5/img24-13.JPG) ![](/images/rpi2dmd-framekit-p5/img25-13.JPG)
-![](/images/rpi2dmd-framekit-p5/img26-11.JPG) ![](/images/rpi2dmd-framekit-p5/img27-11.JPG)
+![Rpi2DMD Framekit P5 – photo 22](/images/rpi2dmd-framekit-p5/img28-11.JPG) ![Rpi2DMD Framekit P5 – photo 23](/images/rpi2dmd-framekit-p5/img22-13.JPG) ![Rpi2DMD Framekit P5 – photo 24](/images/rpi2dmd-framekit-p5/img23-12.JPG)
+![Rpi2DMD Framekit P5 – photo 25](/images/rpi2dmd-framekit-p5/img24-13.JPG) ![Rpi2DMD Framekit P5 – photo 26](/images/rpi2dmd-framekit-p5/img25-13.JPG)
+![Rpi2DMD Framekit P5 – photo 27](/images/rpi2dmd-framekit-p5/img26-11.JPG) ![Rpi2DMD Framekit P5 – photo 28](/images/rpi2dmd-framekit-p5/img27-11.JPG)
 
 ---
 
@@ -154,11 +154,11 @@ ainsi qu'à toutes les personnes qui ont participé à ce super projet.
 
 Vous pouvez les soutenir et leur faire un don via Paypal "en gift" à cette adresse : **rpi2jamma@gmail.com**.
 
-![](/images/rpi2dmd-framekit-p5/img33-11.JPG) ![](/images/rpi2dmd-framekit-p5/img29-11.JPG) ![](/images/rpi2dmd-framekit-p5/img30-12.JPG)
-![](/images/rpi2dmd-framekit-p5/img31-12.JPG) ![](/images/rpi2dmd-framekit-p5/img32-12.JPG)
+![Rpi2DMD Framekit P5 – photo 29](/images/rpi2dmd-framekit-p5/img33-11.JPG) ![Rpi2DMD Framekit P5 – photo 30](/images/rpi2dmd-framekit-p5/img29-11.JPG) ![Rpi2DMD Framekit P5 – photo 31](/images/rpi2dmd-framekit-p5/img30-12.JPG)
+![Rpi2DMD Framekit P5 – photo 32](/images/rpi2dmd-framekit-p5/img31-12.JPG) ![Rpi2DMD Framekit P5 – photo 33](/images/rpi2dmd-framekit-p5/img32-12.JPG)
 
-![](/images/rpi2dmd-framekit-p5/img33-13.JPG) ![](/images/rpi2dmd-framekit-p5/img34-13.JPG) ![](/images/rpi2dmd-framekit-p5/img35-11.JPG)
-![](/images/rpi2dmd-framekit-p5/img36-12.JPG) ![](/images/rpi2dmd-framekit-p5/img37-12.JPG)
+![Rpi2DMD Framekit P5 – photo 34](/images/rpi2dmd-framekit-p5/img33-13.JPG) ![Rpi2DMD Framekit P5 – photo 35](/images/rpi2dmd-framekit-p5/img34-13.JPG) ![Rpi2DMD Framekit P5 – photo 36](/images/rpi2dmd-framekit-p5/img35-11.JPG)
+![Rpi2DMD Framekit P5 – photo 37](/images/rpi2dmd-framekit-p5/img36-12.JPG) ![Rpi2DMD Framekit P5 – photo 38](/images/rpi2dmd-framekit-p5/img37-12.JPG)
 
 ---
 

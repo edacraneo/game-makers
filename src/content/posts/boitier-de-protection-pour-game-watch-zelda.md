@@ -19,24 +19,24 @@ Il permet d'emporter votre console partout tout en protégeant l'écran. Le colo
 
 ## Modification du boitier GnW pour la console Zelda
 
-![](/images/boitier-de-protection-pour-game-watch-zelda/support4.png) ![](/images/boitier-de-protection-pour-game-watch-zelda/support3.png) ![](/images/boitier-de-protection-pour-game-watch-zelda/support2.png)
-![](/images/boitier-de-protection-pour-game-watch-zelda/support.png) ![](/images/boitier-de-protection-pour-game-watch-zelda/unknown.png) ![](/images/boitier-de-protection-pour-game-watch-zelda/Capture_decran_2021-12-20_180013.png)
+![Boitier de protection pour Game & Watch Zelda](/images/boitier-de-protection-pour-game-watch-zelda/support4.png) ![Boitier de protection pour Game & Watch Zelda – photo 1](/images/boitier-de-protection-pour-game-watch-zelda/support3.png) ![Boitier de protection pour Game & Watch Zelda – photo 2](/images/boitier-de-protection-pour-game-watch-zelda/support2.png)
+![Boitier de protection pour Game & Watch Zelda – photo 3](/images/boitier-de-protection-pour-game-watch-zelda/support.png) ![Boitier de protection pour Game & Watch Zelda – photo 4](/images/boitier-de-protection-pour-game-watch-zelda/unknown.png) ![Boitier de protection pour Game & Watch Zelda – photo 5](/images/boitier-de-protection-pour-game-watch-zelda/Capture_decran_2021-12-20_180013.png)
 
 Le boitier et le support ont été modifiés. En effet Nintendo n'a rien trouvé de mieux que de déplacer le port USB C par rapport à la Mario 35th anniversaire.
 
 Le boitier est donc disponible avec une large ouverture pour le port USB afin de permettre la recharge boitier ouvert ou fermé. Il est aussi disponible sans ouverture car il est possible de recharger sans par le côté non fermé. 
 
-![](/images/boitier-de-protection-pour-game-watch-zelda/20211220_153828.jpg) ![](/images/boitier-de-protection-pour-game-watch-zelda/20211220_102617.jpg)
+![Boitier de protection pour Game & Watch Zelda – photo 6](/images/boitier-de-protection-pour-game-watch-zelda/20211220_153828.jpg) ![Boitier de protection pour Game & Watch Zelda – photo 7](/images/boitier-de-protection-pour-game-watch-zelda/20211220_102617.jpg)
 
 Le support possède un insert en PLA fluorescent qui diffuse une légère lumière bleue dans l'obscurité.
 
-![](/images/boitier-de-protection-pour-game-watch-zelda/IMG_20211220_163512.jpg) ![](/images/boitier-de-protection-pour-game-watch-zelda/IMG_20211220_174429.jpg)
-![](/images/boitier-de-protection-pour-game-watch-zelda/IMG_20211220_174442.jpg) ![](/images/boitier-de-protection-pour-game-watch-zelda/IMG_20211220_174546.jpg)
+![Boitier de protection pour Game & Watch Zelda – photo 8](/images/boitier-de-protection-pour-game-watch-zelda/IMG_20211220_163512.jpg) ![Boitier de protection pour Game & Watch Zelda – photo 9](/images/boitier-de-protection-pour-game-watch-zelda/IMG_20211220_174429.jpg)
+![Boitier de protection pour Game & Watch Zelda – photo 10](/images/boitier-de-protection-pour-game-watch-zelda/IMG_20211220_174442.jpg) ![Boitier de protection pour Game & Watch Zelda – photo 11](/images/boitier-de-protection-pour-game-watch-zelda/IMG_20211220_174546.jpg)
 
 Le boitier possède toujours les patins de feutrine afin de protéger la console et obtenir un coulissement doux.
 
-![](/images/boitier-de-protection-pour-game-watch-zelda/20211221_184046.jpg) ![](/images/boitier-de-protection-pour-game-watch-zelda/20211221_184107.jpg)
-![](/images/boitier-de-protection-pour-game-watch-zelda/IMG_20211220_173722.jpg) ![](/images/boitier-de-protection-pour-game-watch-zelda/IMG_20211220_173730.jpg)
+![Boitier de protection pour Game & Watch Zelda – photo 12](/images/boitier-de-protection-pour-game-watch-zelda/20211221_184046.jpg) ![Boitier de protection pour Game & Watch Zelda – photo 13](/images/boitier-de-protection-pour-game-watch-zelda/20211221_184107.jpg)
+![Boitier de protection pour Game & Watch Zelda – photo 14](/images/boitier-de-protection-pour-game-watch-zelda/IMG_20211220_173722.jpg) ![Boitier de protection pour Game & Watch Zelda – photo 15](/images/boitier-de-protection-pour-game-watch-zelda/IMG_20211220_173730.jpg)
 
 ---
 

@@ -14,7 +14,7 @@ license: false
 support: false
 watermark: false
 ---
-![](/images/rene-pierre/img01-23.JPG)
+![René PIERRE](/images/rene-pierre/img01-23.JPG)
 
 ## Restauration d'une René PIERRE
 
@@ -27,4 +27,4 @@ Particularité de la 'commande', effectuer un minimum de modifications de la car
 Un mois plus tard (quelques instants plus tard à mes yeux), la voici terminée!
 Il ne reste qu'à ajouter les stickers d'origine, et elle est prête à être livrée!!!
 
-![](/images/rene-pierre/img02-25.JPG) ![](/images/rene-pierre/img03-24.JPG) ![](/images/rene-pierre/img04-22.JPG)
+![René PIERRE – photo 1](/images/rene-pierre/img02-25.JPG) ![René PIERRE – photo 2](/images/rene-pierre/img03-24.JPG) ![René PIERRE – photo 3](/images/rene-pierre/img04-22.JPG)

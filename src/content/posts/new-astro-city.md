@@ -14,7 +14,7 @@ license: false
 support: false
 watermark: false
 ---
-![](/images/new-astro-city/img01-32.JPG)
+![New Astro City](/images/new-astro-city/img01-32.JPG)
 
 ---
 
@@ -32,4 +32,4 @@ watermark: false
 
 Je l'équipe d'un slot MVS et d'une 161 en 1 qui est vraiment une des meilleures cartes de ce type.
 
-![](/images/new-astro-city/img02-30.JPG) ![](/images/new-astro-city/img03-29.JPG)
+![New Astro City – photo 1](/images/new-astro-city/img02-30.JPG) ![New Astro City – photo 2](/images/new-astro-city/img03-29.JPG)

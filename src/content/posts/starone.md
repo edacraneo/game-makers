@@ -15,7 +15,7 @@ license: true
 support: true
 watermark: true
 ---
-![](/images/starone/img01-53.JPG)
+![StarOne](/images/starone/img01-53.JPG)
 
 ---
 
@@ -95,7 +95,7 @@ Du coup, quoi de plus logique que de nous lancer, à notre niveau, dans un nouve
 
 Les codes de l'Empire sont clairs: pas de fioritures, le design sera sobre et épuré. Deux couleurs représentatives, des formes simples et fonctionnelles, une sensation de robustesse et d'invulnérabilité.
 
-![](/images/starone/img02-12.JPG)
+![StarOne – Le Design – photo 1](/images/starone/img02-12.JPG)
 
 ---
 <h3 id="cahier-des-charges">Le cahier des charges</h3>
@@ -125,7 +125,7 @@ Afin d'être certain de ne pas manquer de place, j'ai commencé par simuler en 3
 
 Ensuite, à l'aide de photos du StarForce, j'ai modélisé les éléments à imprimer à l'imprimante 3D. Pour optimiser la qualité du rendu final, j'ai limité le nombre de pièces au stricte minimum.
 
-![](/images/starone/img03-11.JPG) ![](/images/starone/img04-9.JPG)
+![StarOne – Conception de la Structure – photo 1](/images/starone/img03-11.JPG) ![StarOne – Conception de la Structure – photo 2](/images/starone/img04-9.JPG)
 
 ---
 <h3 id="impression-3d">Impression 3D</h3>
@@ -138,8 +138,8 @@ Le fait de réduire le nombre de pièce implique que les différentes parties so
 
 Mais le rendu final sera à la fois plus solide et beaucoup plus beau!
 
-![](/images/starone/img05-9.JPG) ![](/images/starone/img06-9.JPG) ![](/images/starone/img07-9.JPG)
-![](/images/starone/img08-10.JPG) ![](/images/starone/img09-10.JPG) ![](/images/starone/img10-11.JPG)
+![StarOne – Impression 3D – photo 1](/images/starone/img05-9.JPG) ![StarOne – Impression 3D – photo 2](/images/starone/img06-9.JPG) ![StarOne – Impression 3D – photo 3](/images/starone/img07-9.JPG)
+![StarOne – Impression 3D – photo 4](/images/starone/img08-10.JPG) ![StarOne – Impression 3D – photo 5](/images/starone/img09-10.JPG) ![StarOne – Impression 3D – photo 6](/images/starone/img10-11.JPG)
 
 ---
 <h2 id="chap-2">2. Préparation &amp; Finitions</h2>
@@ -151,9 +151,9 @@ C'est donc parti pour une multitude d'heures de ponçage, de masticage, de véri
 
 <p><strong>- #Test 01 - Assemblage de toutes les pièces. - #Test 01 - OK</strong></p>
 
-![](/images/starone/img11-10.JPG) ![](/images/starone/img12-11.JPG) ![](/images/starone/img13-11.JPG)
-![](/images/starone/img14-10.JPG) ![](/images/starone/img15-10.JPG) ![](/images/starone/img16-10.JPG)
-![](/images/starone/img17-10.JPG) ![](/images/starone/img18-10.JPG) ![](/images/starone/img19-9.JPG)
+![StarOne – Assemblage – photo 1](/images/starone/img11-10.JPG) ![StarOne – Assemblage – photo 2](/images/starone/img12-11.JPG) ![StarOne – Assemblage – photo 3](/images/starone/img13-11.JPG)
+![StarOne – Assemblage – photo 4](/images/starone/img14-10.JPG) ![StarOne – Assemblage – photo 5](/images/starone/img15-10.JPG) ![StarOne – Assemblage – photo 6](/images/starone/img16-10.JPG)
+![StarOne – Assemblage – photo 7](/images/starone/img17-10.JPG) ![StarOne – Assemblage – photo 8](/images/starone/img18-10.JPG) ![StarOne – Assemblage – photo 9](/images/starone/img19-9.JPG)
 
 ---
 <h3 id="coque-superieure">Coque supérieure</h3>
@@ -162,7 +162,7 @@ La coque supérieure sera la plus visible et la plus sollicitée par les manipul
 
 Pas moins de 15 couches de blanc satiné et 5 couches de vernis pour que j'estime le rendu parfait. Oui, je suis perfectionniste...
 
-![](/images/starone/img20-10.JPG) ![](/images/starone/img21-9.JPG) ![](/images/starone/img22-9.JPG)
+![StarOne – Coque supérieure – photo 1](/images/starone/img20-10.JPG) ![StarOne – Coque supérieure – photo 2](/images/starone/img21-9.JPG) ![StarOne – Coque supérieure – photo 3](/images/starone/img22-9.JPG)
 
 ---
 <h3 id="bezel-ecran">Bezel et Ecran</h3>
@@ -172,9 +172,9 @@ Le Bezel est imprimé en deux parties : la partie visible en façade, et une sec
 Je clipse tout de suite le câble HDMI dans l'écran : il faut absolument effectuer cette étape avant de fixer le Bezel à la coque supérieure.
 Ces deux éléments s'emboîtent au dixième de millimètre près et seront fixés à la colle forte un peu plus tard.
 
-![](/images/starone/img23-8.JPG) ![](/images/starone/img24-9.JPG) ![](/images/starone/img25-9.JPG)
-![](/images/starone/img26-7.JPG) ![](/images/starone/img27-7.JPG) ![](/images/starone/img28-7.JPG)
-![](/images/starone/img29-7.JPG) ![](/images/starone/img30-8.JPG)
+![StarOne – Bezel et Ecran – photo 1](/images/starone/img23-8.JPG) ![StarOne – Bezel et Ecran – photo 2](/images/starone/img24-9.JPG) ![StarOne – Bezel et Ecran – photo 3](/images/starone/img25-9.JPG)
+![StarOne – Bezel et Ecran – photo 4](/images/starone/img26-7.JPG) ![StarOne – Bezel et Ecran – photo 5](/images/starone/img27-7.JPG) ![StarOne – Bezel et Ecran – photo 6](/images/starone/img28-7.JPG)
+![StarOne – Bezel et Ecran – photo 7](/images/starone/img29-7.JPG) ![StarOne – Bezel et Ecran – photo 8](/images/starone/img30-8.JPG)
 
 ---
 <h2 id="chap-3">3. Électronique, Batterie &amp; Câblage</h2>
@@ -190,8 +190,8 @@ Pour gérer l'audio, 3 soudures de 3 fils supplémentaires sur PP6 (ground), PP2
 
 A l'autre extrémité de ces 3 fils se trouve l'ampli PAM8403. Sur ce dernier, je soude l'alimentation (le + et le -) ainsi que les 4 sorties qui seront reliées aux Haut-parleurs.
 
-![](/images/starone/img31-8.JPG) ![](/images/starone/img32-8.JPG) ![](/images/starone/img33-7.JPG)
-![](/images/starone/img34-8.JPG) ![](/images/starone/img35-6.JPG) ![](/images/starone/img36-7.JPG)
+![StarOne – Système – photo 1](/images/starone/img31-8.JPG) ![StarOne – Système – photo 2](/images/starone/img32-8.JPG) ![StarOne – Système – photo 3](/images/starone/img33-7.JPG)
+![StarOne – Système – photo 4](/images/starone/img34-8.JPG) ![StarOne – Système – photo 5](/images/starone/img35-6.JPG) ![StarOne – Système – photo 6](/images/starone/img36-7.JPG)
 
 ---
 <h3 id="coque-inferieure">Coque inférieure</h3>
@@ -208,11 +208,11 @@ Tout se place comme je l'ai prévu.
 
 <p><strong>- #Test 02 - Test sur secteur : je branche l'écran qui ne nécessite pas d'alimentation particulière (tout passe par le câble HDMI) et j'allume le tout. - #Test 02 - OK</strong></p>
 
-![](/images/starone/img37-7.JPG) ![](/images/starone/img38-5.JPG) ![](/images/starone/img39-5.JPG)
-![](/images/starone/img40-5.JPG) ![](/images/starone/img41-5.JPG) ![](/images/starone/img42-6.JPG)
-![](/images/starone/img43-6.JPG) ![](/images/starone/img44-6.JPG) ![](/images/starone/img45-6.JPG)
+![StarOne – Coque inférieure – photo 1](/images/starone/img37-7.JPG) ![StarOne – Coque inférieure – photo 2](/images/starone/img38-5.JPG) ![StarOne – Coque inférieure – photo 3](/images/starone/img39-5.JPG)
+![StarOne – Coque inférieure – photo 4](/images/starone/img40-5.JPG) ![StarOne – Coque inférieure – photo 5](/images/starone/img41-5.JPG) ![StarOne – Coque inférieure – photo 6](/images/starone/img42-6.JPG)
+![StarOne – Coque inférieure – photo 7](/images/starone/img43-6.JPG) ![StarOne – Coque inférieure – photo 8](/images/starone/img44-6.JPG) ![StarOne – Coque inférieure – photo 9](/images/starone/img45-6.JPG)
 
-![](/images/starone/img46-6.JPG)
+![StarOne – Coque inférieure – photo 10](/images/starone/img46-6.JPG)
 
 ---
 <h3 id="boutons-joystick">Boutons et Joystick</h3>
@@ -223,7 +223,7 @@ Je procède au collage du Bezel dans la coque supérieure.
 
 Je mets en place boutons et Joystick.
 
-![](/images/starone/img47-6.JPG)
+![StarOne – Boutons et Joystick – photo 1](/images/starone/img47-6.JPG)
 
 ---
 <h3 id="alimentation">Alimentation electrique</h3>
@@ -249,9 +249,9 @@ Les tests étant concluants, je fixe la carte de gestion d'énergie sur la coque
 
 Pour recharger ou pour jouer sur secteur, je préfère réaliser ma propre alimentation avec la Meanwell RS-25-5. Elle fournit 5A, ce qui est top pour faire fonctionner le bartop ET recharger la batterie en même temps.
 
-![](/images/starone/img48-5.JPG) ![](/images/starone/img49-5.JPG) ![](/images/starone/img50-5.JPG)
-![](/images/starone/img51-5.JPG) ![](/images/starone/img52-4.JPG) ![](/images/starone/img53-4.JPG)
-![](/images/starone/img54-3.JPG) ![](/images/starone/img55-4.JPG) ![](/images/starone/img56-4.JPG)
+![StarOne – Alimentation electrique – photo 1](/images/starone/img48-5.JPG) ![StarOne – Alimentation electrique – photo 2](/images/starone/img49-5.JPG) ![StarOne – Alimentation electrique – photo 3](/images/starone/img50-5.JPG)
+![StarOne – Alimentation electrique – photo 4](/images/starone/img51-5.JPG) ![StarOne – Alimentation electrique – photo 5](/images/starone/img52-4.JPG) ![StarOne – Alimentation electrique – photo 6](/images/starone/img53-4.JPG)
+![StarOne – Alimentation electrique – photo 7](/images/starone/img54-3.JPG) ![StarOne – Alimentation electrique – photo 8](/images/starone/img55-4.JPG) ![StarOne – Alimentation electrique – photo 9](/images/starone/img56-4.JPG)
 
 ---
 <h3 id="cablage">Câblage</h3>
@@ -263,13 +263,13 @@ Je relie l'interrupteur 3 positions à 2 ports USB de la carte de gestion de l'�
 Après ça je câble les boutons avec des connecteurs DUPONT qui iront se loger sur les ports GPIO du RaspberryPI3 suivant le schéma de cablage dispo sur le site Recalbox.
 Et pour avoir un câblage impeccable, je fixe les fils entre eux à l'aide de collier de serrage. La perfection réside dans les détails!
 
-![](/images/starone/img57-4.JPG) ![](/images/starone/img58-3.JPG) ![](/images/starone/img59-3.JPG)
-![](/images/starone/img60-3.JPG) ![](/images/starone/img61-3.JPG) ![](/images/starone/img62-3.JPG)
-![](/images/starone/img63-3.JPG) ![](/images/starone/img64-3.JPG) ![](/images/starone/img65-3.JPG)
+![StarOne – Câblage – photo 1](/images/starone/img57-4.JPG) ![StarOne – Câblage – photo 2](/images/starone/img58-3.JPG) ![StarOne – Câblage – photo 3](/images/starone/img59-3.JPG)
+![StarOne – Câblage – photo 4](/images/starone/img60-3.JPG) ![StarOne – Câblage – photo 5](/images/starone/img61-3.JPG) ![StarOne – Câblage – photo 6](/images/starone/img62-3.JPG)
+![StarOne – Câblage – photo 7](/images/starone/img63-3.JPG) ![StarOne – Câblage – photo 8](/images/starone/img64-3.JPG) ![StarOne – Câblage – photo 9](/images/starone/img65-3.JPG)
 
-![](/images/starone/img66-3.JPG) ![](/images/starone/img67-2.JPG) ![](/images/starone/img68-2.JPG)
-![](/images/starone/img69-2.JPG) ![](/images/starone/img70-2.JPG) ![](/images/starone/img71-2.JPG)
-![](/images/starone/img72-2.JPG) ![](/images/starone/img73-2.JPG)
+![StarOne – Câblage – photo 10](/images/starone/img66-3.JPG) ![StarOne – Câblage – photo 11](/images/starone/img67-2.JPG) ![StarOne – Câblage – photo 12](/images/starone/img68-2.JPG)
+![StarOne – Câblage – photo 13](/images/starone/img69-2.JPG) ![StarOne – Câblage – photo 14](/images/starone/img70-2.JPG) ![StarOne – Câblage – photo 15](/images/starone/img71-2.JPG)
+![StarOne – Câblage – photo 16](/images/starone/img72-2.JPG) ![StarOne – Câblage – photo 17](/images/starone/img73-2.JPG)
 
 ---
 <h3 id="support-batteries">Support batteries</h3>
@@ -279,8 +279,8 @@ Je passe les fils des accus dans le trou que j'ai prévu à cet effet, et je les
 
 Une fois les batteries en place, je referme le boitier pour les maintenir bien en place.
 
-![](/images/starone/img74-2.JPG) ![](/images/starone/img75-2.JPG)
-![](/images/starone/img76-2.JPG) ![](/images/starone/img77-2.JPG)
+![StarOne – Support batteries – photo 1](/images/starone/img74-2.JPG) ![StarOne – Support batteries – photo 2](/images/starone/img75-2.JPG)
+![StarOne – Support batteries – photo 3](/images/starone/img76-2.JPG) ![StarOne – Support batteries – photo 4](/images/starone/img77-2.JPG)
 
 ---
 <h2 id="chap-4">4. Audio, Tests finaux &amp; Bilan</h2>
@@ -290,7 +290,7 @@ Une fois les batteries en place, je referme le boitier pour les maintenir bien e
 J'ai prévu deux supports pour réhausser les hauts-parleurs pour qu'ils soient bien en face des sorties prévues sur la coque supérieure.
 Une fois ces supports fixés sur le capot du compartiment batteries, il suffit d'emboîter les haut-parleurs à leur place.
 
-![](/images/starone/img78-2.JPG) ![](/images/starone/img79-1.JPG) ![](/images/starone/img80-1.JPG)
+![StarOne – Du son! – photo 1](/images/starone/img78-2.JPG) ![StarOne – Du son! – photo 2](/images/starone/img79-1.JPG) ![StarOne – Du son! – photo 3](/images/starone/img80-1.JPG)
 
 ---
 <h3 id="derniers-tests">Derniers Tests</h3>
@@ -301,7 +301,7 @@ Je fixe enfin la coque supérieure et la coque inférieure à l'aide de vis 10x2
 
 Le StarOne est prêt!
 
-![](/images/starone/img81-1.JPG)
+![StarOne – Derniers Tests – photo 1](/images/starone/img81-1.JPG)
 
 ---
 <h3 id="bilan">Bilan</h3>
@@ -312,9 +312,9 @@ Sa taille et son autonomie de 8h en font un bartop transportable partout! Le pan
 
 Nous allons maintenant présenter le résultat de notre travail à Dark Vador... Espérons qu'il soit clément... Que la Force soit avec nous!
 
-![](/images/starone/img82-1.JPG) ![](/images/starone/img83-1.JPG) ![](/images/starone/img84-1.JPG)
-![](/images/starone/img85-1.JPG) ![](/images/starone/img86-1.JPG) ![](/images/starone/img87-1.JPG)
-![](/images/starone/img88-1.JPG) ![](/images/starone/img89-1.JPG)
+![StarOne – Bilan – photo 1](/images/starone/img82-1.JPG) ![StarOne – Bilan – photo 2](/images/starone/img83-1.JPG) ![StarOne – Bilan – photo 3](/images/starone/img84-1.JPG)
+![StarOne – Bilan – photo 4](/images/starone/img85-1.JPG) ![StarOne – Bilan – photo 5](/images/starone/img86-1.JPG) ![StarOne – Bilan – photo 6](/images/starone/img87-1.JPG)
+![StarOne – Bilan – photo 7](/images/starone/img88-1.JPG) ![StarOne – Bilan – photo 8](/images/starone/img89-1.JPG)
 
 ---
 <h3 id="video">Vidéo!</h3>

@@ -14,7 +14,7 @@ license: false
 support: false
 watermark: true
 ---
-![](/images/duck-hunt/img00-1.JPG)
+![Duck Hunt](/images/duck-hunt/img00-1.JPG)
 
 ---
 
@@ -32,7 +32,7 @@ J'ai ensuite joué avec msPaint et Gimp pour isoler chaque image.
 Au final, ça fait une belle petite collection d'images...
 Et qui dit beaucoup d'images dit autant de code pour toutes les intégrer au bon moment dans le jeu!
 
-![](/images/duck-hunt/img01-1.PNG) ![](/images/duck-hunt/img02-3.PNG) ![](/images/duck-hunt/img03-10.PNG)
+![Duck Hunt – photo 1](/images/duck-hunt/img01-1.PNG) ![Duck Hunt – photo 2](/images/duck-hunt/img02-3.PNG) ![Duck Hunt – photo 3](/images/duck-hunt/img03-10.PNG)
 
 ---
 
@@ -59,35 +59,35 @@ Et aussi, et aussi, et aussi...
 
 Au final, le développement ne sera pas si simple...
 
-![](/images/duck-hunt/img04-10.PNG) ![](/images/duck-hunt/img05-11.PNG)
+![Duck Hunt – photo 4](/images/duck-hunt/img04-10.PNG) ![Duck Hunt – photo 5](/images/duck-hunt/img05-11.PNG)
 
-![](/images/duck-hunt/img06-11.PNG)
+![Duck Hunt – photo 6](/images/duck-hunt/img06-11.PNG)
 
-![](/images/duck-hunt/img08-9.PNG)
+![Duck Hunt – photo 7](/images/duck-hunt/img08-9.PNG)
 
-![](/images/duck-hunt/img09-8.PNG)
+![Duck Hunt – photo 8](/images/duck-hunt/img09-8.PNG)
 
-![](/images/duck-hunt/img10-5.PNG)
+![Duck Hunt – photo 9](/images/duck-hunt/img10-5.PNG)
 
-![](/images/duck-hunt/img11-7.PNG)
+![Duck Hunt – photo 10](/images/duck-hunt/img11-7.PNG)
 
-![](/images/duck-hunt/img12-6.PNG)
+![Duck Hunt – photo 11](/images/duck-hunt/img12-6.PNG)
 
-![](/images/duck-hunt/img13-8.PNG)
+![Duck Hunt – photo 12](/images/duck-hunt/img13-8.PNG)
 
-![](/images/duck-hunt/img14-7.PNG)
+![Duck Hunt – photo 13](/images/duck-hunt/img14-7.PNG)
 
-![](/images/duck-hunt/img15-4.PNG)
+![Duck Hunt – photo 14](/images/duck-hunt/img15-4.PNG)
 
-![](/images/duck-hunt/img16-2.PNG)
+![Duck Hunt – photo 15](/images/duck-hunt/img16-2.PNG)
 
-![](/images/duck-hunt/img17-2.PNG)
+![Duck Hunt – photo 16](/images/duck-hunt/img17-2.PNG)
 
-![](/images/duck-hunt/img18-3.PNG)
+![Duck Hunt – photo 17](/images/duck-hunt/img18-3.PNG)
 
-![](/images/duck-hunt/img19-2.PNG)
+![Duck Hunt – photo 18](/images/duck-hunt/img19-2.PNG)
 
-![](/images/duck-hunt/img19.GIF)
+![Duck Hunt – photo 19](/images/duck-hunt/img19.GIF)
 
 ---
 
@@ -105,7 +105,7 @@ Il faut également penser à regarder où clique le joueur.
 Si c'est sur un canard, alors on passe à l'animation où le canard tombe, et se fait ramasser par le chien. Une fois cette animation terminée, on enregistre le score et le fait que ce canard a été tué. Puis on passe au canard suivant.
 Si on a tiré à côté, on retire une balle du chargeur, et on recommence. S'il n'y a plus de balle, l'animation se lance : le canard s'envole et le chien se fiche de nous.
 
-![](/images/duck-hunt/img20.GIF)
+![Duck Hunt – photo 20](/images/duck-hunt/img20.GIF)
 
 ---
 

@@ -14,7 +14,7 @@ license: true
 support: false
 watermark: true
 ---
-![](/images/isolateur-de-boucle-de-masse/img01-11.JPG)
+![Isolateur de boucle de masse](/images/isolateur-de-boucle-de-masse/img01-11.JPG)
 
 
 
@@ -24,7 +24,7 @@ Le son analogique des raspberry Pi n'a pas très bonne réputation, des parasite
 
 Fatalité ? Mais non !
 
-![](/images/isolateur-de-boucle-de-masse/img02-19.JPG) ![](/images/isolateur-de-boucle-de-masse/img03-18.JPG)
+![Isolateur de boucle de masse – photo 1](/images/isolateur-de-boucle-de-masse/img02-19.JPG) ![Isolateur de boucle de masse – photo 2](/images/isolateur-de-boucle-de-masse/img03-18.JPG)
 
 ---
 
@@ -36,7 +36,7 @@ Le son est légèrement atténué mais de meilleure qualité. Ce petit module es
 
 Vous pouvez aussi le brancher directement entre le Raspberry Pi (ou n'importe quel autre appareil disposant d'une sortie similaire) et l'amplificateur.
 
-![](/images/isolateur-de-boucle-de-masse/img04-16.JPG)
+![Isolateur de boucle de masse – photo 3](/images/isolateur-de-boucle-de-masse/img04-16.JPG)
 
 ---
 
@@ -49,7 +49,7 @@ Le PCB est livré nu : seuls 4 composants traversants sont à souder :
 - **2 embases jack stéréo 3,5 mm femelles** (montage traversant PCB)
 - **2 transformateurs audio d'isolement 1:1 (600 Ω / 600 Ω, format EI14)**
 
-![](/images/isolateur-de-boucle-de-masse/img05-16.JPG) ![](/images/isolateur-de-boucle-de-masse/img06-16.JPG)
+![Isolateur de boucle de masse – photo 4](/images/isolateur-de-boucle-de-masse/img05-16.JPG) ![Isolateur de boucle de masse – photo 5](/images/isolateur-de-boucle-de-masse/img06-16.JPG)
 
 ---
 
@@ -59,4 +59,4 @@ Nos cartes seront présentées sur **JLCPCB** : vous pourrez les faire fabriquer
 
 <p class="gm-makerworld">BIENTÔT DISPONIBLE SUR JLCPCB !</p>
 
-![](/images/isolateur-de-boucle-de-masse/img07-16.JPG)
+![Isolateur de boucle de masse – photo 6](/images/isolateur-de-boucle-de-masse/img07-16.JPG)

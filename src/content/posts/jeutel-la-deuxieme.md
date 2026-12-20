@@ -14,7 +14,7 @@ license: false
 support: false
 watermark: false
 ---
-![](/images/jeutel-la-deuxieme/img01-42.JPG)
+![JEUTEL, la deuxième !](/images/jeutel-la-deuxieme/img01-42.JPG)
 
 ---
 
@@ -27,7 +27,7 @@ Elle est bien abîmée par le temps et l’humidité...
 Résine, ponçage, peinture résine, roulettes, PC, panels, joysticks, boutons, écran 24", caisson de basses..autocollants sur mesure bien laminés pour résister aux terreurs ! Tout y passe, tout est neuf...
 Ipac, Pac Led, Ledblinky, boutons led multicolores.. Hyperspin
 
-![](/images/jeutel-la-deuxieme/img03-34.JPG) ![](/images/jeutel-la-deuxieme/img04-30.JPG)
+![JEUTEL, la deuxième ! – photo 1](/images/jeutel-la-deuxieme/img03-34.JPG) ![JEUTEL, la deuxième ! – photo 2](/images/jeutel-la-deuxieme/img04-30.JPG)
 
 Elle est terminée, et elle tourne du feu de Dieu...
 La deuxième...

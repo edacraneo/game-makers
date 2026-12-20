@@ -20,28 +20,28 @@ Il permet d'emporter votre console partout tout en protégeant l'écran. Plusieu
 
 ## Conception sous Fusion 360
 
-![](/images/boitier-pour-game-watch/Capture-d--cran-2021-09-16-094810.png) ![](/images/boitier-pour-game-watch/Capture-d--cran-2021-09-16-084620.png)
-![](/images/boitier-pour-game-watch/Capture-d--cran-2021-09-16-084445.png) ![](/images/boitier-pour-game-watch/Capture-d--cran-2021-09-16-084358.png)
+![Boitier de protection pour Game & Watch Mario 35th anniversary](/images/boitier-pour-game-watch/Capture-d--cran-2021-09-16-094810.png) ![Boitier de protection pour Game & Watch Mario 35th anniversary – photo 1](/images/boitier-pour-game-watch/Capture-d--cran-2021-09-16-084620.png)
+![Boitier de protection pour Game & Watch Mario 35th anniversary – photo 2](/images/boitier-pour-game-watch/Capture-d--cran-2021-09-16-084445.png) ![Boitier de protection pour Game & Watch Mario 35th anniversary – photo 3](/images/boitier-pour-game-watch/Capture-d--cran-2021-09-16-084358.png)
 
 ## Premier test d'impression pour la finalisation des dimensions
 
-![](/images/boitier-pour-game-watch/20210917_100316.jpg) ![](/images/boitier-pour-game-watch/20210917_100258.jpg) ![](/images/boitier-pour-game-watch/20210917_100134.jpg)
-![](/images/boitier-pour-game-watch/20210917_095959.jpg) ![](/images/boitier-pour-game-watch/20210917_095921.jpg)
-![](/images/boitier-pour-game-watch/20210917_095903.jpg) ![](/images/boitier-pour-game-watch/20210917_095843.jpg)
+![Boitier de protection pour Game & Watch Mario 35th anniversary – photo 4](/images/boitier-pour-game-watch/20210917_100316.jpg) ![Boitier de protection pour Game & Watch Mario 35th anniversary – photo 5](/images/boitier-pour-game-watch/20210917_100258.jpg) ![Boitier de protection pour Game & Watch Mario 35th anniversary – photo 6](/images/boitier-pour-game-watch/20210917_100134.jpg)
+![Boitier de protection pour Game & Watch Mario 35th anniversary – photo 7](/images/boitier-pour-game-watch/20210917_095959.jpg) ![Boitier de protection pour Game & Watch Mario 35th anniversary – photo 8](/images/boitier-pour-game-watch/20210917_095921.jpg)
+![Boitier de protection pour Game & Watch Mario 35th anniversary – photo 9](/images/boitier-pour-game-watch/20210917_095903.jpg) ![Boitier de protection pour Game & Watch Mario 35th anniversary – photo 10](/images/boitier-pour-game-watch/20210917_095843.jpg)
 
 ## Version finale en plusieurs couleurs (Noir, Blanc, Bleu aussi)
 
-![](/images/boitier-pour-game-watch/IMG_20210925_153214-1.jpg)
+![Boitier de protection pour Game & Watch Mario 35th anniversary – photo 11](/images/boitier-pour-game-watch/IMG_20210925_153214-1.jpg)
 
 Passage de câble USB, ergot de positionnement et feutrine de protection/maintien
 
-![](/images/boitier-pour-game-watch/IMG_20210925_152854-1.jpg) ![](/images/boitier-pour-game-watch/IMG_20210925_152845-1.jpg) ![](/images/boitier-pour-game-watch/IMG_20210925_152839-1.jpg)
-![](/images/boitier-pour-game-watch/IMG_20210925_152323-1.jpg) ![](/images/boitier-pour-game-watch/IMG_20210925_152318-1.jpg)
-![](/images/boitier-pour-game-watch/IMG_20210925_152237.jpg) ![](/images/boitier-pour-game-watch/IMG_20210925_152230.jpg)
+![Boitier de protection pour Game & Watch Mario 35th anniversary – photo 12](/images/boitier-pour-game-watch/IMG_20210925_152854-1.jpg) ![Boitier de protection pour Game & Watch Mario 35th anniversary – photo 13](/images/boitier-pour-game-watch/IMG_20210925_152845-1.jpg) ![Boitier de protection pour Game & Watch Mario 35th anniversary – photo 14](/images/boitier-pour-game-watch/IMG_20210925_152839-1.jpg)
+![Boitier de protection pour Game & Watch Mario 35th anniversary – photo 15](/images/boitier-pour-game-watch/IMG_20210925_152323-1.jpg) ![Boitier de protection pour Game & Watch Mario 35th anniversary – photo 16](/images/boitier-pour-game-watch/IMG_20210925_152318-1.jpg)
+![Boitier de protection pour Game & Watch Mario 35th anniversary – photo 17](/images/boitier-pour-game-watch/IMG_20210925_152237.jpg) ![Boitier de protection pour Game & Watch Mario 35th anniversary – photo 18](/images/boitier-pour-game-watch/IMG_20210925_152230.jpg)
 
 Boitier en version spécifique pour les G&W d'origine (pas de trous pour l'USB C et le HP)
 
-![](/images/boitier-pour-game-watch/IMG_20210925_152440-1.jpg) ![](/images/boitier-pour-game-watch/IMG_20210925_152429-1.jpg)
+![Boitier de protection pour Game & Watch Mario 35th anniversary – photo 19](/images/boitier-pour-game-watch/IMG_20210925_152440-1.jpg) ![Boitier de protection pour Game & Watch Mario 35th anniversary – photo 20](/images/boitier-pour-game-watch/IMG_20210925_152429-1.jpg)
 
 ---
 

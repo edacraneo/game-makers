@@ -14,7 +14,7 @@ license: false
 support: false
 watermark: false
 ---
-![](/images/rave-racer/img01-24.JPG)
+![Rave Racer](/images/rave-racer/img01-24.JPG)
 
 ---
 
@@ -40,7 +40,7 @@ Je m'occupe enfin de refaire un beau Bezel et des stickers. Et la voilà prête 
 
 Mon pote Frakasss n'est jamais loin dans ces cas-là :-)
 
-![](/images/rave-racer/img02-26.JPG) ![](/images/rave-racer/img03-25.JPG) ![](/images/rave-racer/img04-23.JPG)
+![Rave Racer – photo 1](/images/rave-racer/img02-26.JPG) ![Rave Racer – photo 2](/images/rave-racer/img03-25.JPG) ![Rave Racer – photo 3](/images/rave-racer/img04-23.JPG)
 
 ---
 

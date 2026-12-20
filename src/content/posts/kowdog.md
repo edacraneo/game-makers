@@ -14,7 +14,7 @@ license: false
 support: false
 watermark: true
 ---
-![](/images/kowdog/img00-2.JPG)
+![KowDog](/images/kowdog/img00-2.JPG)
 
 ---
 
@@ -28,9 +28,9 @@ Encore une fois, je me suis arrêté avant de finir complètement le jeu... Mais
 Comme toujours, je vais chercher une partie de mes images sur internet. Je les retravaille ensuite pour que tout corresponde à ce dont j'ai besoin.
 Je complète ces éléments par les personnages que je dessine moi-même.
 
-![](/images/kowdog/img01.PNG) ![](/images/kowdog/img02.PNG) ![](/images/kowdog/img03-1.PNG)
+![KowDog – photo 1](/images/kowdog/img01.PNG) ![KowDog – photo 2](/images/kowdog/img02.PNG) ![KowDog – photo 3](/images/kowdog/img03-1.PNG)
 
-![](/images/kowdog/img04-1_1.PNG)
+![KowDog – photo 4](/images/kowdog/img04-1_1.PNG)
 
 ---
 
@@ -45,23 +45,23 @@ Du côté des vaches, celles qui sont les plus proches du chien lorsqu'il aboie 
 
 Le but est, au final, d'amener toutes les vaches au camion...
 
-![](/images/kowdog/img05-1.PNG)
+![KowDog – photo 5](/images/kowdog/img05-1.PNG)
 
-![](/images/kowdog/img06-2.PNG)
+![KowDog – photo 6](/images/kowdog/img06-2.PNG)
 
-![](/images/kowdog/img07-2.PNG)
+![KowDog – photo 7](/images/kowdog/img07-2.PNG)
 
-![](/images/kowdog/img08-2.PNG)
+![KowDog – photo 8](/images/kowdog/img08-2.PNG)
 
-![](/images/kowdog/img09-2.PNG)
+![KowDog – photo 9](/images/kowdog/img09-2.PNG)
 
-![](/images/kowdog/img10-1.PNG)
+![KowDog – photo 10](/images/kowdog/img10-1.PNG)
 
-![](/images/kowdog/img11-2.PNG)
+![KowDog – photo 11](/images/kowdog/img11-2.PNG)
 
-![](/images/kowdog/img12-2.PNG)
+![KowDog – photo 12](/images/kowdog/img12-2.PNG)
 
-![](/images/kowdog/img13-2.PNG)
+![KowDog – photo 13](/images/kowdog/img13-2.PNG)
 
 ---
 
@@ -77,6 +77,6 @@ J'ai encore des idées, mais trop peu de temps pour les développer :
 
 Bref, encore beaucoup de choses à faire!
 
-![](/images/kowdog/img14-1.PNG)
+![KowDog – photo 14](/images/kowdog/img14-1.PNG)
 
-![](/images/kowdog/img15-2.PNG)
+![KowDog – photo 15](/images/kowdog/img15-2.PNG)

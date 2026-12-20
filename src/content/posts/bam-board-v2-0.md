@@ -14,7 +14,7 @@ license: true
 support: false
 watermark: true
 ---
-![](/images/bam-board-v2-0/img01-47.JPG)
+![BAM! Board V2.0](/images/bam-board-v2-0/img01-47.JPG)
 
 > **Version obsolète :** cette V2.0 est remplacée par la [**BAM! Board V3.1**](/projets/bam-board/) — elle ne sera pas disponible sur JLCPCB.
 
@@ -53,7 +53,7 @@ Nous avons soumis notre projet à l'équipe de **Recalbox©** qui a trouvé l'id
 
 Maisss concrètement, il fait quoi ce **PCB** !?
 
-![](/images/bam-board-v2-0/img02-18.JPG) ![](/images/bam-board-v2-0/img03-17.JPG) ![](/images/bam-board-v2-0/img04-15.JPG)
+![BAM! Board V2.0 – Présentation du projet – photo 1](/images/bam-board-v2-0/img02-18.JPG) ![BAM! Board V2.0 – Présentation du projet – photo 2](/images/bam-board-v2-0/img03-17.JPG) ![BAM! Board V2.0 – Présentation du projet – photo 3](/images/bam-board-v2-0/img04-15.JPG)
 
 ---
 
@@ -79,8 +79,8 @@ Elle permet :
 
 Vous l'aurez compris, notre **BAM! Board** est avant tout pratique, permet un câblage propre et rapide, sans erreurs de branchement, vous dispense de certaines soudures, permet de changer de Raspberry Pi facilement (plug/deplug). Fabriquer un bartop 1 ou 2 joueurs devient alors plus facile pour ceux qui ne sont pas à l'aise avec certaines parties techniques.
 
-![](/images/bam-board-v2-0/img05-15.JPG) ![](/images/bam-board-v2-0/img06-15.JPG) ![](/images/bam-board-v2-0/img07-15.JPG)
-![](/images/bam-board-v2-0/img08-16.JPG) ![](/images/bam-board-v2-0/img09-17.JPG)
+![BAM! Board V2.0 – La BAM! Board – photo 1](/images/bam-board-v2-0/img05-15.JPG) ![BAM! Board V2.0 – La BAM! Board – photo 2](/images/bam-board-v2-0/img06-15.JPG) ![BAM! Board V2.0 – La BAM! Board – photo 3](/images/bam-board-v2-0/img07-15.JPG)
+![BAM! Board V2.0 – La BAM! Board – photo 4](/images/bam-board-v2-0/img08-16.JPG) ![BAM! Board V2.0 – La BAM! Board – photo 5](/images/bam-board-v2-0/img09-17.JPG)
 
 ---
 
@@ -95,9 +95,9 @@ Carte spécifique à **Recalbox©**, qui se branche sur les ports GPIO d'un Rasp
 
 **Bam! Board n'est pas compatible avec les autres modèles de Raspberry Pi.**
 
-![](/images/bam-board-v2-0/img16-15.JPG) ![](/images/bam-board-v2-0/img10-17.JPG) ![](/images/bam-board-v2-0/img11-16.JPG)
-![](/images/bam-board-v2-0/img12-17.JPG) ![](/images/bam-board-v2-0/img13-17.JPG)
-![](/images/bam-board-v2-0/img14-15.JPG) ![](/images/bam-board-v2-0/img15-15.JPG)
+![BAM! Board V2.0 – Caractéristiques – photo 1](/images/bam-board-v2-0/img16-15.JPG) ![BAM! Board V2.0 – Caractéristiques – photo 2](/images/bam-board-v2-0/img10-17.JPG) ![BAM! Board V2.0 – Caractéristiques – photo 3](/images/bam-board-v2-0/img11-16.JPG)
+![BAM! Board V2.0 – Caractéristiques – photo 4](/images/bam-board-v2-0/img12-17.JPG) ![BAM! Board V2.0 – Caractéristiques – photo 5](/images/bam-board-v2-0/img13-17.JPG)
+![BAM! Board V2.0 – Caractéristiques – photo 6](/images/bam-board-v2-0/img14-15.JPG) ![BAM! Board V2.0 – Caractéristiques – photo 7](/images/bam-board-v2-0/img15-15.JPG)
 
 ---
 
@@ -108,5 +108,5 @@ Le son analogique des raspberry Pi n'a pas très bonne réputation, des parasite
 Pour résoudre ce problème, nous avons réalisé notre propre [**"Isolateur de boucle de masse"**](/projets/isolateur-de-boucle-de-masse/) qui filtre ces parasites, le son est légèrement atténué mais de meilleure qualité. Ce petit module est complémentaire à notre carte et se branche directement de la sortie jack du Raspberry Pi à l'entrée jack de la **BAM! Board**.
 Vous pouvez aussi le brancher directement entre le Raspberry Pi et l'amplificateur.
 
-![](/images/bam-board-v2-0/img17-15.JPG) ![](/images/bam-board-v2-0/img18-15.JPG) ![](/images/bam-board-v2-0/img19-14.JPG)
-![](/images/bam-board-v2-0/img20-15.JPG) ![](/images/bam-board-v2-0/img21-14.JPG) ![](/images/bam-board-v2-0/img22-14.JPG)
+![BAM! Board V2.0 – Isolateur de boucle de masse (GLI) (en complément de la BAM! Board) – photo 1](/images/bam-board-v2-0/img17-15.JPG) ![BAM! Board V2.0 – Isolateur de boucle de masse (GLI) (en complément de la BAM! Board) – photo 2](/images/bam-board-v2-0/img18-15.JPG) ![BAM! Board V2.0 – Isolateur de boucle de masse (GLI) (en complément de la BAM! Board) – photo 3](/images/bam-board-v2-0/img19-14.JPG)
+![BAM! Board V2.0 – Isolateur de boucle de masse (GLI) (en complément de la BAM! Board) – photo 4](/images/bam-board-v2-0/img20-15.JPG) ![BAM! Board V2.0 – Isolateur de boucle de masse (GLI) (en complément de la BAM! Board) – photo 5](/images/bam-board-v2-0/img21-14.JPG) ![BAM! Board V2.0 – Isolateur de boucle de masse (GLI) (en complément de la BAM! Board) – photo 6](/images/bam-board-v2-0/img22-14.JPG)

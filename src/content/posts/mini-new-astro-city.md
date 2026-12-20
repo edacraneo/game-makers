@@ -15,7 +15,7 @@ license: true
 support: true
 watermark: true
 ---
-![](/images/mini-new-astro-city/img105-2.JPG)
+![Mini New Astro City](/images/mini-new-astro-city/img105-2.JPG)
 
 ---
 
@@ -118,8 +118,8 @@ Nous gardons les traits spécifiques de notre Candy préférée en y ajoutant un
 
 Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'original.
 
-![](/images/mini-new-astro-city/img02.JPG) ![](/images/mini-new-astro-city/img03.JPG) ![](/images/mini-new-astro-city/img04.JPG)
-![](/images/mini-new-astro-city/img05.JPG) ![](/images/mini-new-astro-city/img06.JPG)
+![Mini New Astro City – Le Design – photo 1](/images/mini-new-astro-city/img02.JPG) ![Mini New Astro City – Le Design – photo 2](/images/mini-new-astro-city/img03.JPG) ![Mini New Astro City – Le Design – photo 3](/images/mini-new-astro-city/img04.JPG)
+![Mini New Astro City – Le Design – photo 4](/images/mini-new-astro-city/img05.JPG) ![Mini New Astro City – Le Design – photo 5](/images/mini-new-astro-city/img06.JPG)
 
 ---
 <h3 id="chassis">Le châssis</h3>
@@ -132,11 +132,11 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- Il existe aussi une version du châssis avec le **panel directement intégré**, imprimé en une seule pièce.
 
-![](/images/mini-new-astro-city/img07.JPG) ![](/images/mini-new-astro-city/img08.JPG)
-![](/images/mini-new-astro-city/img09.JPG) ![](/images/mini-new-astro-city/img10.JPG)
+![Mini New Astro City – Le châssis – photo 1](/images/mini-new-astro-city/img07.JPG) ![Mini New Astro City – Le châssis – photo 2](/images/mini-new-astro-city/img08.JPG)
+![Mini New Astro City – Le châssis – photo 3](/images/mini-new-astro-city/img09.JPG) ![Mini New Astro City – Le châssis – photo 4](/images/mini-new-astro-city/img10.JPG)
 
-![](/images/mini-new-astro-city/img11.JPG) ![](/images/mini-new-astro-city/img12.JPG)
-![](/images/mini-new-astro-city/img13.JPG) ![](/images/mini-new-astro-city/img14.JPG)
+![Mini New Astro City – Le châssis – photo 5](/images/mini-new-astro-city/img11.JPG) ![Mini New Astro City – Le châssis – photo 6](/images/mini-new-astro-city/img12.JPG)
+![Mini New Astro City – Le châssis – photo 7](/images/mini-new-astro-city/img13.JPG) ![Mini New Astro City – Le châssis – photo 8](/images/mini-new-astro-city/img14.JPG)
 
 ---
 <h3 id="montage-a-blanc">Montage à blanc</h3>
@@ -147,9 +147,9 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 **\- \[IMPORTANT\] Il faudra utiliser de la colle flexible (genre silicone) que vous déposerez dans les orifices pour fixer le Support panel au Corps en plus des vis.**
 
-![](/images/mini-new-astro-city/img15.JPG) ![](/images/mini-new-astro-city/img16.JPG) ![](/images/mini-new-astro-city/img17.JPG)
-![](/images/mini-new-astro-city/img18.JPG) ![](/images/mini-new-astro-city/img19.JPG)
-![](/images/mini-new-astro-city/img20.JPG) ![](/images/mini-new-astro-city/img21.JPG)
+![Mini New Astro City – Montage à blanc – photo 1](/images/mini-new-astro-city/img15.JPG) ![Mini New Astro City – Montage à blanc – photo 2](/images/mini-new-astro-city/img16.JPG) ![Mini New Astro City – Montage à blanc – photo 3](/images/mini-new-astro-city/img17.JPG)
+![Mini New Astro City – Montage à blanc – photo 4](/images/mini-new-astro-city/img18.JPG) ![Mini New Astro City – Montage à blanc – photo 5](/images/mini-new-astro-city/img19.JPG)
+![Mini New Astro City – Montage à blanc – photo 6](/images/mini-new-astro-city/img20.JPG) ![Mini New Astro City – Montage à blanc – photo 7](/images/mini-new-astro-city/img21.JPG)
 
 ---
 <h3 id="demo-assemblage">Démonstration de l'assemblage des pièces du KIT</h3>
@@ -176,9 +176,9 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- Je ne m'en suis pas trop mal sorti, nan ?
 
-![](/images/mini-new-astro-city/img22.JPG) ![](/images/mini-new-astro-city/img23.JPG) ![](/images/mini-new-astro-city/img24.JPG)
-![](/images/mini-new-astro-city/img25.JPG) ![](/images/mini-new-astro-city/img26.JPG)
-![](/images/mini-new-astro-city/img27.JPG) ![](/images/mini-new-astro-city/img28.JPG)
+![Mini New Astro City – Résultat obtenu – photo 1](/images/mini-new-astro-city/img22.JPG) ![Mini New Astro City – Résultat obtenu – photo 2](/images/mini-new-astro-city/img23.JPG) ![Mini New Astro City – Résultat obtenu – photo 3](/images/mini-new-astro-city/img24.JPG)
+![Mini New Astro City – Résultat obtenu – photo 4](/images/mini-new-astro-city/img25.JPG) ![Mini New Astro City – Résultat obtenu – photo 5](/images/mini-new-astro-city/img26.JPG)
+![Mini New Astro City – Résultat obtenu – photo 6](/images/mini-new-astro-city/img27.JPG) ![Mini New Astro City – Résultat obtenu – photo 7](/images/mini-new-astro-city/img28.JPG)
 
 ---
 <h2 id="chap-2">2. Alimentation &amp; Électronique interne</h2>
@@ -191,7 +191,7 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- La colle doit être déposée en passant par l'intérieur de la borne afin qu'elle coule légèrement dans l'orifice sans pour autant sortir de l'autre côté.
 
-![](/images/mini-new-astro-city/img29.JPG) ![](/images/mini-new-astro-city/img30.JPG)
+![Mini New Astro City – Extension carte SD – photo 1](/images/mini-new-astro-city/img29.JPG) ![Mini New Astro City – Extension carte SD – photo 2](/images/mini-new-astro-city/img30.JPG)
 
 ---
 <h3 id="alimentation">Alimentation</h3>
@@ -200,8 +200,8 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- Positionner l'alimentation dans son logement et visser raisonnablement.
 
-![](/images/mini-new-astro-city/img31.JPG) ![](/images/mini-new-astro-city/img32.JPG)
-![](/images/mini-new-astro-city/img33.JPG) ![](/images/mini-new-astro-city/img34.JPG)
+![Mini New Astro City – Alimentation – photo 1](/images/mini-new-astro-city/img31.JPG) ![Mini New Astro City – Alimentation – photo 2](/images/mini-new-astro-city/img32.JPG)
+![Mini New Astro City – Alimentation – photo 3](/images/mini-new-astro-city/img33.JPG) ![Mini New Astro City – Alimentation – photo 4](/images/mini-new-astro-city/img34.JPG)
 
 ---
 <h3 id="ventilateur">Ventilateur</h3>
@@ -210,7 +210,7 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- Si les câbles du ventilateur ne sont pas assez longs, il faut souder/ajouter une extension de façon à ce qu'ils puissent atteindre les borniers à vis de l'alimentation.
 
-![](/images/mini-new-astro-city/img35.JPG) ![](/images/mini-new-astro-city/img36.JPG) ![](/images/mini-new-astro-city/img37.JPG)
+![Mini New Astro City – Ventilateur – photo 1](/images/mini-new-astro-city/img35.JPG) ![Mini New Astro City – Ventilateur – photo 2](/images/mini-new-astro-city/img36.JPG) ![Mini New Astro City – Ventilateur – photo 3](/images/mini-new-astro-city/img37.JPG)
 
 ---
 <h3 id="prise-c14">La prise C14</h3>
@@ -237,9 +237,9 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- Mettre les écrous et visser raisonnablement.
 
-![](/images/mini-new-astro-city/img38.JPG) ![](/images/mini-new-astro-city/img39.JPG) ![](/images/mini-new-astro-city/img40.JPG)
-![](/images/mini-new-astro-city/img41.JPG) ![](/images/mini-new-astro-city/img42.JPG)
-![](/images/mini-new-astro-city/img43.JPG) ![](/images/mini-new-astro-city/img44.JPG)
+![Mini New Astro City – La prise C14 – photo 1](/images/mini-new-astro-city/img38.JPG) ![Mini New Astro City – La prise C14 – photo 2](/images/mini-new-astro-city/img39.JPG) ![Mini New Astro City – La prise C14 – photo 3](/images/mini-new-astro-city/img40.JPG)
+![Mini New Astro City – La prise C14 – photo 4](/images/mini-new-astro-city/img41.JPG) ![Mini New Astro City – La prise C14 – photo 5](/images/mini-new-astro-city/img42.JPG)
+![Mini New Astro City – La prise C14 – photo 6](/images/mini-new-astro-city/img43.JPG) ![Mini New Astro City – La prise C14 – photo 7](/images/mini-new-astro-city/img44.JPG)
 
 ---
 <h3 id="interrupteur">Interrupteur général</h3>
@@ -258,7 +258,7 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- Brancher ensuite les 3 fils sur les borniers de l'alimentation.
 
-![](/images/mini-new-astro-city/img45.JPG) ![](/images/mini-new-astro-city/img46.JPG) ![](/images/mini-new-astro-city/img47.JPG)
+![Mini New Astro City – Interrupteur général – photo 1](/images/mini-new-astro-city/img45.JPG) ![Mini New Astro City – Interrupteur général – photo 2](/images/mini-new-astro-city/img46.JPG) ![Mini New Astro City – Interrupteur général – photo 3](/images/mini-new-astro-city/img47.JPG)
 
 ---
 <h3 id="tests-alim">Tests et réglage de l'alimentation</h3>
@@ -272,7 +272,7 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- Le 12V est prédéfini, pas de réglage à faire mais ça ne vous empêche pas de contrôler la valeur de celle-ci.
 
-![](/images/mini-new-astro-city/img48.JPG) ![](/images/mini-new-astro-city/img49.JPG)
+![Mini New Astro City – Tests et réglage de l'alimentation – photo 1](/images/mini-new-astro-city/img48.JPG) ![Mini New Astro City – Tests et réglage de l'alimentation – photo 2](/images/mini-new-astro-city/img49.JPG)
 
 ---
 <h3 id="cablage-alim">Câblage de l'alimentation</h3>
@@ -286,7 +286,7 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- Seule la carte qui contrôle le LCD 9,7" se branche sur le 12v.
 
-![](/images/mini-new-astro-city/img50.JPG)
+![Mini New Astro City – Câblage de l'alimentation – photo 1](/images/mini-new-astro-city/img50.JPG)
 
 ---
 <h2 id="chap-3">3. Contrôles, Audio &amp; Écrans</h2>
@@ -311,9 +311,9 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- Mettre les 2 vis de maintien sous la borne afin de fixer le panel.
 
-![](/images/mini-new-astro-city/img51.JPG) ![](/images/mini-new-astro-city/img52.JPG) ![](/images/mini-new-astro-city/img53.JPG)
-![](/images/mini-new-astro-city/img54.JPG) ![](/images/mini-new-astro-city/img55.JPG)
-![](/images/mini-new-astro-city/img56.JPG) ![](/images/mini-new-astro-city/img57.JPG)
+![Mini New Astro City – Le panel – photo 1](/images/mini-new-astro-city/img51.JPG) ![Mini New Astro City – Le panel – photo 2](/images/mini-new-astro-city/img52.JPG) ![Mini New Astro City – Le panel – photo 3](/images/mini-new-astro-city/img53.JPG)
+![Mini New Astro City – Le panel – photo 4](/images/mini-new-astro-city/img54.JPG) ![Mini New Astro City – Le panel – photo 5](/images/mini-new-astro-city/img55.JPG)
+![Mini New Astro City – Le panel – photo 6](/images/mini-new-astro-city/img56.JPG) ![Mini New Astro City – Le panel – photo 7](/images/mini-new-astro-city/img57.JPG)
 
 ---
 <h3 id="ampli">Amplificateur</h3>
@@ -338,9 +338,9 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- Placer ensuite le Raspberry Pi sur son emplacement puis vissez-le à l'aide de 4 vis M2×6mm.
 
-![](/images/mini-new-astro-city/img58.JPG) ![](/images/mini-new-astro-city/img59.JPG) ![](/images/mini-new-astro-city/img60.JPG)
-![](/images/mini-new-astro-city/img61.JPG) ![](/images/mini-new-astro-city/img61a.JPG)
-![](/images/mini-new-astro-city/img61b.JPG) ![](/images/mini-new-astro-city/img61c.JPG)
+![Mini New Astro City – Amplificateur – photo 1](/images/mini-new-astro-city/img58.JPG) ![Mini New Astro City – Amplificateur – photo 2](/images/mini-new-astro-city/img59.JPG) ![Mini New Astro City – Amplificateur – photo 3](/images/mini-new-astro-city/img60.JPG)
+![Mini New Astro City – Amplificateur – photo 4](/images/mini-new-astro-city/img61.JPG) ![Mini New Astro City – Amplificateur – photo 5](/images/mini-new-astro-city/img61a.JPG)
+![Mini New Astro City – Amplificateur – photo 6](/images/mini-new-astro-city/img61b.JPG) ![Mini New Astro City – Amplificateur – photo 7](/images/mini-new-astro-city/img61c.JPG)
 
 ---
 <h3 id="carte-video">Carte vidéo</h3>
@@ -353,7 +353,7 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- Brancher les fils ( + et -) sur l'alimentation dans les **borniers 12v**.
 
-![](/images/mini-new-astro-city/img62.JPG) ![](/images/mini-new-astro-city/img62a.JPG)
+![Mini New Astro City – Carte vidéo – photo 1](/images/mini-new-astro-city/img62.JPG) ![Mini New Astro City – Carte vidéo – photo 2](/images/mini-new-astro-city/img62a.JPG)
 
 ---
 <h3 id="topper">Topper</h3>
@@ -368,8 +368,8 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- **Rectificatif :** j'ai remarqué durant le montage que les plots qui maintiennent le bas du mini TFT peuvent éventuellement gêner la mise en place du topper — il faudra peut-être retirer la tête du plot après collage.
 
-![](/images/mini-new-astro-city/img63.JPG) ![](/images/mini-new-astro-city/img64.JPG) ![](/images/mini-new-astro-city/img65.JPG)
-![](/images/mini-new-astro-city/img66.JPG) ![](/images/mini-new-astro-city/img67.JPG)
+![Mini New Astro City – Topper – photo 1](/images/mini-new-astro-city/img63.JPG) ![Mini New Astro City – Topper – photo 2](/images/mini-new-astro-city/img64.JPG) ![Mini New Astro City – Topper – photo 3](/images/mini-new-astro-city/img65.JPG)
+![Mini New Astro City – Topper – photo 4](/images/mini-new-astro-city/img66.JPG) ![Mini New Astro City – Topper – photo 5](/images/mini-new-astro-city/img67.JPG)
 
 ---
 <h3 id="pi3">Raspberry Pi3 B+</h3>
@@ -380,16 +380,16 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- Brancher le câble HDMI sur le Pi et la carte vidéo.
 
-![](/images/mini-new-astro-city/img68.JPG) ![](/images/mini-new-astro-city/img69.JPG) ![](/images/mini-new-astro-city/img70.JPG)
-![](/images/mini-new-astro-city/img71.JPG) ![](/images/mini-new-astro-city/img72.JPG)
-![](/images/mini-new-astro-city/img73.JPG) ![](/images/mini-new-astro-city/img74.JPG)
+![Mini New Astro City – Raspberry Pi3 B+ – photo 1](/images/mini-new-astro-city/img68.JPG) ![Mini New Astro City – Raspberry Pi3 B+ – photo 2](/images/mini-new-astro-city/img69.JPG) ![Mini New Astro City – Raspberry Pi3 B+ – photo 3](/images/mini-new-astro-city/img70.JPG)
+![Mini New Astro City – Raspberry Pi3 B+ – photo 4](/images/mini-new-astro-city/img71.JPG) ![Mini New Astro City – Raspberry Pi3 B+ – photo 5](/images/mini-new-astro-city/img72.JPG)
+![Mini New Astro City – Raspberry Pi3 B+ – photo 6](/images/mini-new-astro-city/img73.JPG) ![Mini New Astro City – Raspberry Pi3 B+ – photo 7](/images/mini-new-astro-city/img74.JPG)
 
 ---
 <h3 id="cablage-gpio">Câblage du panel sur les GPIO</h3>
 
 \- Bien suivre ce schéma (photo) pour réaliser le câblage du panel sur votre Raspberry Pi.
 
-![](/images/mini-new-astro-city/img74a.JPG) ![](/images/mini-new-astro-city/img74b.JPG)
+![Mini New Astro City – Câblage du panel sur les GPIO – photo 1](/images/mini-new-astro-city/img74a.JPG) ![Mini New Astro City – Câblage du panel sur les GPIO – photo 2](/images/mini-new-astro-city/img74b.JPG)
 
 ---
 <h3 id="cablage-tft">Câblage du mini TFT</h3>
@@ -408,8 +408,8 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- **Solution au problème des plots** (voir le rectificatif de la section « Topper ») : on la voit d'ailleurs sur les photos de cette section — les têtes des plots qui maintiennent le bas du mini TFT ont été retirées après collage, ce qui libère le passage lors de la mise en place du topper.
 
-![](/images/mini-new-astro-city/img75.JPG) ![](/images/mini-new-astro-city/img76.JPG) ![](/images/mini-new-astro-city/img77.JPG)
-![](/images/mini-new-astro-city/img78.JPG) ![](/images/mini-new-astro-city/img78a.JPG)
+![Mini New Astro City – Câblage du mini TFT – photo 1](/images/mini-new-astro-city/img75.JPG) ![Mini New Astro City – Câblage du mini TFT – photo 2](/images/mini-new-astro-city/img76.JPG) ![Mini New Astro City – Câblage du mini TFT – photo 3](/images/mini-new-astro-city/img77.JPG)
+![Mini New Astro City – Câblage du mini TFT – photo 4](/images/mini-new-astro-city/img78.JPG) ![Mini New Astro City – Câblage du mini TFT – photo 5](/images/mini-new-astro-city/img78a.JPG)
 
 ---
 <h2 id="chap-4">4. Assemblage final, Logiciel &amp; Résultat</h2>
@@ -420,7 +420,7 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- Poser ensuite le support HP à côté de la borne.
 
-![](/images/mini-new-astro-city/img79.JPG) ![](/images/mini-new-astro-city/img80.JPG)
+![Mini New Astro City – Support HP – photo 1](/images/mini-new-astro-city/img79.JPG) ![Mini New Astro City – Support HP – photo 2](/images/mini-new-astro-city/img80.JPG)
 
 ---
 <h3 id="grilles-hp">Grilles Protection HP</h3>
@@ -435,8 +435,8 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- Laisser sécher.
 
-![](/images/mini-new-astro-city/img81.JPG) ![](/images/mini-new-astro-city/img82.JPG)
-![](/images/mini-new-astro-city/img83.JPG) ![](/images/mini-new-astro-city/img84.JPG)
+![Mini New Astro City – Grilles Protection HP – photo 1](/images/mini-new-astro-city/img81.JPG) ![Mini New Astro City – Grilles Protection HP – photo 2](/images/mini-new-astro-city/img82.JPG)
+![Mini New Astro City – Grilles Protection HP – photo 3](/images/mini-new-astro-city/img83.JPG) ![Mini New Astro City – Grilles Protection HP – photo 4](/images/mini-new-astro-city/img84.JPG)
 
 ---
 <h3 id="bezel">Bezel</h3>
@@ -453,7 +453,7 @@ Il existe 2 versions du bezel (fichiers .stl nommés « Bezel » et « Bezel no 
 
 \- Il faut impérativement utiliser les plots de serrage au risque de traverser le Bezel.
 
-![](/images/mini-new-astro-city/img85.JPG) ![](/images/mini-new-astro-city/img86.JPG)
+![Mini New Astro City – Bezel – photo 1](/images/mini-new-astro-city/img85.JPG) ![Mini New Astro City – Bezel – photo 2](/images/mini-new-astro-city/img86.JPG)
 
 ---
 <h3 id="test-fonctionnel">Test fonctionnel</h3>
@@ -517,8 +517,8 @@ Si toutes les étapes ont été respectées et que vous êtes sûr de vous, il e
 
 <figure class="gm-embed"><iframe width="560" height="315" src="https://www.youtube.com/embed/NXn8aXkX5GQ" frameborder="0" allowfullscreen=""></iframe></figure>
 
-![](/images/mini-new-astro-city/img87.JPG) ![](/images/mini-new-astro-city/img88.JPG)
-![](/images/mini-new-astro-city/img89.JPG) ![](/images/mini-new-astro-city/img90.JPG)
+![Mini New Astro City – Assemblage du Bezel & Support HP – photo 1](/images/mini-new-astro-city/img87.JPG) ![Mini New Astro City – Assemblage du Bezel & Support HP – photo 2](/images/mini-new-astro-city/img88.JPG)
+![Mini New Astro City – Assemblage du Bezel & Support HP – photo 3](/images/mini-new-astro-city/img89.JPG) ![Mini New Astro City – Assemblage du Bezel & Support HP – photo 4](/images/mini-new-astro-city/img90.JPG)
 
 ---
 <h3 id="montage-topper">Montage du Topper</h3>
@@ -529,9 +529,9 @@ Si toutes les étapes ont été respectées et que vous êtes sûr de vous, il e
 
 \- Mettre en place les 4 vis à l'arrière qui fixeront la tête du bartop puis enfoncer les deux tiges métalliques de chaque côté, à l'intérieur de la tête de la borne.
 
-![](/images/mini-new-astro-city/img91.JPG) ![](/images/mini-new-astro-city/img92.JPG) ![](/images/mini-new-astro-city/img93.JPG)
-![](/images/mini-new-astro-city/img94.JPG) ![](/images/mini-new-astro-city/img95.JPG)
-![](/images/mini-new-astro-city/img96.JPG) ![](/images/mini-new-astro-city/img97.JPG)
+![Mini New Astro City – Montage du Topper – photo 1](/images/mini-new-astro-city/img91.JPG) ![Mini New Astro City – Montage du Topper – photo 2](/images/mini-new-astro-city/img92.JPG) ![Mini New Astro City – Montage du Topper – photo 3](/images/mini-new-astro-city/img93.JPG)
+![Mini New Astro City – Montage du Topper – photo 4](/images/mini-new-astro-city/img94.JPG) ![Mini New Astro City – Montage du Topper – photo 5](/images/mini-new-astro-city/img95.JPG)
+![Mini New Astro City – Montage du Topper – photo 6](/images/mini-new-astro-city/img96.JPG) ![Mini New Astro City – Montage du Topper – photo 7](/images/mini-new-astro-city/img97.JPG)
 
 ---
 <h3 id="parametrage-tft">Paramétrage du mini TFT marquee et des customs GPIO</h3>
@@ -545,18 +545,18 @@ Il faut maintenant réaliser un test de fonctionnement pour vérifier que le min
 
 \- Brancher les deux boutons et les clipser dans les 2 trous en façade de la borne.
 
-![](/images/mini-new-astro-city/img95-1.JPG) ![](/images/mini-new-astro-city/img100d.JPG)
+![Mini New Astro City – Boutons "START" et "SELECT" – photo 1](/images/mini-new-astro-city/img95-1.JPG) ![Mini New Astro City – Boutons "START" et "SELECT" – photo 2](/images/mini-new-astro-city/img100d.JPG)
 
 ---
 <h3 id="resultat">Résultat</h3>
 
 \- Alors comment la trouvez-vous ?
 
-![](/images/mini-new-astro-city/img101.JPG) ![](/images/mini-new-astro-city/img102.JPG) ![](/images/mini-new-astro-city/img103.JPG)
-![](/images/mini-new-astro-city/img104.JPG) ![](/images/mini-new-astro-city/img105.JPG) ![](/images/mini-new-astro-city/img106.JPG)
-![](/images/mini-new-astro-city/img107.JPG) ![](/images/mini-new-astro-city/img108.JPG) ![](/images/mini-new-astro-city/img109.JPG)
+![Mini New Astro City – Résultat – photo 1](/images/mini-new-astro-city/img101.JPG) ![Mini New Astro City – Résultat – photo 2](/images/mini-new-astro-city/img102.JPG) ![Mini New Astro City – Résultat – photo 3](/images/mini-new-astro-city/img103.JPG)
+![Mini New Astro City – Résultat – photo 4](/images/mini-new-astro-city/img104.JPG) ![Mini New Astro City – Résultat – photo 5](/images/mini-new-astro-city/img105.JPG) ![Mini New Astro City – Résultat – photo 6](/images/mini-new-astro-city/img106.JPG)
+![Mini New Astro City – Résultat – photo 7](/images/mini-new-astro-city/img107.JPG) ![Mini New Astro City – Résultat – photo 8](/images/mini-new-astro-city/img108.JPG) ![Mini New Astro City – Résultat – photo 9](/images/mini-new-astro-city/img109.JPG)
 
-![](/images/mini-new-astro-city/img110.JPG) ![](/images/mini-new-astro-city/img111.JPG)
+![Mini New Astro City – Résultat – photo 10](/images/mini-new-astro-city/img110.JPG) ![Mini New Astro City – Résultat – photo 11](/images/mini-new-astro-city/img111.JPG)
 
 ---
 <h3 id="video">Vidéo</h3>

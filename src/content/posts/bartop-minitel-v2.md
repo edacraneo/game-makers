@@ -14,7 +14,7 @@ license: true
 support: true
 watermark: true
 ---
-![](/images/bartop-minitel-v2/img01-63.JPG)
+![Bartop Minitel (v2)](/images/bartop-minitel-v2/img01-63.JPG)
 
 ---
 
@@ -113,23 +113,23 @@ C'est une des pièces maîtresses de la structure, les deux autres parties y son
 Au centre j'ai placé le bloc de batteries, ventilé correctement grâce aux aérations.
 Devant, la carte de gestion d’énergie.
 
-![](/images/bartop-minitel-v2/img02-5.JPG) ![](/images/bartop-minitel-v2/img03-4.JPG) ![](/images/bartop-minitel-v2/img04-3.JPG)
+![Bartop Minitel (v2) – Support bas (en bleu) – photo 1](/images/bartop-minitel-v2/img02-5.JPG) ![Bartop Minitel (v2) – Support bas (en bleu) – photo 2](/images/bartop-minitel-v2/img03-4.JPG) ![Bartop Minitel (v2) – Support bas (en bleu) – photo 3](/images/bartop-minitel-v2/img04-3.JPG)
 <h3 id="support-middle">Support middle (en jaune)</h3>
 
 Le middle repose et maintient fermement les batteries qui se trouvent en dessous.
 Il accueille aussi l'alim 5V 5A sur secteur et sur la droite la carte de split HDMI qui distribue la vidéo sur l’écran principal et sur la sortie HDMI.
 
-![](/images/bartop-minitel-v2/img05-3.JPG) ![](/images/bartop-minitel-v2/img06-4.JPG) ![](/images/bartop-minitel-v2/img07-3.JPG)
+![Bartop Minitel (v2) – Support middle (en jaune) – photo 1](/images/bartop-minitel-v2/img05-3.JPG) ![Bartop Minitel (v2) – Support middle (en jaune) – photo 2](/images/bartop-minitel-v2/img06-4.JPG) ![Bartop Minitel (v2) – Support middle (en jaune) – photo 3](/images/bartop-minitel-v2/img07-3.JPG)
 <h3 id="support-haut">Support haut (en vert)</h3>
 
 Sur le support haut, je fixe le RPI3 ainsi que la carte de contrôle vidéo.
 
-![](/images/bartop-minitel-v2/img08-4.JPG) ![](/images/bartop-minitel-v2/img09-4.JPG) ![](/images/bartop-minitel-v2/img10-4.JPG)
+![Bartop Minitel (v2) – Support haut (en vert) – photo 1](/images/bartop-minitel-v2/img08-4.JPG) ![Bartop Minitel (v2) – Support haut (en vert) – photo 2](/images/bartop-minitel-v2/img09-4.JPG) ![Bartop Minitel (v2) – Support haut (en vert) – photo 3](/images/bartop-minitel-v2/img10-4.JPG)
 <h3 id="support-hp">Support des haut-parleurs</h3>
 
 Pour assurer l'extraction de l'air, je prévois de mettre un ventilateur 5V de 40×40×10 au centre. A gauche et à droite, il reste pile poil la place des Haut Parleurs qui se positionneront en face de la grille d'aération de la coque.
 
-![](/images/bartop-minitel-v2/img11-4.JPG) ![](/images/bartop-minitel-v2/img12-4.JPG) ![](/images/bartop-minitel-v2/img13-4.JPG)
+![Bartop Minitel (v2) – Support des haut-parleurs – photo 1](/images/bartop-minitel-v2/img11-4.JPG) ![Bartop Minitel (v2) – Support des haut-parleurs – photo 2](/images/bartop-minitel-v2/img12-4.JPG) ![Bartop Minitel (v2) – Support des haut-parleurs – photo 3](/images/bartop-minitel-v2/img13-4.JPG)
 <h3 id="support-connectique">Support connectique</h3>
 
 Plutôt que de tout percer avec précision, reboucher, et poncer comme sur la version précédente, ben j'ai préféré créer une plaque arrière avec tous les trous de prêts ! Elle se fixe sur la partie arrière et est faite pour accueillir :
@@ -139,8 +139,8 @@ Plutôt que de tout percer avec précision, reboucher, et poncer comme sur la ve
 \- Une entrée Micro SD, super pratique : on peut changer de système sans rouvrir tout le minitel!
 Avec un sticker sur mesure, ça habille bien!
 
-![](/images/bartop-minitel-v2/img14-3.JPG) ![](/images/bartop-minitel-v2/img15-3.JPG) ![](/images/bartop-minitel-v2/img16-3.JPG)
-![](/images/bartop-minitel-v2/img17-3.JPG) ![](/images/bartop-minitel-v2/img18-4.JPG)
+![Bartop Minitel (v2) – Support connectique – photo 1](/images/bartop-minitel-v2/img14-3.JPG) ![Bartop Minitel (v2) – Support connectique – photo 2](/images/bartop-minitel-v2/img15-3.JPG) ![Bartop Minitel (v2) – Support connectique – photo 3](/images/bartop-minitel-v2/img16-3.JPG)
+![Bartop Minitel (v2) – Support connectique – photo 4](/images/bartop-minitel-v2/img17-3.JPG) ![Bartop Minitel (v2) – Support connectique – photo 5](/images/bartop-minitel-v2/img18-4.JPG)
 
 ---
 <h3 id="panel">Le Panel</h3>
@@ -149,8 +149,8 @@ Pour des questions pratiques, je reviens sur mon idée de panel fixé à la part
 
 Une fois imprimé, séance mastic et ponçage! C'était un peu risqué d'imprimer une longueur pareille dans une petite machine (le plastique a tendance à se replier sur lui-même, on appelle ça le warping). Mais imprimer en un seul bloc augmente vraiment la solidité. J'suis content que ça ait marché!
 
-![](/images/bartop-minitel-v2/img19-3.JPG) ![](/images/bartop-minitel-v2/img20-4.JPG)
-![](/images/bartop-minitel-v2/img21-3.JPG) ![](/images/bartop-minitel-v2/img22-3.JPG)
+![Bartop Minitel (v2) – Le Panel – photo 1](/images/bartop-minitel-v2/img19-3.JPG) ![Bartop Minitel (v2) – Le Panel – photo 2](/images/bartop-minitel-v2/img20-4.JPG)
+![Bartop Minitel (v2) – Le Panel – photo 3](/images/bartop-minitel-v2/img21-3.JPG) ![Bartop Minitel (v2) – Le Panel – photo 4](/images/bartop-minitel-v2/img22-3.JPG)
 
 ---
 <h3 id="bezel">Le Bezel</h3>
@@ -159,7 +159,7 @@ Une fois imprimé, séance mastic et ponçage!
 
 J'innove un peu en faisant un Bezel avec le logo S..A en triangle.
 
-![](/images/bartop-minitel-v2/img23-3.JPG)
+![Bartop Minitel (v2) – Le Bezel – photo 1](/images/bartop-minitel-v2/img23-3.JPG)
 
 ---
 <h3 id="vitre">La @#*! de vitre de protection</h3>
@@ -172,7 +172,7 @@ Mettre ou changer la vitre est maintenant super simple: une vis, une rondelle, u
 
 Une fois les 4 vis bien serrées, on retrouve l'aspect bombé, ça fait propre et ça évite les galères de fissures sur le Plexy.
 
-![](/images/bartop-minitel-v2/img24-4.JPG) ![](/images/bartop-minitel-v2/img25-3.JPG) ![](/images/bartop-minitel-v2/img26-2.JPG)
+![Bartop Minitel (v2) – La @#*! de vitre de protection – photo 1](/images/bartop-minitel-v2/img24-4.JPG) ![Bartop Minitel (v2) – La @#*! de vitre de protection – photo 2](/images/bartop-minitel-v2/img25-3.JPG) ![Bartop Minitel (v2) – La @#*! de vitre de protection – photo 3](/images/bartop-minitel-v2/img26-2.JPG)
 
 ---
 <h2 id="chap-2">2. Écran, Alimentation &amp; Finitions</h2>
@@ -189,9 +189,9 @@ Pour que les boutons sortent par les trous dans la coque, il faut qu'ils soient 
 &gt;A l'aide d'un gabarit de perçage que j'ai conceptualisé, je perce la coque. Je peaufine les trous côté intérieur avec une fraise conique pour que les boutons soient bien libres et n'accrochent pas les bords.
 Je fabrique aussi une fixation pour qu'on ne voit pas les vis à l’extérieur.
 
-![](/images/bartop-minitel-v2/img27-2.JPG) ![](/images/bartop-minitel-v2/img28-2.JPG) ![](/images/bartop-minitel-v2/img29-2.JPG)
-![](/images/bartop-minitel-v2/img30-2.JPG) ![](/images/bartop-minitel-v2/img32-2.JPG)
-![](/images/bartop-minitel-v2/img31-2.JPG) ![](/images/bartop-minitel-v2/img34-2.JPG)
+![Bartop Minitel (v2) – L'écran et sa télécommande – photo 1](/images/bartop-minitel-v2/img27-2.JPG) ![Bartop Minitel (v2) – L'écran et sa télécommande – photo 2](/images/bartop-minitel-v2/img28-2.JPG) ![Bartop Minitel (v2) – L'écran et sa télécommande – photo 3](/images/bartop-minitel-v2/img29-2.JPG)
+![Bartop Minitel (v2) – L'écran et sa télécommande – photo 4](/images/bartop-minitel-v2/img30-2.JPG) ![Bartop Minitel (v2) – L'écran et sa télécommande – photo 5](/images/bartop-minitel-v2/img32-2.JPG)
+![Bartop Minitel (v2) – L'écran et sa télécommande – photo 6](/images/bartop-minitel-v2/img31-2.JPG) ![Bartop Minitel (v2) – L'écran et sa télécommande – photo 7](/images/bartop-minitel-v2/img34-2.JPG)
 
 ---
 
@@ -200,15 +200,15 @@ Je fabrique aussi une fixation pour qu'on ne voit pas les vis à l’extérieur.
 
 Pour suivre de près l'état de la batterie, j'ajoute 4 LEDs sur le côté. Toutes allumées, la batterie est full. Eteintes, il est temps de recharger!
 
-![](/images/bartop-minitel-v2/img35-2.JPG) ![](/images/bartop-minitel-v2/img36-2.JPG) ![](/images/bartop-minitel-v2/img37-2.JPG)
+![Bartop Minitel (v2) – L'alim (jauge batterie 4 LEDs) – photo 1](/images/bartop-minitel-v2/img35-2.JPG) ![Bartop Minitel (v2) – L'alim (jauge batterie 4 LEDs) – photo 2](/images/bartop-minitel-v2/img36-2.JPG) ![Bartop Minitel (v2) – L'alim (jauge batterie 4 LEDs) – photo 3](/images/bartop-minitel-v2/img37-2.JPG)
 
 ---
 <h3 id="peinture">La peinture</h3>
 
 Pour un résultat de qualité, je fais à nouveau peindre toute la coque par un carrossier. Après quelques essais ( je suis perfectionniste, et pour le prix demandé, je n'attends pas moins que la perfection! ), le résultat est là!
 
-![](/images/bartop-minitel-v2/img38-9.JPG) ![](/images/bartop-minitel-v2/img39-9.JPG)
-![](/images/bartop-minitel-v2/img40-9.JPG) ![](/images/bartop-minitel-v2/img41-9.JPG)
+![Bartop Minitel (v2) – La peinture – photo 1](/images/bartop-minitel-v2/img38-9.JPG) ![Bartop Minitel (v2) – La peinture – photo 2](/images/bartop-minitel-v2/img39-9.JPG)
+![Bartop Minitel (v2) – La peinture – photo 3](/images/bartop-minitel-v2/img40-9.JPG) ![Bartop Minitel (v2) – La peinture – photo 4](/images/bartop-minitel-v2/img41-9.JPG)
 
 ---
 <h2 id="chap-3">3. Assemblage &amp; Câblage électrique</h2>
@@ -217,9 +217,9 @@ Pour un résultat de qualité, je fais à nouveau peindre toute la coque par un 
 
 Dernière ligne droite: rassembler toutes les pièces! Ecran, structure, câblage, boutons, joystick, stickers...
 
-![](/images/bartop-minitel-v2/img42-2.JPG) ![](/images/bartop-minitel-v2/img43-2.JPG) ![](/images/bartop-minitel-v2/img44-2.JPG)
-![](/images/bartop-minitel-v2/img45-2.JPG) ![](/images/bartop-minitel-v2/img46-2.JPG)
-![](/images/bartop-minitel-v2/img47-2.JPG) ![](/images/bartop-minitel-v2/img48-2.JPG)
+![Bartop Minitel (v2) – L'assemblage – photo 1](/images/bartop-minitel-v2/img42-2.JPG) ![Bartop Minitel (v2) – L'assemblage – photo 2](/images/bartop-minitel-v2/img43-2.JPG) ![Bartop Minitel (v2) – L'assemblage – photo 3](/images/bartop-minitel-v2/img44-2.JPG)
+![Bartop Minitel (v2) – L'assemblage – photo 4](/images/bartop-minitel-v2/img45-2.JPG) ![Bartop Minitel (v2) – L'assemblage – photo 5](/images/bartop-minitel-v2/img46-2.JPG)
+![Bartop Minitel (v2) – L'assemblage – photo 6](/images/bartop-minitel-v2/img47-2.JPG) ![Bartop Minitel (v2) – L'assemblage – photo 7](/images/bartop-minitel-v2/img48-2.JPG)
 
 ---
 <h3 id="schema">Schéma électrique simple des principaux éléments</h3>
@@ -232,9 +232,9 @@ Dernière ligne droite: rassembler toutes les pièces! Ecran, structure, câblag
 
 Je conseille aussi de mettre un **filtre** à la sortie de l'ampli afin de supprimer les grésillements ou de **la ferrite**.
 
-![](/images/bartop-minitel-v2/img49-2.JPG)
+![Bartop Minitel (v2) – Schéma électrique simple des principaux éléments – photo 1](/images/bartop-minitel-v2/img49-2.JPG)
 
-![](/images/bartop-minitel-v2/img50-2.JPG)
+![Bartop Minitel (v2) – Schéma électrique simple des principaux éléments – photo 2](/images/bartop-minitel-v2/img50-2.JPG)
 
 ---
 <h3 id="cablage-gpio">Le câblage GPIO sur le Raspberry PI 3</h3>
@@ -244,7 +244,7 @@ Sur les GPIO du Raspberry PI 3
 Vous pouvez utiliser des connecteurs Dupont sur le Raspberry et des cosses côté boutons et joysticks.
 Il faut bien activer le mode GPIO dans le fichier `recalbox.conf` de Recalbox (`controllers.gpio.enabled=1`).
 
-![](/images/bartop-minitel-v2/img51-2.JPG)
+![Bartop Minitel (v2) – Le câblage GPIO sur le Raspberry PI 3 – photo 1](/images/bartop-minitel-v2/img51-2.JPG)
 
 ---
 <h2 id="chap-4">4. Bilan &amp; Vidéos</h2>
@@ -255,8 +255,8 @@ Voilà c'est fini, je suis un peu déçu de l’autonomie qui finalement n'est q
 
 Ce point mis à part, le résultat reste à la hauteur de mes attentes.
 
-![](/images/bartop-minitel-v2/img52-2.JPG) ![](/images/bartop-minitel-v2/img53-2.JPG) ![](/images/bartop-minitel-v2/img55-2.JPG)
-![](/images/bartop-minitel-v2/img56-2.JPG) ![](/images/bartop-minitel-v2/img57-2.JPG) ![](/images/bartop-minitel-v2/mini01-24.JPG)
+![Bartop Minitel (v2) – Bilan – photo 1](/images/bartop-minitel-v2/img52-2.JPG) ![Bartop Minitel (v2) – Bilan – photo 2](/images/bartop-minitel-v2/img53-2.JPG) ![Bartop Minitel (v2) – Bilan – photo 3](/images/bartop-minitel-v2/img55-2.JPG)
+![Bartop Minitel (v2) – Bilan – photo 4](/images/bartop-minitel-v2/img56-2.JPG) ![Bartop Minitel (v2) – Bilan – photo 5](/images/bartop-minitel-v2/img57-2.JPG) ![Bartop Minitel (v2) – Bilan – photo 6](/images/bartop-minitel-v2/mini01-24.JPG)
 
 ---
 <h3 id="videos">Vidéos</h3>

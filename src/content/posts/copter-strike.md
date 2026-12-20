@@ -14,7 +14,7 @@ license: false
 support: false
 watermark: true
 ---
-![](/images/copter-strike/img01-28.JPG)
+![Copter Strike](/images/copter-strike/img01-28.JPG)
 
 ---
 
@@ -46,21 +46,21 @@ Les tanks sont produits dans les forts, les soldats dans les camps.
 
 Deux maps sont disponibles, avec des dispositions de bâtiments et d'unités différentes.
 
-![](/images/copter-strike/img02-28.JPG)
+![Copter Strike – photo 1](/images/copter-strike/img02-28.JPG)
 
-![](/images/copter-strike/img03-27.JPG)
+![Copter Strike – photo 2](/images/copter-strike/img03-27.JPG)
 
-![](/images/copter-strike/img04-25.JPG)
+![Copter Strike – photo 3](/images/copter-strike/img04-25.JPG)
 
-![](/images/copter-strike/img05-22.JPG)
+![Copter Strike – photo 4](/images/copter-strike/img05-22.JPG)
 
-![](/images/copter-strike/img06-21.JPG)
+![Copter Strike – photo 5](/images/copter-strike/img06-21.JPG)
 
 ---
 
 On retrouve ainsi le désert, et la forêt.
 
-![](/images/copter-strike/img07-21.JPG) ![](/images/copter-strike/img08-20.JPG)
+![Copter Strike – photo 6](/images/copter-strike/img07-21.JPG) ![Copter Strike – photo 7](/images/copter-strike/img08-20.JPG)
 
   
 
@@ -82,16 +82,16 @@ Si votre compte est à zéro, c'est pas grave! Tout sera payé par le contribuab
 
 ### Les Contrôles
 
-![](/images/copter-strike/img09-21.JPG)
+![Copter Strike – photo 8](/images/copter-strike/img09-21.JPG)
 
-![](/images/copter-strike/img10-20.JPG)
+![Copter Strike – photo 9](/images/copter-strike/img10-20.JPG)
 
 ---
 
 Voici quelques conseils en image pour bien commencer :
 
-![](/images/copter-strike/img11-17.JPG)
+![Copter Strike – photo 10](/images/copter-strike/img11-17.JPG)
 
-![](/images/copter-strike/img12-18.JPG)
+![Copter Strike – photo 11](/images/copter-strike/img12-18.JPG)
 
-![](/images/copter-strike/img13-18.JPG)
+![Copter Strike – photo 12](/images/copter-strike/img13-18.JPG)

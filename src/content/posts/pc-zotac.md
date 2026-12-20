@@ -15,7 +15,7 @@ license: false
 support: false
 watermark: true
 ---
-![](/images/pc-zotac/img01-3.JPG)
+![Le Mini PC Zotac](/images/pc-zotac/img01-3.JPG)
 
 L'objectif de ce projet est de créer l'équivalent système de la borne, mais en transportable, à l'image des consoles de salon.
 

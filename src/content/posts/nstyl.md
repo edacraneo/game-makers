@@ -14,7 +14,7 @@ license: false
 support: false
 watermark: false
 ---
-![](/images/nstyl/img01-38.JPG)
+![N'Styl](/images/nstyl/img01-38.JPG)
 
 ---
 
@@ -38,8 +38,8 @@ Comme à chaque fois, c'est parti ... Changement des roulettes, résine, ponçag
 Une jolie couleur noire, et une série de stickers réalisés par mes soins, sur mesure, sur le thème de **Métal SLUG !**
 Je décide d'y mettre un slot MVS avec une 161 en 1.
 
-![](/images/nstyl/img02-33.JPG) ![](/images/nstyl/img03-32.JPG) ![](/images/nstyl/img04-28.JPG)
-![](/images/nstyl/img05-24.JPG) ![](/images/nstyl/img06-23.JPG)
+![N'Styl – photo 1](/images/nstyl/img02-33.JPG) ![N'Styl – photo 2](/images/nstyl/img03-32.JPG) ![N'Styl – photo 3](/images/nstyl/img04-28.JPG)
+![N'Styl – photo 4](/images/nstyl/img05-24.JPG) ![N'Styl – photo 5](/images/nstyl/img06-23.JPG)
 
 ---
 

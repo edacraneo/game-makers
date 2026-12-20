@@ -14,7 +14,7 @@ license: false
 support: false
 watermark: false
 ---
-![](/images/prototype/img01-13.JPG)
+![Prototype](/images/prototype/img01-13.JPG)
 
 ---
 
@@ -22,6 +22,6 @@ watermark: false
 
 Je réalise un prototype un peu différent : pas de marquee, les HP seront placés dans la partie basse de la borne sous le panel.
 
-![](/images/prototype/img02-21.JPG) ![](/images/prototype/img03-19.JPG)
-![](/images/prototype/img04-17.JPG) ![](/images/prototype/img05-17.JPG)
+![Prototype – photo 1](/images/prototype/img02-21.JPG) ![Prototype – photo 2](/images/prototype/img03-19.JPG)
+![Prototype – photo 3](/images/prototype/img04-17.JPG) ![Prototype – photo 4](/images/prototype/img05-17.JPG)
 

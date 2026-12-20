@@ -15,7 +15,7 @@ license: true
 support: true
 watermark: true
 ---
-![](/images/mini-vewlix-v1-0/img01-50.JPG)
+![Mini Vewlix v1.0](/images/mini-vewlix-v1-0/img01-50.JPG)
 
 ---
 
@@ -66,13 +66,13 @@ Les fichiers .STL de cette V1.0 seront disponibles sur MakerWorld. Le montage es
 
 Nous avons tenté de conserver les traits bien spécifiques à cette borne, en version mini bartop.
 
-![](/images/mini-vewlix-v1-0/img03-14.JPG) ![](/images/mini-vewlix-v1-0/img02-15.JPG)
+![Mini Vewlix v1.0 – photo 1](/images/mini-vewlix-v1-0/img03-14.JPG) ![Mini Vewlix v1.0 – photo 2](/images/mini-vewlix-v1-0/img02-15.JPG)
 
 Le panel assez long, permet un confort total en jeu, même s'il pénalise un peu l'aspect général.
 
-![](/images/mini-vewlix-v1-0/img10-14.JPG) ![](/images/mini-vewlix-v1-0/img04-12.JPG) ![](/images/mini-vewlix-v1-0/img05-12.JPG)
-![](/images/mini-vewlix-v1-0/img06-12.JPG) ![](/images/mini-vewlix-v1-0/img07-12.JPG)
-![](/images/mini-vewlix-v1-0/img08-13.JPG) ![](/images/mini-vewlix-v1-0/img09-14.JPG)
+![Mini Vewlix v1.0 – photo 3](/images/mini-vewlix-v1-0/img10-14.JPG) ![Mini Vewlix v1.0 – photo 4](/images/mini-vewlix-v1-0/img04-12.JPG) ![Mini Vewlix v1.0 – photo 5](/images/mini-vewlix-v1-0/img05-12.JPG)
+![Mini Vewlix v1.0 – photo 6](/images/mini-vewlix-v1-0/img06-12.JPG) ![Mini Vewlix v1.0 – photo 7](/images/mini-vewlix-v1-0/img07-12.JPG)
+![Mini Vewlix v1.0 – photo 8](/images/mini-vewlix-v1-0/img08-13.JPG) ![Mini Vewlix v1.0 – photo 9](/images/mini-vewlix-v1-0/img09-14.JPG)
 
 ---
 
@@ -80,4 +80,4 @@ Le panel assez long, permet un confort total en jeu, même s'il pénalise un peu
 
 Le bartop est plutôt réussi. Cependant, l'écran 8" n'est pas assez grand pour rendre homogène l'ensemble du bartop. Je ne rentre pas plus en détail dans le processus de fabrication car une nouvelle version va voir le jour avec quelques améliorations et du matériel différent ... [Voir la Mini Vewlix v2.0 →](/projets/mini-vewlix-v2-0/)
 
-![](/images/mini-vewlix-v1-0/img11-13.JPG) ![](/images/mini-vewlix-v1-0/img12-14.JPG) ![](/images/mini-vewlix-v1-0/img13-14.JPG)
+![Mini Vewlix v1.0 – photo 10](/images/mini-vewlix-v1-0/img11-13.JPG) ![Mini Vewlix v1.0 – photo 11](/images/mini-vewlix-v1-0/img12-14.JPG) ![Mini Vewlix v1.0 – photo 12](/images/mini-vewlix-v1-0/img13-14.JPG)

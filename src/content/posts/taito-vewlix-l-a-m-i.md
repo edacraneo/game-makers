@@ -14,7 +14,7 @@ license: false
 support: false
 watermark: false
 ---
-![](/images/taito-vewlix-l-a-m-i/img01-17.JPG)
+![Taito Vewlix L a.m.i](/images/taito-vewlix-l-a-m-i/img01-17.JPG)
 
 ---
 
@@ -34,7 +34,7 @@ Une fois l'écran fixé à ma structure, je l'ai attachée sur une plaque de mon
 
 J'en ai profité pour virer la vitre de protection en verre Sécurit (!!) qui faussait la qualité de l'image. Après tout, la borne n'est plus en exploitation, elle ne devrait plus se prendre trop de coups!
 
-![](/images/taito-vewlix-l-a-m-i/img02-23.JPG) ![](/images/taito-vewlix-l-a-m-i/img03-21.JPG)
+![Taito Vewlix L a.m.i – photo 1](/images/taito-vewlix-l-a-m-i/img02-23.JPG) ![Taito Vewlix L a.m.i – photo 2](/images/taito-vewlix-l-a-m-i/img03-21.JPG)
 
 ---
 
@@ -82,7 +82,7 @@ Le PC est intégré sur un châssis Open Air.
 Pour les disques durs, j'ai choisi un système de Rack Amovible. L'OS est sur un SSD, et je peux choisir ce que je veux comme front-end sur l'autre disque : version 1To/2To...
 Le Supergun sera sur une étagère en cours de fabrication, en dessous du PC.
 
-![](/images/taito-vewlix-l-a-m-i/img04-19.JPG) ![](/images/taito-vewlix-l-a-m-i/img05-19.JPG) ![](/images/taito-vewlix-l-a-m-i/img06-18.JPG)
+![Taito Vewlix L a.m.i – photo 3](/images/taito-vewlix-l-a-m-i/img04-19.JPG) ![Taito Vewlix L a.m.i – photo 4](/images/taito-vewlix-l-a-m-i/img05-19.JPG) ![Taito Vewlix L a.m.i – photo 5](/images/taito-vewlix-l-a-m-i/img06-18.JPG)
 
 ---
 
@@ -105,5 +105,5 @@ J'ai intégré aussi un joli bouton poussoir bleu pour allumer le PC ou lancer A
 Voilà, elle est prête ! Mes petits testeurs l'ont adoptée....
 Bon reste encore le Marquee et l'Instruction barre !
 
-![](/images/taito-vewlix-l-a-m-i/img07-18.JPG) ![](/images/taito-vewlix-l-a-m-i/img08-18.JPG)
-![](/images/taito-vewlix-l-a-m-i/img09-19.JPG) ![](/images/taito-vewlix-l-a-m-i/img10-19.JPG)
+![Taito Vewlix L a.m.i – photo 6](/images/taito-vewlix-l-a-m-i/img07-18.JPG) ![Taito Vewlix L a.m.i – photo 7](/images/taito-vewlix-l-a-m-i/img08-18.JPG)
+![Taito Vewlix L a.m.i – photo 8](/images/taito-vewlix-l-a-m-i/img09-19.JPG) ![Taito Vewlix L a.m.i – photo 9](/images/taito-vewlix-l-a-m-i/img10-19.JPG)

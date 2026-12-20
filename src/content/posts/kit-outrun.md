@@ -24,7 +24,7 @@ Afin de faciliter la fabrication de notre [Mini OutRun](/projets/mini-sega-outru
 
 > **À noter :** ce projet a été réalisé et testé avec un Raspberry Pi 2 ou 3 — les versions supérieures (Pi 4, Pi 5…) n'ont pas été testées.
 
-![](/images/_commun/IMG_20201023_173702.jpg) ![](/images/_commun/IMG_20201023_173712-1.jpg)
+![Kit OutRun](/images/_commun/IMG_20201023_173702.jpg) ![Kit OutRun – photo 1](/images/_commun/IMG_20201023_173712-1.jpg)
 
 ---
 
@@ -46,10 +46,10 @@ La simplicité même ! Il suffit de plugger les nappes de câbles JST sur les di
 On active ensuite l'option GPIO=1 dans le Recalbox.conf et c'est terminé !
 
 
-![](/images/_commun/IMG_20201023_174308.jpg) ![](/images/_commun/IMG_20201023_174310.jpg)
-![](/images/_commun/IMG_20201023_174314.jpg) ![](/images/_commun/IMG_20201023_174318.jpg)
+![Kit OutRun – 1. Principe de fonctionnement – photo 1](/images/_commun/IMG_20201023_174308.jpg) ![Kit OutRun – 1. Principe de fonctionnement – photo 2](/images/_commun/IMG_20201023_174310.jpg)
+![Kit OutRun – 1. Principe de fonctionnement – photo 3](/images/_commun/IMG_20201023_174314.jpg) ![Kit OutRun – 1. Principe de fonctionnement – photo 4](/images/_commun/IMG_20201023_174318.jpg)
 
-![](/images/kit-outrun/IMG_20201023_173846-1.jpg) ![](/images/kit-outrun/IMG_20201023_173841-1.jpg)
+![Kit OutRun – 1. Principe de fonctionnement – photo 5](/images/kit-outrun/IMG_20201023_173846-1.jpg) ![Kit OutRun – 1. Principe de fonctionnement – photo 6](/images/kit-outrun/IMG_20201023_173841-1.jpg)
 
 ---
 
@@ -62,24 +62,24 @@ C'est la PCB principale, la Master Board est alimentée par du 5V à travers les
 \- De brancher et d'alimenter directement les leds de la borne (Topper)
 \- De supprimer les parasites sonores grâce aux filtres incorporés, il suffit de brancher la prise jack sortie du Raspberry Pi à la Master Board puis repartir vers l'amplificateur. Le son sera atténué mais pur !
 
-![](/images/_commun/IMG_20201023_173841-2.jpg) ![](/images/_commun/IMG_20201023_173846-2.jpg)
+![Kit OutRun – 2. OutRun Master Board (OMB) – photo 1](/images/_commun/IMG_20201023_173841-2.jpg) ![Kit OutRun – 2. OutRun Master Board (OMB) – photo 2](/images/_commun/IMG_20201023_173846-2.jpg)
 
 ---
 
 <h2 id="chap-3">3. Quelques photos supplémentaires</h2>
 
-![](/images/kit-outrun/IMG_20210111_122635.jpg) ![](/images/kit-outrun/IMG_20210111_122544.jpg)
+![Kit OutRun – 3. Quelques photos supplémentaires – photo 1](/images/kit-outrun/IMG_20210111_122635.jpg) ![Kit OutRun – 3. Quelques photos supplémentaires – photo 2](/images/kit-outrun/IMG_20210111_122544.jpg)
 
 ---
 
 <h2 id="chap-4">4. PCB à l'intérieur de la borne</h2>
 
-![](/images/kit-outrun/IMG_20201222_145900.jpg) ![](/images/kit-outrun/20201130_205941.jpg) ![](/images/kit-outrun/20201130_210023.jpg)
-![](/images/kit-outrun/IMG_20201130_205912.jpg) ![](/images/kit-outrun/IMG_20201201_160721.jpg) ![](/images/kit-outrun/IMG_20201201_160740.jpg)
-![](/images/kit-outrun/IMG_20201221_210856.jpg) ![](/images/kit-outrun/IMG_20201221_210900.jpg)
+![Kit OutRun – 4. PCB à l'intérieur de la borne – photo 1](/images/kit-outrun/IMG_20201222_145900.jpg) ![Kit OutRun – 4. PCB à l'intérieur de la borne – photo 2](/images/kit-outrun/20201130_205941.jpg) ![Kit OutRun – 4. PCB à l'intérieur de la borne – photo 3](/images/kit-outrun/20201130_210023.jpg)
+![Kit OutRun – 4. PCB à l'intérieur de la borne – photo 4](/images/kit-outrun/IMG_20201130_205912.jpg) ![Kit OutRun – 4. PCB à l'intérieur de la borne – photo 5](/images/kit-outrun/IMG_20201201_160721.jpg) ![Kit OutRun – 4. PCB à l'intérieur de la borne – photo 6](/images/kit-outrun/IMG_20201201_160740.jpg)
+![Kit OutRun – 4. PCB à l'intérieur de la borne – photo 7](/images/kit-outrun/IMG_20201221_210856.jpg) ![Kit OutRun – 4. PCB à l'intérieur de la borne – photo 8](/images/kit-outrun/IMG_20201221_210900.jpg)
 
-![](/images/kit-outrun/IMG_20201227_183340.jpg) ![](/images/kit-outrun/IMG_20201222_153802.jpg) ![](/images/kit-outrun/IMG_20201221_210120.jpg)
-![](/images/kit-outrun/IMG_20201226_135134.jpg) ![](/images/kit-outrun/IMG_20201226_135138.jpg)
+![Kit OutRun – 4. PCB à l'intérieur de la borne – photo 9](/images/kit-outrun/IMG_20201227_183340.jpg) ![Kit OutRun – 4. PCB à l'intérieur de la borne – photo 10](/images/kit-outrun/IMG_20201222_153802.jpg) ![Kit OutRun – 4. PCB à l'intérieur de la borne – photo 11](/images/kit-outrun/IMG_20201221_210120.jpg)
+![Kit OutRun – 4. PCB à l'intérieur de la borne – photo 12](/images/kit-outrun/IMG_20201226_135134.jpg) ![Kit OutRun – 4. PCB à l'intérieur de la borne – photo 13](/images/kit-outrun/IMG_20201226_135138.jpg)
 
 ---
 

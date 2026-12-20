@@ -14,7 +14,7 @@ license: false
 support: false
 watermark: false
 ---
-![](/images/wdk-la-premiere/img01-21.JPG)
+![WDK, la première](/images/wdk-la-premiere/img01-21.JPG)
 
 ---
 
@@ -29,4 +29,4 @@ Maintenant la partie résinage! Ponçage! Peinturage! Roulage! J'en perds mon la
 Et enfin la partie PC!
 La voilà prête, budget tenu!
 
-![](/images/wdk-la-premiere/img02-24.JPG) ![](/images/wdk-la-premiere/img03-23.JPG) ![](/images/wdk-la-premiere/img04-21.JPG)
+![WDK, la première – photo 1](/images/wdk-la-premiere/img02-24.JPG) ![WDK, la première – photo 2](/images/wdk-la-premiere/img03-23.JPG) ![WDK, la première – photo 3](/images/wdk-la-premiere/img04-21.JPG)

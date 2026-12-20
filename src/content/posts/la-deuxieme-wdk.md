@@ -14,7 +14,7 @@ license: false
 support: false
 watermark: false
 ---
-![](/images/la-deuxieme-wdk/img01-19.JPG)
+![La deuxième WDK](/images/la-deuxieme-wdk/img01-19.JPG)
 
 ---
 
@@ -39,5 +39,5 @@ Mais enfin, elle est prête !
 
 Il ne lui restera que la déco à faire : le Bezel, le Marquee et les Sides.
 
-![](/images/la-deuxieme-wdk/img03-22.JPG) ![](/images/la-deuxieme-wdk/img04-20.JPG)
-![](/images/la-deuxieme-wdk/img05-20.JPG) ![](/images/la-deuxieme-wdk/img06-19.JPG)
+![La deuxième WDK – photo 1](/images/la-deuxieme-wdk/img03-22.JPG) ![La deuxième WDK – photo 2](/images/la-deuxieme-wdk/img04-20.JPG)
+![La deuxième WDK – photo 3](/images/la-deuxieme-wdk/img05-20.JPG) ![La deuxième WDK – photo 4](/images/la-deuxieme-wdk/img06-19.JPG)

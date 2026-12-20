@@ -15,7 +15,7 @@ support: true
 visible: true
 ---
 
-![](/images/bam-board/img01-62.JPG)
+![Bam! Board V3.1](/images/bam-board/img01-62.JPG)
 
 > **ℹ À noter :** cet article et ses photos illustrent la **version 3.1** de la BAM! Board. La dernière révision **V3.3**, disponible sur [OSHWLab](https://oshwlab.com/edacraneo/bam-board-v3-0), intègre en plus un port `ON/OFF` permettant l'extinction propre de Recalbox via script.
 
@@ -55,7 +55,7 @@ Nous avons soumis notre projet à l'équipe de **Recalbox©** qui a trouvé l'id
 
 Maisss concrètement, il fait quoi ce **PCB** !?
 
-![](/images/bam-board/img02-2.JPG) ![](/images/bam-board/img03-2.JPG) ![](/images/bam-board/img04-2.JPG)
+![Bam! Board V3.1 – Présentation du projet – photo 1](/images/bam-board/img02-2.JPG) ![Bam! Board V3.1 – Présentation du projet – photo 2](/images/bam-board/img03-2.JPG) ![Bam! Board V3.1 – Présentation du projet – photo 3](/images/bam-board/img04-2.JPG)
 
 <h2 id="bam-board">La BAM! Board V3.1</h2>
 
@@ -89,8 +89,8 @@ Elle permet :
 
 Vous l'aurez compris, notre **BAM! Board** est avant tout pratique, permet un câblage propre et rapide, sans erreurs de branchement, vous dispense de certaines soudures, permet de changer de Raspberry Pi facilement (plug/deplug). Fabriquer un bartop 1 ou 2 joueurs devient alors plus facile pour ceux qui ne sont pas à l'aise avec certaines parties techniques.
 
-![](/images/bam-board/img09-2.JPG) ![](/images/bam-board/img05-2.JPG) ![](/images/bam-board/img06-2.JPG)
-![](/images/bam-board/img07-2.JPG) ![](/images/bam-board/img08-2.JPG)
+![Bam! Board V3.1 – La BAM! Board V3.1 – photo 1](/images/bam-board/img09-2.JPG) ![Bam! Board V3.1 – La BAM! Board V3.1 – photo 2](/images/bam-board/img05-2.JPG) ![Bam! Board V3.1 – La BAM! Board V3.1 – photo 3](/images/bam-board/img06-2.JPG)
+![Bam! Board V3.1 – La BAM! Board V3.1 – photo 4](/images/bam-board/img07-2.JPG) ![Bam! Board V3.1 – La BAM! Board V3.1 – photo 5](/images/bam-board/img08-2.JPG)
 
 ***
 
@@ -104,9 +104,9 @@ Carte spécifique à **Recalbox©**, qui se branche sur les ports GPIO d'un Rasp
 
 **Bam! Board n'est pas compatible avec les autres modèles de Raspberry Pi.**
 
-![](/images/bam-board/img10-2.JPG) ![](/images/bam-board/img11-2.JPG) ![](/images/bam-board/img12-2.JPG)
-![](/images/bam-board/img13-2.JPG) ![](/images/bam-board/img14-2.JPG) ![](/images/bam-board/img15-2.JPG)
-![](/images/bam-board/img16-2.JPG) ![](/images/bam-board/img17-2.JPG) ![](/images/bam-board/img18-3.JPG)
+![Bam! Board V3.1 – Caractéristiques – photo 1](/images/bam-board/img10-2.JPG) ![Bam! Board V3.1 – Caractéristiques – photo 2](/images/bam-board/img11-2.JPG) ![Bam! Board V3.1 – Caractéristiques – photo 3](/images/bam-board/img12-2.JPG)
+![Bam! Board V3.1 – Caractéristiques – photo 4](/images/bam-board/img13-2.JPG) ![Bam! Board V3.1 – Caractéristiques – photo 5](/images/bam-board/img14-2.JPG) ![Bam! Board V3.1 – Caractéristiques – photo 6](/images/bam-board/img15-2.JPG)
+![Bam! Board V3.1 – Caractéristiques – photo 7](/images/bam-board/img16-2.JPG) ![Bam! Board V3.1 – Caractéristiques – photo 8](/images/bam-board/img17-2.JPG) ![Bam! Board V3.1 – Caractéristiques – photo 9](/images/bam-board/img18-3.JPG)
 
 ***
 
@@ -124,14 +124,14 @@ Voici quelques exemples de montages réalisés avec :
 
 **- Notre BAM! Board V2.0 :**
 
-![](/images/bam-board/img19-2.JPG) ![](/images/bam-board/img20-3.JPG)
-![](/images/bam-board/img21-2.JPG) ![](/images/bam-board/img22-2.JPG)
+![Bam! Board V3.1 – Montage – photo 1](/images/bam-board/img19-2.JPG) ![Bam! Board V3.1 – Montage – photo 2](/images/bam-board/img20-3.JPG)
+![Bam! Board V3.1 – Montage – photo 3](/images/bam-board/img21-2.JPG) ![Bam! Board V3.1 – Montage – photo 4](/images/bam-board/img22-2.JPG)
 
 **- Notre BAM! Board V3.0 :** (prototype sans perforations)
 
 _(Le câblage de la V3.1 est strictement identique à celui de la V3.0 ci-dessous.)_
 
-![](/images/bam-board/img23-2.JPG) ![](/images/bam-board/img24-3.JPG) ![](/images/bam-board/img25-2.JPG)
+![Bam! Board V3.1 – Montage – photo 5](/images/bam-board/img23-2.JPG) ![Bam! Board V3.1 – Montage – photo 6](/images/bam-board/img24-3.JPG) ![Bam! Board V3.1 – Montage – photo 7](/images/bam-board/img25-2.JPG)
 
 ***
 

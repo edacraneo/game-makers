@@ -15,7 +15,7 @@ license: true
 support: true
 watermark: true
 ---
-![](/images/la-big8/img01-59.JPG)
+![La Big8](/images/la-big8/img01-59.JPG)
 
 ---
 
@@ -89,11 +89,11 @@ Voici, en résumé, les étapes par lesquelles nous sommes passés:
 
 Tout au long de la conception, nous avons beaucoup échangé. Je lui indiquais les contraintes techniques, mais aussi les points sur lesquels je ne négocierais pas ( un BIG ECRAN! ). Il revenait avec des idées que je gardais ou pas. Comme il est toujours difficile d'expliquer par les mots un concept de design, il m'envoyait des schémas dessinés rapidement sur le coin d'un bureau, et envoyé par mail.
 
-![](/images/la-big8/img02-7.JPG) ![](/images/la-big8/img03-6.JPG) ![](/images/la-big8/img04-5.JPG)
-![](/images/la-big8/img05-5.JPG) ![](/images/la-big8/img06-5.JPG) ![](/images/la-big8/img07-4.JPG)
-![](/images/la-big8/img08-5.JPG) ![](/images/la-big8/img09-5.JPG) ![](/images/la-big8/img10-5.JPG)
+![La Big8 – Le design – photo 1](/images/la-big8/img02-7.JPG) ![La Big8 – Le design – photo 2](/images/la-big8/img03-6.JPG) ![La Big8 – Le design – photo 3](/images/la-big8/img04-5.JPG)
+![La Big8 – Le design – photo 4](/images/la-big8/img05-5.JPG) ![La Big8 – Le design – photo 5](/images/la-big8/img06-5.JPG) ![La Big8 – Le design – photo 6](/images/la-big8/img07-4.JPG)
+![La Big8 – Le design – photo 7](/images/la-big8/img08-5.JPG) ![La Big8 – Le design – photo 8](/images/la-big8/img09-5.JPG) ![La Big8 – Le design – photo 9](/images/la-big8/img10-5.JPG)
 
-![](/images/la-big8/img11-5.JPG) ![](/images/la-big8/img12-5.JPG)
+![La Big8 – Le design – photo 10](/images/la-big8/img11-5.JPG) ![La Big8 – Le design – photo 11](/images/la-big8/img12-5.JPG)
 
 ---
 <h3 id="cahier-des-charges">Le cahier des charges</h3>
@@ -120,24 +120,24 @@ Poids: entre 800g et 1kg
 
 <p><strong><em>Aperçu:</em></strong></p>
 
-![](/images/la-big8/img13-5.JPG)
+![La Big8 – Le cahier des charges – photo 1](/images/la-big8/img13-5.JPG)
 
 ---
 <h3 id="structure">La structure</h3>
 
 A l'aide des schémas et du cahier des charges, j'ai réalisé en 3D la structure à construire avec l'imprimante 3D. J'ai même modélisé les différents éléments (Rasp, batterie, cartes diverses) pour ajuster les dimensions au mieux. Pour optimiser, j'ai réduit le nombre de pièces au maximum!
 
-![](/images/la-big8/img18-5.JPG) ![](/images/la-big8/img14-4.JPG) ![](/images/la-big8/img15-4.JPG)
-![](/images/la-big8/img16-4.JPG) ![](/images/la-big8/img17-4.JPG)
+![La Big8 – La structure – photo 1](/images/la-big8/img18-5.JPG) ![La Big8 – La structure – photo 2](/images/la-big8/img14-4.JPG) ![La Big8 – La structure – photo 3](/images/la-big8/img15-4.JPG)
+![La Big8 – La structure – photo 4](/images/la-big8/img16-4.JPG) ![La Big8 – La structure – photo 5](/images/la-big8/img17-4.JPG)
 
-![](/images/la-big8/img19-4.JPG)
+![La Big8 – La structure – photo 6](/images/la-big8/img19-4.JPG)
 
 ---
 <h3 id="impression">L'impression</h3>
 
 Je commence par imprimer les trois plus grosses pièces de la console: la coque inférieure, le stockage des accus, et le couvercle supérieur. Presque six heures d'impression chacune!
 
-![](/images/la-big8/img20-5.JPG) ![](/images/la-big8/img21-4.JPG)
+![La Big8 – L'impression – photo 1](/images/la-big8/img20-5.JPG) ![La Big8 – L'impression – photo 2](/images/la-big8/img21-4.JPG)
 
 ---
 <h2 id="chap-2">2. Batterie &amp; Électronique interne</h2>
@@ -148,7 +148,7 @@ Pour alimenter la bête, je décortique une Power Bank et je récupère les accu
 
 > **⚠ Attention : modifier une power bank est déconseillé car particulièrement dangereux ! Ce type de batterie est relativement instable en cas de perforation ou de mauvaise utilisation. Quelques vidéos visionnées sur internet montrent qu'elles peuvent s'enflammer ou exploser... Bref, à manipuler avec beaucoup de précautions!!**
 
-![](/images/la-big8/img22-4.JPG)
+![La Big8 – Les batteries – photo 1](/images/la-big8/img22-4.JPG)
 
 ---
 <h3 id="integration-electronique">Intégration de l'électronique</h3>
@@ -162,11 +162,11 @@ Au moment où j'installe la carte de la power bank, quelques pattes cassent. Je 
 Je vire les plastiques sur les câbles USB, HDMI, micro USB pour gagner de la place.
 Je mets en place la prise jack casque et l'entrée DC pour le rechargement des batteries.
 
-![](/images/la-big8/mini23.JPG) ![](/images/la-big8/mini24.JPG) ![](/images/la-big8/mini25.JPG)
-![](/images/la-big8/mini26.JPG) ![](/images/la-big8/mini27.JPG) ![](/images/la-big8/mini28.JPG)
-![](/images/la-big8/mini29.JPG) ![](/images/la-big8/mini30.JPG) ![](/images/la-big8/mini31.JPG)
+![La Big8 – Intégration de l'électronique – photo 1](/images/la-big8/mini23.JPG) ![La Big8 – Intégration de l'électronique – photo 2](/images/la-big8/mini24.JPG) ![La Big8 – Intégration de l'électronique – photo 3](/images/la-big8/mini25.JPG)
+![La Big8 – Intégration de l'électronique – photo 4](/images/la-big8/mini26.JPG) ![La Big8 – Intégration de l'électronique – photo 5](/images/la-big8/mini27.JPG) ![La Big8 – Intégration de l'électronique – photo 6](/images/la-big8/mini28.JPG)
+![La Big8 – Intégration de l'électronique – photo 7](/images/la-big8/mini29.JPG) ![La Big8 – Intégration de l'électronique – photo 8](/images/la-big8/mini30.JPG) ![La Big8 – Intégration de l'électronique – photo 9](/images/la-big8/mini31.JPG)
 
-![](/images/la-big8/mini32.JPG) ![](/images/la-big8/mini33.JPG) ![](/images/la-big8/mini34.JPG)
+![La Big8 – Intégration de l'électronique – photo 10](/images/la-big8/mini32.JPG) ![La Big8 – Intégration de l'électronique – photo 11](/images/la-big8/mini33.JPG) ![La Big8 – Intégration de l'électronique – photo 12](/images/la-big8/mini34.JPG)
 
 <h2 id="chap-3">3. Contrôles, Écran &amp; Tests</h2>
 
@@ -178,11 +178,11 @@ Pour les contrôles, je démonte deux manettes Super Nes et récupère la carte 
 Je perce puis soude les fils sur les pistes... Une bonne galère, lors de la mise en place, car les soudures pètent les unes après les autres! Une fois toutes les soudures réparées, je fixe enfin chaque carte à l'emplacement prévu. (Les PCB découpés servent uniquement de supports pour les gommes conductrices : les fils soudés sur les pistes — avec une masse commune — sont reliés directement aux entrées GPIO du Raspberry Pi, en activant `controllers.gpio.enabled=1` dans `recalbox.conf`.)
 Je mets en place l'écran LCD pour l'affichage batterie, et enfin l'écran LCD 8" !
 
-![](/images/la-big8/mini35.JPG) ![](/images/la-big8/mini36.JPG) ![](/images/la-big8/mini37.JPG)
-![](/images/la-big8/mini38.JPG) ![](/images/la-big8/mini39.JPG) ![](/images/la-big8/mini40.JPG)
-![](/images/la-big8/mini41.JPG) ![](/images/la-big8/mini42.JPG) ![](/images/la-big8/mini43.JPG)
+![La Big8 – Contrôles, haut-parleurs et écran – photo 1](/images/la-big8/mini35.JPG) ![La Big8 – Contrôles, haut-parleurs et écran – photo 2](/images/la-big8/mini36.JPG) ![La Big8 – Contrôles, haut-parleurs et écran – photo 3](/images/la-big8/mini37.JPG)
+![La Big8 – Contrôles, haut-parleurs et écran – photo 4](/images/la-big8/mini38.JPG) ![La Big8 – Contrôles, haut-parleurs et écran – photo 5](/images/la-big8/mini39.JPG) ![La Big8 – Contrôles, haut-parleurs et écran – photo 6](/images/la-big8/mini40.JPG)
+![La Big8 – Contrôles, haut-parleurs et écran – photo 7](/images/la-big8/mini41.JPG) ![La Big8 – Contrôles, haut-parleurs et écran – photo 8](/images/la-big8/mini42.JPG) ![La Big8 – Contrôles, haut-parleurs et écran – photo 9](/images/la-big8/mini43.JPG)
 
-![](/images/la-big8/mini44.JPG) ![](/images/la-big8/mini45.JPG)
+![La Big8 – Contrôles, haut-parleurs et écran – photo 10](/images/la-big8/mini44.JPG) ![La Big8 – Contrôles, haut-parleurs et écran – photo 11](/images/la-big8/mini45.JPG)
 
 Tout est branché et logiquement fonctionnel. Je n'ai pas la patience de faire des tests, alors je referme tout à l'arrache en vérifiant quand même que les fils ne touchent pas les radiateurs du Raspberry.
 
@@ -208,9 +208,9 @@ Niveau autonomie, j'avais un peu peur au vu des résultats du minitel v2... Mais
 
 Pour moi, c'est un succès! Après deux mois de travail intensif, le résultat correspond bien à ce qu'on avait défini au départ! Et j'avoue, je prends mon pied à voir la tête des amis à qui je la montre!!!
 
-![](/images/la-big8/mini53.JPG) ![](/images/la-big8/mini46.JPG) ![](/images/la-big8/mini47.JPG)
-![](/images/la-big8/mini48.JPG) ![](/images/la-big8/mini49.JPG) ![](/images/la-big8/mini50.JPG)
-![](/images/la-big8/mini51-1.JPG) ![](/images/la-big8/mini52.JPG)
+![La Big8 – Le bilan – photo 1](/images/la-big8/mini53.JPG) ![La Big8 – Le bilan – photo 2](/images/la-big8/mini46.JPG) ![La Big8 – Le bilan – photo 3](/images/la-big8/mini47.JPG)
+![La Big8 – Le bilan – photo 4](/images/la-big8/mini48.JPG) ![La Big8 – Le bilan – photo 5](/images/la-big8/mini49.JPG) ![La Big8 – Le bilan – photo 6](/images/la-big8/mini50.JPG)
+![La Big8 – Le bilan – photo 7](/images/la-big8/mini51-1.JPG) ![La Big8 – Le bilan – photo 8](/images/la-big8/mini52.JPG)
 
 ---
 <h3 id="video">La Vidéo</h3>

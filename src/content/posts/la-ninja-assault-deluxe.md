@@ -14,7 +14,7 @@ license: false
 support: false
 watermark: false
 ---
-![](/images/la-ninja-assault-deluxe/img01-30.JPG)
+![La Ninja ASSAULT Deluxe](/images/la-ninja-assault-deluxe/img01-30.JPG)
 
 ---
 
@@ -35,7 +35,7 @@ J'ai donc percé un trou de 5 cm, discret pour que l’expulsion de l'air se fas
 
 La NAOMI, soulagée, ronronne comme il faut.
 
-![](/images/la-ninja-assault-deluxe/img02-29.JPG) ![](/images/la-ninja-assault-deluxe/img03-28.JPG) ![](/images/la-ninja-assault-deluxe/img04-26.JPG)
+![La Ninja ASSAULT Deluxe – photo 1](/images/la-ninja-assault-deluxe/img02-29.JPG) ![La Ninja ASSAULT Deluxe – photo 2](/images/la-ninja-assault-deluxe/img03-28.JPG) ![La Ninja ASSAULT Deluxe – photo 3](/images/la-ninja-assault-deluxe/img04-26.JPG)
 
 ---
 

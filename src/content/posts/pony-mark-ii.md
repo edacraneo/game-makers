@@ -19,12 +19,12 @@ watermark: true
 
 Une version "mini bartop" d'après le modèle original avec un Écran rotatif  Tate ↔ Yoko ?
 
-![](/images/pony-mark-ii/pony_opt-700x700.jpg)
+![Mini Jaleco Pony Mark II](/images/pony-mark-ii/pony_opt-700x700.jpg)
 
 Conception en cours !
 
-![](/images/pony-mark-ii/7.png)
+![Mini Jaleco Pony Mark II – photo 1](/images/pony-mark-ii/7.png)
 
-![](/images/pony-mark-ii/1.png) ![](/images/pony-mark-ii/2.png) ![](/images/pony-mark-ii/4.png)
-![](/images/pony-mark-ii/5.png) ![](/images/pony-mark-ii/6.png)
-![](/images/pony-mark-ii/8.png) ![](/images/pony-mark-ii/10.png)
+![Mini Jaleco Pony Mark II – photo 2](/images/pony-mark-ii/1.png) ![Mini Jaleco Pony Mark II – photo 3](/images/pony-mark-ii/2.png) ![Mini Jaleco Pony Mark II – photo 4](/images/pony-mark-ii/4.png)
+![Mini Jaleco Pony Mark II – photo 5](/images/pony-mark-ii/5.png) ![Mini Jaleco Pony Mark II – photo 6](/images/pony-mark-ii/6.png)
+![Mini Jaleco Pony Mark II – photo 7](/images/pony-mark-ii/8.png) ![Mini Jaleco Pony Mark II – photo 8](/images/pony-mark-ii/10.png)

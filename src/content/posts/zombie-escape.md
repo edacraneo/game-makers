@@ -14,7 +14,7 @@ license: false
 support: false
 watermark: true
 ---
-![](/images/zombie-escape/img01-40.JPG)
+![Zombie Escape](/images/zombie-escape/img01-40.JPG)
 
 ---
 
@@ -35,11 +35,11 @@ Les idées me venant au fur et à mesure, le code n'est pas très propre. Mais j
 
 J'ai tout de même essayé de soigner les décors: on commence donc en ville, pour suivre au parc et finir à la fête foraine.
 
-![](/images/zombie-escape/img02-34.JPG)
+![Zombie Escape – photo 1](/images/zombie-escape/img02-34.JPG)
 
-![](/images/zombie-escape/img03-33.JPG)
+![Zombie Escape – photo 2](/images/zombie-escape/img03-33.JPG)
 
-![](/images/zombie-escape/img04-29.JPG)
+![Zombie Escape – photo 3](/images/zombie-escape/img04-29.JPG)
 
 ---
 
@@ -51,11 +51,11 @@ Il y a trois types d'ennemis:
 \- Les petits, rapides mais qui sont morts d'une seule balle.
 \- Les boss, lents mais qui meurent en une vingtaine de balles.
 
-![](/images/zombie-escape/img05-25.JPG)
+![Zombie Escape – photo 4](/images/zombie-escape/img05-25.JPG)
 
-![](/images/zombie-escape/img06-24.JPG)
+![Zombie Escape – photo 5](/images/zombie-escape/img06-24.JPG)
 
-![](/images/zombie-escape/img07-23.JPG)
+![Zombie Escape – photo 6](/images/zombie-escape/img07-23.JPG)
 
 ---
 
@@ -63,10 +63,10 @@ Il y a trois types d'ennemis:
 
 **Les Contrôles**
 
-![](/images/zombie-escape/img11-19.JPG) ![](/images/zombie-escape/img12-20.JPG)
+![Zombie Escape – photo 7](/images/zombie-escape/img11-19.JPG) ![Zombie Escape – photo 8](/images/zombie-escape/img12-20.JPG)
 
 Voici quelques conseils en image pour bien commencer :
 
-![](/images/zombie-escape/img08-22.JPG) ![](/images/zombie-escape/img09-23.JPG)
-![](/images/zombie-escape/img10-22.JPG) ![](/images/zombie-escape/img13-20.JPG)
+![Zombie Escape – photo 9](/images/zombie-escape/img08-22.JPG) ![Zombie Escape – photo 10](/images/zombie-escape/img09-23.JPG)
+![Zombie Escape – photo 11](/images/zombie-escape/img10-22.JPG) ![Zombie Escape – photo 12](/images/zombie-escape/img13-20.JPG)
 

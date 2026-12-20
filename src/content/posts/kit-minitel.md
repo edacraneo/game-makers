@@ -63,7 +63,7 @@ Ce support vous permettra de fixer divers éléments :
 
 > **À noter :** ce projet a été réalisé et testé avec un Raspberry Pi 2 ou 3 — les versions supérieures (Pi 4, Pi 5…) n'ont pas été testées.
 
-![](/images/kit-minitel/img02-2.png)
+![Kit Minitel !](/images/kit-minitel/img02-2.png)
 
 ***
 
@@ -74,7 +74,7 @@ Fixé sous le support Raspberry Pi (côté gauche), deux variantes à imprimer s
 - **Variante Alimentation — `MODULE1_ALIM.stl`** : permet de visser directement une alimentation Mean Well RS-25-5 (celle utilisée dans notre [Bartop Minitel v2](/projets/bartop-minitel-v2/#alim)).
 - **Variante Universelle — `MODULE1_UNIV.stl`** : permet de fixer ce que vous voulez à l'aide de colliers de serrage (splitter HDMI différent, alim plus grande, …).
 
-![](/images/kit-minitel/img03-1_1.png) ![](/images/kit-minitel/img04-1.png)
+![Kit Minitel ! – MODULE 1 : Sous-support gauche (Alimentation ou Universel) – photo 1](/images/kit-minitel/img03-1_1.png) ![Kit Minitel ! – MODULE 1 : Sous-support gauche (Alimentation ou Universel) – photo 2](/images/kit-minitel/img04-1.png)
 
 ***
 
@@ -86,7 +86,7 @@ Fixé sous le support de la carte vidéo (côté droit), trois variantes à impr
 - **Variante Splitter — `MODULE2_SPLITTER.stl`** : permet de fixer le splitter HDMI.
 - **Variante Universelle — `MODULE2_UNIV.stl`** : permet de fixer ce que vous voulez à l'aide de colliers de serrage (splitter HDMI différent, alim plus grande, …).
 
-![](/images/kit-minitel/img05_1.png) ![](/images/kit-minitel/img06_1.png) ![](/images/kit-minitel/img07_1.png)
+![Kit Minitel ! – MODULE 2 : Sous-support droit (Alimentation, Splitter ou Universel) – photo 1](/images/kit-minitel/img05_1.png) ![Kit Minitel ! – MODULE 2 : Sous-support droit (Alimentation, Splitter ou Universel) – photo 2](/images/kit-minitel/img06_1.png) ![Kit Minitel ! – MODULE 2 : Sous-support droit (Alimentation, Splitter ou Universel) – photo 3](/images/kit-minitel/img07_1.png)
 
 ***
 
@@ -97,7 +97,7 @@ Fixé sous le support de la carte vidéo (côté droit), trois variantes à impr
 Ce module sert de support aux haut-parleurs.
 *Une aération est prévue pour optimiser le refroidissement du système.*
 
-![](/images/kit-minitel/img08.png)
+![Kit Minitel ! – Support des haut-parleurs – photo 1](/images/kit-minitel/img08.png)
 
 ***
 
@@ -110,7 +110,7 @@ Ce module sert de support aux haut-parleurs.
 Ce module permet de fixer l'écran plat tout en respectant parfaitement l'aspect bombé d'origine du Minitel.
 *Cette pièce a été conceptualisée par [**Glook**](https://forum.recalbox.com/user/glook).*
 
-![](/images/kit-minitel/img09_1.png)
+![Kit Minitel ! – Le Bezel (cadre d'écran) – photo 1](/images/kit-minitel/img09_1.png)
 
 ***
 
@@ -131,7 +131,7 @@ Trois variantes de panel à imprimer selon votre configuration :
   - 6 trous ø 30 mm
   - 2 trous ø 16 mm pour les boutons « start » et « select »
 
-![](/images/kit-minitel/img10_1.png) ![](/images/kit-minitel/img11_1.png) ![](/images/kit-minitel/img12.png)
+![Kit Minitel ! – Choix du Panel – photo 1](/images/kit-minitel/img10_1.png) ![Kit Minitel ! – Choix du Panel – photo 2](/images/kit-minitel/img11_1.png) ![Kit Minitel ! – Choix du Panel – photo 3](/images/kit-minitel/img12.png)
 
 ***
 
@@ -151,9 +151,9 @@ Neuf variantes de plaque arrière à imprimer selon la connectique souhaitée. *
 - `PLAQUE_DBLUSBx2.stl` — 2 emplacements port USB double
 - `PLAQUE_DBLUSBx2_NTRK.stl` — 2 emplacements port USB double + 1 emplacement Neutrik
 
-![](/images/kit-minitel/img13_1.png) ![](/images/kit-minitel/img14.png) ![](/images/kit-minitel/img15_1.png)
-![](/images/kit-minitel/img16_1.png) ![](/images/kit-minitel/img17.png) ![](/images/kit-minitel/img18_1.png)
-![](/images/kit-minitel/img19.png) ![](/images/kit-minitel/img20.png) ![](/images/kit-minitel/img21.png)
+![Kit Minitel ! – Choix de la plaque arrière – photo 1](/images/kit-minitel/img13_1.png) ![Kit Minitel ! – Choix de la plaque arrière – photo 2](/images/kit-minitel/img14.png) ![Kit Minitel ! – Choix de la plaque arrière – photo 3](/images/kit-minitel/img15_1.png)
+![Kit Minitel ! – Choix de la plaque arrière – photo 4](/images/kit-minitel/img16_1.png) ![Kit Minitel ! – Choix de la plaque arrière – photo 5](/images/kit-minitel/img17.png) ![Kit Minitel ! – Choix de la plaque arrière – photo 6](/images/kit-minitel/img18_1.png)
+![Kit Minitel ! – Choix de la plaque arrière – photo 7](/images/kit-minitel/img19.png) ![Kit Minitel ! – Choix de la plaque arrière – photo 8](/images/kit-minitel/img20.png) ![Kit Minitel ! – Choix de la plaque arrière – photo 9](/images/kit-minitel/img21.png)
 
 ***
 
@@ -167,5 +167,5 @@ Neuf variantes de plaque arrière à imprimer selon la connectique souhaitée. *
 - **`DIVERS_WHEEL.stl`** — molette audio pour remplacer la wheel d'origine
 - **`DIVERS_CACHE.stl`** — cache pour colmater le trou sous le Minitel (entre les grilles, à l'avant)
 
-![](/images/kit-minitel/img22.png) ![](/images/kit-minitel/img23.png) ![](/images/kit-minitel/img24.png)
-![](/images/kit-minitel/img25.png) ![](/images/kit-minitel/img26.png)
+![Kit Minitel ! – Accessoires de montage et d'habillage – photo 1](/images/kit-minitel/img22.png) ![Kit Minitel ! – Accessoires de montage et d'habillage – photo 2](/images/kit-minitel/img23.png) ![Kit Minitel ! – Accessoires de montage et d'habillage – photo 3](/images/kit-minitel/img24.png)
+![Kit Minitel ! – Accessoires de montage et d'habillage – photo 4](/images/kit-minitel/img25.png) ![Kit Minitel ! – Accessoires de montage et d'habillage – photo 5](/images/kit-minitel/img26.png)

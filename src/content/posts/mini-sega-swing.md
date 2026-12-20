@@ -19,6 +19,6 @@ watermark: true
 
 Humm celle-là me tient à cœur !
 
-![](/images/mini-sega-swing/dsc03076c.jpg)
+![Mini Sega Swing](/images/mini-sega-swing/dsc03076c.jpg)
 
 En version 2 players ?  Je crois bien !
