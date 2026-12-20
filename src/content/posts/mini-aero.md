@@ -111,6 +111,8 @@ _NB : pour les imprimantes à plateau standard (220×220 mm ou 256×256 mm), il 
 
 Il aura fallu beaucoup de temps pour l'impression, mais le résultat est plutôt top !
 
+**Réglages d'impression :** PLA, buse 0,4 mm, hauteur de couche 0,12 mm, remplissage 15 %, supports activés. L'orientation de la pièce n'est pas critique.
+
 Il existe 2 versions du châssis : une version **séparée panel/châssis** (comme sur la Mini New Astro City, le panel est une pièce à part) et une version **intégrée** où le panel est directement intégré au châssis, imprimé en une seule pièce.
 
 ![](/images/mini-aero/img05-1.JPG) ![](/images/mini-aero/img06-1.JPG) ![](/images/mini-aero/img07-1.JPG)
