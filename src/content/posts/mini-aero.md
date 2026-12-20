@@ -151,11 +151,11 @@ Installer le Raspberry Pi avec des vis sur le support dédié puis coller la tê
 
 <h3 id="bam-board">Montage de la BAM! Board</h3>
 
-La [BAM! Board](https://game-makers.fr/projets/bam-board/) est une PCB (circuit imprimé) faite par nos soins qui se branche sur les pins GPIO du Raspberry Pi et permet le câblage rapide de tous les éléments importants du bartop sans effort.
+La [BAM! Board](https://game-makers.fr/projets/bam-board/) est une PCB (circuit imprimé) faite par nos soins qui se branche sur les pins `GPIO` du Raspberry Pi et permet le câblage rapide de tous les éléments importants du bartop sans effort.
 
-Si vous en avez une, insérez-la sur les pins GPIO du Raspberry Pi ! _on la voit dans les photos en dessous du tableau._
+Si vous en avez une, insérez-la sur les pins `GPIO` du Raspberry Pi ! _on la voit dans les photos en dessous du tableau._
 
-**À noter : la BAM! Board n'est pas indispensable** pour réaliser ce projet — il est tout à fait possible de câbler directement le joystick, les boutons et le mini LCD I2C sur les broches GPIO du Raspberry Pi à l'aide de câbles Dupont femelles, en tenant compte du bus I2C sur les pins 3 et 5 et du remappage `customGPIO` pour les contrôles :
+**À noter : la `BAM! Board` n'est pas indispensable** pour réaliser ce projet — il est tout à fait possible de câbler directement le joystick, les boutons et le mini LCD `I2C` sur les broches `GPIO` du Raspberry Pi à l'aide de câbles Dupont femelles, en tenant compte du bus `I2C` sur les `pins 3` et `5` et du remappage `customGPIO` pour les contrôles :
 
 | **Élément** | **Fonction** | **Broche physique (Pin)** | **GPIO (BCM)** |
 | --- | --- | --- | --- |
@@ -183,8 +183,8 @@ Préparer le câblage du PAM 8403 en soudant des fils (avec un code couleur faci
 
 **Principe de fonctionnement :** le signal audio part du Raspberry Pi, passe par le connecteur jack à coupure placé en façade (qui bascule automatiquement le son dans le casque et coupe les haut-parleurs dès qu'on branche une prise), puis repart vers l'amplificateur **PAM 8403**.
 
-- **Avec la** **[BAM! Board](/projets/bam-board/)** **:** 3 fils audio (Left, Ground, Right) partent directement du bornier audio filtré de la BAM! Board (qui intègre un isolateur de boucle de masse) pour rejoindre le socle jack femelle 3,5 mm à coupure (réf. **CA017**) en façade, puis 3 autres fils repartent de ce connecteur vers l'entrée de l'amplificateur PAM 8403.
-- **Sans la BAM! Board (câblage direct) :** cette carte n'est pas obligatoire. Il suffit de récupérer le signal audio directement sur les points de test du Raspberry Pi (**PP6** pour la masse/Ground, **PP25** pour Left, **PP26** pour Right) ou via sa sortie jack, d'aller vers le socle jack 3,5 mm à coupure (**CA017**), puis de repartir vers l'ampli PAM 8403. Vous pouvez retrouver le détail de ce branchement sur notre article dédié à la [Mini Vewlix v2.0](/projets/mini-vewlix-v2-0/).
+- **Avec la** **[BAM! Board](/projets/bam-board/)** **:** 3 fils audio (`Left`, `Ground`, `Right`) partent directement du bornier audio filtré de la `BAM! Board` (qui intègre un isolateur de boucle de masse) pour rejoindre le socle jack femelle 3,5 mm à coupure (réf. **CA017**) en façade, puis 3 autres fils repartent de ce connecteur vers l'entrée de l'amplificateur PAM 8403.
+- **Sans la `BAM! Board` (câblage direct) :** cette carte n'est pas obligatoire. Il suffit de récupérer le signal audio directement sur les points de test du Raspberry Pi (`PP6` pour la masse/`GND`, `PP25` pour `Left`, `PP26` pour `Right`) ou via sa sortie jack, d'aller vers le socle jack 3,5 mm à coupure (**CA017**), puis de repartir vers l'ampli PAM 8403. Vous pouvez retrouver le détail de ce branchement sur notre article dédié à la [Mini Vewlix v2.0](/projets/mini-vewlix-v2-0/).
     - **Alternative sans soudure :** vous pouvez vous passer des soudures en reliant la sortie jack 3,5 mm du Raspberry Pi au socle jack à coupure (CA017), puis repartez de ce socle vers l'entrée de l'amplificateur PAM 8403.
 
 **Fixation du connecteur :** mettez de la colle à l'intérieur du trou de la face avant de la borne, puis insérez le pas de vis du connecteur jack dans ce trou — la colle le verrouille fermement en place.
@@ -196,7 +196,7 @@ Préparer le câblage du PAM 8403 en soudant des fils (avec un code couleur faci
 <h3 id="mini-lcd">Mini LCD I2C</h3>
 
 Le petit LCD permettra d'afficher fièrement notre logo Game Makers avec une petite animation, mais sa principale fonction est de donner le nom des jeux, systèmes, genres, nombre de joueurs, etc. !  
-Il est relié aux pins 2 (5v), 6 (ground), 3 (SDA), 5 (SCL) mais grâce à la BAM! Board, j'ai juste à brancher les câbles du mini LCD sur la BAM!. Il faut bien penser à régler le contraste avec la petite vis à l'arrière.
+Il est relié aux `pins 2` (`5V`), `6` (`GND`), `3` (`SDA`) et `5` (`SCL`) mais grâce à la `BAM! Board`, j'ai juste à brancher les câbles du mini LCD sur la `BAM!`. Il faut bien penser à régler le contraste avec la petite vis à l'arrière.
 
 Pour fixer celui-ci à la pièce imprimée : 2 vis 2×6 mm.  
 Nous avons déjà réalisé cette étape sur notre [mini Vewlix 2.0](/projets/mini-vewlix-v2-0/).
@@ -209,7 +209,7 @@ Nous avons déjà réalisé cette étape sur notre [mini Vewlix 2.0](/projets/mi
 
 _NB : l'appellation « carte vidéo » désigne la carte contrôleur fournie avec la dalle LCD._
 
-\- Souder directement 2 fils (noir et rouge) sur la carte vidéo afin de l'alimenter directement sur l'alimentation 12 V, comme sur la photo. Vous pouvez aussi utiliser le connecteur DC disponible sur cette carte.
+\- Souder directement 2 fils (noir et rouge) sur la carte vidéo afin de l'alimenter directement sur l'alimentation `12V`, comme sur la photo. Vous pouvez aussi utiliser le connecteur DC disponible sur cette carte.
 
 \- fixez-la ensuite sur son support.
 
@@ -235,9 +235,9 @@ Le script de **Frakasss** est téléchargeable ici : [>>>>>>ici<<<<<<](/files/Sc
 
 <h3 id="custom-gpio">Custom GPIO Recalbox</h3>
 
-Pour faire fonctionner le mini LCD I2C en mode GPIO=1, il est nécessaire de faire quelques modifications dans recalbox. En effet, les pins utilisés par le mini LCD sont en conflit avec les Hot Keys... Aïe, c'est un Big Trouble !
+Pour faire fonctionner le mini LCD `I2C` en mode `GPIO=1`, il est nécessaire de faire quelques modifications dans recalbox. En effet, les pins utilisés par le mini LCD sont en conflit avec les Hot Keys... Aïe, c'est un Big Trouble !
 
-Pour résoudre ce problème, la team RB a ajouté la possibilité de customiser les GPIO pour nos joysticks et boutons.
+Pour résoudre ce problème, la team RB a ajouté la possibilité de customiser les `GPIO` pour nos joysticks et boutons.
 
 Cette nouvelle fonctionnalité me permet de libérer les 2 pins indispensables au fonctionnement du mini LCD... Elle est décrite sur le forum et est disponible sur la R6 **"DragonBlaze"**.
 
@@ -261,7 +261,7 @@ Posez le sticker, j'utilise un spray avec un peu d'eau avant de placer le sticke
 Placez les différents boutons sur le panel (type arcade, boutons métalliques "start" et "select" et enfin le bouton Power lumineux).
 Réalisez le câblage des différents boutons : "arcade" c'est simple, il suffit de brancher les cosses dessus, "start" et "select" (boutons métalliques) c'est la même chose : + et -.
 
-**Préparation du câblage du bouton Power lumineux sur le panel (4 broches) :** Ce bouton permet d'alimenter le Raspberry Pi et possède une jolie LED bleue. **À cette étape du montage, l'alimentation n'est pas encore fixée à l'intérieur de la borne**, il faut donc simplement préparer le câblage de ce bouton en soudant/vissant 4 fils dessus : 2 fils rouges (+5 V de la LED et +5 V sur le bornier `NO`) et 2 fils noirs pour les Ground (- de la LED et le `COM`).
+**Préparation du câblage du bouton Power lumineux sur le panel (4 broches) :** Ce bouton permet d'alimenter le Raspberry Pi et possède une jolie LED bleue. **À cette étape du montage, l'alimentation n'est pas encore fixée à l'intérieur de la borne**, il faut donc simplement préparer le câblage de ce bouton en soudant/vissant 4 fils dessus : 2 fils rouges (`+5V` de la LED et `+5V` sur le bornier `NO`) et 2 fils noirs pour les `GND` (`-` de la LED et le `COM`).
  ![](/images/mini-aero/aero-img35.JPG) ![](/images/mini-aero/aero-img36.JPG) ![](/images/mini-aero/aero-img37.JPG) ![](/images/mini-aero/aero-img38.JPG) 
 
 ![](/images/mini-aero/aero-img42.JPG)
@@ -282,28 +282,30 @@ Réalisez le câblage des différents boutons : "arcade" c'est simple, il suffit
 - **Liaisons vidéo et contrôles :**
     - Brancher la nappe entre l'écran et la carte vidéo.
     - Relier le câble HDMI entre le Raspberry Pi et la carte vidéo.
-    - Brancher les câbles des boutons de jeux du panel sur la BAM! Board (ou directement sur les broches GPIO du Pi).
+    - Brancher les câbles des boutons de jeux du panel sur la `BAM! Board` (ou directement sur les broches `GPIO` du Pi).
 
-**2. Branchements basse tension (5V et 12V)**
+_NB : la dalle LCD se monte **tête en bas** dans le bezel — la nappe qui la relie à la carte vidéo est trop courte pour l'installer dans le bon sens. À l'allumage, l'image apparaîtra donc à l'envers : c'est normal. La carte contrôleur ne permettant pas de rotation, il faudra activer une **rotation de 180° dans la configuration de Recalbox** pour corriger l'affichage._
+
+**2. Branchements basse tension (`5V` et `12V`)**
 
 - **Alimentation des modules :**
-    - Relier la carte vidéo au bornier **12V** de l'alimentation (fils rouge + et fil noir -).
-    - Branchez sur l'amplificateur PAM 8403 les fils correspondant à l'audio : R (droite), G (ground), L (gauche) sur la BAM! Board sur le petit bornier 3 pins visibles sur les photos aux mêmes emplacements : R (droite), G (ground), L (gauche).
-    - Branchez ensuite les 2 fils (+ rouge et noir -) le +5 V et le Ground du PAM 8403 sur les +5 V et Ground de l'alimentation générale.
-- **Branchement du bouton Power lumineux en façade (4 broches) :** Ce bouton que nous avons préparé auparavant permet d'alimenter le Raspberry Pi. Il faut donc fixer le fil rouge +5 V du bouton (`NO`) au +5 V de l'alimentation, fixer ensuite le fil noir (`COM`) jusqu'au bornier +5 V de la BAM! Board (+ du bornier bleu) et enfin repartir du bornier - de la BAM! Board (- du bornier bleu) jusqu'au **Ground** de l'alimentation.
+    - Relier la carte vidéo au bornier `12V` de l'alimentation (fil rouge `+` et fil noir `-`).
+    - Branchez sur l'amplificateur PAM 8403 les fils correspondant à l'audio : `R` (droite), `G` (ground), `L` (gauche) sur la `BAM! Board` sur le petit bornier 3 pins visible sur les photos aux mêmes emplacements : `R` (droite), `G` (ground), `L` (gauche).
+    - Branchez ensuite les 2 fils (`+` rouge et `-` noir), le `+5V` et le `GND` du PAM 8403 sur les `+5V` et `GND` de l'alimentation générale.
+- **Branchement du bouton Power lumineux en façade (4 broches) :** Ce bouton que nous avons préparé auparavant permet d'alimenter le Raspberry Pi. Il faut donc fixer le fil rouge `+5V` du bouton (`NO`) au `+5V` de l'alimentation, fixer ensuite le fil noir (`COM`) jusqu'au bornier `+5V` de la `BAM! Board` (`+` du bornier bleu) et enfin repartir du bornier `-` de la `BAM! Board` (`-` du bornier bleu) jusqu'au `GND` de l'alimentation.
 
-\- Si vous n'avez pas de BAM! Board, ce n'est pas grave, vous pouvez utiliser un câble micro USB pour alimenter le Raspberry Pi ou bien vous brancher sur les GPIO +5V et **Ground** du Raspberry Pi.
+\- Si vous n'avez pas de `BAM! Board`, ce n'est pas grave, vous pouvez utiliser un câble micro USB pour alimenter le Raspberry Pi ou bien vous brancher sur les `GPIO` `+5V` et `GND` du Raspberry Pi.
 
-- **Branchement de la LED 5V du bouton lumineux :** relier le **`+`** de la LED au +**5V** de la **BAM! Board** du bornier initulé "LED"  et enfin le **`-`** de la LED au Ground de la BAM! Board du bornier initulé "LED". Si vous n'avez pas de **BAM! Board**, brancher les câble sur l'alimentation (5V).
+- **Branchement de la LED `5V` du bouton lumineux :** relier le `+` de la LED au `+5V` de la `BAM! Board` (bornier intitulé `LED`) et enfin le `-` de la LED au `GND` de la `BAM! Board` (bornier intitulé `LED`). Si vous n'avez pas de `BAM! Board`, brancher les câbles sur l'alimentation (`5V`).
 
-**3. Câblage secteur 220V et test à blanc**
+**3. Câblage secteur `220V` et test à blanc**
 
-> **⚠️ ATTENTION : L'alimentation ne doit en aucun cas être reliée au secteur durant ces opérations — du 220V circule sur les borniers et les manipulations peuvent s'avérer mortelles !**
+> **⚠️ ATTENTION : L'alimentation ne doit en aucun cas être reliée au secteur durant ces opérations — du `220V` circule sur les borniers et les manipulations peuvent s'avérer mortelles !**
 
 - **Connectique arrière :** Installer l'interrupteur général « Power » (**KCD11**) et l'embase secteur C14 femelle sur la face arrière de la borne.
 - **Câblage de la prise C14 :**
-    - **Interrupteur KCD11 :** souder le fil de phase (**L**) venant de la prise C14 sur l'une des deux broches de l'interrupteur KCD11, puis faire partir un second fil depuis l'autre broche jusqu'à l'entrée **L** du bornier 220V de l'alimentation.
-    - Relier le **neutre (N)** directement de la prise C14 à l'entrée **N** de l'alimentation (ainsi que la terre sur la borne **⏚ / FG**).
+    - **Interrupteur KCD11 :** souder le fil de phase (`L`) venant de la prise C14 sur l'une des deux broches de l'interrupteur KCD11, puis faire partir un second fil depuis l'autre broche jusqu'à l'entrée `L` du bornier `220V` de l'alimentation.
+    - Relier le neutre (`N`) directement de la prise C14 à l'entrée `N` de l'alimentation (ainsi que la terre sur la borne `⏚`/`FG`).
 - **Premier test hors châssis :** Une fois tous les branchements vérifiés, effectuer un test de mise sous tension **prudemment**, en laissant l'alimentation hors de la borne pour le moment (attention à ne rien toucher). **Pour réaliser ces tests, vous devez installer une carte SD dans la machine avec Recalbox.**
 
 **4. Finitions, audio et fermeture**
