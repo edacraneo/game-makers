@@ -51,6 +51,12 @@ Notre version XXL de la mini Neo G' officielle avec un écran 8" 4/3 !
 </div>
 </details>
 
+<div class="gm-warning">
+<p>⚠️ <strong>Mise en garde — Nos créations sont 100 % gratuites (ne les achetez pas !)</strong><br>
+Nous constatons que des vendeurs tiers proposent à la vente sur des plateformes en ligne (eBay, Etsy, Leboncoin…) des impressions 3D de nos mini-bornes (Mini New Astro City, Bartop NG, etc.) sans notre autorisation.<br>
+<strong>Tous nos fichiers 3D, PCB et visuels sont partagés gratuitement sur game-makers.fr sous licence CC BY-NC-ND 4.0 (usage personnel uniquement, revente strictement interdite).</strong> Aucun vendeur n'est autorisé à commercialiser nos créations.</p>
+</div>
+
 > **À noter :** ce projet a été réalisé et testé avec un Raspberry Pi 2 ou 3 — les versions supérieures (Pi 4, Pi 5…) n'ont pas été testées.
 
 

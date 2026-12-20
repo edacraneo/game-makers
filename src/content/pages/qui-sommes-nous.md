@@ -23,3 +23,9 @@ Nos compétences de **GeeK** nous poussent à aller beaucoup plus loin :
 Chaque projet publié sur ce site est documenté comme un carnet de bord : listes de matériel, étapes de montage, astuces de finition, fichiers 3D et schémas. Que vous soyez débutant en impression 3D ou vétéran du fer à souder, tout est là pour vous donner envie de fabriquer vos propres machines.
 
 **Bienvenue chez Game Makers !**
+
+<div class="gm-warning">
+<p>⚠️ <strong>Mise en garde — Nos créations sont 100 % gratuites (ne les achetez pas !)</strong><br>
+Nous constatons que des vendeurs tiers proposent à la vente sur des plateformes en ligne (eBay, Etsy, Leboncoin…) des impressions 3D de nos mini-bornes (Mini New Astro City, Bartop NG, etc.) sans notre autorisation.<br>
+<strong>Tous nos fichiers 3D, PCB et visuels sont partagés gratuitement sur game-makers.fr sous licence CC BY-NC-ND 4.0 (usage personnel uniquement, revente strictement interdite).</strong> Aucun vendeur n'est autorisé à commercialiser nos créations.</p>
+</div>
