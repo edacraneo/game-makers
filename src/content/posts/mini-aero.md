@@ -199,6 +199,17 @@ Préparer le câblage du **PAM 8403** en soudant des fils (avec un code couleur 
 - **Sans la `BAM! Board` (câblage direct) :** cette carte n'est pas obligatoire. Il suffit de récupérer le signal audio directement sur les points de test du Raspberry Pi (`PP6` pour la masse/`GND`, `PP25` pour `Left`, `PP26` pour `Right`) ou via sa sortie jack, d'aller vers le socle jack 3,5 mm à coupure (**CA017**), puis de repartir vers l'ampli **PAM 8403**. Vous pouvez retrouver le détail de ce branchement sur notre article dédié à la [Mini Vewlix v2.0](/projets/mini-vewlix-v2-0/).
     - **Alternative sans soudure :** vous pouvez vous passer des soudures en reliant la sortie jack 3,5 mm du Raspberry Pi au socle jack à coupure (**CA017**), puis repartir de ce socle vers l'entrée de l'amplificateur **PAM 8403**.
 
+**Branchement du socle CA017 :** ce socle a 5 cosses (numérotation de la fiche technique, modèle de type PJ-307C) :
+- `1` : la masse (`G`, fil bleu), commune à l'entrée et à la sortie ;
+- `2` et `5` : les deux voies entrantes, qui touchent la fiche quand on branche un casque ;
+- `3` et `4` : les contacts à coupure. La cosse `3` est reliée à la `2`, et la `4` à la `5`, tant qu'aucune fiche n'est insérée.
+
+Montage :
+- Fils venant de la `BAM! Board` (ou du Pi) : bleu (`G`) sur la cosse `1`, jaune (`L`) sur la cosse `2`, vert (`R`) sur la cosse `5`.
+- Fils repartant vers le **PAM 8403** : bleu (`G`) repris sur la cosse `1`, jaune (`L`) sur la cosse `3`, vert (`R`) sur la cosse `4`.
+
+Chaque voie ressort donc du côté de sa cosse d'entrée (`2` vers `3`, `5` vers `4`). Quand on branche un casque, les cosses `3` et `4` s'ouvrent : les haut-parleurs sont coupés et le casque reçoit le signal. *Si au casque la gauche et la droite sont inversées, échanger les fils jaune et vert à la fois sur les cosses `2`/`5` et sur les cosses `3`/`4`.*
+
 **Fixation du connecteur :** mettre de la colle à l'intérieur du trou de la face avant de la borne, puis insérer le pas de vis du connecteur jack dans ce trou — la colle le verrouille fermement en place.
 
 ![](/images/mini-aero/aero-img25.JPG) ![](/images/mini-aero/aero-img26.JPG) ![](/images/mini-aero/aero-img27.JPG) ![](/images/mini-aero/aero-img28.JPG) ![](/images/mini-aero/aero-img29.JPG)
