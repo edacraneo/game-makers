@@ -139,6 +139,8 @@ Attention à l'excédent de peinture qui risque d'empêcher certains emboîtemen
 
 <h2 id="chap-2">2. Électronique &amp; Audio</h2>
 
+![Schéma électrique — câblage complet des composants (alimentation, Raspberry Pi, vidéo, audio &amp; contrôles)](/images/mini-aero/schema-electrique.jpg)
+
 <h3 id="montage-pi">Montage du Raspberry Pi</h3>
 
 Installer le Raspberry Pi avec des vis sur le support dédié puis coller la tête (là où on insère la carte SD) de la rallonge SD (collez-la dans le trou du support avec de la colle forte), fixez également le ventilateur au châssis.
