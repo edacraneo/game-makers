@@ -252,7 +252,7 @@ _NB : l'appellation « carte vidéo » désigne la carte contrôleur fournie ave
 
 <h3 id="script-frakasss">Script Python de Frakasss</h3>
 
-Pour fonctionner, notre mini LCD a aussi besoin d'un script qui va chercher les informations (dans un fichier .XML) que nous souhaitons voir s'afficher sur le fronton. Pour ça, nous avons repris un script qui a été réalisé par **[CHOUM](https://forum.recalbox.com/topic/8689/script-clcd-display-on-recalbox)** du forum Recalbox, avec l'aide d'autres personnes. Il nous a servi de base pour réaliser le nôtre...
+Pour fonctionner, notre mini LCD a aussi besoin d'un script qui va chercher les informations (dans un fichier .XML) que nous souhaitons voir s'afficher sur le fronton. Pour ça, nous avons repris un script qui a été réalisé par **[CHOUM](https://github.com/Choum28/Recalbox-Clcd)** du forum Recalbox, avec l'aide d'autres personnes. Il nous a servi de base pour réaliser le nôtre...
 
 Nous avons trié les informations que nous souhaitions garder, changé la vitesse de défilement, ajouté notre logo avec de petites animations sympathiques.  
 C'est **Frakasss** qui s'est coltiné tout le taff (en plus de l'étude du design !), le langage utilisé est le "Python", toutes les images et animations sont codées "en binaire" à partir de paint et d'un logiciel disponible sur le net.
