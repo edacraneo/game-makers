@@ -77,6 +77,7 @@ Nous tenons à remercier **[Art'Cab](/partenaires#artcab)** pour nous avoir four
 2. [Électronique & Audio](#chap-2)
     - [Montage du Raspberry Pi](#montage-pi)
     - [Montage de la BAM! Board](#bam-board)
+    - [Le ventilateur 40×40×10 mm](#ventilateur)
     - [L'amplificateur PAM 8403](#ampli)
     - [La sortie Jack](#sortie-jack)
     - [Mini LCD I2C](#mini-lcd)
@@ -168,6 +169,17 @@ Si vous en avez une, l'insérer sur les pins `GPIO` du Raspberry Pi ! _On la voi
 | **Masses communes** | GND Joystick & Boutons | Pin 9, 14, 20, 25, 30, 34 ou 39 | Ground |
 
 ![](/images/mini-aero/aero-img15.JPG) ![](/images/mini-aero/aero-img16.JPG) ![](/images/mini-aero/aero-img17.JPG) ![](/images/mini-aero/aero-img18.JPG) ![](/images/mini-aero/aero-img19.JPG)
+
+***
+
+<h3 id="ventilateur">Le ventilateur 40×40×10 mm</h3>
+
+Le ventilateur de **40×40×10 mm** assure l'extraction de l'air chaud à l'intérieur du châssis pour éviter toute surchauffe du Raspberry Pi durant les longues sessions de jeu.
+
+- **Avec la `BAM! Board` :** brancher directement le fil rouge (`+5V`) et le fil noir (`GND`) sur le bornier dédié au ventilateur. La `BAM! Board` dispose d'un potentiomètre permettant d'ajuster sa vitesse de rotation et de réduire le bruit de ventilation.
+- **Sans la `BAM! Board` (câblage direct) :** relier le fil rouge (`+`) et le fil noir (`-`) directement sur les bornes `+5V` et `GND` de l'alimentation arcade (ou sur les broches `GPIO` `Pin 4` et `Pin 6`/`9` du Raspberry Pi). _Attention : si vous utilisez un modèle de ventilateur `12V`, branchez-le impérativement sur la sortie `+12V` de l'alimentation._
+
+**Sens de montage :** veillez à orienter l'étiquette du ventilateur vers l'extérieur de la borne afin qu'il fonctionne en extraction d'air chaud.
 
 ***
 
@@ -292,6 +304,7 @@ _NB : la dalle LCD se monte **tête en bas** dans le bezel — la nappe qui la r
     - Relier la carte vidéo au bornier `12V` de l'alimentation (fil rouge `+` et fil noir `-`).
     - Brancher sur l'amplificateur **PAM 8403** les fils correspondant à l'audio : `R` (droite), `G` (ground), `L` (gauche) sur la `BAM! Board` sur le petit bornier 3 pins visible sur les photos aux mêmes emplacements : `R` (droite), `G` (ground), `L` (gauche).
     - Brancher ensuite les 2 fils (`+` rouge et `-` noir), le `+5V` et le `GND` du **PAM 8403** sur les `+5V` et `GND` de l'alimentation générale.
+    - Relier le ventilateur 40×40×10 mm sur le bornier dédié de la `BAM! Board` (ou directement sur le `+5V`/`GND` de l'alimentation).
 - **Branchement du bouton Power lumineux sur le panel :** Ce bouton que nous avons préparé auparavant permet d'alimenter le Raspberry Pi. Il faut donc fixer le fil rouge `+5V` du bouton (`NO`) au `+5V` de l'alimentation, fixer ensuite le fil noir (`COM`) jusqu'au bornier `+5V` de la `BAM! Board` (`+` du bornier bleu) et enfin repartir du bornier `-` de la `BAM! Board` (`-` du bornier bleu) jusqu'au `GND` de l'alimentation.
 
 \- Si vous n'avez pas de `BAM! Board`, ce n'est pas grave, vous pouvez utiliser un câble micro USB pour alimenter le Raspberry Pi ou bien vous brancher sur les `GPIO` `+5V` et `GND` du Raspberry Pi.
