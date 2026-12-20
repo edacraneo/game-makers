@@ -213,8 +213,6 @@ _NB : l'appellation « carte vidéo » désigne la carte contrôleur fournie ave
 
 \- fixez-la ensuite sur son support.
 
-\- Brancher les fils (+ en rouge, - en noir) sur l'alimentation dans les **borniers 12V**.
-
 ![](/images/mini-aero/aero-img31.JPG)
 
 ***
@@ -278,7 +276,7 @@ Réalisez le câblage des différents boutons : "arcade" c'est simple, il suffit
 
 **1. Montage de l'écran, du bezel et du panel**
 
-- **Carte vidéo et écran :** Fixer la carte vidéo sur son support, puis installer la dalle LCD dans le bezel.
+- **Carte vidéo et écran :** La carte vidéo est déjà sur son support, maintenant il faut installer la dalle LCD dans le bezel avec les vis.
 - **Bezel + Écran :** Fixer le bezel sur la borne avec les 6 vis, puis coller la plaque de plexi fumé sur le bezel avec 4 petits points de colle dans chaque angle.
 - **Panel :** Mettre en place et fixer le panel sur la borne en ayant pris soin de passer les différents fils dans les trous permettant d'atteindre l'intérieur de la borne car il faudra les relier au Raspberry Pi et à l'alimentation.
 - **Liaisons vidéo et contrôles :**
@@ -290,13 +288,13 @@ Réalisez le câblage des différents boutons : "arcade" c'est simple, il suffit
 
 - **Alimentation des modules :**
     - Relier la carte vidéo au bornier **12V** de l'alimentation (fils rouge + et fil noir -).
-    - Branchez les 2 fils (+ rouge et noir -) de l'amplificateur PAM 8403 : R (droite), G (ground), L (gauche) sur la BAM! Board sur le petit bornier 3 pins visible sur les photos aux mêmes emplacements : R (droite), G (ground), L (gauche).
-    - Branchez ensuite le +5 V et le -5 V du PAM 8403 sur les +5 V et -5 V de l'alimentation générale.
-- **Branchement du bouton Power lumineux en façade (4 broches) :** Ce bouton que nous avons préparé quelques étapes avant permet d'alimenter le Raspberry Pi. Il faut donc fixer le fil rouge +5 V du bouton (`NO`) au +5 V de l'alimentation, fixer ensuite le fil noir (`COM`) jusqu'au bornier +5 V de la BAM! Board (+ du bornier bleu) et enfin repartir du bornier - de la BAM! Board (- du bornier bleu) jusqu'au -5 V de l'alimentation.
+    - Branchez sur l'amplificateur PAM 8403 les fils correspondant à l'audio : R (droite), G (ground), L (gauche) sur la BAM! Board sur le petit bornier 3 pins visibles sur les photos aux mêmes emplacements : R (droite), G (ground), L (gauche).
+    - Branchez ensuite les 2 fils (+ rouge et noir -) le +5 V et le Ground du PAM 8403 sur les +5 V et Ground de l'alimentation générale.
+- **Branchement du bouton Power lumineux en façade (4 broches) :** Ce bouton que nous avons préparé auparavant permet d'alimenter le Raspberry Pi. Il faut donc fixer le fil rouge +5 V du bouton (`NO`) au +5 V de l'alimentation, fixer ensuite le fil noir (`COM`) jusqu'au bornier +5 V de la BAM! Board (+ du bornier bleu) et enfin repartir du bornier - de la BAM! Board (- du bornier bleu) jusqu'au **Ground** de l'alimentation.
 
-\- Si vous n'avez pas de BAM! Board, ce n'est pas grave, vous pouvez utiliser un câble micro USB pour alimenter le Raspberry Pi ou bien vous brancher sur les GPIO +5V et -5V du Raspberry Pi.
+\- Si vous n'avez pas de BAM! Board, ce n'est pas grave, vous pouvez utiliser un câble micro USB pour alimenter le Raspberry Pi ou bien vous brancher sur les GPIO +5V et **Ground** du Raspberry Pi.
 
-- **Branchement de la LED 5V du bouton lumineux :** relier le `+` de la LED au +**5V** de l'alimentation et le `-` de la LED au -**5V** de l'alimentation. _Pour les personnes plus à l'aise en électricité, il est possible de faire des ponts directement entre les pins du bouton pour alimenter la LED 5V._
+- **Branchement de la LED 5V du bouton lumineux :** relier le **`+`** de la LED au +**5V** de la **BAM! Board** du bornier initulé "LED"  et enfin le **`-`** de la LED au Ground de la BAM! Board du bornier initulé "LED". Si vous n'avez pas de **BAM! Board**, brancher les câble sur l'alimentation (5V).
 
 **3. Câblage secteur 220V et test à blanc**
 
