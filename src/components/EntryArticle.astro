@@ -4,13 +4,14 @@ interface Entry {
   slug: string; title: string; date: string | null;
   tags: Tag[]; authors: string[]; feature: string | null;
   html: string; excerpt: string;
-  license?: boolean; support?: boolean;
+  license?: boolean; support?: boolean; updated?: string | null;
 }
 interface Props { entry: Entry; basePath?: string; forceSupport?: boolean }
 import { authorIcon } from '../lib/authors';
 const { entry, basePath = '/projets/', forceSupport = false } = Astro.props;
 entry.tags = (entry.tags || []).filter((t) => t.slug && t.name?.trim());
 const d = entry.date ? new Date(entry.date + 'T00:00:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' }) : null;
+const ud = entry.updated ? new Date(entry.updated + 'T00:00:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' }) : null;
 let body = entry.html;
 if (entry.feature) {
   const base = (u: string) => u.replace(/^.*\//, '').replace(/-\d+(\.\w+)$/, '$1').toLowerCase().replace(/^mini(\d+)/, 'img$1');
@@ -42,6 +43,7 @@ const showSupport = forceSupport || entry.support === true;
     <h1 class="font-display text-3xl sm:text-5xl font-bold leading-tight">{entry.title}</h1>
     <div class="mt-5 flex flex-wrap items-center gap-x-5 gap-y-1 font-mono text-xs text-ink-500">
       {d && <time datetime={entry.date || ''}>{d}</time>}
+      {ud && <span class="w-full text-ink-600">Mis à jour le {ud}</span>}
       {entry.authors.length > 0 && (
         <span class="inline-flex items-center gap-2">
           par {entry.authors.map((a) => {

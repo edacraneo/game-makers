@@ -81,6 +81,7 @@ const posts = readDir(join(CONTENT_DIR, 'posts'))
     title: p.title,
     kind: 'post',
     date: isoDate(p.date),
+    updated: isoDate(p.updated),
     tags: (Array.isArray(p.tags) ? p.tags : []).map((s) => ({
       name: TAG_NAMES[s] || String(s),
       slug: String(s),
