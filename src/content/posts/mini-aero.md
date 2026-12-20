@@ -273,7 +273,11 @@ Poser le sticker : j'utilise un spray avec un peu d'eau avant de le placer afin 
 Placer les différents boutons sur le panel (type arcade, boutons métalliques "start" et "select" et enfin le bouton Power lumineux).
 Réaliser le câblage des différents boutons : "arcade" c'est simple, il suffit de brancher les cosses dessus, "start" et "select" (boutons métalliques) c'est la même chose : `+` et `-`.
 
-**Préparation du câblage du bouton Power lumineux sur le panel (4 broches) :** Ce bouton permet d'alimenter le Raspberry Pi et possède une jolie LED bleue. **À cette étape du montage, l'alimentation n'est pas encore fixée à l'intérieur de la borne**, il faut donc simplement préparer le câblage de ce bouton en soudant/vissant 4 fils dessus : 2 fils rouges (`+5V` de la LED et `+5V` sur le bornier `NO`) et 2 fils noirs pour les `GND` (`-` de la LED et le `COM`).
+**Préparation du câblage du bouton Power lumineux sur le panel (4 broches) :** Ce bouton permet d'alimenter le Raspberry Pi et possède une jolie LED bleue. **À cette étape du montage, l'alimentation n'est pas encore fixée à l'intérieur de la borne**, il faut donc simplement préparer le câblage de ce bouton en soudant/vissant 4 fils dessus :
+\- 3 fils rouges : le `+` de la LED, le `NO` (qui ira au `+5V` de l'alimentation) et le `COM` ;
+\- 1 fil noir : le `-` de la LED (`GND`).
+
+Attention, le `COM` n'est pas une masse : c'est le `+5V` commuté par le bouton, il repartira donc vers le `+5V` de la `BAM! Board`. Repérez bien ces 3 fils rouges (étiquette, ruban de couleur ou photo) pour ne pas les confondre au câblage.
  ![](/images/mini-aero/aero-img35.JPG) ![](/images/mini-aero/aero-img36.JPG) ![](/images/mini-aero/aero-img37.JPG) ![](/images/mini-aero/aero-img38.JPG) 
 
 ![](/images/mini-aero/aero-img42.JPG)
@@ -305,7 +309,7 @@ _NB : la dalle LCD se monte **tête en bas** dans le bezel — la nappe qui la r
     - Brancher sur l'amplificateur **PAM 8403** les fils correspondant à l'audio : `R` (droite), `G` (ground), `L` (gauche) sur la `BAM! Board` sur le petit bornier 3 pins visible sur les photos aux mêmes emplacements : `R` (droite), `G` (ground), `L` (gauche).
     - Brancher ensuite les 2 fils (`+` rouge et `-` noir), le `+5V` et le `GND` du **PAM 8403** sur les `+5V` et `GND` de l'alimentation générale.
     - Relier le ventilateur 40×40×10 mm sur le bornier dédié de la `BAM! Board` (ou directement sur le `+5V`/`GND` de l'alimentation).
-- **Branchement du bouton Power lumineux sur le panel :** Ce bouton que nous avons préparé auparavant permet d'alimenter le Raspberry Pi. Il faut donc fixer le fil rouge `+5V` du bouton (`NO`) au `+5V` de l'alimentation, fixer ensuite le fil noir (`COM`) jusqu'au bornier `+5V` de la `BAM! Board` (`+` du bornier bleu) et enfin repartir du bornier `-` de la `BAM! Board` (`-` du bornier bleu) jusqu'au `GND` de l'alimentation.
+- **Branchement du bouton Power lumineux sur le panel :** Ce bouton que nous avons préparé auparavant permet d'alimenter le Raspberry Pi. Il faut donc fixer le fil rouge `NO` du bouton au `+5V` de l'alimentation, fixer ensuite le fil rouge du `COM` jusqu'au bornier `+5V` de la `BAM! Board` (`+` du bornier bleu) et enfin repartir du bornier `-` de la `BAM! Board` (`-` du bornier bleu) jusqu'au `GND` de l'alimentation.
 
 \- Si vous n'avez pas de `BAM! Board`, ce n'est pas grave, vous pouvez utiliser un câble micro USB pour alimenter le Raspberry Pi ou bien vous brancher sur les `GPIO` `+5V` et `GND` du Raspberry Pi.
 
