@@ -292,7 +292,7 @@ _NB : la dalle LCD se monte **tête en bas** dans le bezel — la nappe qui la r
     - Relier la carte vidéo au bornier `12V` de l'alimentation (fil rouge `+` et fil noir `-`).
     - Branchez sur l'amplificateur PAM 8403 les fils correspondant à l'audio : `R` (droite), `G` (ground), `L` (gauche) sur la `BAM! Board` sur le petit bornier 3 pins visible sur les photos aux mêmes emplacements : `R` (droite), `G` (ground), `L` (gauche).
     - Branchez ensuite les 2 fils (`+` rouge et `-` noir), le `+5V` et le `GND` du PAM 8403 sur les `+5V` et `GND` de l'alimentation générale.
-- **Branchement du bouton Power lumineux en façade (4 broches) :** Ce bouton que nous avons préparé auparavant permet d'alimenter le Raspberry Pi. Il faut donc fixer le fil rouge `+5V` du bouton (`NO`) au `+5V` de l'alimentation, fixer ensuite le fil noir (`COM`) jusqu'au bornier `+5V` de la `BAM! Board` (`+` du bornier bleu) et enfin repartir du bornier `-` de la `BAM! Board` (`-` du bornier bleu) jusqu'au `GND` de l'alimentation.
+- **Branchement du bouton Power lumineux sur le panel :** Ce bouton que nous avons préparé auparavant permet d'alimenter le Raspberry Pi. Il faut donc fixer le fil rouge `+5V` du bouton (`NO`) au `+5V` de l'alimentation, fixer ensuite le fil noir (`COM`) jusqu'au bornier `+5V` de la `BAM! Board` (`+` du bornier bleu) et enfin repartir du bornier `-` de la `BAM! Board` (`-` du bornier bleu) jusqu'au `GND` de l'alimentation.
 
 \- Si vous n'avez pas de `BAM! Board`, ce n'est pas grave, vous pouvez utiliser un câble micro USB pour alimenter le Raspberry Pi ou bien vous brancher sur les `GPIO` `+5V` et `GND` du Raspberry Pi.
 
