@@ -248,6 +248,8 @@ _NB : l'appellation « carte vidéo » désigne la carte contrôleur fournie ave
 
 <h2 id="chap-3">3. Logiciel &amp; Habillage</h2>
 
+> **Version de Recalbox recommandée (100 % compatible avec le mini LCD I2C) :** ce montage et le script Python d'origine ont été développés et testés sur **Recalbox 6.1.1-DragonBlaze**. Cette version officielle reste téléchargeable depuis les [archives officielles de Recalbox](https://recalbox-releases.s3.nl-ams.scw.cloud/stable/index.html) (sélectionner l'image `rpi3` pour Raspberry Pi 3 / 3B+).
+
 <h3 id="script-frakasss">Script Python de Frakasss</h3>
 
 Pour fonctionner, notre mini LCD a aussi besoin d'un script qui va chercher les informations (dans un fichier .XML) que nous souhaitons voir s'afficher sur le fronton. Pour ça, nous avons repris un script qui a été réalisé par **[CHOUM](https://forum.recalbox.com/topic/8689/script-clcd-display-on-recalbox)** du forum Recalbox, avec l'aide d'autres personnes. Il nous a servi de base pour réaliser le nôtre...
