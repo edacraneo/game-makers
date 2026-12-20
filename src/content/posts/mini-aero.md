@@ -173,7 +173,7 @@ Si vous en avez une, insérez-la sur les pins `GPIO` du Raspberry Pi ! _on la vo
 
 <h3 id="ampli">L'amplificateur PAM 8403</h3>
 
-Préparer le câblage du PAM 8403 en soudant des fils (avec un code couleur facilement repérable) directement sur la PCB, une fois les fils soudés, le placer dans le logement (trou) prévu dans la borne puis le fixer à la structure avec l'écrou fourni. Les fils que nous venons de souder seront reliés dans les prochaines étapes à l'alimentation, à la prise casque et enfin aux haut-parleurs.
+Préparer le câblage du **PAM 8403** en soudant des fils (avec un code couleur facilement repérable) directement sur la PCB, une fois les fils soudés, le placer dans le logement (trou) prévu dans la borne puis le fixer à la structure avec l'écrou fourni. Les fils que nous venons de souder seront reliés dans les prochaines étapes à l'alimentation, à la prise casque et enfin aux haut-parleurs.
 
 ![](/images/mini-aero/aero-img20.JPG) ![](/images/mini-aero/aero-img21.JPG) ![](/images/mini-aero/aero-img22.JPG) ![](/images/mini-aero/aero-img23.JPG) ![](/images/mini-aero/aero-img24.JPG)
 
@@ -183,9 +183,9 @@ Préparer le câblage du PAM 8403 en soudant des fils (avec un code couleur faci
 
 **Principe de fonctionnement :** le signal audio part du Raspberry Pi, passe par le connecteur jack à coupure placé en façade (qui bascule automatiquement le son dans le casque et coupe les haut-parleurs dès qu'on branche une prise), puis repart vers l'amplificateur **PAM 8403**.
 
-- **Avec la** **[BAM! Board](/projets/bam-board/)** **:** 3 fils audio (`Left`, `Ground`, `Right`) partent directement du bornier audio filtré de la `BAM! Board` (qui intègre un isolateur de boucle de masse) pour rejoindre le socle jack femelle 3,5 mm à coupure (réf. **CA017**) en façade, puis 3 autres fils repartent de ce connecteur vers l'entrée de l'amplificateur PAM 8403.
-- **Sans la `BAM! Board` (câblage direct) :** cette carte n'est pas obligatoire. Il suffit de récupérer le signal audio directement sur les points de test du Raspberry Pi (`PP6` pour la masse/`GND`, `PP25` pour `Left`, `PP26` pour `Right`) ou via sa sortie jack, d'aller vers le socle jack 3,5 mm à coupure (**CA017**), puis de repartir vers l'ampli PAM 8403. Vous pouvez retrouver le détail de ce branchement sur notre article dédié à la [Mini Vewlix v2.0](/projets/mini-vewlix-v2-0/).
-    - **Alternative sans soudure :** vous pouvez vous passer des soudures en reliant la sortie jack 3,5 mm du Raspberry Pi au socle jack à coupure (CA017), puis repartez de ce socle vers l'entrée de l'amplificateur PAM 8403.
+- **Avec la** **[BAM! Board](/projets/bam-board/)** **:** 3 fils audio (`Left`, `Ground`, `Right`) partent directement du bornier audio filtré de la `BAM! Board` (qui intègre un isolateur de boucle de masse) pour rejoindre le socle jack femelle 3,5 mm à coupure (réf. **CA017**) en façade, puis 3 autres fils repartent de ce connecteur vers l'entrée de l'amplificateur **PAM 8403**.
+- **Sans la `BAM! Board` (câblage direct) :** cette carte n'est pas obligatoire. Il suffit de récupérer le signal audio directement sur les points de test du Raspberry Pi (`PP6` pour la masse/`GND`, `PP25` pour `Left`, `PP26` pour `Right`) ou via sa sortie jack, d'aller vers le socle jack 3,5 mm à coupure (**CA017**), puis de repartir vers l'ampli **PAM 8403**. Vous pouvez retrouver le détail de ce branchement sur notre article dédié à la [Mini Vewlix v2.0](/projets/mini-vewlix-v2-0/).
+    - **Alternative sans soudure :** vous pouvez vous passer des soudures en reliant la sortie jack 3,5 mm du Raspberry Pi au socle jack à coupure (**CA017**), puis repartez de ce socle vers l'entrée de l'amplificateur **PAM 8403**.
 
 **Fixation du connecteur :** mettez de la colle à l'intérieur du trou de la face avant de la borne, puis insérez le pas de vis du connecteur jack dans ce trou — la colle le verrouille fermement en place.
 
@@ -290,22 +290,22 @@ _NB : la dalle LCD se monte **tête en bas** dans le bezel — la nappe qui la r
 
 - **Alimentation des modules :**
     - Relier la carte vidéo au bornier `12V` de l'alimentation (fil rouge `+` et fil noir `-`).
-    - Branchez sur l'amplificateur PAM 8403 les fils correspondant à l'audio : `R` (droite), `G` (ground), `L` (gauche) sur la `BAM! Board` sur le petit bornier 3 pins visible sur les photos aux mêmes emplacements : `R` (droite), `G` (ground), `L` (gauche).
-    - Branchez ensuite les 2 fils (`+` rouge et `-` noir), le `+5V` et le `GND` du PAM 8403 sur les `+5V` et `GND` de l'alimentation générale.
+    - Branchez sur l'amplificateur **PAM 8403** les fils correspondant à l'audio : `R` (droite), `G` (ground), `L` (gauche) sur la `BAM! Board` sur le petit bornier 3 pins visible sur les photos aux mêmes emplacements : `R` (droite), `G` (ground), `L` (gauche).
+    - Branchez ensuite les 2 fils (`+` rouge et `-` noir), le `+5V` et le `GND` du **PAM 8403** sur les `+5V` et `GND` de l'alimentation générale.
 - **Branchement du bouton Power lumineux sur le panel :** Ce bouton que nous avons préparé auparavant permet d'alimenter le Raspberry Pi. Il faut donc fixer le fil rouge `+5V` du bouton (`NO`) au `+5V` de l'alimentation, fixer ensuite le fil noir (`COM`) jusqu'au bornier `+5V` de la `BAM! Board` (`+` du bornier bleu) et enfin repartir du bornier `-` de la `BAM! Board` (`-` du bornier bleu) jusqu'au `GND` de l'alimentation.
 
 \- Si vous n'avez pas de `BAM! Board`, ce n'est pas grave, vous pouvez utiliser un câble micro USB pour alimenter le Raspberry Pi ou bien vous brancher sur les `GPIO` `+5V` et `GND` du Raspberry Pi.
 
-- **Branchement de la LED `5V` du bouton lumineux :** relier le `+` de la LED au `+5V` de la `BAM! Board` (bornier intitulé `LED`) et enfin le `-` de la LED au `GND` de la `BAM! Board` (bornier intitulé `LED`). Si vous n'avez pas de `BAM! Board`, brancher les câbles sur l'alimentation (`5V`).
+- **Branchement de la LED `5V` du bouton lumineux :** ⚠ à l'achat du bouton, choisir impérativement la version **`5V`** de la LED — pas la `12V` ! Relier le `+` de la LED au `+5V` de la `BAM! Board` (bornier intitulé `LED`) et enfin le `-` de la LED au `GND` de la `BAM! Board` (bornier intitulé `LED`). Si vous n'avez pas de `BAM! Board`, brancher les câbles sur l'alimentation (`5V`). _Le potentiomètre de la `BAM! Board` permet de réguler légèrement l'intensité de la LED — un second potentiomètre existe sur la carte pour le même réglage sur le ventilateur._
 
 **3. Câblage secteur `220V` et test à blanc**
 
 > **⚠️ ATTENTION : L'alimentation ne doit en aucun cas être reliée au secteur durant ces opérations — du `220V` circule sur les borniers et les manipulations peuvent s'avérer mortelles !**
 
-- **Connectique arrière :** Installer l'interrupteur général « Power » (**KCD11**) et l'embase secteur C14 femelle sur la face arrière de la borne.
+- **Connectique arrière :** Installer l'interrupteur général « Power » (**KCD11**) et l'embase secteur **C14** femelle sur la face arrière de la borne.
 - **Câblage de la prise C14 :**
-    - **Interrupteur KCD11 :** souder le fil de phase (`L`) venant de la prise C14 sur l'une des deux broches de l'interrupteur KCD11, puis faire partir un second fil depuis l'autre broche jusqu'à l'entrée `L` du bornier `220V` de l'alimentation.
-    - Relier le neutre (`N`) directement de la prise C14 à l'entrée `N` de l'alimentation (ainsi que la terre sur la borne `⏚`/`FG`).
+    - **Interrupteur KCD11 :** souder le fil de phase (`L`) venant de la prise **C14** sur l'une des deux broches de l'interrupteur **KCD11**, puis faire partir un second fil depuis l'autre broche jusqu'à l'entrée `L` du bornier `220V` de l'alimentation.
+    - Relier le neutre (`N`) directement de la prise **C14** à l'entrée `N` de l'alimentation (ainsi que la terre sur la borne `⏚`/`FG`).
 - **Premier test hors châssis :** Une fois tous les branchements vérifiés, effectuer un test de mise sous tension **prudemment**, en laissant l'alimentation hors de la borne pour le moment (attention à ne rien toucher). **Pour réaliser ces tests, vous devez installer une carte SD dans la machine avec Recalbox.**
 
 **4. Finitions, audio et fermeture**
@@ -316,7 +316,7 @@ _NB : la dalle LCD se monte **tête en bas** dans le bezel — la nappe qui la r
 
 ![](/images/mini-aero/aero-img51.JPG)
 
-**Haut-parleurs :** Assembler les pièces du support HP, fixer les deux haut-parleurs dessous, souder les 4 fils venant de l'ampli PAM 8403, puis coller le support HP sur les 2 points de fixation prévus.
+**Haut-parleurs :** Assembler les pièces du support HP, fixer les deux haut-parleurs dessous, souder les 4 fils venant de l'ampli **PAM 8403**, puis coller le support HP sur les 2 points de fixation prévus.
 
 - **Carter et fronton :**
     - Coller les aimants néodyme dans les emplacements prévus sur le carter arrière et sur le corps de la borne.
