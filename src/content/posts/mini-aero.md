@@ -221,7 +221,7 @@ Chaque voie ressort donc du côté de sa cosse d'entrée (`2` vers `3`, `5` vers
 <h3 id="mini-lcd">Mini LCD I2C</h3>
 
 Le petit LCD permettra d'afficher fièrement notre logo Game Makers avec une petite animation, mais sa principale fonction est de donner le nom des jeux, des systèmes, le genre et le nombre de joueurs, etc. !  
-Il est relié aux `pins 2` (`5V`), `6` (`GND`), `3` (`SDA`) et `5` (`SCL`), mais grâce à la `BAM! Board`, j'ai juste à brancher les câbles du mini LCD sur la `BAM!`. Il faut bien penser à régler le contraste avec la petite vis à l'arrière.
+Il est relié aux `pins 2` (`5V`), `6` (`GND`), `3` (`SDA`) et `5` (`SCL`) du Raspberry Pi, ou bien directement sur le bornier dédié de la `BAM! Board` si vous en utilisez une. Il faut bien penser à régler le contraste avec la petite vis à l'arrière.
 
 Pour fixer celui-ci à la pièce imprimée : 2 vis 2×6 mm.  
 Nous avons déjà réalisé cette étape sur notre [mini Vewlix 2.0](/projets/mini-vewlix-v2-0/).
