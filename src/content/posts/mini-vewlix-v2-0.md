@@ -155,7 +155,7 @@ Nous avons trié les informations que nous souhaitions garder, changé la vitess
 C'est **Frakasss** qui s'est coltiné tout le taff (en plus de l'étude du design !), le langage utilisé est le "Python", toutes les images et animations sont codées "en binaire" à partir de paint et d'un logiciel disponible sur le net.
 
 Il a passé de longues heures à trouver le bon rythme et à corriger les bugs pour me satisfaire Ah ah ah ! Bref, c'est dans ce genre de défi que nous sommes encore plus complémentaires, ses compétences valent de l'or !
-J'ai suivi cette procédure afin d'installer et faire fonctionner celui-ci : [>>>>>>ici<<<<<<](https://wiki.recalbox.com/fr/tutorials/video/tft/lcd-display-with-i2c)
+J'ai suivi cette procédure afin d'installer et faire fonctionner celui-ci : [>>>>>>ici<<<<<<](https://github.com/Choum28/Recalbox-Clcd)
 
 Le script de **Frakasss** est téléchargeable ici : [>>>>>>ici<<<<<<](/files/Scripts-Python-Frakasss.zip) — l'archive contient les versions Vewlix et Aero City, ainsi que le script original de CHOUM ayant servi de base.
 
