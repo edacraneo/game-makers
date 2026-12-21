@@ -2,7 +2,7 @@
 title: Mini Aero City
 slug: mini-aero
 date: 2019-07-19
-updated: 2026-12-20
+updated: 2026-12-21
 tags:
   - BARTOPS
 authors:
@@ -34,6 +34,7 @@ visible: true
 <tr><td>Alimentation</td><td><img src="/images/bom/embase-iec-c14.png" alt="Embase secteur IEC C14"><strong>Embase secteur IEC C14</strong> — 3 broches, 10A/250V, fixation panneau 2 trous</td><td>1</td><td><a href="https://www.google.com/search?q=embase+IEC+C14+fixation+panneau+10A" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Alimentation</td><td><img src="/images/bom/fil-20awg.png" alt="Fil 20 AWG"><strong>Fil 20 AWG</strong> — section puissance</td><td>—</td><td><a href="https://www.google.com/search?q=cable+20+AWG" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Interrupteurs</td><td><img src="/images/bom/interrupteur-kcd11.png" alt="Interrupteur KCD11"><img src="/images/bom/kcd11-schema.png" alt="Schéma interrupteur KCD11"><strong>Interrupteur à bascule KCD11</strong> — SPST 2 broches, ON/OFF, 10×15mm, 3A/250V — interrupteur général 220V face arrière</td><td>1</td><td><a href="https://www.google.com/search?q=interrupteur+bascule+KCD11+10x15mm+SPST" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Alimentation</td><td><img src="/images/bom/emi-filtre-c14.png" alt="Bloc filtre EMI + C14 + interrupteur"><strong>Bloc filtre EMI secteur</strong> — embase C14 + interrupteur + fusible intégrés, 10A/250V (type BSS2C-10A) — <em>amélioration V2</em></td><td>1</td><td><a href="https://www.google.com/search?q=filtre+EMI+embase+C14+interrupteur+10a+BSS2C" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Interrupteurs</td><td><img src="/images/bom/bouton-power-metal-led.png" alt="Bouton power métal lumineux"><strong>Bouton-poussoir métal lumineux à verrouillage (maintenu)</strong> — symbole power, anneau LED bleu 5V — bouton Power du panel Ø16mm</td><td>1</td><td><a href="https://www.google.com/search?q=bouton+poussoir+metal+lumineux+led+bleu+symbole+power+16mm+verrouillage" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Interrupteurs</td><td><img src="/images/bom/interrupteur-metal-16.png" alt="Interrupteur métal 16mm"><strong>2 interrupteurs métal Ø16mm</strong> — boutons Start + Select</td><td>2</td><td><a href="https://www.google.com/search?q=bouton+poussoir+metal+start+select+arcade" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Image</td><td><img src="/images/bom/lcd-9p7-1024x768.png" alt="Dalle LCD 9,7 pouces + contrôleur"><strong>Dalle LCD 9,7" 1024×768 4/3</strong> (LP097X02-SLAA / LTN097XL01-H01) + carte contrôleur HDMI/VGA + télécommande IR</td><td>1</td><td><a href="https://www.google.com/search?q=dalle+lcd+9.7+1024x768+LP097X02+controleur+hdmi" target="_blank" rel="noopener">Rechercher</a></td></tr>
@@ -52,7 +53,15 @@ visible: true
 </table>
 </details>
 
-> **À noter :** ce projet a été réalisé et testé avec un Raspberry Pi 2 ou 3 — les versions supérieures (Pi 4, Pi 5…) n'ont pas été testées.
+> **Évolution V2 : Sécurité électrique et compatibilité Raspberry Pi**
+>
+> Lors de la remise en ligne des fichiers 3D, le châssis principal a évolué vers une **version V2** plus sûre et plus polyvalente — les fichiers V1 d'origine, illustrés dans ce récit de montage, restent disponibles.
+>
+> **Sécurité électrique :** sur la V1, l'arrivée `220V` utilisait une embase **C14** simple et un interrupteur à bascule **KCD11** séparé. Sur la V2, ces deux éléments sont remplacés par un **bloc filtre EMI secteur tout-en-un** (type **BSS2C-10A**, 10A/250V) intégrant l'embase C14, l'interrupteur général et un porte-fusible, ce qui réduit les soudures sous tension et améliore la protection ainsi que le filtrage des parasites.
+>
+> **Compatibilité étendue :** le châssis V2 est décliné en **trois variantes** adaptées aux entraxes et connectiques des **Raspberry Pi 2/3**, **Raspberry Pi 4** et **Raspberry Pi 5**.
+>
+> _⚠️ Ce projet implique la manipulation de courant secteur `220V`/`230V` et de soudures : les fichiers et schémas sont fournis à titre purement informatif, et l'assemblage s'effectue sous l'entière responsabilité de l'utilisateur._
 
 ***
 
@@ -343,6 +352,9 @@ _NB : la dalle LCD se monte **tête en bas** dans le bezel — la nappe qui la r
 - **Câblage de la prise C14 :**
     - **Interrupteur KCD11 :** souder le fil de phase (`L`) venant de la prise **C14** sur l'une des deux broches de l'interrupteur **KCD11**, puis faire partir un second fil depuis l'autre broche jusqu'à l'entrée `L` du bornier `220V` de l'alimentation.
     - Relier le neutre (`N`) directement de la prise **C14** à l'entrée `N` de l'alimentation (ainsi que la terre sur la borne `⏚`/`FG`). Avant de souder, enfiler sur chaque fil un morceau de gaine thermorétractable, puis isoler soigneusement chaque soudure ou connexion sous tension (phase et neutre) avec cette gaine, avant de refermer la borne.
+
+> **Version V2 (bloc filtre EMI) :** si vous utilisez le **bloc filtre EMI secteur** (type **BSS2C-10A**, embase C14 + interrupteur + fusible intégrés), il remplace l'embase **C14** et l'interrupteur **KCD11** : souder 3 fils (section 20 AWG minimum) sur ses cosses `L` (phase), `N` (neutre) et `E`/`⏚` (terre) en respectant le code couleur (marron ou rouge pour la phase, bleu pour le neutre, vert/jaune pour la terre), isoler chaque soudure à la gaine thermorétractable, puis visser les extrémités sur les entrées `L`, `N` et `⏚`/`FG` de l'alimentation.
+
 - **Premier test hors châssis :** Une fois tous les branchements vérifiés, effectuer un test de mise sous tension **prudemment**, en laissant l'alimentation hors de la borne pour le moment (attention à ne rien toucher). **Pour réaliser ces tests, vous devez installer une carte SD dans la machine avec Recalbox.**
 
 **4. Finitions, audio et fermeture**
