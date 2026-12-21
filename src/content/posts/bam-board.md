@@ -143,6 +143,17 @@ _NB : conception réalisée par un amateur — le circuit est testé et fonction
 
 <p class="gm-makerworld"><a href="https://oshwlab.com/edacraneo/bam-board-v3-0" target="_blank" rel="noopener">FICHIERS DE FABRICATION DISPONIBLES SUR OSHWLAB !</a></p>
 
+**Comment commander la carte sur OSHWLab / JLCPCB ?**
+
+Sur la page OSHWLab, il n'y a pas de bouton « Acheter » direct : il faut ouvrir le circuit dans l'éditeur en ligne pour envoyer les fichiers vers le fabricant (**JLCPCB**). Voici la marche à suivre en 4 étapes :
+
+1. **Ouvrir le projet :** sur la fiche OSHWLab, cliquez sur le bouton bleu **Open the Design Drawing** (ou **Open in Editor**) pour charger le circuit dans EasyEDA *(aucun compte n'est obligatoire pour exporter les fichiers)*.
+2. **Générer les fichiers de fabrication :** une fois le PCB affiché à l'écran, cliquez dans le menu du haut sur **Fabrication** > **PCB Fabrication File (Gerber)** (ou appuyez sur `Ctrl + G`), puis validez par **No, Generate Gerber**.
+3. **Envoyer vers JLCPCB :** dans la fenêtre qui s'ouvre, cliquez sur le bouton bleu **Order at JLCPCB**. Vos fichiers Gerber sont chargés automatiquement dans le panier.
+4. **Choisir vos options :** sélectionnez la quantité souhaitée (**5 cartes minimum** chez JLCPCB), la couleur du PCB (vert par défaut), et laissez l'option **PCB Assembly** désactivée si vous souhaitez souder vous-même vos composants.
+
+_💡 **Astuce douane / TVA :** au moment de payer sur JLCPCB, privilégiez la livraison **EuroPacket** (ou Global Standard Direct Line) avec TVA prépayée (IOSS) pour éviter tout frais de dossier à l'arrivée en France._
+
 **Matériel manquant dans la BOM (à commander séparément) :**
 
 - **2x Transformateurs audio EI14 600:600 Ohm (4 broches)** pour `U1` et `U2` : [Commander sur AliExpress](https://fr.aliexpress.com/item/1005005174765209.html)
