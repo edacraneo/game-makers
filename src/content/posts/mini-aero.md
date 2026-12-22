@@ -176,11 +176,11 @@ Si vous en avez une, l'insérer sur les pins `GPIO` du Raspberry Pi ! _On la voi
 | **Mini LCD 16×2 I2C** | GND (Masse) | Pin 6 | Ground |
 | **Mini LCD 16×2 I2C** | SDA (Données) | Pin 3 | GPIO 2 |
 | **Mini LCD 16×2 I2C** | SCL (Horloge) | Pin 5 | GPIO 3 |
-| **Joystick (Custom GPIO)** | Haut / Bas / Gauche / Droite | Pins 7, 29, 31, 33 | GPIO 4, 5, 6, 13 (dans l'ordre : haut, bas, gauche, droite) |
-| **Boutons (Custom GPIO)** | A, B, X, Y, L, R, Start, Select | Pins 40 (A), 38 (B), 26 (X), 32 (Y), 8 (L), 36 (R), 35 (Start), 37 (Select) | GPIO 21 (A), 20 (B), 7 (X), 12 (Y), 14 (L), 16 (R), 19 (Start), 26 (Select) |
+| **Joystick (Custom GPIO)** | Haut / Bas / Gauche / Droite | Pins 7, 11, 13, 15 | GPIO 4, 17, 27, 22 (dans l'ordre : haut, bas, gauche, droite) |
+| **Boutons (Custom GPIO)** | A, B, X, Y, L, R, Start, Select | Pins 22 (A), 18 (B), 10 (X), 12 (Y), 8 (L), 16 (R), 19 (Start), 21 (Select) | GPIO 25 (A), 24 (B), 15 (X), 18 (Y), 14 (L), 23 (R), 10 (Start), 9 (Select) |
 | **Masses communes** | GND Joystick & Boutons | Pin 9, 14, 20, 25, 30, 34 ou 39 | Ground |
 
-Ligne correspondante à ajouter dans `recalbox.conf` : `controllers.gpio.args=map=5 gpio=4,5,6,13,19,26,21,20,16,12,7,14,-1` (ordre : haut, bas, gauche, droite, Start, Select, A, B, R, Y, X, L, Hotkey ; `-1` = pas de bouton Hotkey).
+Ligne correspondante à ajouter dans `recalbox.conf` : `controllers.gpio.args=map=5 gpio=4,17,27,22,10,9,25,24,23,18,15,14,-1` (ordre : haut, bas, gauche, droite, Start, Select, A, B, R, Y, X, L, Hotkey ; `-1` = pas de bouton Hotkey).
 
 ![Mini Aero City – BAM! Board – photo 1](/images/mini-aero/aero-img15.JPG) ![Mini Aero City – BAM! Board – photo 2](/images/mini-aero/aero-img16.JPG) ![Mini Aero City – BAM! Board – photo 3](/images/mini-aero/aero-img17.JPG) ![Mini Aero City – BAM! Board – photo 4](/images/mini-aero/aero-img18.JPG) ![Mini Aero City – BAM! Board – photo 5](/images/mini-aero/aero-img19.JPG)
 
