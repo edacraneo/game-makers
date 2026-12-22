@@ -67,7 +67,7 @@ visible: true
 
 Les fichiers .STL, les stickers, etc :
 
-<p class="gm-makerworld">BIENTÔT DISPONIBLE SUR MAKERWORLD !</p>
+<p class="gm-dl"><a class="gm-dl-btn" href="https://makerworld.com/fr/models/3837316-mini-aero-city#profileId-4497568" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 21 7.5v9l-9 5-9-5v-9z"/><path d="M3.5 7.5 12 12l8.5-4.5M12 12v9.5"/></svg><span>MINI AERO CITY SUR MAKERWORLD<small>Fichiers STL · stickers · profils d'impression — cliquez pour télécharger</small></span></a></p>
 
 **Présentation du projet :**
 

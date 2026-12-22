@@ -149,6 +149,41 @@ body {
   font-size: 1.1rem;
   letter-spacing: 0.02em;
 }
+.gm-content .gm-dl { text-align: center; }
+.gm-content .gm-dl-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 1em;
+  padding: 0.95em 1.8em;
+  border: 1px solid rgba(255, 107, 26, 0.45);
+  border-radius: 12px;
+  background: linear-gradient(135deg, rgba(255, 107, 26, 0.16), var(--color-ink-850) 60%);
+  color: var(--color-neon-300);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.05rem;
+  letter-spacing: 0.03em;
+  text-decoration: none;
+  text-align: left;
+  box-shadow: 0 0 18px rgba(255, 107, 26, 0.12), inset 0 0 14px rgba(255, 107, 26, 0.05);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.15s ease;
+}
+.gm-content .gm-dl-btn:hover {
+  border-color: var(--color-neon-400);
+  color: var(--color-neon-300);
+  box-shadow: 0 0 28px rgba(255, 107, 26, 0.3), inset 0 0 16px rgba(255, 107, 26, 0.08);
+  transform: translateY(-2px);
+}
+.gm-content .gm-dl-btn svg { flex: 0 0 auto; }
+.gm-content .gm-dl-btn small {
+  display: block;
+  margin-top: 0.25em;
+  font-family: var(--font-mono);
+  font-weight: 400;
+  font-size: 0.72em;
+  letter-spacing: 0;
+  color: var(--color-ink-300);
+}
 .gm-content ul,
 .gm-content ol {
   padding-left: 1.4em;
