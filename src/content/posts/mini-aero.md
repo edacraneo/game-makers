@@ -190,7 +190,7 @@ Ligne correspondante à ajouter dans `recalbox.conf` : `controllers.gpio.args=ma
 
 Le ventilateur de **40×40×10 mm** assure l'extraction de l'air chaud à l'intérieur du châssis pour éviter toute surchauffe du Raspberry Pi durant les longues sessions de jeu.
 
-- **Avec la `BAM! Board` :** brancher directement le fil rouge (`+5V`) et le fil noir (`GND`) sur le bornier dédié au ventilateur. La `BAM! Board` dispose d'un potentiomètre permettant d'ajuster sa vitesse de rotation et de réduire le bruit de ventilation.
+- **Avec la `BAM! Board` :** brancher directement le fil rouge (`+5V`) et le fil noir (`GND`) sur le bornier dédié au ventilateur, et placer le cavalier `FAN` pour utiliser le réglage de vitesse. La `BAM! Board` dispose d'un potentiomètre permettant d'ajuster sa vitesse de rotation et de réduire le bruit de ventilation.
 - **Sans la `BAM! Board` (câblage direct) :** relier le fil rouge (`+`) et le fil noir (`-`) directement sur les bornes `+5V` et `GND` de l'alimentation arcade (ou sur les broches `GPIO` `Pin 4` et `Pin 6`/`9` du Raspberry Pi). _Attention : si vous utilisez un modèle de ventilateur `12V`, branchez-le impérativement sur la sortie `+12V` de l'alimentation._
 
 **Sens de montage :** repérez les deux petites flèches moulées sur le côté du cadre du ventilateur : l'une indique le sens du flux d'air, l'autre le sens de rotation. Montez le ventilateur avec la flèche du flux d'air pointant vers l'extérieur de la borne, afin qu'il fonctionne en extraction d'air chaud. L'étiquette n'est pas un repère fiable, elle n'est pas toujours du même côté selon les modèles.
@@ -272,7 +272,7 @@ Il a passé de longues heures à trouver le bon rythme et à corriger les bugs p
 > **Procédure d'installation (Recalbox 6.1.1 DragonBlaze) :**
 >
 > 1. **Étape 1 — Activer l'`I2C` et la rotation de l'écran principal (monté tête en bas) :** se connecter en SSH (`root` / `recalboxroot`), exécuter `mount -o remount,rw /boot` et ajouter `dtparam=i2c_arm=on`, `display_rotate=2`, `hdmi_group=2` et `hdmi_mode=4` dans `/boot/recalbox-user-config.txt`.
-> 2. **Étape 2 — Copier les scripts du mini LCD :** passer le système en écriture (`mount -o remount,rw /`), copier le dossier `clcd/` dans `/recalbox/scripts/clcd/` et le fichier `S97LCDInfoText` dans `/etc/init.d/`.
+> 2. **Étape 2 — Copier les scripts du mini LCD :** passer le système en écriture (`mount -o remount,rw /`), copier le dossier `clcd/` dans `/recalbox/scripts/` et le fichier `S97LCDInfoText` dans `/etc/init.d/`.
 > 3. **Étape 3 — Appliquer les permissions et redémarrer :** exécuter `chmod +x /etc/init.d/S97LCDInfoText` et `chmod +x /recalbox/scripts/clcd/*.py`, puis taper `reboot`.
 
 ***
@@ -283,7 +283,7 @@ Pour faire fonctionner le mini LCD `I2C` en mode `GPIO=1`, il est nécessaire de
 
 Pour résoudre ce problème, la team RB a ajouté la possibilité de customiser les `GPIO` pour nos joysticks et boutons.
 
-Cette nouvelle fonctionnalité me permet de libérer les 2 pins indispensables au fonctionnement du mini LCD... Elle est décrite sur le forum et est disponible sur la R6 **« DragonBlaze »**, version testée pour ce montage.
+Cette nouvelle fonctionnalité me permet de retirer le Hotkey (`GPIO 2`), qui partage la broche du `SDA` utilisée par le mini LCD... Elle est décrite sur le forum et est disponible sur la R6 **« DragonBlaze »**, version testée pour ce montage.
 
 Voici le post en question — mk_arcade_customGPIO : [>>>>>>ici<<<<<<](https://wiki.recalbox.com/fr/tutorials/controllers/gpio/gpio-controllers)
 
@@ -344,11 +344,13 @@ _NB : la dalle LCD se monte **tête en bas** dans le bezel (la nappe étant trop
     - Brancher ensuite les 2 fils (`+` rouge et `-` noir), le `+5V` et le `GND` du **PAM 8403** sur les `+5V` et `GND` de l'alimentation générale.
     - Relier le ventilateur 40×40×10 mm sur le bornier dédié de la `BAM! Board` (ou directement sur le `+5V`/`GND` de l'alimentation).
 - **Audio :** le `BAM! Board` (bornier audio `R`/`G`/`L`) est relié au socle jack **PJ-307C** (cosses `2` pour `L`, `1` pour `G`, `5` pour `R`), et le **PJ-307C** est relié à l'entrée `L` (jaune), `G` (bleu), `R` (vert) du **PAM 8403** (cosses `3` pour `L`, `1` pour `G`, `4` pour `R`). Voir « La sortie Jack ».
+> ⚠️ Avant de relier le Raspberry Pi, mesurez la sortie `5V` de l'alimentation au multimètre : elle ne doit pas dépasser **5,15 V**. Ajustez-la au besoin avec la petite vis de réglage (souvent marquée `V.ADJ`). Alimenté par la `BAM! Board` ou les `GPIO`, le Pi n'est pas protégé contre les surtensions. Attention, le bornier `220V` est sous tension pendant la mesure : ne le touchez pas.
+
 - **Branchement du bouton Power lumineux sur le panel :** Ce bouton que nous avons préparé auparavant permet d'alimenter le Raspberry Pi. C'est un modèle à verrouillage : un appui allume, un second appui éteint. Il coupe ou rétablit le `+5V` entre l'alimentation et la `BAM! Board`, qui alimente elle-même le Raspberry Pi via ses `GPIO`. *Pensez à quitter Recalbox depuis le menu avant d'appuyer sur le bouton : il coupe directement l'alimentation, sans extinction propre.* Il faut donc fixer le fil rouge `NO` du bouton au `+5V` de l'alimentation, fixer ensuite le fil rouge du `COM` jusqu'au bornier `+5V` de la `BAM! Board` (`+` du bornier bleu) et enfin repartir du bornier `-` de la `BAM! Board` (`-` du bornier bleu) jusqu'au `GND` de l'alimentation.
 
-- Sans `BAM! Board`, ce n'est pas grave : le principe reste le même, le bouton Power coupe ou laisse passer le `+5V` qui alimente le Pi. Utilisez un câble micro USB dénudé, qui remplace le bornier d'entrée `+5V`/`GND` de la `BAM! Board` : fil rouge (`+5V`) relié au `COM` du bouton, fil noir (`GND`) relié au `GND` de l'alimentation, l'autre extrémité du câble se branchant sur le Raspberry Pi. Autre possibilité : alimenter le Pi directement par ses `GPIO` (`+5V` sur la `pin 2` ou `4`, `GND` sur la `pin 6`), toujours en passant par le bouton. Utilisez l'un ou l'autre, jamais les deux en même temps.
+- Sans `BAM! Board`, ce n'est pas grave : le principe reste le même, le bouton Power coupe ou laisse passer le `+5V` qui alimente le Pi. Utilisez un câble micro USB dénudé, qui remplace le bornier d'entrée `+5V`/`GND` de la `BAM! Board` : fil rouge (`+5V`) relié au `COM` du bouton, fil noir (`GND`) relié au `GND` de l'alimentation, l'autre extrémité du câble se branchant sur le Raspberry Pi. Autre possibilité : alimenter le Pi directement par ses `GPIO` (`+5V` sur la `pin 2` ou `4`, `GND` sur la `pin 6`), toujours en passant par le bouton. Dans ce cas, branchez le ventilateur directement sur l'alimentation pour laisser la `pin 4` libre. Utilisez l'un ou l'autre, jamais les deux en même temps.
 
-- **Branchement de la LED `5V` du bouton lumineux :** ⚠ à l'achat du bouton, choisir impérativement la version **`5V`** de la LED — pas la `12V` ! Relier le `+` de la LED au `+5V` de la `BAM! Board` (bornier intitulé `LED`) et enfin le `-` de la LED au `GND` de la `BAM! Board` (bornier intitulé `LED`). Si vous n'avez pas de `BAM! Board`, brancher les câbles sur l'alimentation (`5V`). _Le potentiomètre de la `BAM! Board` permet de réguler légèrement l'intensité de la LED — un second potentiomètre existe sur la carte pour le même réglage sur le ventilateur._
+- **Branchement de la LED `5V` du bouton lumineux :** ⚠ à l'achat du bouton, choisir impérativement la version **`5V`** de la LED — pas la `12V` ! Relier le `+` de la LED au `+5V` de la `BAM! Board` (bornier intitulé `LED`) et enfin le `-` de la LED au `GND` de la `BAM! Board` (bornier intitulé `LED`). Avec la `BAM! Board`, placez le cavalier `LED`. Si vous n'avez pas de `BAM! Board`, brancher les câbles sur l'alimentation (`5V`). _Le potentiomètre de la `BAM! Board` permet de réguler légèrement l'intensité de la LED — un second potentiomètre existe sur la carte pour le même réglage sur le ventilateur._
 
 **3. Câblage secteur `220V` et test à blanc**
 
