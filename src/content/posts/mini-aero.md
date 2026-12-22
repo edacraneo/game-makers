@@ -267,9 +267,14 @@ Nous avons trié les informations que nous souhaitions garder, changé la vitess
 C'est **Frakasss** qui s'est coltiné tout le taff (en plus de l'étude du design !), le langage utilisé est le "Python", toutes les images et animations sont codées "en binaire" à partir de paint et d'un logiciel disponible sur le net.
 
 Il a passé de longues heures à trouver le bon rythme et à corriger les bugs pour me satisfaire, ah ah ah ! Bref, c'est dans ce genre de défi que nous sommes encore plus complémentaires, ses compétences valent de l'or !  
-J'ai suivi cette procédure afin de l'installer et de le faire fonctionner : [>>>>>>ici<<<<<<](https://github.com/Choum28/Recalbox-Clcd)
+<p class="gm-makerworld"><a href="/downloads/AeroCityRB6miniLCD.zip" download>TÉLÉCHARGER LE PACK LOGICIEL MINI AERO CITY (SCRIPTS LCD + GUIDE)</a></p>
 
-Le script de **Frakasss** est téléchargeable ici : [>>>>>>ici<<<<<<](/files/Scripts-Python-Frakasss.zip) — l'archive contient les versions Aero City et Vewlix, ainsi que le script original de CHOUM ayant servi de base.
+> **Procédure d'installation (Recalbox 6.1.1 DragonBlaze) :**
+>
+> 1. **Étape 1 — Activer l'`I2C` et la rotation écran :** se connecter en SSH (`root` / `recalboxroot`), passer `/boot` en écriture (`mount -o remount,rw /boot`) et ajouter `dtparam=i2c_arm=on`, `display_rotate=2`, `hdmi_group=2` et `hdmi_mode=4` dans `/boot/recalbox-user-config.txt`.
+> 2. **Étape 2 — Configurer les contrôles `GPIO` :** ajouter `controllers.gpio.enabled=1` et `controllers.gpio.args=map=5 gpio=4,17,27,22,10,9,25,24,23,18,15,14,-1` dans `/recalbox/share/system/recalbox.conf`.
+> 3. **Étape 3 — Copier les scripts du mini LCD :** passer la partition système en écriture (`mount -o remount,rw /`), copier le dossier `clcd/` dans `/recalbox/scripts/clcd/` et le fichier `S97LCDInfoText` dans `/etc/init.d/`.
+> 4. **Étape 4 — Donner les permissions et redémarrer :** exécuter `chmod +x /etc/init.d/S97LCDInfoText` et `chmod +x /recalbox/scripts/clcd/*.py`, puis taper `reboot`.
 
 ***
 
