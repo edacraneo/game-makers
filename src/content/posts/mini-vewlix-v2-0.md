@@ -234,7 +234,7 @@ En gros, 3 fils à souder du Raspberry Pi sur PP6 (ground), PP26 et PP25 que l'o
 
 On repart ensuite du socle jack jusqu'au PAM 8403 (l'ampli) puis on soude 4 fils ( -+ +-) de notre PAM jusqu'aux enceintes.
 
-L'ampli PAM 8403 est alimenté par le 5V commuté, repris sur l'entrée de commande du SSR (côté 3-32V DC). Ne le branchez jamais sur la sortie du SSR, qui est en 12V.
+L'ampli PAM 8403 est branché directement sur la sortie 5V de l'alimentation.
 
 On soude ensuite les fils qui vont alimenter le PI 'rouge et noir', PP2 et PP5. La carte écran, elle, est alimentée en 12V à travers le SSR (voir plus haut), jamais sur les points de test du Pi.
 Je n'entre pas plus en détail sur cette étape car c'est la même procédure que pour nos autres créations : le câblage du socle jack PJ-307C et du PAM 8403 est détaillé pas à pas sur la [Mini Aero City](/projets/mini-aero/).
