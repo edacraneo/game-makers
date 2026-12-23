@@ -230,14 +230,13 @@ Le bezel sera fixé un peu plus tard sur le bartop.
 ---
 <h3 id="pi-audio">Raspberry PI et Audio</h3>
 
-En gros, 3 fils à souder du Raspberry Pi sur `PP6` (ground), `PP26` et `PP25` que l'on relie ensuite au socle jack 3,5 mm à coupure **PJ-307C**. Celui-ci permet de commuter le son lorsque l'on branche un casque.
+Pour récupérer le son directement sous le Raspberry Pi sans utiliser la prise jack en façade, on soude 3 fils sur les points de test situés sous la carte : `PP6` (Masse / `GND`), `PP25` (Canal gauche) et `PP26` (Canal droit).
 
-On repart ensuite du socle jack jusqu'au **PAM 8403** (l'ampli) puis on soude 4 fils (`-+ +-`) de notre **PAM** jusqu'aux enceintes.
+Ces 3 fils sont reliés aux entrées du socle jack 3,5 mm à coupure **PJ-307C** (Masse, Gauche et Droite), qui permet de couper automatiquement les haut-parleurs dès qu'un casque est branché. Les deux sorties coupées du socle **PJ-307C** repartent ensuite vers les entrées `L` et `R` (ainsi que la masse `GND`) du module amplificateur **PAM 8403**, qui alimente enfin les deux haut-parleurs **8 Ω / 10 W** (bornes `L+` / `L-` et `R+` / `R-`).
 
-L'ampli **PAM 8403** est branché directement sur la sortie `5V` de l'alimentation.
+L'ampli **PAM 8403** est alimenté directement en `5 V` (bornes `+5V` et `GND` de l'alimentation arcade).
 
-On soude ensuite les fils qui vont alimenter le PI 'rouge et noir', `PP2` et `PP5`. La carte écran, elle, est alimentée en `12V` à travers le SSR (voir plus haut), jamais sur les points de test du Pi.
-Je n'entre pas plus en détail sur cette étape car c'est la même procédure que pour nos autres créations : le câblage du socle jack **PJ-307C** et du **PAM 8403** est détaillé pas à pas sur la [Mini Aero City](/projets/mini-aero/).
+Enfin, on soude deux fils d'alimentation (rouge et noir) sous le Raspberry Pi sur les points de test `PP2` (`+5 V`) et `PP5` (`GND`) — en veillant à ne jamais dépasser `5,15 V` au multimètre. La carte contrôleur de l'écran 9,7", quant à elle, est alimentée en `12 V` via le relais **SSR-25 DD** (voir plus haut).
 
 ![Mini Vewlix v2.0 – Raspberry PI et Audio – photo 1](/images/mini-vewlix-v2-0/img53-7.JPG) ![Mini Vewlix v2.0 – Raspberry PI et Audio – photo 2](/images/mini-vewlix-v2-0/img54-5.JPG)
 ![Mini Vewlix v2.0 – Raspberry PI et Audio – photo 3](/images/mini-vewlix-v2-0/img51-8.JPG) ![Mini Vewlix v2.0 – Raspberry PI et Audio – photo 4](/images/mini-vewlix-v2-0/img52-7.JPG)
