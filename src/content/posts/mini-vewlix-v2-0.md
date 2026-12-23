@@ -210,7 +210,7 @@ Pour que l'ensemble des éléments soit alimenté en même temps que l'on appuie
 
 Ce relais permet à partir d'une basse tension de laisser passer une tension plus forte. En gros, lorsque le 5 V circule, le 12 V aussi ! Donc lorsque je presse mon bouton power, le 5 V circule partout et ordonne au SSR de laisser passer le 12 V, destiné à alimenter l'écran.
 
-**Câblage polarisé du SSR-25 DD :** côté commande (Input 3-32V DC), reliez le **+** au 5 V commuté par le bouton Power et le **-** à la masse (GND) ; côté puissance (Output 5-60V DC), faites passer le fil **+12V** de l'alimentation vers la carte contrôleur de l'écran (en respectant les bornes + et -).
+**Câblage polarisé du SSR-25 DD :** côté commande (Input 3-32V DC), reliez le **+** au 5 V commuté par le bouton Power et le **-** à la masse (GND) ; côté puissance, reliez le +12V de l'alimentation à la borne 2 (+), puis la borne 1 (-) au + de la carte contrôleur de l'écran. Le - 12V va directement de l'alimentation à la carte.
 
 ![Mini Vewlix v2.0 – SSR (Solid-State Relay) – photo 1](/images/mini-vewlix-v2-0/img44-9.JPG)
 
@@ -234,6 +234,8 @@ En gros, 3 fils à souder du Raspberry Pi sur PP6 (ground), PP26 et PP25 que l'o
 
 On repart ensuite du socle jack jusqu'au PAM 8403 (l'ampli) puis on soude 4 fils ( -+ +-) de notre PAM jusqu'aux enceintes.
 
+L'ampli PAM 8403 est alimenté par le 5V commuté, repris sur l'entrée de commande du SSR (côté 3-32V DC). Ne le branchez jamais sur la sortie du SSR, qui est en 12V.
+
 On soude ensuite les fils qui vont alimenter le PI 'rouge et noir', PP2 et PP5. La carte écran, elle, est alimentée en 12V à travers le SSR (voir plus haut), jamais sur les points de test du Pi.
 Je n'entre pas plus en détail sur cette étape car c'est la même procédure que pour nos autres créations : le câblage du socle jack PJ-307C et du PAM 8403 est détaillé pas à pas sur la [Mini Aero City](/projets/mini-aero/).
 
@@ -248,6 +250,8 @@ Je n'entre pas plus en détail sur cette étape car c'est la même procédure qu
 Je réalise les branchements sur les GPIO du Pi, puis relie les câbles d'alimentation au bouton power et au SSR.
 
 **Câblage du bouton Power :** le bouton Power (à verrouillage) commande toute la borne. Reliez le +5V de l'alimentation à la borne NO du bouton. Depuis la borne COM, partez à la fois vers le PP2 du Raspberry Pi et vers l'entrée + du SSR. Reliez le PP5 du Pi et l'entrée - du SSR au GND de l'alimentation. Quand le 5V circule, le SSR laisse passer le 12V vers l'écran. LED du bouton : + sur COM, - sur GND. Avant de relier le Pi, vérifiez au multimètre que la sortie 5V ne dépasse pas 5,15 V.
+
+Le ventilateur 40×40×7 mm (5V) est branché au même endroit, sur l'entrée de commande du SSR (5V commuté).
 
 > **⚠ DANGER — 220 V : risque d'électrocution.** L'embase IEC C14 et l'alimentation arcade sont reliées au secteur : travaillez **toujours hors tension, cordon secteur débranché**, pendant tout leur câblage. Isolez chaque cosse (gaine thermorétractable), vérifiez les connexions phase / neutre / terre et ne rebranchez la borne qu'une fois le câblage terminé et vérifié. Ne touchez jamais les bornes de l'alimentation lorsqu'elle est sous tension. En cas de doute, faites appel à une personne qualifiée.
 
