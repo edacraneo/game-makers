@@ -41,7 +41,7 @@ watermark: true
 <tr><td>Contrôles</td><td><img src="/images/bom/seimitsu-30-gris.png" alt="Bouton Seimitsu 30mm gris"><strong>6 boutons Seimitsu Ø30mm</strong> gris clair pourtour noir « chez SmallCab »</td><td>6</td><td><a href="https://www.google.com/search?q=bouton+seimitsu+30mm+gris+pourtour+noir" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Contrôles</td><td><img src="/images/bom/bouton-power-metal-led.png" alt="Bouton power métal lumineux"><strong>Bouton-poussoir métal lumineux</strong> — symbole power, anneau LED bleu 5V — bouton Power du panel Ø16mm</td><td>1</td><td><a href="https://www.google.com/search?q=bouton+poussoir+metal+lumineux+led+bleu+symbole+power+16mm" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Contrôles</td><td><img src="/images/bom/interrupteur-metal-16.png" alt="Interrupteur métal 16mm"><strong>2 interrupteurs métal Ø16mm</strong> — boutons Start + Select</td><td>2</td><td><a href="https://www.google.com/search?q=bouton+poussoir+metal+start+select+arcade" target="_blank" rel="noopener">Rechercher</a></td></tr>
-<tr><td>Éclairage</td><td><img src="/images/bom/leds-jauge.png" alt="LEDs à souder"><strong>2 LEDs bleues 5V</strong> + résistance 180Ω — sides lumineuses, reliées aux GPIO du Pi</td><td>2</td><td><a href="https://www.google.com/search?q=led+bleue+5v+resistance+180+ohm" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Éclairage</td><td><img src="/images/bom/leds-jauge.png" alt="LEDs à souder"><strong>2 LEDs bleues 5V</strong> + 1 résistance 180Ω par LED — sides lumineuses, reliées au +5V et au GND du Pi</td><td>2</td><td><a href="https://www.google.com/search?q=led+bleue+5v+resistance+180+ohm" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Visserie</td><td><img src="/images/bom/vis-metal.png" alt="Vis métal"><img src="/images/bom/patins.png" alt="Patins"><strong>Vis métal 2×10mm + 2×6mm</strong> + <strong>patins</strong> + colle forte</td><td>—</td><td><a href="https://www.google.com/search?q=vis+metal+2x10mm+2x6mm+patins" target="_blank" rel="noopener">Rechercher</a></td></tr>
 </table>
 </details>
@@ -107,9 +107,9 @@ Certaines pièces de la structure sont collées définitivement, d'autres sont a
 <h3 id="sides">Sides Lumineuses</h3>
 
 Un peu de lumière pour le fun mais aussi pour l'aspect général ! Ce contraste de noir et de bleu discret permet une élégante touche de modernité.
-J'utilise 1 LED bleue de 5 V avec 1 résistance de 180 ohms que j'ai fixée avec de la colle chaude dans la pièce prévue (cf photos).
+J'utilise 2 LED bleues 5 V (une par côté), chacune avec sa résistance de 180 ohms, branchées entre le +5V (pin 4) et une masse (GND) du Raspberry Pi. Je les ai fixées avec de la colle chaude dans la pièce prévue (cf photos).
 
-J'imprime les petites plaques de protection avec de la "matière translucide/transparente" permettant de laisser passer la lumière de façon discrète. Les leds sont reliées directement aux gpio du Pi.
+J'imprime les petites plaques de protection avec de la "matière translucide/transparente" permettant de laisser passer la lumière de façon discrète.
 
 ![Mini Vewlix v2.0 – Sides Lumineuses – photo 1](/images/mini-vewlix-v2-0/vewlix2-img11.JPG) ![Mini Vewlix v2.0 – Sides Lumineuses – photo 2](/images/mini-vewlix-v2-0/vewlix2-img12.JPG) ![Mini Vewlix v2.0 – Sides Lumineuses – photo 3](/images/mini-vewlix-v2-0/vewlix2-img13.JPG) ![Mini Vewlix v2.0 – Sides Lumineuses – photo 4](/images/mini-vewlix-v2-0/vewlix2-img14.JPG) ![Mini Vewlix v2.0 – Sides Lumineuses – photo 5](/images/mini-vewlix-v2-0/vewlix2-img15.JPG) ![Mini Vewlix v2.0 – Sides Lumineuses – photo 6](/images/mini-vewlix-v2-0/vewlix2-img16.JPG) ![Mini Vewlix v2.0 – Sides Lumineuses – photo 7](/images/mini-vewlix-v2-0/vewlix2-img17.JPG) ![Mini Vewlix v2.0 – Sides Lumineuses – photo 8](/images/mini-vewlix-v2-0/vewlix2-img18.JPG) ![Mini Vewlix v2.0 – Sides Lumineuses – photo 9](/images/mini-vewlix-v2-0/vewlix2-img19.JPG) ![Mini Vewlix v2.0 – Sides Lumineuses – photo 10](/images/mini-vewlix-v2-0/vewlix2-img20.JPG) ![Mini Vewlix v2.0 – Sides Lumineuses – photo 11](/images/mini-vewlix-v2-0/vewlix2-img21.JPG) ![Mini Vewlix v2.0 – Sides Lumineuses – photo 12](/images/mini-vewlix-v2-0/vewlix2-img22.JPG) ![Mini Vewlix v2.0 – Sides Lumineuses – photo 13](/images/mini-vewlix-v2-0/vewlix2-img23.JPG) ![Mini Vewlix v2.0 – Sides Lumineuses – photo 14](/images/mini-vewlix-v2-0/vewlix2-img24.JPG) ![Mini Vewlix v2.0 – Sides Lumineuses – photo 15](/images/mini-vewlix-v2-0/vewlix2-img25.JPG)
 
@@ -170,6 +170,7 @@ L'archive contient les versions Vewlix et Aero City, ainsi que le script origina
 > 1. **Étape 1 — Activer l'`I2C` :** se connecter en SSH (`root` / `recalboxroot`), exécuter `mount -o remount,rw /boot` et ajouter `dtparam=i2c_arm=on` dans `/boot/config.txt`.
 > 2. **Étape 2 — Copier les scripts du mini LCD :** passer le système en écriture (`mount -o remount,rw /`), copier le dossier `clcd/` du pack dans `/recalbox/scripts/` en remplaçant `clcd/recalbox_clcd.py` par la version Vewlix (`Scripts Python/Vewlix/recalbox_clcd.py`), puis copier le fichier `S97LCDInfoText` dans `/etc/init.d/`.
 > 3. **Étape 3 — Appliquer les permissions et redémarrer :** exécuter `chmod +x /etc/init.d/S97LCDInfoText` et `chmod +x /recalbox/scripts/clcd/*.py`, puis taper `reboot`.
+> 4. Vérifiez l'adresse du LCD avec `i2cdetect -y 1` (`0x27` ou `0x3f`) et, si besoin, corrigez-la dans `/recalbox/scripts/clcd/I2C_LCD_driver.py`, puis redémarrez.
 
 ---
 
@@ -233,7 +234,7 @@ En gros, 3 fils à souder du Raspberry Pi sur PP6 (ground), PP26 et PP25 que l'o
 
 On repart ensuite du socle jack jusqu'au PAM 8403 (l'ampli) puis on soude 4 fils ( -+ +-) de notre PAM jusqu'aux enceintes.
 
-On soude ensuite les fils qui vont alimenter le PI 'rouge et noir', PP2 et PP5. La carte écran, elle, est alimentée en 12V à travers le SSR, jamais sur les points de test du Pi.
+On soude ensuite les fils qui vont alimenter le PI 'rouge et noir', PP2 et PP5. La carte écran, elle, est alimentée en 12V à travers le SSR (voir plus haut), jamais sur les points de test du Pi.
 Je n'entre pas plus en détail sur cette étape car c'est la même procédure que pour nos autres créations : le câblage du socle jack PJ-307C et du PAM 8403 est détaillé pas à pas sur la [Mini Aero City](/projets/mini-aero/).
 
 ![Mini Vewlix v2.0 – Raspberry PI et Audio – photo 1](/images/mini-vewlix-v2-0/img53-7.JPG) ![Mini Vewlix v2.0 – Raspberry PI et Audio – photo 2](/images/mini-vewlix-v2-0/img54-5.JPG)
@@ -245,6 +246,8 @@ Je n'entre pas plus en détail sur cette étape car c'est la même procédure qu
 <h3 id="assemblage">Assemblage</h3>
 
 Je réalise les branchements sur les GPIO du Pi, puis relie les câbles d'alimentation au bouton power et au SSR.
+
+**Câblage du bouton Power :** le bouton Power (à verrouillage) commande toute la borne. Reliez le +5V de l'alimentation à la borne NO du bouton. Depuis la borne COM, partez à la fois vers le PP2 du Raspberry Pi et vers l'entrée + du SSR. Reliez le PP5 du Pi et l'entrée - du SSR au GND de l'alimentation. Quand le 5V circule, le SSR laisse passer le 12V vers l'écran. LED du bouton : + sur COM, - sur GND. Avant de relier le Pi, vérifiez au multimètre que la sortie 5V ne dépasse pas 5,15 V.
 
 > **⚠ DANGER — 220 V : risque d'électrocution.** L'embase IEC C14 et l'alimentation arcade sont reliées au secteur : travaillez **toujours hors tension, cordon secteur débranché**, pendant tout leur câblage. Isolez chaque cosse (gaine thermorétractable), vérifiez les connexions phase / neutre / terre et ne rebranchez la borne qu'une fois le câblage terminé et vérifié. Ne touchez jamais les bornes de l'alimentation lorsqu'elle est sous tension. En cas de doute, faites appel à une personne qualifiée.
 
