@@ -98,7 +98,7 @@ Sobre et épurée, elle doit conserver les traits spécifiques à la Vewlix, ave
 ---
 <h3 id="chassis">Châssis</h3>
 
-Contrairement à la V1.0, il nous faut gagner beaucoup de place afin de pouvoir intégrer un écran 9,7", tout en conservant le châssis initialement conçu avec en plus : une alimentation 12/5 V ainsi qu'un Solid State Relay (SSR)....Un nouveau challenge sur la gestion de l'espace.
+Contrairement à la V1.0, il nous faut gagner beaucoup de place afin de pouvoir intégrer un écran 9,7", tout en conservant le châssis initialement conçu avec en plus : une alimentation `12/5 V` ainsi qu'un **Solid State Relay (SSR)**....Un nouveau challenge sur la gestion de l'espace.
 Certaines pièces de la structure sont collées définitivement, d'autres sont aimantées comme la porte arrière, qui permet un accès rapide pour certains réglages
 
 ![Mini Vewlix v2.0 – Châssis – photo 1](/images/mini-vewlix-v2-0/vewlix2-img05.JPG) ![Mini Vewlix v2.0 – Châssis – photo 2](/images/mini-vewlix-v2-0/vewlix2-img06.JPG) ![Mini Vewlix v2.0 – Châssis – photo 3](/images/mini-vewlix-v2-0/vewlix2-img07.JPG) ![Mini Vewlix v2.0 – Châssis – photo 4](/images/mini-vewlix-v2-0/vewlix2-img08.JPG) ![Mini Vewlix v2.0 – Châssis – photo 5](/images/mini-vewlix-v2-0/vewlix2-img09.JPG) ![Mini Vewlix v2.0 – Châssis – photo 6](/images/mini-vewlix-v2-0/vewlix2-img10.JPG)
@@ -107,7 +107,7 @@ Certaines pièces de la structure sont collées définitivement, d'autres sont a
 <h3 id="sides">Sides Lumineuses</h3>
 
 Un peu de lumière pour le fun mais aussi pour l'aspect général ! Ce contraste de noir et de bleu discret permet une élégante touche de modernité.
-J'utilise 2 LED bleues 5 V (une par côté), chacune avec sa résistance de 180 ohms, branchées entre le +5V (pin 4) et une masse (GND) du Raspberry Pi. Je les ai fixées avec de la colle chaude dans la pièce prévue (cf photos).
+J'utilise 2 LED bleues `5 V` (une par côté), chacune avec sa résistance de **180 ohms**, branchées entre le `+5V` (`pin 4`) et une masse (`GND`) du Raspberry Pi. Je les ai fixées avec de la colle chaude dans la pièce prévue (cf photos).
 
 J'imprime les petites plaques de protection avec de la "matière translucide/transparente" permettant de laisser passer la lumière de façon discrète.
 
@@ -125,10 +125,10 @@ Avant d'aller plus loin, je dois m'assurer que tout s'emboîte parfaitement, dé
 
 <h3 id="panel">Panel</h3>
 
-Le panel compte 6 boutons d'action, 1 start, 1 select et le Power. Le câblage est réalisé sur les gpio de la même manière que nos autres réalisations.
-Je vous rassure, les câbles sont triés et fixés avec des colliers de serrage proprement ! Comme d'habitude, joystick et boutons Sanwa et Seimitsu.
+Le panel compte 6 boutons d'action, 1 start, 1 select et le Power. Le câblage est réalisé sur les `GPIO` de la même manière que nos autres réalisations.
+Je vous rassure, les câbles sont triés et fixés avec des colliers de serrage proprement ! Comme d'habitude, joystick et boutons **Sanwa** et **Seimitsu**.
 
-Le panel repose sur la structure et est fixé avec 6 vis 2×10 mm et 2×6 mm, le bouton power est muni d'une LED de 5 V, pas besoin d'ajouter une résistance, c'est d'origine.
+Le panel repose sur la structure et est fixé avec 6 vis 2×10 mm et 2×6 mm, le bouton power est muni d'une LED de `5 V`, pas besoin d'ajouter une résistance, c'est d'origine.
 Les planches de stickers seront disponibles avec les fichiers du projet sur MakerWorld.
 
 ![Mini Vewlix v2.0 – Panel – photo 1](/images/mini-vewlix-v2-0/vewlix2-img28.JPG) ![Mini Vewlix v2.0 – Panel – photo 2](/images/mini-vewlix-v2-0/vewlix2-img29.JPG) ![Mini Vewlix v2.0 – Panel – photo 3](/images/mini-vewlix-v2-0/vewlix2-img30.JPG) ![Mini Vewlix v2.0 – Panel – photo 4](/images/mini-vewlix-v2-0/vewlix2-img31.JPG) ![Mini Vewlix v2.0 – Panel – photo 5](/images/mini-vewlix-v2-0/vewlix2-img32.JPG) ![Mini Vewlix v2.0 – Panel – photo 6](/images/mini-vewlix-v2-0/vewlix2-img33.JPG) ![Mini Vewlix v2.0 – Panel – photo 7](/images/mini-vewlix-v2-0/vewlix2-img34.JPG) ![Mini Vewlix v2.0 – Panel – photo 8](/images/mini-vewlix-v2-0/vewlix2-img35.JPG)
@@ -205,12 +205,12 @@ Sans cette option, notre projet serait tombé à l'eau ! J'adresse **"Un grand M
 
 <h3 id="ssr">SSR (Solid-State Relay)</h3>
 
-Notre choix d'utiliser un écran 9,7" nous impose de travailler avec 2 tensions : le 5 V (Raspberry Pi, etc.) et le 12 V (écran), nous avons donc utilisé une alimentation proposant ces deux tensions.
-Pour que l'ensemble des éléments soit alimenté en même temps que l'on appuie sur le bouton power, j'utilise un SSR (SSR-25 DD).
+Notre choix d'utiliser un écran 9,7" nous impose de travailler avec 2 tensions : le `5 V` (Raspberry Pi, etc.) et le `12 V` (écran), nous avons donc utilisé une alimentation proposant ces deux tensions.
+Pour que l'ensemble des éléments soit alimenté en même temps que l'on appuie sur le bouton power, j'utilise un SSR (**SSR-25 DD**).
 
-Ce relais permet à partir d'une basse tension de laisser passer une tension plus forte. En gros, lorsque le 5 V circule, le 12 V aussi ! Donc lorsque je presse mon bouton power, le 5 V circule partout et ordonne au SSR de laisser passer le 12 V, destiné à alimenter l'écran.
+Ce relais permet à partir d'une basse tension de laisser passer une tension plus forte. En gros, lorsque le `5 V` circule, le `12 V` aussi ! Donc lorsque je presse mon bouton power, le `5 V` circule partout et ordonne au SSR de laisser passer le `12 V`, destiné à alimenter l'écran.
 
-**Câblage polarisé du SSR-25 DD :** côté commande (Input 3-32V DC), reliez le **+** au 5 V commuté par le bouton Power et le **-** à la masse (GND) ; côté puissance, reliez le +12V de l'alimentation à la borne 2 (+), puis la borne 1 (-) au + de la carte contrôleur de l'écran. Le - 12V va directement de l'alimentation à la carte.
+**Câblage polarisé du SSR-25 DD :** côté commande (`Input 3-32V DC`), reliez le **+** au `5 V` commuté par le bouton Power et le **-** à la masse (`GND`) ; côté puissance, reliez le `+12V` de l'alimentation à la borne `2` (`+`), puis la borne `1` (`-`) au `+` de la carte contrôleur de l'écran. Le `- 12V` va directement de l'alimentation à la carte.
 
 ![Mini Vewlix v2.0 – SSR (Solid-State Relay) – photo 1](/images/mini-vewlix-v2-0/img44-9.JPG)
 
@@ -230,14 +230,14 @@ Le bezel sera fixé un peu plus tard sur le bartop.
 ---
 <h3 id="pi-audio">Raspberry PI et Audio</h3>
 
-En gros, 3 fils à souder du Raspberry Pi sur PP6 (ground), PP26 et PP25 que l'on relie ensuite au **socle jack 3,5 mm à coupure PJ-307C**. Celui-ci permet de commuter le son lorsque l'on branche un casque.
+En gros, 3 fils à souder du Raspberry Pi sur `PP6` (ground), `PP26` et `PP25` que l'on relie ensuite au socle jack 3,5 mm à coupure **PJ-307C**. Celui-ci permet de commuter le son lorsque l'on branche un casque.
 
-On repart ensuite du socle jack jusqu'au PAM 8403 (l'ampli) puis on soude 4 fils ( -+ +-) de notre PAM jusqu'aux enceintes.
+On repart ensuite du socle jack jusqu'au **PAM 8403** (l'ampli) puis on soude 4 fils (`-+ +-`) de notre **PAM** jusqu'aux enceintes.
 
-L'ampli PAM 8403 est branché directement sur la sortie 5V de l'alimentation.
+L'ampli **PAM 8403** est branché directement sur la sortie `5V` de l'alimentation.
 
-On soude ensuite les fils qui vont alimenter le PI 'rouge et noir', PP2 et PP5. La carte écran, elle, est alimentée en 12V à travers le SSR (voir plus haut), jamais sur les points de test du Pi.
-Je n'entre pas plus en détail sur cette étape car c'est la même procédure que pour nos autres créations : le câblage du socle jack PJ-307C et du PAM 8403 est détaillé pas à pas sur la [Mini Aero City](/projets/mini-aero/).
+On soude ensuite les fils qui vont alimenter le PI 'rouge et noir', `PP2` et `PP5`. La carte écran, elle, est alimentée en `12V` à travers le SSR (voir plus haut), jamais sur les points de test du Pi.
+Je n'entre pas plus en détail sur cette étape car c'est la même procédure que pour nos autres créations : le câblage du socle jack **PJ-307C** et du **PAM 8403** est détaillé pas à pas sur la [Mini Aero City](/projets/mini-aero/).
 
 ![Mini Vewlix v2.0 – Raspberry PI et Audio – photo 1](/images/mini-vewlix-v2-0/img53-7.JPG) ![Mini Vewlix v2.0 – Raspberry PI et Audio – photo 2](/images/mini-vewlix-v2-0/img54-5.JPG)
 ![Mini Vewlix v2.0 – Raspberry PI et Audio – photo 3](/images/mini-vewlix-v2-0/img51-8.JPG) ![Mini Vewlix v2.0 – Raspberry PI et Audio – photo 4](/images/mini-vewlix-v2-0/img52-7.JPG)
@@ -247,15 +247,15 @@ Je n'entre pas plus en détail sur cette étape car c'est la même procédure qu
 
 <h3 id="assemblage">Assemblage</h3>
 
-Je réalise les branchements sur les GPIO du Pi, puis relie les câbles d'alimentation au bouton power et au SSR.
+Je réalise les branchements sur les `GPIO` du Pi, puis relie les câbles d'alimentation au bouton power et au SSR.
 
-**Câblage du bouton Power :** le bouton Power (à verrouillage) commande toute la borne. Reliez le +5V de l'alimentation à la borne NO du bouton. Depuis la borne COM, partez à la fois vers le PP2 du Raspberry Pi et vers l'entrée + du SSR. Reliez le PP5 du Pi et l'entrée - du SSR au GND de l'alimentation. Quand le 5V circule, le SSR laisse passer le 12V vers l'écran. LED du bouton : + sur COM, - sur GND. Avant de relier le Pi, vérifiez au multimètre que la sortie 5V ne dépasse pas 5,15 V.
+**Câblage du bouton Power :** le bouton Power (à verrouillage) commande toute la borne. Reliez le `+5V` de l'alimentation à la borne `NO` du bouton. Depuis la borne `COM`, partez à la fois vers le `PP2` du Raspberry Pi et vers l'entrée `+` du SSR. Reliez le `PP5` du Pi et l'entrée `-` du SSR au `GND` de l'alimentation. Quand le `5V` circule, le SSR laisse passer le `12V` vers l'écran. LED du bouton : `+` sur `COM`, `-` sur `GND`. Avant de relier le Pi, vérifiez au multimètre que la sortie `5V` ne dépasse pas `5,15 V`.
 
-Le ventilateur 40×40×7 mm (5V) est branché au même endroit, sur l'entrée de commande du SSR (5V commuté).
+Le ventilateur **40×40×7 mm** (`5V`) est branché au même endroit, sur l'entrée de commande du SSR (`5V` commuté).
 
-> **⚠ DANGER — 220 V : risque d'électrocution.** L'embase IEC C14 et l'alimentation arcade sont reliées au secteur : travaillez **toujours hors tension, cordon secteur débranché**, pendant tout leur câblage. Isolez chaque cosse (gaine thermorétractable), vérifiez les connexions phase / neutre / terre et ne rebranchez la borne qu'une fois le câblage terminé et vérifié. Ne touchez jamais les bornes de l'alimentation lorsqu'elle est sous tension. En cas de doute, faites appel à une personne qualifiée.
+> **⚠ DANGER — 220 V : risque d'électrocution.** L'embase **IEC C14** et l'alimentation arcade sont reliées au secteur : travaillez **toujours hors tension, cordon secteur débranché**, pendant tout leur câblage. Isolez chaque cosse (gaine thermorétractable), vérifiez les connexions phase / neutre / terre et ne rebranchez la borne qu'une fois le câblage terminé et vérifié. Ne touchez jamais les bornes de l'alimentation lorsqu'elle est sous tension. En cas de doute, faites appel à une personne qualifiée.
 
-Je prépare ensuite la prise C14 qui sera connectée à l'alimentation.
+Je prépare ensuite la prise **C14** qui sera connectée à l'alimentation.
 
 Je place chaque élément à leur emplacement respectif.
 
@@ -269,7 +269,7 @@ Je place le Raspberry, les cartes de gestion de l'écran sur le socle, j'en prof
 
 Je fixe mon SSR, mets en place le fronton avec le mini LCD fixé dessus.
 
-Je règle bien mon alimentation sur 5,15 V et relie les différents câbles dessus.
+Je règle bien mon alimentation sur `5,15 V` et relie les différents câbles dessus.
 
 C'est le moment de tester ! POWER ON !
 
