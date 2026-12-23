@@ -137,7 +137,7 @@ Les planches de stickers seront disponibles avec les fichiers du projet sur Make
 <h3 id="mini-lcd">Mini LCD I2C</h3>
 
 Le petit LCD permettra d'afficher fièrement notre logo Game Makers avec une petite animation, mais sa principale fonction est de donner le nom des jeux, des systèmes, le genre et le nombre de joueurs, etc. !  
-Sur ce projet, il n'y a **pas de `BAM! Board`** : le mini LCD est câblé directement sur les broches `GPIO` du Raspberry Pi avec des câbles Dupont femelles, sur les `pins 2` (`5V`), `6` (`GND`), `3` (`SDA`) et `5` (`SCL`). Il faut bien penser à régler le contraste avec la petite vis à l'arrière.
+Le mini LCD est câblé directement sur les broches `GPIO` du Raspberry Pi avec des câbles Dupont femelles, sur les `pins 2` (`5V`), `6` (`GND`), `3` (`SDA`) et `5` (`SCL`). Il faut bien penser à régler le contraste avec la petite vis à l'arrière.
 
 Pour fixer celui-ci à la pièce imprimée (fronton) : 4 vis 2×6 mm.  
 C'est un peu la nouveauté, notre nouveau challenge d'intégrer ce mini LCD car il nous impose des modifications dans Recalbox : driver, script, etc.
@@ -184,7 +184,7 @@ Cette nouvelle fonctionnalité me permet de retirer le Hotkey (`GPIO 2`), qui pa
 
 Voici la page du wiki — mk_arcade_customGPIO : [>>>>>>ici<<<<<<](https://wiki.recalbox.com/fr/tutorials/controllers/gpio/gpio-controllers)
 
-Ici, tout est câblé **directement sur les broches `GPIO` du Raspberry Pi** (pas de `BAM! Board`), avec des câbles Dupont femelles, en tenant compte du bus `I2C` sur les `pins 3` et `5` et du remappage `customGPIO` pour les contrôles :
+Ici, tout est câblé **directement sur les broches `GPIO` du Raspberry Pi** avec des câbles Dupont femelles, en tenant compte du bus `I2C` sur les `pins 3` et `5` et du remappage `customGPIO` pour les contrôles :
 
 | **Élément** | **Fonction** | **Broche physique (Pin)** | **GPIO (BCM)** |
 | --- | --- | --- | --- |
@@ -203,7 +203,7 @@ Sans cette option, notre projet serait tombé à l'eau ! J'adresse **"Un grand M
 ---
 <h2 id="chap-3">3. Électronique, Écran &amp; Audio</h2>
 
-![Schéma électrique — câblage complet des composants (alimentation, Raspberry Pi 3 B+, vidéo, audio &amp; contrôles — sans BAM! Board)](/images/mini-vewlix-v2-0/schema-electrique.jpg)
+![Schéma électrique — câblage complet des composants (alimentation, Raspberry Pi 3 B+, vidéo, audio &amp; contrôles)](/images/mini-vewlix-v2-0/schema-electrique.jpg)
 
 <h3 id="ssr">SSR (Solid-State Relay)</h3>
 
