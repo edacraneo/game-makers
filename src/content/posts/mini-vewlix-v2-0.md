@@ -167,7 +167,7 @@ L'archive contient les versions Vewlix et Aero City, ainsi que le script origina
 
 > **Procédure d'installation (Recalbox 6.1.1 DragonBlaze) :**
 >
-> 1. **Étape 1 — Activer l'`I2C` :** se connecter en SSH (`root` / `recalboxroot`), exécuter `mount -o remount,rw /boot` et ajouter `dtparam=i2c_arm=on` dans `/boot/recalbox-user-config.txt`.
+> 1. **Étape 1 — Activer l'`I2C` :** se connecter en SSH (`root` / `recalboxroot`), exécuter `mount -o remount,rw /boot` et ajouter `dtparam=i2c_arm=on` dans `/boot/config.txt`.
 > 2. **Étape 2 — Copier les scripts du mini LCD :** passer le système en écriture (`mount -o remount,rw /`), copier le dossier `clcd/` du pack dans `/recalbox/scripts/` en remplaçant `clcd/recalbox_clcd.py` par la version Vewlix (`Scripts Python/Vewlix/recalbox_clcd.py`), puis copier le fichier `S97LCDInfoText` dans `/etc/init.d/`.
 > 3. **Étape 3 — Appliquer les permissions et redémarrer :** exécuter `chmod +x /etc/init.d/S97LCDInfoText` et `chmod +x /recalbox/scripts/clcd/*.py`, puis taper `reboot`.
 
@@ -181,7 +181,7 @@ Pour résoudre ce problème, j'ai fait appel à **Ian57** de la Team Recalbox, q
 
 Cette nouvelle fonctionnalité me permet de retirer le Hotkey (`GPIO 2`), qui partage la broche du `SDA` utilisée par le mini LCD... Elle est décrite sur le forum et est disponible sur la R6 **« DragonBlaze »**, version testée pour ce montage.
 
-Voici le post en question — mk_arcade_customGPIO : [>>>>>>ici<<<<<<](https://wiki.recalbox.com/fr/tutorials/controllers/gpio/gpio-controllers)
+Voici la page du wiki — mk_arcade_customGPIO : [>>>>>>ici<<<<<<](https://wiki.recalbox.com/fr/tutorials/controllers/gpio/gpio-controllers)
 
 Ici, tout est câblé **directement sur les broches `GPIO` du Raspberry Pi** (pas de `BAM! Board`), avec des câbles Dupont femelles, en tenant compte du bus `I2C` sur les `pins 3` et `5` et du remappage `customGPIO` pour les contrôles :
 
@@ -233,7 +233,7 @@ En gros, 3 fils à souder du Raspberry Pi sur PP6 (ground), PP26 et PP25 que l'o
 
 On repart ensuite du socle jack jusqu'au PAM 8403 (l'ampli) puis on soude 4 fils ( -+ +-) de notre PAM jusqu'aux enceintes.
 
-On soude ensuite les fils qui vont alimenter le PI 'rouge et noir', PP2 et PP5. Même chose pour la carte de gestion de l'écran.
+On soude ensuite les fils qui vont alimenter le PI 'rouge et noir', PP2 et PP5. La carte écran, elle, est alimentée en 12V à travers le SSR, jamais sur les points de test du Pi.
 Je n'entre pas plus en détail sur cette étape car c'est la même procédure que pour nos autres créations : le câblage du socle jack PJ-307C et du PAM 8403 est détaillé pas à pas sur la [Mini Aero City](/projets/mini-aero/).
 
 ![Mini Vewlix v2.0 – Raspberry PI et Audio – photo 1](/images/mini-vewlix-v2-0/img53-7.JPG) ![Mini Vewlix v2.0 – Raspberry PI et Audio – photo 2](/images/mini-vewlix-v2-0/img54-5.JPG)

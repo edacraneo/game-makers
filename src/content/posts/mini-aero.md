@@ -271,7 +271,7 @@ Il a passé de longues heures à trouver le bon rythme et à corriger les bugs p
 
 > **Procédure d'installation (Recalbox 6.1.1 DragonBlaze) :**
 >
-> 1. **Étape 1 — Activer l'`I2C` et la rotation de l'écran principal (monté tête en bas) :** se connecter en SSH (`root` / `recalboxroot`), exécuter `mount -o remount,rw /boot` et ajouter `dtparam=i2c_arm=on`, `display_rotate=2`, `hdmi_group=2` et `hdmi_mode=4` dans `/boot/recalbox-user-config.txt`.
+> 1. **Étape 1 — Activer l'`I2C` et la rotation de l'écran principal (monté tête en bas) :** se connecter en SSH (`root` / `recalboxroot`), exécuter `mount -o remount,rw /boot` et ajouter `dtparam=i2c_arm=on`, `display_rotate=2`, `hdmi_group=2` et `hdmi_mode=4` dans `/boot/config.txt`.
 > 2. **Étape 2 — Copier les scripts du mini LCD :** passer le système en écriture (`mount -o remount,rw /`), copier le dossier `clcd/` dans `/recalbox/scripts/` et le fichier `S97LCDInfoText` dans `/etc/init.d/`.
 > 3. **Étape 3 — Appliquer les permissions et redémarrer :** exécuter `chmod +x /etc/init.d/S97LCDInfoText` et `chmod +x /recalbox/scripts/clcd/*.py`, puis taper `reboot`.
 
