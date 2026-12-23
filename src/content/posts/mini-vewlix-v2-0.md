@@ -221,6 +221,8 @@ Mettre ensuite 2 vis dans les 2 pattes restantes et déposer de la colle chaude 
 
 Le bezel sera fixé un peu plus tard sur le bartop.
 
+> **Note — Rotation de l'écran (180°) :** La dalle LCD 9,7" étant montée tête en bas pour faciliter le passage de la nappe et le câblage, il faut inverser l'affichage de 180° dans Recalbox. Connectez-vous en SSH à votre Raspberry Pi, passez la partition `/boot` en écriture avec `mount -o remount,rw /boot`, éditez le fichier `/boot/config.txt` (`nano /boot/config.txt`) et ajoutez la ligne `display_rotate=2` tout en bas avant de redémarrer (`reboot`).
+
 ![Mini Vewlix v2.0 – Bezel – photo 1](/images/mini-vewlix-v2-0/img45-10.JPG) ![Mini Vewlix v2.0 – Bezel – photo 2](/images/mini-vewlix-v2-0/img46-10.JPG) ![Mini Vewlix v2.0 – Bezel – photo 3](/images/mini-vewlix-v2-0/img47-10.JPG)
 ![Mini Vewlix v2.0 – Bezel – photo 4](/images/mini-vewlix-v2-0/img48-8.JPG) ![Mini Vewlix v2.0 – Bezel – photo 5](/images/mini-vewlix-v2-0/img49-8.JPG) ![Mini Vewlix v2.0 – Bezel – photo 6](/images/mini-vewlix-v2-0/img50-8.JPG)
 
