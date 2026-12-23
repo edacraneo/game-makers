@@ -98,7 +98,7 @@ Sobre et épurée, elle doit conserver les traits spécifiques à la Vewlix, ave
 ---
 <h3 id="chassis">Châssis</h3>
 
-Contrairement à la V1.0, il nous faut gagner beaucoup de place afin de pouvoir intégrer un écran 9,7", tout en conservant le châssis initialement conçu avec en plus : une alimentation 12/5v ainsi qu'un Solid State Relay (SSR)....Un nouveau challenge sur la gestion de l'espace.
+Contrairement à la V1.0, il nous faut gagner beaucoup de place afin de pouvoir intégrer un écran 9,7", tout en conservant le châssis initialement conçu avec en plus : une alimentation 12/5 V ainsi qu'un Solid State Relay (SSR)....Un nouveau challenge sur la gestion de l'espace.
 Certaines pièces de la structure sont collées définitivement, d'autres sont aimantées comme la porte arrière, qui permet un accès rapide pour certains réglages
 
 ![Mini Vewlix v2.0 – Châssis – photo 1](/images/mini-vewlix-v2-0/vewlix2-img05.JPG) ![Mini Vewlix v2.0 – Châssis – photo 2](/images/mini-vewlix-v2-0/vewlix2-img06.JPG) ![Mini Vewlix v2.0 – Châssis – photo 3](/images/mini-vewlix-v2-0/vewlix2-img07.JPG) ![Mini Vewlix v2.0 – Châssis – photo 4](/images/mini-vewlix-v2-0/vewlix2-img08.JPG) ![Mini Vewlix v2.0 – Châssis – photo 5](/images/mini-vewlix-v2-0/vewlix2-img09.JPG) ![Mini Vewlix v2.0 – Châssis – photo 6](/images/mini-vewlix-v2-0/vewlix2-img10.JPG)
@@ -107,7 +107,7 @@ Certaines pièces de la structure sont collées définitivement, d'autres sont a
 <h3 id="sides">Sides Lumineuses</h3>
 
 Un peu de lumière pour le fun mais aussi pour l'aspect général ! Ce contraste de noir et de bleu discret permet une élégante touche de modernité.
-J'utilise 1 Led bleue de 5V avec 1 résistance de 180 ohms que j'ai fixé avec de la colle chaude dans la pièce prévue (cf photos).
+J'utilise 1 LED bleue de 5 V avec 1 résistance de 180 ohms que j'ai fixée avec de la colle chaude dans la pièce prévue (cf photos).
 
 J'imprime les petites plaques de protection avec de la "matière translucide/transparente" permettant de laisser passer la lumière de façon discrète. Les leds sont reliées directement aux gpio du Pi.
 
@@ -128,7 +128,7 @@ Avant d'aller plus loin, je dois m'assurer que tout s'emboîte parfaitement, dé
 Le panel compte 6 boutons d'action, 1 start, 1 select et le Power. Le câblage est réalisé sur les gpio de la même manière que nos autres réalisations.
 Je vous rassure, les câbles sont triés et fixés avec des colliers de serrage proprement ! Comme d'habitude, joystick et boutons Sanwa et Seimitsu.
 
-Le panel repose sur la structure et est fixé avec 6 vis 2X10mm et 2X6mm, le bouton power est muni d'une led de 5V, pas besoin d'ajouter une résistance, c'est d'origine.
+Le panel repose sur la structure et est fixé avec 6 vis 2×10 mm et 2×6 mm, le bouton power est muni d'une LED de 5 V, pas besoin d'ajouter une résistance, c'est d'origine.
 Les planches de stickers seront disponibles avec les fichiers du projet sur MakerWorld.
 
 ![Mini Vewlix v2.0 – Panel – photo 1](/images/mini-vewlix-v2-0/vewlix2-img28.JPG) ![Mini Vewlix v2.0 – Panel – photo 2](/images/mini-vewlix-v2-0/vewlix2-img29.JPG) ![Mini Vewlix v2.0 – Panel – photo 3](/images/mini-vewlix-v2-0/vewlix2-img30.JPG) ![Mini Vewlix v2.0 – Panel – photo 4](/images/mini-vewlix-v2-0/vewlix2-img31.JPG) ![Mini Vewlix v2.0 – Panel – photo 5](/images/mini-vewlix-v2-0/vewlix2-img32.JPG) ![Mini Vewlix v2.0 – Panel – photo 6](/images/mini-vewlix-v2-0/vewlix2-img33.JPG) ![Mini Vewlix v2.0 – Panel – photo 7](/images/mini-vewlix-v2-0/vewlix2-img34.JPG) ![Mini Vewlix v2.0 – Panel – photo 8](/images/mini-vewlix-v2-0/vewlix2-img35.JPG)
@@ -136,40 +136,66 @@ Les planches de stickers seront disponibles avec les fichiers du projet sur Make
 ---
 <h3 id="mini-lcd">Mini LCD I2C</h3>
 
-Le petit LCD permettra d'afficher fièrement notre logo Game Makers avec une petite animation mais sa principale fonction est de donner le nom des jeux, systèmes, genre, nombre de joueurs etc etc !
-Il est relié aux pins 2 (5v), 6 (ground), 3 (SDA), 5 (SCL). Il faut bien penser à régler le contraste avec la petite vis à l'arrière.
+Le petit LCD permettra d'afficher fièrement notre logo Game Makers avec une petite animation, mais sa principale fonction est de donner le nom des jeux, des systèmes, le genre et le nombre de joueurs, etc. !  
+Sur ce projet, il n'y a **pas de `BAM! Board`** : le mini LCD est câblé directement sur les broches `GPIO` du Raspberry Pi avec des câbles Dupont femelles, sur les `pins 2` (`5V`), `6` (`GND`), `3` (`SDA`) et `5` (`SCL`). Il faut bien penser à régler le contraste avec la petite vis à l'arrière.
 
-Pour fixer celui-ci à la pièce imprimée (fronton) : 4 vis 2X6mm.
-C'est un peu la nouveauté, notre nouveau challenge d'intégrer ce mini LCD car il nous impose des modifications dans Recalbox : driver, script etc.
+Pour fixer celui-ci à la pièce imprimée (fronton) : 4 vis 2×6 mm.  
+C'est un peu la nouveauté, notre nouveau challenge d'intégrer ce mini LCD car il nous impose des modifications dans Recalbox : driver, script, etc.
 
 ![Mini Vewlix v2.0 – Mini LCD I2C – photo 1](/images/mini-vewlix-v2-0/vewlix2-img36.JPG) ![Mini Vewlix v2.0 – Mini LCD I2C – photo 2](/images/mini-vewlix-v2-0/vewlix2-img37.JPG) ![Mini Vewlix v2.0 – Mini LCD I2C – photo 3](/images/mini-vewlix-v2-0/vewlix2-img38.JPG) ![Mini Vewlix v2.0 – Mini LCD I2C – photo 4](/images/mini-vewlix-v2-0/vewlix2-img39.JPG) ![Mini Vewlix v2.0 – Mini LCD I2C – photo 5](/images/mini-vewlix-v2-0/vewlix2-img40.JPG) ![Mini Vewlix v2.0 – Mini LCD I2C – photo 6](/images/mini-vewlix-v2-0/vewlix2-img41.JPG)
 
 ![Mini Vewlix v2.0 – Mini LCD I2C – photo 7](/images/mini-vewlix-v2-0/vewlix2-img42.JPG) ![Mini Vewlix v2.0 – Mini LCD I2C – photo 8](/images/mini-vewlix-v2-0/vewlix2-img43.JPG)
 
 ---
+
+> **Version de Recalbox recommandée (100 % compatible avec le mini LCD I2C) :** ce montage et le script Python d'origine ont été développés et testés sur **Recalbox 6.1.1-DragonBlaze**. Cette version officielle reste téléchargeable depuis les [archives officielles de Recalbox](https://recalbox-releases.s3.nl-ams.scw.cloud/stable/index.html) (sélectionner l'image `rpi3` pour Raspberry Pi 3 / 3B+).
+
 <h3 id="script-frakasss">Script Python de Frakasss</h3>
 
-Pour fonctionner, notre mini LCD a besoin aussi d'un script qui va chercher les informations (dans un fichier .XML) que nous souhaitons voir s'afficher sur le fronton. Pour ça, nous avons repris un script qui a été réalisé par [**CHOUM**](https://forum.recalbox.com/topic/8689/script-clcd-display-on-recalbox) du forum Recalbox, avec l'aide d'autres personnes. Il nous a servi de base pour réaliser le nôtre...
+Pour fonctionner, notre mini LCD a aussi besoin d'un script qui va chercher les informations (dans un fichier .XML) que nous souhaitons voir s'afficher sur le fronton. Pour ça, nous avons repris un script qui a été réalisé par **[CHOUM](https://github.com/Choum28/Recalbox-Clcd)** du forum Recalbox, avec l'aide d'autres personnes. Il nous a servi de base pour réaliser le nôtre...
 
-Nous avons trié les informations que nous souhaitions garder, changé la vitesse de défilement, ajouté notre logo avec des petites animations sympathiques.
+Nous avons trié les informations que nous souhaitions garder, changé la vitesse de défilement, ajouté notre logo avec de petites animations sympathiques.  
 C'est **Frakasss** qui s'est coltiné tout le taff (en plus de l'étude du design !), le langage utilisé est le "Python", toutes les images et animations sont codées "en binaire" à partir de paint et d'un logiciel disponible sur le net.
 
-Il a passé de longues heures à trouver le bon rythme et à corriger les bugs pour me satisfaire Ah ah ah ! Bref, c'est dans ce genre de défi que nous sommes encore plus complémentaires, ses compétences valent de l'or !
-J'ai suivi cette procédure afin d'installer et faire fonctionner celui-ci : [>>>>>>ici<<<<<<](https://github.com/Choum28/Recalbox-Clcd)
+Il a passé de longues heures à trouver le bon rythme et à corriger les bugs pour me satisfaire, ah ah ah ! Bref, c'est dans ce genre de défi que nous sommes encore plus complémentaires, ses compétences valent de l'or !
 
-Le script de **Frakasss** est téléchargeable ici : [>>>>>>ici<<<<<<](/files/Scripts-Python-Frakasss.zip) — l'archive contient les versions Vewlix et Aero City, ainsi que le script original de CHOUM ayant servi de base.
+Les informations affichées (nom du jeu, système, genre, nombre de joueurs) sont lues dans le fichier `gamelist.xml` de chaque système : pensez à scraper vos jeux, avec [Skraper](https://www.skraper.net/) sur PC ou avec le scraper interne de Recalbox, sinon le mini LCD n'aura pas grand-chose à afficher.
 
----<h3 id="custom-gpio">Custom GPIO Recalbox</h3>
+<p class="gm-makerworld"><a href="/files/Scripts-Python-Frakasss.zip" download>TÉLÉCHARGER LES SCRIPTS PYTHON DE FRAKASSS (VERSION VEWLIX)</a></p>
 
-Pour faire fonctionner le mini LCD I2C en mode GPIO=1, il est nécessaire de faire quelques modifications dans recalbox. En effet, les PINs utilisées par le mini LCD sont en conflit avec les Hot Keys... Aïe, c'est un Big Trouble !
+L'archive contient les versions Vewlix et Aero City, ainsi que le script original de CHOUM ayant servi de base. Le pilote `I2C` et le service de démarrage sont fournis dans le [pack logiciel de la Mini Aero City](/downloads/AeroCityRB6miniLCD.zip) (dossier `clcd/` + fichier `S97LCDInfoText`) ; la procédure d'origine de CHOUM reste disponible [>>>>>>ici<<<<<<](https://github.com/Choum28/Recalbox-Clcd).
 
-Pour résoudre ce problème, j'ai fait appel à **Ian57** de la Team Recalbox qui a déjà été confronté à ce type de situation. En résumant un peu, lui et la team RB ont ajouté la possibilité de customiser les GPIO pour nos joysticks et boutons.
+> **Procédure d'installation (Recalbox 6.1.1 DragonBlaze) :**
+>
+> 1. **Étape 1 — Activer l'`I2C` :** se connecter en SSH (`root` / `recalboxroot`), exécuter `mount -o remount,rw /boot` et ajouter `dtparam=i2c_arm=on` dans `/boot/recalbox-user-config.txt`.
+> 2. **Étape 2 — Copier les scripts du mini LCD :** passer le système en écriture (`mount -o remount,rw /`), copier le dossier `clcd/` du pack dans `/recalbox/scripts/` en remplaçant `clcd/recalbox_clcd.py` par la version Vewlix (`Scripts Python/Vewlix/recalbox_clcd.py`), puis copier le fichier `S97LCDInfoText` dans `/etc/init.d/`.
+> 3. **Étape 3 — Appliquer les permissions et redémarrer :** exécuter `chmod +x /etc/init.d/S97LCDInfoText` et `chmod +x /recalbox/scripts/clcd/*.py`, puis taper `reboot`.
 
-Cette nouvelle fonctionnalité me permet de libérer les 2 pins indispensables au fonctionnement du mini LCD.... cette fonctionnalité est décrite sur le forum et est disponible sur la R6 **"DragonBlaze"**.
+---
 
-Voici le post en question :
+<h3 id="custom-gpio">Custom GPIO Recalbox</h3>
 
-mk\_arcade\_customGPIO :[ &gt;&gt;&gt;&gt;&gt;&gt;ici&lt;&lt;&lt;&lt;&lt;&lt;](https://wiki.recalbox.com/fr/tutorials/controllers/gpio/gpio-controllers)
+Pour faire fonctionner le mini LCD `I2C` en mode `GPIO=1`, il est nécessaire de faire quelques modifications dans Recalbox. En effet, les pins utilisés par le mini LCD sont en conflit avec les Hot Keys... Aïe, c'est un Big Trouble !
+
+Pour résoudre ce problème, j'ai fait appel à **Ian57** de la Team Recalbox, qui avait déjà été confronté à ce type de situation. En résumé, lui et la team RB ont ajouté la possibilité de customiser les `GPIO` pour nos joysticks et boutons.
+
+Cette nouvelle fonctionnalité me permet de retirer le Hotkey (`GPIO 2`), qui partage la broche du `SDA` utilisée par le mini LCD... Elle est décrite sur le forum et est disponible sur la R6 **« DragonBlaze »**, version testée pour ce montage.
+
+Voici le post en question — mk_arcade_customGPIO : [>>>>>>ici<<<<<<](https://wiki.recalbox.com/fr/tutorials/controllers/gpio/gpio-controllers)
+
+Ici, tout est câblé **directement sur les broches `GPIO` du Raspberry Pi** (pas de `BAM! Board`), avec des câbles Dupont femelles, en tenant compte du bus `I2C` sur les `pins 3` et `5` et du remappage `customGPIO` pour les contrôles :
+
+| **Élément** | **Fonction** | **Broche physique (Pin)** | **GPIO (BCM)** |
+| --- | --- | --- | --- |
+| **Mini LCD 16×2 I2C** | VCC (5V) | Pin 2 | 5V Power |
+| **Mini LCD 16×2 I2C** | GND (Masse) | Pin 6 | Ground |
+| **Mini LCD 16×2 I2C** | SDA (Données) | Pin 3 | GPIO 2 |
+| **Mini LCD 16×2 I2C** | SCL (Horloge) | Pin 5 | GPIO 3 |
+| **Joystick (Custom GPIO)** | Haut / Bas / Gauche / Droite | Pins 7, 11, 13, 15 | GPIO 4, 17, 27, 22 (dans l'ordre : haut, bas, gauche, droite) |
+| **Boutons (Custom GPIO)** | A, B, X, Y, L, R, Start, Select | Pins 22 (A), 18 (B), 10 (X), 12 (Y), 8 (L), 16 (R), 19 (Start), 21 (Select) | GPIO 25 (A), 24 (B), 15 (X), 18 (Y), 14 (L), 23 (R), 10 (Start), 9 (Select) |
+| **Masses communes** | GND Joystick & Boutons | Pin 9, 14, 20, 25, 30, 34 ou 39 | Ground |
+
+Les deux lignes à ajouter dans `/recalbox/share/system/recalbox.conf` sont `controllers.gpio.enabled=1` et `controllers.gpio.args=map=5 gpio=4,17,27,22,10,9,25,24,23,18,15,14,-1` (ordre : haut, bas, gauche, droite, Start, Select, A, B, R, Y, X, L, Hotkey ; `-1` = pas de bouton Hotkey).
 
 Sans cette option, notre projet serait tombé à l'eau ! J'adresse **"Un grand MERCI"** à tous ceux qui bossent, dans l'ombre, chez Recalbox afin que nous puissions en jouir ! Un spécial "Thanks" to **Ian57** pour sa gentillesse et son aide précieuse.
 
@@ -178,12 +204,12 @@ Sans cette option, notre projet serait tombé à l'eau ! J'adresse **"Un grand M
 
 <h3 id="ssr">SSR (Solid-State Relay)</h3>
 
-Notre choix d'utiliser un écran 9,7" nous impose de travailler avec 2 tensions : le 5v (raspberry pi etc) et 12v (écran), nous avons donc utilisé une alimentation proposant ces deux tensions.
+Notre choix d'utiliser un écran 9,7" nous impose de travailler avec 2 tensions : le 5 V (Raspberry Pi, etc.) et le 12 V (écran), nous avons donc utilisé une alimentation proposant ces deux tensions.
 Pour que l'ensemble des éléments soit alimenté en même temps que l'on appuie sur le bouton power, j'utilise un SSR (SSR-25 DD).
 
-Ce relais permet à partir d'une basse tension de laisser passer une tension plus forte. En gros, lorsque le 5V circule le 12V aussi ! Donc lorsque je presse mon bouton power, le 5V circule partout et ordonne au SSR de laisser passer le 12v, destiné à alimenter l'écran.
+Ce relais permet à partir d'une basse tension de laisser passer une tension plus forte. En gros, lorsque le 5 V circule, le 12 V aussi ! Donc lorsque je presse mon bouton power, le 5 V circule partout et ordonne au SSR de laisser passer le 12 V, destiné à alimenter l'écran.
 
-**Câblage polarisé du SSR-25 DD :** côté commande (Input 3-32V DC), reliez le **+** au 5V commuté par le bouton Power et le **-** à la masse (GND) ; côté puissance (Output 5-60V DC), faites passer le fil **+12V** de l'alimentation vers la carte contrôleur de l'écran (en respectant les bornes + et -).
+**Câblage polarisé du SSR-25 DD :** côté commande (Input 3-32V DC), reliez le **+** au 5 V commuté par le bouton Power et le **-** à la masse (GND) ; côté puissance (Output 5-60V DC), faites passer le fil **+12V** de l'alimentation vers la carte contrôleur de l'écran (en respectant les bornes + et -).
 
 ![Mini Vewlix v2.0 – SSR (Solid-State Relay) – photo 1](/images/mini-vewlix-v2-0/img44-9.JPG)
 
@@ -201,12 +227,12 @@ Le bezel sera fixé un peu plus tard sur le bartop.
 ---
 <h3 id="pi-audio">Raspberry PI et Audio</h3>
 
-En gros, 3 fils à souder du Raspberry pi sur PP6 (ground), PP26 et PP25 que l'on relie ensuite au "connecteur". Celui-ci permet de commuter le son lorsque l'on branche un casque..
+En gros, 3 fils à souder du Raspberry Pi sur PP6 (ground), PP26 et PP25 que l'on relie ensuite au **socle jack 3,5 mm à coupure PJ-307C**. Celui-ci permet de commuter le son lorsque l'on branche un casque.
 
-On repart ensuite du connecteur jusqu'au PAM8403 (l'ampli) puis on soude 4 fils ( -+ +-) de notre PAM jusqu'aux enceintes.
+On repart ensuite du socle jack jusqu'au PAM 8403 (l'ampli) puis on soude 4 fils ( -+ +-) de notre PAM jusqu'aux enceintes.
 
 On soude ensuite les fils qui vont alimenter le PI 'rouge et noir', PP2 et PP5. Même chose pour la carte de gestion de l'écran.
-Je ne rentre pas plus dans les détails de cette étape car c'est la même procédure que pour nos autres créations, je vous laisse donc le soin d'aller y jeter un œil.
+Je n'entre pas plus en détail sur cette étape car c'est la même procédure que pour nos autres créations : le câblage du socle jack PJ-307C et du PAM 8403 est détaillé pas à pas sur la [Mini Aero City](/projets/mini-aero/).
 
 ![Mini Vewlix v2.0 – Raspberry PI et Audio – photo 1](/images/mini-vewlix-v2-0/img53-7.JPG) ![Mini Vewlix v2.0 – Raspberry PI et Audio – photo 2](/images/mini-vewlix-v2-0/img54-5.JPG)
 ![Mini Vewlix v2.0 – Raspberry PI et Audio – photo 3](/images/mini-vewlix-v2-0/img51-8.JPG) ![Mini Vewlix v2.0 – Raspberry PI et Audio – photo 4](/images/mini-vewlix-v2-0/img52-7.JPG)
@@ -216,12 +242,13 @@ Je ne rentre pas plus dans les détails de cette étape car c'est la même proc�
 
 <h3 id="assemblage">Assemblage</h3>
 
-Je réalise les branchements sur les gpio du pi, puis relie les câbles d'alimentation au bouton power et au SSR.
-Je prépare ensuite la prise C14 qui se sera connectée à l'alimentation.
+Je réalise les branchements sur les GPIO du Pi, puis relie les câbles d'alimentation au bouton power et au SSR.
 
-> **⚠ Attention au 220V : ne reliez jamais l'alimentation au secteur pendant le câblage de la prise C14.**
+> **⚠ DANGER — 220 V : risque d'électrocution.** L'embase IEC C14 et l'alimentation arcade sont reliées au secteur : travaillez **toujours hors tension, cordon secteur débranché**, pendant tout leur câblage. Isolez chaque cosse (gaine thermorétractable), vérifiez les connexions phase / neutre / terre et ne rebranchez la borne qu'une fois le câblage terminé et vérifié. Ne touchez jamais les bornes de l'alimentation lorsqu'elle est sous tension. En cas de doute, faites appel à une personne qualifiée.
 
-Je place chaque élément sur leurs emplacements respectifs.
+Je prépare ensuite la prise C14 qui sera connectée à l'alimentation.
+
+Je place chaque élément à leur emplacement respectif.
 
 ![Mini Vewlix v2.0 – Assemblage – photo 1](/images/mini-vewlix-v2-0/img55-8.JPG) ![Mini Vewlix v2.0 – Assemblage – photo 2](/images/mini-vewlix-v2-0/img56-7.JPG) ![Mini Vewlix v2.0 – Assemblage – photo 3](/images/mini-vewlix-v2-0/img57-7.JPG)
 ![Mini Vewlix v2.0 – Assemblage – photo 4](/images/mini-vewlix-v2-0/img58-6.JPG) ![Mini Vewlix v2.0 – Assemblage – photo 5](/images/mini-vewlix-v2-0/img60-6.JPG) ![Mini Vewlix v2.0 – Assemblage – photo 6](/images/mini-vewlix-v2-0/img61-5.JPG)
@@ -233,7 +260,7 @@ Je place le Raspberry, les cartes de gestion de l'écran sur le socle, j'en prof
 
 Je fixe mon SSR, mets en place le fronton avec le mini LCD fixé dessus.
 
-Je règle bien mon alimentation sur 5.15 V et relie les différents câbles dessus.
+Je règle bien mon alimentation sur 5,15 V et relie les différents câbles dessus.
 
 C'est le moment de tester ! POWER ON !
 
