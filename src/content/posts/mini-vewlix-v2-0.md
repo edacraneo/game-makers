@@ -203,6 +203,8 @@ Sans cette option, notre projet serait tombé à l'eau ! J'adresse **"Un grand M
 ---
 <h2 id="chap-3">3. Électronique, Écran &amp; Audio</h2>
 
+![Schéma électrique — câblage complet des composants (alimentation, Raspberry Pi 3 B+, vidéo, audio &amp; contrôles — sans BAM! Board)](/images/mini-vewlix-v2-0/schema-electrique.jpg)
+
 <h3 id="ssr">SSR (Solid-State Relay)</h3>
 
 Notre choix d'utiliser un écran 9,7" nous impose de travailler avec 2 tensions : le `5 V` (Raspberry Pi, etc.) et le `12 V` (écran), nous avons donc utilisé une alimentation proposant ces deux tensions.
