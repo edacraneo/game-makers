@@ -41,7 +41,7 @@ watermark: true
 <tr><td>Contrôles</td><td><img src="/images/bom/seimitsu-30-gris.png" alt="Bouton Seimitsu 30mm gris"><strong>6 boutons Seimitsu Ø30mm</strong> gris clair pourtour noir « chez SmallCab »</td><td>6</td><td><a href="https://www.google.com/search?q=bouton+seimitsu+30mm+gris+pourtour+noir" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Contrôles</td><td><img src="/images/bom/bouton-power-metal-led.png" alt="Bouton power métal lumineux"><strong>Bouton-poussoir métal lumineux</strong> — symbole power, anneau LED bleu 5V — bouton Power du panel Ø16mm</td><td>1</td><td><a href="https://www.google.com/search?q=bouton+poussoir+metal+lumineux+led+bleu+symbole+power+16mm" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Contrôles</td><td><img src="/images/bom/interrupteur-metal-16.png" alt="Interrupteur métal 16mm"><strong>2 interrupteurs métal Ø16mm</strong> — boutons Start + Select</td><td>2</td><td><a href="https://www.google.com/search?q=bouton+poussoir+metal+start+select+arcade" target="_blank" rel="noopener">Rechercher</a></td></tr>
-<tr><td>Éclairage</td><td><img src="/images/bom/leds-jauge.png" alt="LEDs à souder"><strong>2 LEDs bleues 5V</strong> + 1 résistance 180Ω par LED — sides lumineuses, reliées au +5V et au GND du Pi</td><td>2</td><td><a href="https://www.google.com/search?q=led+bleue+5v+resistance+180+ohm" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Éclairage</td><td><img src="/images/bom/leds-jauge.png" alt="LEDs à souder"><strong>2 LEDs bleues 5V</strong> + 1 résistance 180Ω par LED — sides lumineuses, reliées au 5V du SSR-25 DD et au GND de l'alimentation</td><td>2</td><td><a href="https://www.google.com/search?q=led+bleue+5v+resistance+180+ohm" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Visserie</td><td><img src="/images/bom/vis-metal.png" alt="Vis métal"><img src="/images/bom/patins.png" alt="Patins"><strong>Vis métal 2×10mm + 2×6mm</strong> + <strong>patins</strong> + colle forte</td><td>—</td><td><a href="https://www.google.com/search?q=vis+metal+2x10mm+2x6mm+patins" target="_blank" rel="noopener">Rechercher</a></td></tr>
 </table>
 </details>
@@ -107,7 +107,7 @@ Certaines pièces de la structure sont collées définitivement, d'autres sont a
 <h3 id="sides">Sides Lumineuses</h3>
 
 Un peu de lumière pour le fun mais aussi pour l'aspect général ! Ce contraste de noir et de bleu discret permet une élégante touche de modernité.
-J'utilise 2 LED bleues `5 V` (une par côté), chacune avec sa résistance de **180 ohms**, branchées entre le `+5V` (`pin 4`) et une masse (`GND`) du Raspberry Pi. Je les ai fixées avec de la colle chaude dans la pièce prévue (cf photos).
+J'utilise 2 LED bleues `5 V` (une par côté), chacune avec sa résistance de **180 ohms**, branchées entre le `5V` de l'entrée de commande du **SSR-25 DD** et le `GND` de l'alimentation, car le mini LCD utilise déjà les `pins 2` et `6` du Raspberry Pi. Je les ai fixées avec de la colle chaude dans la pièce prévue (cf photos).
 
 J'imprime les petites plaques de protection avec de la "matière translucide/transparente" permettant de laisser passer la lumière de façon discrète.
 
