@@ -61,7 +61,7 @@ Les fichiers .STL, les stickers, etc :
 **Présentation du projet :**
 
 Nous n'étions pas complètement satisfaits de la première version de notre mini Vewlix. Nous avons donc révisé notre concept initial et échangé quelques nouvelles idées pour aboutir à une nouvelle version : la 2.0.
-Je vous laisse découvrir les améliorations que nous lui avons apportées....!
+Je vous laisse découvrir les améliorations que nous lui avons apportées... !
 
 ---
 
@@ -98,7 +98,7 @@ Sobre et épurée, elle doit conserver les traits spécifiques à la Vewlix, ave
 ---
 <h3 id="chassis">Châssis</h3>
 
-Contrairement à la V1.0, il nous faut gagner beaucoup de place afin de pouvoir intégrer un écran 9,7", tout en conservant le châssis initialement conçu avec en plus : une alimentation `12/5 V` ainsi qu'un **Solid State Relay (SSR)**....Un nouveau challenge sur la gestion de l'espace.
+Contrairement à la V1.0, il nous faut gagner beaucoup de place afin de pouvoir intégrer un écran 9,7", tout en conservant le châssis initialement conçu avec en plus : une alimentation `12/5 V` ainsi qu'un **Solid State Relay (SSR)**... Un nouveau challenge sur la gestion de l'espace.
 Certaines pièces de la structure sont collées définitivement, d'autres sont aimantées comme la porte arrière, qui permet un accès rapide pour certains réglages
 
 ![Mini Vewlix v2.0 – Châssis – photo 1](/images/mini-vewlix-v2-0/vewlix2-img05.JPG) ![Mini Vewlix v2.0 – Châssis – photo 2](/images/mini-vewlix-v2-0/vewlix2-img06.JPG) ![Mini Vewlix v2.0 – Châssis – photo 3](/images/mini-vewlix-v2-0/vewlix2-img07.JPG) ![Mini Vewlix v2.0 – Châssis – photo 4](/images/mini-vewlix-v2-0/vewlix2-img08.JPG) ![Mini Vewlix v2.0 – Châssis – photo 5](/images/mini-vewlix-v2-0/vewlix2-img09.JPG) ![Mini Vewlix v2.0 – Châssis – photo 6](/images/mini-vewlix-v2-0/vewlix2-img10.JPG)
@@ -116,7 +116,7 @@ J'imprime les petites plaques de protection avec de la "matière translucide/tra
 ---
 <h3 id="test-assemblage">Test d'assemblage</h3>
 
-Avant d'aller plus loin, je dois m'assurer que tout s'emboîte parfaitement, détecter les problèmes liés aux erreurs de conception et améliorer ce qui peut l'être encore...En l'occurrence tout va bien !
+Avant d'aller plus loin, je dois m'assurer que tout s'emboîte parfaitement, détecter les problèmes liés aux erreurs de conception et améliorer ce qui peut l'être encore... En l'occurrence tout va bien !
 
 ![Mini Vewlix v2.0 – Test d'assemblage – photo 1](/images/mini-vewlix-v2-0/vewlix2-img26.JPG) ![Mini Vewlix v2.0 – Test d'assemblage – photo 2](/images/mini-vewlix-v2-0/vewlix2-img27.JPG)
 
@@ -155,7 +155,7 @@ C'est un peu la nouveauté, notre nouveau challenge d'intégrer ce mini LCD car 
 Pour fonctionner, notre mini LCD a aussi besoin d'un script qui va chercher les informations (dans un fichier .XML) que nous souhaitons voir s'afficher sur le fronton. Pour ça, nous avons repris un script qui a été réalisé par **[CHOUM](https://github.com/Choum28/Recalbox-Clcd)** du forum Recalbox, avec l'aide d'autres personnes. Il nous a servi de base pour réaliser le nôtre...
 
 Nous avons trié les informations que nous souhaitions garder, changé la vitesse de défilement, ajouté notre logo avec de petites animations sympathiques.  
-C'est **Frakasss** qui s'est coltiné tout le taff (en plus de l'étude du design !), le langage utilisé est le "Python", toutes les images et animations sont codées "en binaire" à partir de paint et d'un logiciel disponible sur le net.
+C'est **Frakasss** qui s'est coltiné tout le taff (en plus de l'étude du design !), le langage utilisé est le "Python", toutes les images et animations sont codées "en binaire" à partir de Paint et d'un logiciel disponible sur le net.
 
 Il a passé de longues heures à trouver le bon rythme et à corriger les bugs pour me satisfaire, ah ah ah ! Bref, c'est dans ce genre de défi que nous sommes encore plus complémentaires, ses compétences valent de l'or !
 
@@ -258,7 +258,7 @@ Le ventilateur **40×40×7 mm** (`5V`) est branché au même endroit, sur l'entr
 
 Je prépare ensuite la prise **C14** qui sera connectée à l'alimentation.
 
-Je place chaque élément à leur emplacement respectif.
+Je place chaque élément à son emplacement respectif.
 
 ![Mini Vewlix v2.0 – Assemblage – photo 1](/images/mini-vewlix-v2-0/img55-8.JPG) ![Mini Vewlix v2.0 – Assemblage – photo 2](/images/mini-vewlix-v2-0/img56-7.JPG) ![Mini Vewlix v2.0 – Assemblage – photo 3](/images/mini-vewlix-v2-0/img57-7.JPG)
 ![Mini Vewlix v2.0 – Assemblage – photo 4](/images/mini-vewlix-v2-0/img58-6.JPG) ![Mini Vewlix v2.0 – Assemblage – photo 5](/images/mini-vewlix-v2-0/img60-6.JPG) ![Mini Vewlix v2.0 – Assemblage – photo 6](/images/mini-vewlix-v2-0/img61-5.JPG)
@@ -287,7 +287,7 @@ Après un rapide check =&gt; Tout est OK !
 ---
 <h3 id="resultat">Résultat</h3>
 
-Cette fois, c'est concluant ! La vewlix est à notre goût. Les sides lumineuses offrent une touche de modernité, mais restent discrètes comme voulu.
+Cette fois, c'est concluant ! La Vewlix est à notre goût. Les sides lumineuses offrent une touche de modernité, mais restent discrètes comme voulu.
 L'écran est fabuleux et parfaitement homogène, il offre un confort visuel indéniable, c'est vraiment un Big Up.
 
 Le mini LCD en jette un max, il ne pollue pas la visibilité de l'écran principal et offre le petit plus attendu ! J'en suis ravi. Pour finir, la porte arrière aimantée est bien pratique pour les accès rapides aux composants, surtout pour les ajustements ou les contrôles.
