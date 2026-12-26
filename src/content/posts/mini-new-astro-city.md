@@ -124,7 +124,7 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 ---
 <h3 id="chassis">Le châssis</h3>
 
-\- Il se compose de 3 parties dont le "corps" est la principale pièce, la plus grosse et la plus longue à imprimer. Il aura fallu 5 jours en 0,2 mm avec un taux de remplissage à 40% !
+\- Il se compose de 3 parties dont le "corps" est la principale pièce, la plus grosse et la plus longue à imprimer. Il aura fallu du temps pour l'imprimer !
 
 \- Au total il faut compter plus d'une semaine pour imprimer la totalité des pièces !
 
