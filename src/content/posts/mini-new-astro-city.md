@@ -114,7 +114,7 @@ Nous tenons à remercier [**Art'Cab**](/partenaires#artcab) pour nous avoir four
 
 <h3 id="design">Le Design :</h3>
 
-Nous gardons les traits spécifiques de notre Candy préférée en y ajoutant un peu de modernité : un mini TFT marquee qui affichera vidéos et photos des jeux et systèmes. Big merci à **Ian57** qui a développé cette partie du projet et donc cette fonctionnalité géniale, qui sera incluse dans Recalbox 7.0 !
+Nous gardons les traits spécifiques de notre Candy préférée en y ajoutant un peu de modernité : un mini TFT marquee qui affichera vidéos et photos des jeux et systèmes. Big merci à **Ian57** qui a développé cette partie du projet et donc cette fonctionnalité géniale, incluse depuis Recalbox 7.0 (version 7.0 minimum nécessaire) !
 
 Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'original.
 
@@ -223,7 +223,7 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- **Installation mécanique :** Insérer le bloc filtre EMI (type BSS2C-10A) dans son emplacement à l'arrière du châssis et le fixer à l'aide de deux vis M3 et de leurs écrous.
 
-\- **Repérage des broches :** Sur l'arrière du bloc filtre, repérer les trois cosses de sortie (généralement indiquées **L** pour la phase, **N** pour le neutre, et **E** ou le symbole terre **⏚** pour la masse). *Note : L'interrupteur et le fusible étant déjà intégrés en interne, il n'y a pas de pontage complexe à réaliser.*
+\- **Repérage des broches :** Sur l'arrière du bloc filtre, repérer les trois cosses de sortie (généralement indiquées **L** pour la phase, **N** pour le neutre, et **E** ou le symbole terre **⏚** pour la terre). *Note : L'interrupteur et le fusible étant déjà intégrés en interne, il n'y a pas de pontage complexe à réaliser.*
 
 \- **Soudure et isolation :** Souder trois fils (section 20 AWG minimum) sur ces cosses en respectant le code couleur (marron ou rouge pour la Phase, bleu pour le Neutre, vert/jaune pour la Terre), puis recouvrir chaque soudure de gaine thermorétractable.
 
@@ -231,7 +231,7 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 **Version d'origine (embase C14 + interrupteur KCD11)**
 
-\- Souder la phase, le neutre et la masse sur la prise C14, puis mettre de la gaine thermo rétractable pour isoler et rendre sécuritaire cette partie.
+\- Souder la phase, le neutre et la terre sur la prise C14, puis mettre de la gaine thermo rétractable pour isoler et rendre sécuritaire cette partie.
 
 \- Faire glisser la prise dans son logement et passer les vis de 3mm dans les trous, ne pas hésiter à repercer si les trous sont trop petits.
 
@@ -266,7 +266,7 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 >
 > **ATTENTION au 220v !!**
 
-\- À l'aide d'un multimètre, contrôler la tension de la sortie 5V afin d'atteindre au maximum 5,20v.
+\- À l'aide d'un multimètre, contrôler la tension de la sortie 5V afin d'atteindre au maximum 5,15 V.
 
 \- L'alimentation possède une petite vis permettant d'affiner le réglage. À l'aide d'un tournevis, vous pouvez changer la tension.
 
@@ -374,7 +374,7 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 ---
 <h3 id="pi3">Raspberry Pi3 B+</h3>
 
-\- Insérer l'extrémité de l'extension carte SD dans le slot micro USB du Pi.
+\- Insérer l'extrémité de l'extension carte SD dans le slot microSD du Pi.
 
 \- Brancher les 2 fils + et - (rouge et noir) qui vont alimenter le PI sur les **borniers 5v** de l'alimentation.
 
