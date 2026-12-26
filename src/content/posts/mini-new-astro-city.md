@@ -391,6 +391,24 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 ![Mini New Astro City – Câblage du panel sur les GPIO – photo 1](/images/mini-new-astro-city/img74a.JPG) ![Mini New Astro City – Câblage du panel sur les GPIO – photo 2](/images/mini-new-astro-city/img74b.JPG)
 
+| Contrôle | Pin | GPIO |
+| --- | --- | --- |
+| Haut | 7 | 4 |
+| Bas | 29 | 5 |
+| Gauche | 31 | 6 |
+| Droite | 33 | 13 |
+| Start | 35 | 19 |
+| Select (aussi Hotkey) | 37 | 26 |
+| A | 40 | 21 |
+| B | 38 | 20 |
+| X | 26 | 7 |
+| Y | 32 | 12 |
+| L | 8 | 14 |
+| R | 36 | 16 |
+| Masse | 9, 14, 20, 25, 30, 34 ou 39 | GND |
+
+\- Dans `recalbox.conf` : `controllers.gpio.enabled=1` et `controllers.gpio.args=map=5 gpio=4,5,6,13,19,26,21,20,16,12,7,14,-1`.
+
 ---
 <h3 id="cablage-tft">Câblage du mini TFT</h3>
 
@@ -486,11 +504,13 @@ Si toutes les étapes ont été respectées et que vous êtes sûr de vous, il e
 
 \- À l'aide de la manette branchée sur le Pi, aller dans le menu et choisir dans le menu son : "sortie JACK", le son devrait alors fonctionner et sortir sur les haut-parleurs lorsque vous aurez validé ce choix.
 
-\- Le ventilateur, le Pi, l'ampli et le LCD sont fonctionnels ? C'est parfait on continue ! L'image est toujours inversée à cette étape, c'est normal : si vous avez choisi le « Bezel no rotate », c'est lui qui corrigera l'affichage en pivotant physiquement l'écran de 180° ; avec le « Bezel », la rotation se fera dans les réglages de Recalbox.
+\- Le ventilateur, le Pi, l'ampli et le LCD sont fonctionnels ? C'est parfait on continue ! L'image est toujours inversée à cette étape, c'est normal : si vous avez choisi le « Bezel no rotate », c'est lui qui corrigera l'affichage en pivotant physiquement l'écran de 180° ; avec le « Bezel », ajoutez `display_rotate=2` dans `/boot/config.txt` (après `mount -o remount,rw /boot`), puis redémarrez.
 
 \- Dans le cas contraire, revérifier toutes les étapes précédentes.
 
 \- Débrancher la télécommande filaire de la carte vidéo et gardez-la précieusement chez vous, vous pouvez aussi la laisser dedans en vous assurant qu'elle ne touche rien et ne bouge pas.
+
+\- Quittez Recalbox depuis le menu avant de couper l'interrupteur général.
 
 ---
 <h3 id="assemblage-bezel-hp">Assemblage du Bezel &amp; Support HP</h3>
