@@ -112,7 +112,7 @@ Télécommande filaire de l'écran incorporé au Bezel.
 
 <p><strong>Détails techniques:</strong></p>
 
-Pas de batterie, juste une alimentation électrique de 5v-10 Ampères.
+Pas de batterie, juste une alimentation électrique de `5V`/`10A`.
 
 <p><strong>Mesures:</strong></p>
 
@@ -142,38 +142,38 @@ Les pièces sont longues à imprimer, il faut compter 2 jours pour le 'Header', 
 
 <h3 id="alim-220v">Alimentation 220V et réglage du 5V</h3>
 
-La première étape consiste à monter notre alimentation Meanwell de 5 V 10 A sur le Corps du bartop, 3 vis de 3mm×10 suffisent, on fixe l'alim en passant les vis derrière le bartop, celles-ci iront se loger parfaitement dans les trous d'origine du boitier métallique.
-Ensuite, la prise C14, elle se fixe elle aussi avec des vis de diamètre 3mm×25mm que vous pouvez retailler.
+La première étape consiste à monter notre **alimentation Mean Well** de `5V`/`10A` sur le Corps du bartop, 3 vis de 3mm×10 suffisent, on fixe l'alim en passant les vis derrière le bartop, celles-ci iront se loger parfaitement dans les trous d'origine du boitier métallique.
+Ensuite, la prise **C14**, elle se fixe elle aussi avec des vis de diamètre 3mm×25mm que vous pouvez retailler.
 
-C'est au tour de l'interrupteur 220v de se loger dans son emplacement.
-Vous pouvez ensuite souder ou utiliser des cosses pour relier la phase de la prise C14 à l'interrupteur pour repartir ensuite vers l'alim, la terre et le neutre iront directement de la prise C14 à l'alimentation.
+C'est au tour de l'interrupteur `220V` de se loger dans son emplacement.
+Vous pouvez ensuite souder ou utiliser des cosses pour relier la `phase` de la prise **C14** à l'interrupteur pour repartir ensuite vers l'alim, la `terre` et le `neutre` iront directement de la prise **C14** à l'alimentation.
 
-Notez que sur l'alim, les indications L, N et ⏚ (terre) vous permettront de trouver facilement où doivent se loger les fils.. Isolez chaque cosse avec de la gaine thermorétractable. Pendant le test et le réglage sous tension, ne touchez pas le bornier.
-> **⚠ Attention au 220V : ne reliez jamais l'embase C14 au secteur pendant le câblage de l'alimentation Mean Well RS-50-5.**
+Notez que sur l'alim, les indications `L`, `N` et `⏚` (terre) vous permettront de trouver facilement où doivent se loger les fils.. Isolez chaque cosse avec de la gaine thermorétractable. Pendant le test et le réglage sous tension, ne touchez pas le bornier.
+> **⚠ Attention au `220V` : ne reliez jamais l'embase C14 au secteur pendant le câblage de l'alimentation Mean Well RS-50-5.**
 
 Une fois ces étapes réalisées, vous pouvez faire un test en branchant celle-ci sur secteur, un voyant vert s'allumera vous confirmant son bon fonctionnement.
-il faut à présent régler le "5V", l'alimentation dispose d'une vis de réglage blanche en plastique qui permet d'ajuster le voltage j'ai personnellement réglé sur 5.15v (MAX), il vous faudra un multimètre pour cette étape.
+il faut à présent régler le `5V`, l'alimentation dispose d'une vis de réglage blanche en plastique qui permet d'ajuster le voltage j'ai personnellement réglé sur `5,15V` (MAX), il vous faudra un multimètre pour cette étape.
 
 ![Bartop NG – Alimentation 220V et réglage du 5V – photo 1](/images/bartop-ng/img11-9.JPG) ![Bartop NG – Alimentation 220V et réglage du 5V – photo 2](/images/bartop-ng/img12-10.JPG) ![Bartop NG – Alimentation 220V et réglage du 5V – photo 3](/images/bartop-ng/img13-10.JPG)
 ![Bartop NG – Alimentation 220V et réglage du 5V – photo 4](/images/bartop-ng/img14-9.JPG) ![Bartop NG – Alimentation 220V et réglage du 5V – photo 5](/images/bartop-ng/img15-9.JPG) ![Bartop NG – Alimentation 220V et réglage du 5V – photo 6](/images/bartop-ng/img16-9.JPG)
 <h3 id="pi-audio">Raspberry Pi 3 et Audio</h3>
 
-Penchons-nous à présent sur le raspberry PI3 et la carte TfT qui gère l'écran :
+Penchons-nous à présent sur le **Raspberry Pi 3** et la **carte TfT** qui gère l'écran :
 
-Cette fois, je préfère me passer de connecteurs et décide de souder tout directement sur le PI.
-On soude pour commencer les fils qui vont alimenter le PI 'rouge et noir', PP2 et PP5.
-La carte vidéo du LCD est aussi alimentée en 5V.
+Cette fois, je préfère me passer de connecteurs et décide de souder tout directement sur le Pi.
+On soude pour commencer les fils qui vont alimenter le Pi `+` (rouge) et `-` (noir), `PP2` et `PP5`.
+La carte vidéo du LCD est aussi alimentée en `5V`.
 
-Maintenant, on s'occupe de la partie 'AUDIO'.
-3 soudures à faire sur PP6 (ground), PP26 et PP25.
-On soude ensuite les fils sur notre ampli PAM8403 sur les emplacements prévus, le '+' et le '-' du PAM 8403 vont sur le +5V et le GND de l'alimentation, puis les 4 sorties qui vont être reliées aux HP. La prise casque (jack 3,5 mm femelle de panneau) est câblée en parallèle sur ces trois signaux (gauche, droite, masse). Elle ne coupe pas les haut-parleurs.
+Maintenant, on s'occupe de la partie **AUDIO**.
+3 soudures à faire sur `PP6` (`GND`), `PP26` et `PP25`.
+On soude ensuite les fils sur notre ampli **PAM 8403** sur les emplacements prévus, le `+` et le `-` du PAM 8403 vont sur le `+5V` et le `GND` de l'alimentation, puis les 4 sorties qui vont être reliées aux HP. La prise casque (**jack 3,5 mm** femelle de panneau) est câblée en parallèle sur ces trois signaux (gauche, droite, masse). Elle ne coupe pas les haut-parleurs.
 
 ![Bartop NG – Raspberry Pi 3 et Audio – photo 1](/images/bartop-ng/img17-9.JPG) ![Bartop NG – Raspberry Pi 3 et Audio – photo 2](/images/bartop-ng/img18-9.JPG) ![Bartop NG – Raspberry Pi 3 et Audio – photo 3](/images/bartop-ng/img19-8.JPG)
 ![Bartop NG – Raspberry Pi 3 et Audio – photo 4](/images/bartop-ng/img20-9.JPG) ![Bartop NG – Raspberry Pi 3 et Audio – photo 5](/images/bartop-ng/img21-8.JPG) ![Bartop NG – Raspberry Pi 3 et Audio – photo 6](/images/bartop-ng/img22-8.JPG)
 
 Ensuite on place le raspberry PI dans le corps du bartop (bien centré) et on le fixe à l'aide des vis 2×6mm, on emboîte la rallonge micro SD et on relie l'extrémité au PI.
 
-On clipse le câble HDMI dans les slots PI ↔ carte TfT et on fixe celle-ci à son emplacement avec les vis 2×6mm.
+On clipse le câble `HDMI` dans les slots Pi ↔ carte TfT et on fixe celle-ci à son emplacement avec les vis 2×6mm.
 Au tour de l'ampli de prendre sa place, légèrement incliné.
 
 C'est l'heure de réaliser un test, afin de s'assurer que tout fonctionne correctement ! apparemment c'est good !
@@ -189,7 +189,7 @@ C'est l'heure de réaliser un test, afin de s'assurer que tout fonctionne correc
 
 Il est temps de poser les différents stickers puis le joystick et les boutons sur le panel !
 
-On réalise une masse commune entre les boutons et le joystick puis on relie tous les fils au Raspberry (il y a plein de tutos qui expliquent cette étape). Pensez également à activer les contrôles GPIO dans le fichier `recalbox.conf` (`controllers.gpio.enabled=1`).
+On réalise une masse commune entre les boutons et le joystick puis on relie tous les fils au Raspberry (il y a plein de tutos qui expliquent cette étape). Pensez également à activer les contrôles `GPIO` dans le fichier `recalbox.conf` (`controllers.gpio.enabled=1`).
 
 Pour les boutons en façade, on passe simplement les fils dans les trous prévus, on les fixera à la dernière étape.
 
@@ -215,8 +215,8 @@ Brochage Recalbox par défaut, sans bouton Hotkey.
 
 Prenons notre Bezel et fixons l'écran à l'aide des clips avec les vis 2×6mm.
 
-Fixez la télécommande de l'écran en dessous, entre les HP mais avant il est nécessaire de remplacer les micro switch par des plus grands (comme pour le minitel V2) afin qu'ils traversent le Bezel.
-Il faut maintenant brancher la nappe reliée à la carte TfT à l'écran ainsi que le câble de la télécommande.
+Fixez la télécommande de l'écran en dessous, entre les HP mais avant il est nécessaire de remplacer les **micro switches** par des plus grands (comme pour le minitel V2) afin qu'ils traversent le Bezel.
+Il faut maintenant brancher la nappe reliée à la **carte TfT** à l'**écran** ainsi que le câble de la **télécommande**.
 
 Emboitez simplement les HP dans les logements prévus, vous pouvez maintenant enfoncer le Bezel dans le corps du Bartop en faisant attention aux fils. Vous pouvez le rendre solidaire au corps du bartop en ajoutant au préalable 2 vis que vous serrerez après.
 
