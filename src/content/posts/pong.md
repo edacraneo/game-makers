@@ -45,11 +45,7 @@ Notre PONG est un petit projet, qui regroupe un peu l'électronique et la 3D. Po
 
 Les fichiers .STL, les stickers, etc :
 
-<p class="gm-dl"><a class="gm-dl-btn" href="https://makerworld.com/fr/models/3937351-atari-pong#profileId-4581563" target="_blank" rel="noopener">
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
-  <span>ATARI PONG SUR MAKERWORLD</span>
-  <small>Fichiers STL · stickers · profils d'impression — cliquez pour télécharger</small>
-</a></p>
+<p class="gm-dl"><a class="gm-dl-btn" href="https://makerworld.com/fr/models/3937351-atari-pong#profileId-4581563" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 21 7.5v9l-9 5-9-5v-9z"/><path d="M3.5 7.5 12 12l8.5-4.5M12 12v9.5"/></svg><span>ATARI PONG SUR MAKERWORLD<small>Fichiers STL · stickers · profils d'impression — cliquez pour télécharger</small></span></a></p>
 
 **Présentation du projet :**
 
