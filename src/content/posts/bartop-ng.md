@@ -39,7 +39,7 @@ Notre version XXL de la mini Neo G' officielle avec un écran 8" 4/3 !
 <tr><td>Image</td><td><img src="/images/bom/cable-hdmi-plat.png" alt="Câble HDMI plat"><strong>Câble HDMI plat court</strong> — liaison Pi → carte écran</td><td>1</td><td><a href="https://www.google.com/search?q=cable+hdmi+plat+court" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Son</td><td><img src="/images/bom/pam-8403.png" alt="Module ampli PAM 8403 + potentiomètre">Module ampli <strong>PAM 8403</strong> stéréo 2×3W classe D + potentiomètre de volume</td><td>1</td><td><a href="https://www.google.com/search?q=PAM8403+module+ampli+potentiometre" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Son</td><td><img src="/images/bom/hp-40mm-8r-5w.png" alt="Haut-parleur Ø40mm 8Ω 5W double aimant"><img src="/images/bom/hp-40mm-schema.png" alt="Schéma haut-parleur Ø40mm"><strong>Haut-parleurs Ø40mm 8Ω 5W</strong> double aimant (ép. 18mm)</td><td>2</td><td><a href="https://www.google.com/search?q=haut+parleur+40mm+8R+5W+double+aimant" target="_blank" rel="noopener">Rechercher</a></td></tr>
-<tr><td>Son</td><td><img src="/images/bom/socle-jack-35-coupure.png" alt="Socle jack 3,5 stéréo à coupure"><strong>Socle jack 3,5mm stéréo avec coupure (PJ-307C)</strong> — sortie casque, coupe les haut-parleurs à l'insertion</td><td>1</td><td><a href="https://www.google.com/search?q=socle+jack+3.5mm+stereo+coupure+PJ-307C" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Son</td><td><img src="/images/bom/prise-jack-35.png" alt="Prise jack 3,5 stéréo à écrou"><strong>Jack 3,5 mm femelle stéréo à montage panneau (sans coupure des haut-parleurs)</strong> — sortie casque façade</td><td>1</td><td><a href="https://www.google.com/search?q=prise+jack+3.5mm+chassis+panel+mount" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Contrôles</td><td><img src="/images/bom/joystick-sanwa-jlf-tp-8y.png" alt="Joystick Sanwa JLF-TP-8Y"><strong>Joystick Sanwa JLF-TP-8Y</strong></td><td>1</td><td><a href="https://www.google.com/search?q=joystick+sanwa+JLF-TP-8Y" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Contrôles</td><td><img src="/images/bom/bouton-sanwa-obsf24.png" alt="Bouton Sanwa OBSF-24"><strong>Boutons Sanwa Ø24mm</strong> (type OBSF-24)</td><td>4</td><td><a href="https://www.google.com/search?q=sanwa+bouton+OBSF-24" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Contrôles</td><td><img src="/images/bom/rafi-boutons.png" alt="Boutons RAFI"><strong>Boutons poussoirs RAFI 1.10.107.011/0205</strong> — blancs, 24V 0,1A, IP40</td><td>2</td><td><a href="https://www.google.com/search?q=RAFI+1.10.107.011%2F0205+bouton+poussoir+blanc" target="_blank" rel="noopener">Rechercher</a></td></tr>
@@ -68,7 +68,7 @@ Les fichiers .STL, les stickers, etc :
 
 ---
 
-Nous attendons de pied ferme le mini Bartop Neo Geo annoncé par SNK, nous avons lu beaucoup de critique concernant la taille de son écran et sa qualité, c'était donc une bonne occasion pour nous d'en faire une version Big Size!
+Nous attendions de pied ferme le mini Bartop Neo Geo annoncé par SNK, nous avons lu beaucoup de critiques concernant la taille de son écran et sa qualité, c'était donc une bonne occasion pour nous d'en faire une version Big Size!
 
 ---
 
@@ -148,7 +148,7 @@ Ensuite, la prise C14, elle se fixe elle aussi avec des vis de diamètre 3mm×25
 C'est au tour de l'interrupteur 220v de se loger dans son emplacement.
 Vous pouvez ensuite souder ou utiliser des cosses pour relier la phase de la prise C14 à l'interrupteur pour repartir ensuite vers l'alim, la terre et le neutre iront directement de la prise C14 à l'alimentation.
 
-Notez que sur l'alim, les indications L,N et // vous permettront de trouver facilement où doivent se loger les fils..
+Notez que sur l'alim, les indications L, N et ⏚ (terre) vous permettront de trouver facilement où doivent se loger les fils.. Isolez chaque cosse avec de la gaine thermorétractable. Pendant le test et le réglage sous tension, ne touchez pas le bornier.
 > **⚠ Attention au 220V : ne reliez jamais l'embase C14 au secteur pendant le câblage de l'alimentation Mean Well RS-50-5.**
 
 Une fois ces étapes réalisées, vous pouvez faire un test en branchant celle-ci sur secteur, un voyant vert s'allumera vous confirmant son bon fonctionnement.
@@ -162,18 +162,18 @@ Penchons-nous à présent sur le raspberry PI3 et la carte TfT qui gère l'écra
 
 Cette fois, je préfère me passer de connecteurs et décide de souder tout directement sur le PI.
 On soude pour commencer les fils qui vont alimenter le PI 'rouge et noir', PP2 et PP5.
-Même chose pour la carte de gestion TfT.
+La carte vidéo du LCD est aussi alimentée en 5V.
 
 Maintenant, on s'occupe de la partie 'AUDIO'.
 3 soudures à faire sur PP6 (ground), PP26 et PP25.
-On soude ensuite les fils sur notre ampli PAM8403 sur les emplacements prévus, on soude ensuite le '+', le '-' pour alimenter l'ampli puis les 4 sorties qui vont être reliées aux HP.
+On soude ensuite les fils sur notre ampli PAM8403 sur les emplacements prévus, le '+' et le '-' du PAM 8403 vont sur le +5V et le GND de l'alimentation, puis les 4 sorties qui vont être reliées aux HP. La prise casque (jack 3,5 mm femelle de panneau) est câblée en parallèle sur ces trois signaux (gauche, droite, masse). Elle ne coupe pas les haut-parleurs.
 
 ![Bartop NG – Raspberry Pi 3 et Audio – photo 1](/images/bartop-ng/img17-9.JPG) ![Bartop NG – Raspberry Pi 3 et Audio – photo 2](/images/bartop-ng/img18-9.JPG) ![Bartop NG – Raspberry Pi 3 et Audio – photo 3](/images/bartop-ng/img19-8.JPG)
 ![Bartop NG – Raspberry Pi 3 et Audio – photo 4](/images/bartop-ng/img20-9.JPG) ![Bartop NG – Raspberry Pi 3 et Audio – photo 5](/images/bartop-ng/img21-8.JPG) ![Bartop NG – Raspberry Pi 3 et Audio – photo 6](/images/bartop-ng/img22-8.JPG)
 
 Ensuite on place le raspberry PI dans le corps du bartop (bien centré) et on le fixe à l'aide des vis 2×6mm, on emboîte la rallonge micro SD et on relie l'extrémité au PI.
 
-On clips le câble HDMI dans les slots PI ↔ carte TfT et on fixe celle-ci à son emplacement avec les vis 2×6mm.
+On clipse le câble HDMI dans les slots PI ↔ carte TfT et on fixe celle-ci à son emplacement avec les vis 2×6mm.
 Au tour de l'ampli de prendre sa place, légèrement incliné.
 
 C'est l'heure de réaliser un test, afin de s'assurer que tout fonctionne correctement ! apparemment c'est good !
@@ -192,6 +192,22 @@ Il est temps de poser les différents stickers puis le joystick et les boutons s
 On réalise une masse commune entre les boutons et le joystick puis on relie tous les fils au Raspberry (il y a plein de tutos qui expliquent cette étape). Pensez également à activer les contrôles GPIO dans le fichier `recalbox.conf` (`controllers.gpio.enabled=1`).
 
 Pour les boutons en façade, on passe simplement les fils dans les trous prévus, on les fixera à la dernière étape.
+
+| Contrôle | Pin | GPIO |
+| --- | --- | --- |
+| Haut | 7 | 4 |
+| Bas | 11 | 17 |
+| Gauche | 13 | 27 |
+| Droite | 15 | 22 |
+| Start | 19 | 10 |
+| Select | 21 | 9 |
+| A | 22 | 25 |
+| B | 18 | 24 |
+| X | 10 | 15 |
+| Y | 12 | 18 |
+| Masse commune | 6, 9, 14, 20, 25, 30, 34 ou 39 | GND |
+
+Brochage Recalbox par défaut, sans bouton Hotkey.
 
 ![Bartop NG – Panel et contrôles – photo 1](/images/bartop-ng/img34-7.JPG) ![Bartop NG – Panel et contrôles – photo 2](/images/bartop-ng/img35-5.JPG) ![Bartop NG – Panel et contrôles – photo 3](/images/bartop-ng/img36-6.JPG)
 ![Bartop NG – Panel et contrôles – photo 4](/images/bartop-ng/img37-6.JPG) ![Bartop NG – Panel et contrôles – photo 5](/images/bartop-ng/img38-4.JPG)
@@ -213,6 +229,8 @@ Bien s'assurer avant que les fils de la prise casque et des 2 boutons de la faç
 Placez le panel dans son logement puis soudez les boutons et la prise casque sur les fils, vous pouvez maintenant enfoncer ceux-ci dans leur logement, ils vont servir de fixation entre le panel et le châssis.
 
 Fixez 2 vis sous l'avant du bartop qui serviront à maintenir aussi le panel en place.
+
+Quittez Recalbox depuis le menu avant de couper l'interrupteur.
 
 ---
 <h2 id="chap-4">4. Résultat &amp; Vidéo</h2>
