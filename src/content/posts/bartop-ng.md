@@ -158,7 +158,7 @@ il faut à présent régler le `5V`, l'alimentation dispose d'une vis de réglag
 ![Bartop NG – Alimentation 220V et réglage du 5V – photo 4](/images/bartop-ng/img14-9.JPG) ![Bartop NG – Alimentation 220V et réglage du 5V – photo 5](/images/bartop-ng/img15-9.JPG) ![Bartop NG – Alimentation 220V et réglage du 5V – photo 6](/images/bartop-ng/img16-9.JPG)
 <h3 id="pi-audio">Raspberry Pi 3 et Audio</h3>
 
-Penchons-nous à présent sur le **Raspberry Pi 3** et la **carte TfT** qui gère l'écran :
+Penchons-nous à présent sur le **Raspberry Pi 3** et la **carte vidéo** qui gère l'écran :
 
 Cette fois, je préfère me passer de connecteurs et décide de souder tout directement sur le Pi.
 On soude pour commencer les fils qui vont alimenter le Pi `+` (rouge) et `-` (noir), `PP2` et `PP5`.
@@ -173,7 +173,7 @@ On soude ensuite les fils sur notre ampli **PAM 8403** sur les emplacements pré
 
 Ensuite on place le **Raspberry Pi** dans le corps du bartop (bien centré) et on le fixe à l'aide des vis **2×6mm**, on emboîte la rallonge micro SD et on relie l'extrémité au PI.
 
-On clipse le câble `HDMI` dans les slots Pi ↔ **carte TfT** et on fixe celle-ci à son emplacement avec les vis **2×6mm**.
+On clipse le câble `HDMI` dans les slots Pi ↔ **carte vidéo** et on fixe celle-ci à son emplacement avec les vis **2×6mm**.
 Au tour de l'ampli de prendre sa place, légèrement incliné.
 
 C'est l'heure de réaliser un test, afin de s'assurer que tout fonctionne correctement ! apparemment c'est good !
@@ -216,7 +216,7 @@ Brochage Recalbox par défaut, sans bouton Hotkey.
 Prenons notre Bezel et fixons l'écran à l'aide des clips avec les vis **2×6mm**.
 
 Fixez la télécommande de l'écran en dessous, entre les HP mais avant il est nécessaire de remplacer les **micro switches** par des plus grands (comme pour le minitel V2) afin qu'ils traversent le Bezel.
-Il faut maintenant brancher la nappe reliée à la **carte TfT** à l'**écran** ainsi que le câble de la **télécommande**.
+Il faut maintenant brancher la nappe reliée à la **carte vidéo** à l'**écran** ainsi que le câble de la **télécommande**.
 
 Emboitez simplement les HP dans les logements prévus, vous pouvez maintenant enfoncer le Bezel dans le corps du Bartop en faisant attention aux fils. Vous pouvez le rendre solidaire au corps du bartop en ajoutant au préalable 2 vis que vous serrerez après.
 
