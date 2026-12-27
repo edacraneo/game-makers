@@ -123,7 +123,7 @@ J’ai donc divisé la console en plusieurs parties :
 
 <h3 id="soudure-velleman">Soudure du kit Velleman MK191 et coque supérieure</h3>
 
-Je commence par monter les composants du [kit VELLEMAN MK 191](https://whadda.com/product/classic-tv-tennis-game-with-analog-bats-wsg191/) (aujourd'hui Whadda WSG191, acheté sur la toile pour environ 30 euros) et réalise les soudures, rien de bien difficile. Ce kit DIY est livré avec un mode d'emploi, il suffit de le suivre tout simplement et souder les composants avec de l'étain.
+Je commence par monter les composants du [kit VELLEMAN MK 191](https://www.velleman.eu/products/view/classic-tv-tennis-game-with-analog-bats-wsg191/?id=461838&lang=fr) (aujourd'hui Whadda WSG191, acheté sur la toile pour environ 30 euros) et réalise les soudures, rien de bien difficile. Ce kit DIY est livré avec un mode d'emploi, il suffit de le suivre tout simplement et souder les composants avec de l'étain.
 
 ![PONG – Soudure du kit Velleman MK191 et coque supérieure – photo 1](/images/pong/img07-6.JPG)
 
