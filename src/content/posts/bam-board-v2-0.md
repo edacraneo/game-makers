@@ -59,7 +59,7 @@ Maisss concrètement, il fait quoi ce **PCB** !?
 
 <h2 id="la-bam-board">La BAM! Board</h2>
 
-Cette petite carte est avant tout **pratique**, elle permet un câblage **simple** et **rapide**. Elle est spécifique à **Recalbox©** et se **"BAM !**" (plug) directement sur les ports GPIO du raspberry PI modèles 2 et 3 (connecteur GPIO 40 broches).
+Cette petite carte est avant tout **pratique**, elle permet un câblage **simple** et **rapide**. Elle est spécifique à **Recalbox©** et se **"BAM !**" (plug) directement sur les ports `GPIO` du raspberry PI modèles 2 et 3 (connecteur `GPIO` 40 broches).
 
 > **À noter :** ce projet a été réalisé et testé avec un Raspberry Pi 2 ou 3 — les versions supérieures (Pi 4, Pi 5…) n'ont pas été testées.
 
@@ -71,11 +71,11 @@ Elle permet :
 
 **\- De brancher et gérer l'intensité de Leds**. Un emplacement est prévu pour le branchement de Leds (attention à la limitation du courant par pin imposée par le chipset du raspberry pi, sous peine d'endommager celui-ci), une résistance variable vous permet de régler facilement la luminosité, il suffit de tourner la vis de réglage à l'aide d'un tournevis jusqu'à l'intensité désirée et Hop! C'est fini !
 
-**\- De brancher et gérer la vitesse de rotation du ventilateur (bruit)**. Un emplacement est prévu pour le branchement d'un ventilateur 5v, une résistance variable vous permet de régler facilement la vitesse de rotation de celui-ci, il suffit de tourner la vis de réglage à l'aide d'un tournevis jusqu'à la vitesse désirée et Hop! C'est fini !
+**\- De brancher et gérer la vitesse de rotation du ventilateur (bruit)**. Un emplacement est prévu pour le branchement d'un ventilateur `5v`, une résistance variable vous permet de régler facilement la vitesse de rotation de celui-ci, il suffit de tourner la vis de réglage à l'aide d'un tournevis jusqu'à la vitesse désirée et Hop! C'est fini !
 
 \- **De disposer d'une sortie audio sur 3 fils (L.G.R)**. Plus besoin de dénuder l'extrémité d'un câble jack pour récupérer les fils à mettre sur l'ampli (L.G.R), il suffit simplement de brancher votre câble jack sortant du Raspberry Pi3 dans l'entrée audio de la carte pour ressortir sur des borniers à vis, vous n'avez plus qu'à brancher 3 fils dans la sortie dédiée jusqu'à votre amplificateur.
 
-**\- De disposer de 2 ports : 5v et 3,3v** . Vous avez à disposition 2 borniers à vis qui délivrent du 5v et du 3,3v (attention à la limitation du courant par pin imposée par le chipset du raspberry pi, sous peine d'endommager celui-ci). ils peuvent être utilisés pour alimenter d'autres modules comme par exemple un mini LCD I2C en 5v.
+**\- De disposer de 2 ports : `5v` et `3,3v`** . Vous avez à disposition 2 borniers à vis qui délivrent du `5v` et du `3,3v` (attention à la limitation du courant par pin imposée par le chipset du raspberry pi, sous peine d'endommager celui-ci). ils peuvent être utilisés pour alimenter d'autres modules comme par exemple un mini LCD `I2C` en `5v`.
 
 Vous l'aurez compris, notre **BAM! Board** est avant tout pratique, permet un câblage propre et rapide, sans erreurs de branchement, vous dispense de certaines soudures, permet de changer de Raspberry Pi facilement (plug/deplug). Fabriquer un bartop 1 ou 2 joueurs devient alors plus facile pour ceux qui ne sont pas à l'aise avec certaines parties techniques.
 
@@ -86,7 +86,7 @@ Vous l'aurez compris, notre **BAM! Board** est avant tout pratique, permet un c�
 
 <h2 id="caracteristiques">Caractéristiques</h2>
 
-Carte spécifique à **Recalbox©**, qui se branche sur les ports GPIO d'un Raspberry Pi modèles 2 et 3 (connecteur GPIO 40 broches), vous devez activer l'option GPIO=1 dans le fichier .conf disponible dans **Recalbox©**.
+Carte spécifique à **Recalbox©**, qui se branche sur les ports `GPIO` d'un Raspberry Pi modèles 2 et 3 (connecteur `GPIO` 40 broches), vous devez activer l'option `GPIO`=1 dans le fichier .conf disponible dans **Recalbox©**.
 
 \- 18 câbles (longueur 30 cm) doubles avec connecteur rapide type JST pour les boutons (**non fournis**).
 \- 2 jumpers (**non fournis**). (**Ne pas laisser les jumpers sur la carte si vous n'utilisez pas les sorties LED et FAN**).

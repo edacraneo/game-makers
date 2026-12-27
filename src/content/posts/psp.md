@@ -119,7 +119,7 @@ En 3 commandes sur Internet, j'ai tout ce qu'il me faut: le kit complet de compo
 \- micro SD card extension câble 0,25m
 \- 3,5mm audio extension câble 0,3m
 \- 4x USB 3.0 extension câble 0,3m
-\- HDMI extension câble 0,3m
+\- `HDMI` extension câble 0,3m
 \- DC power jack 5,5/2,1mm
 \- Switch
 \- 5mm LED, Color green/yellow

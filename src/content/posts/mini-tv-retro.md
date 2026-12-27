@@ -110,7 +110,7 @@ Mini TV avec un style bien rétro, équipée d’un système de jeux intégré (
 
 <p><strong><em>Fonctionnalités :</em></strong></p>
 
-Possibilité de jouer sur secteur ou sur batterie, un bon système audio, et plusieurs options vidéo (RCA, VGA, HDMI)
+Possibilité de jouer sur secteur ou sur batterie, un bon système audio, et plusieurs options vidéo (RCA, `VGA`, `HDMI`)
 
 <p><strong><em>Mesures :</em></strong></p>
 \- Poids: 3kg
@@ -140,13 +140,13 @@ Deux portes à droite qui hébergent :
 Deux Haut-parleurs puissants :
 
 Deux prises RCA (vidéo + son)
-\- Une entrée VGA
-\- Une entrée HDMI
+\- Une entrée `VGA`
+\- Une entrée `HDMI`
 \- La télécommande filaire de l’écran
 \- Deux boutons ( ON/OFF PI, USB )
-\- Module 220V
+\- Module `220V`
 \- Boutons permettant la sélection du mode batterie/secteur
-\- Un port USB délivrant du 5V depuis la batterie afin d’alimenter la mini NES/SNES en mode autonome.
+\- Un port USB délivrant du `5V` depuis la batterie afin d’alimenter la mini NES/SNES en mode autonome.
 
 <p><strong><em>En dessous :</em></strong></p>
 
@@ -211,7 +211,7 @@ On trouve sur le support les composants suivants :
 \- La carte TFT de l'écran
 \- Le module pour la batterie
 \- Un splitter son numérique vers analogique
-\- Une alimentation 50 w 5v 10 ampères
+\- Une alimentation 50 w `5v` 10 ampères
 \- Un pack de batterie de 30 000 mah
 \- Deux filtres Ground pour avoir un son nickel sans grésillements.
 
@@ -243,9 +243,9 @@ L'écran est ensuite mis en place et fixé avec les pièces prévues. Je finalis
 <h3 id="panneau-arriere">Panneau arrière et connectique</h3>
 
 Je m'attaque ensuite à la partie arrière sur laquelle j'installe les différents composants, chacun à sa place.
-Pour brancher des appareils extérieurs en HDMI, il faudra débrancher le Raspberry embarquée. Pour simplifier la saisie de la prise, j'ai fabriqué une extension en forme d'anneau sur lequel tirer pour débrancher.
-On retrouve cette bague sur le câble HDMI dans le rectangle rouge.
-Les deux petits boutons en bas à gauche servent à couper le jus sur le port USB 5V et à alimenter ou éteindre le Raspberry PI.
+Pour brancher des appareils extérieurs en `HDMI`, il faudra débrancher le Raspberry embarquée. Pour simplifier la saisie de la prise, j'ai fabriqué une extension en forme d'anneau sur lequel tirer pour débrancher.
+On retrouve cette bague sur le câble `HDMI` dans le rectangle rouge.
+Les deux petits boutons en bas à gauche servent à couper le jus sur le port USB `5V` et à alimenter ou éteindre le Raspberry PI.
 On voit aussi les 5 petits micro switchs de la télécommande filaire. J'ai remplacé ceux d'origine par des plus longs afin qu’ils traversent correctement la coque de la TV.
 Le bouton principal permet de sélectionner le mode secteur ou batterie.
 
@@ -260,9 +260,9 @@ Le pack de batteries, le PI, la carte TFT, l’alimentation sont mis en place en
 La batterie est protégée et enfermée sous l’alim.
 Enfin, j'installe les deux filtres de terre pour supprimer les parasites sur les HP et la prise casque.
 
-> **⚠ Attention : le démontage d'une power bank (accus Li-ion) et le câblage 220V de l'alimentation Mean Well demandent une grande prudence — manipulez les accus sans jamais les percer ni court-circuiter les pôles, et ne branchez jamais la prise C14 au secteur pendant le câblage.**
+> **⚠ Attention : le démontage d'une power bank (accus Li-ion) et le câblage `220V` de l'alimentation Mean Well demandent une grande prudence — manipulez les accus sans jamais les percer ni court-circuiter les pôles, et ne branchez jamais la prise C14 au secteur pendant le câblage.**
 
-L'interrupteur 3 positions ON-OFF-ON (DPDT 6 broches) permet d'isoler totalement les deux sources (position centrale OFF) afin que le 5V de l'alimentation secteur Mean Well et le 5V de la batterie ne soient jamais reliés ensemble en parallèle.
+L'interrupteur 3 positions ON-OFF-ON (DPDT 6 broches) permet d'isoler totalement les deux sources (position centrale OFF) afin que le `5V` de l'alimentation secteur Mean Well et le `5V` de la batterie ne soient jamais reliés ensemble en parallèle.
 
 ![MINI TV Rétro – Bloc composants, batterie et audio – photo 1](/images/mini-tv-retro/img37-3.JPG) ![MINI TV Rétro – Bloc composants, batterie et audio – photo 2](/images/mini-tv-retro/img38-2.JPG) ![MINI TV Rétro – Bloc composants, batterie et audio – photo 3](/images/mini-tv-retro/img39-2.JPG)
 ![MINI TV Rétro – Bloc composants, batterie et audio – photo 4](/images/mini-tv-retro/img40-2.JPG) ![MINI TV Rétro – Bloc composants, batterie et audio – photo 5](/images/mini-tv-retro/img41-2.JPG)

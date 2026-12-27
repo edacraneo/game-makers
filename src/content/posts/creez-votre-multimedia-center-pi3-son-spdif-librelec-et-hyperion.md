@@ -77,21 +77,21 @@ Installation et fixation du Raspberry Pi dans le boitier
 
 ![Créez votre "multimedia center" : Impression 3D, Pi3, Son SPDIF, – 2. Montage des composants dans le boitier – photo 1](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/IMG_20220202_170306_1024.jpg)
 
-Comme il faut ajouter une ventilation alimentée par le raspberry pi et que le Hat PiFi ne fournit pas de report du GPIO, il faut souder 5 fils Dupont femelles directement sur le GPIO comme décrit dans les images suivantes.
+Comme il faut ajouter une ventilation alimentée par le raspberry pi et que le Hat PiFi ne fournit pas de report du `GPIO`, il faut souder 5 fils Dupont femelles directement sur le `GPIO` comme décrit dans les images suivantes.
 
 ![Créez votre "multimedia center" : Impression 3D, Pi3, Son SPDIF, – 2. Montage des composants dans le boitier – photo 2](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/pi3GPIOPinout.png)
 <figcaption>GPIO Pinout</figcaption>
 
 Pour alimenter le ventilateur
 
-- Pin 2 +5V
-- Pin 6 Masse
+- `Pin 2` `+5V`
+- `Pin 6` Masse
 
 Pour piloter la bande de LEDs pour hyperion
 
-- Pin 19 SPI0 MOSI
-- Pin 20 Masse
-- Pin 23 SPI0 SCLK
+- `Pin 19` SPI0 MOSI
+- `Pin 20` Masse
+- `Pin 23` SPI0 SCLK
 
 ![Créez votre "multimedia center" : Impression 3D, Pi3, Son SPDIF, – 2. Montage des composants dans le boitier – photo 3](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/IMG_20220202_170356_1024.jpg) ![Créez votre "multimedia center" : Impression 3D, Pi3, Son SPDIF, – 2. Montage des composants dans le boitier – photo 4](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/IMG_20220202_170452_1024.jpg)
 
@@ -99,7 +99,7 @@ Voici le schéma de câblage global :
 
 ![Créez votre "multimedia center" : Impression 3D, Pi3, Son SPDIF, – 2. Montage des composants dans le boitier – photo 5](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/hyperionAPA102SPI_Pi3_bb.png)
 
-On insère ensuite le hat au-dessus du raspberry pi : Attention à bien mettre des entretoises sur le hat, sur le côté opposé au GPIO afin que la carte repose sur la carte du raspberry pi et ne soit pas en porte-à-faux. Ceci est matérialisé par les écrous en Teflon sur le bas de la photo suivante.
+On insère ensuite le hat au-dessus du raspberry pi : Attention à bien mettre des entretoises sur le hat, sur le côté opposé au `GPIO` afin que la carte repose sur la carte du raspberry pi et ne soit pas en porte-à-faux. Ceci est matérialisé par les écrous en Teflon sur le bas de la photo suivante.
 
 ![Créez votre "multimedia center" : Impression 3D, Pi3, Son SPDIF, – 2. Montage des composants dans le boitier – photo 6](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/IMG_20220202_170529_1024.jpg)
 
@@ -133,7 +133,7 @@ sudo dd bs=1M if=LibreELEC-RPi2.arm-9.2.8.img of=/dev/sdg status=progress
 
 Voilà c'est prêt. Si vous n'aimez pas trop Linux, vous pouvez passer par un utilitaire Windows, comme [Win32DiskImager ](https://sourceforge.net/projects/win32diskimager/)ou encore [BalenaEtcher ](https://www.balena.io/etcher/)pour créer la SD.
 
-On peut insérer la SD dans notre joli boitier, brancher la connectique : alimentation, HDMI, câble coaxial ou fibre pour votre ampli audio/vidéo. Je vous conseille, dans la phase de configuration de brancher un clavier USB pour pouvoir naviguer simplement dans les menus de Kodi.
+On peut insérer la SD dans notre joli boitier, brancher la connectique : alimentation, `HDMI`, câble coaxial ou fibre pour votre ampli audio/vidéo. Je vous conseille, dans la phase de configuration de brancher un clavier USB pour pouvoir naviguer simplement dans les menus de Kodi.
 
 L'installation est très rapide et les questions posées sont peu nombreuses et concernent principalement la sélection de la langue.
 
@@ -251,13 +251,13 @@ Le projet Hyperion est une implémentation opensource de la technologie Ambiligh
 
 <h3 id="materiel-requis">Matériel requis</h3>
 
-Il nous faut une bande de LEDs qui soit compatible avec le logiciel Hyperion. Une simple bande de LEDs RGB ne convient pas, il faut qu’elles soient pilotables par intermédiaire soit d’une PWM (Pulse Width Modulation) soit du bus SPI (Serial Peripheral Interface) disponibles sur le port GPIO du Raspberry PI. Sur ce type de bande de LEDs, chaque LED possède son circuit intégré de contrôle. Pour faire simple vous pouvez utiliser des bandes de LEDs à 3 connecteurs ou 4 connecteurs. Je présente ici les 2 types de bandes les plus utilisées dans les projets Ambilight.
+Il nous faut une bande de LEDs qui soit compatible avec le logiciel Hyperion. Une simple bande de LEDs RGB ne convient pas, il faut qu’elles soient pilotables par intermédiaire soit d’une PWM (Pulse Width Modulation) soit du bus SPI (Serial Peripheral Interface) disponibles sur le port `GPIO` du Raspberry PI. Sur ce type de bande de LEDs, chaque LED possède son circuit intégré de contrôle. Pour faire simple vous pouvez utiliser des bandes de LEDs à 3 connecteurs ou 4 connecteurs. Je présente ici les 2 types de bandes les plus utilisées dans les projets Ambilight.
 
-La première à 3 connecteurs (+5V, GND et DATA) se pilotera en PWM ou SPI et utilise des LEDs WS2812B couplées à un contrôleur WS2811. 
+La première à 3 connecteurs (`+5V`, `GND` et DATA) se pilotera en PWM ou SPI et utilise des LEDs WS2812B couplées à un contrôleur WS2811. 
 
 ![Créez votre "multimedia center" : Impression 3D, Pi3, Son SPDIF, – Matériel requis – photo 1](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/WS2812B-1.png)
 
-La seconde version utilise 4 connecteurs (+5V, GND, DATA et CLOCK) et se pilotera exclusivement via le bus SPI, elle est référencée sous le nom APA102 « SuperLED ». Les principaux avantages par rapport aux LEDs WS2812B sont qu’elles permettent des fréquences de pilotage plus importantes et que leur refroidissement est meilleur. Elles sont cependant plus chères.
+La seconde version utilise 4 connecteurs (`+5V`, `GND`, DATA et CLOCK) et se pilotera exclusivement via le bus SPI, elle est référencée sous le nom APA102 « SuperLED ». Les principaux avantages par rapport aux LEDs WS2812B sont qu’elles permettent des fréquences de pilotage plus importantes et que leur refroidissement est meilleur. Elles sont cependant plus chères.
 
 ![Créez votre "multimedia center" : Impression 3D, Pi3, Son SPDIF, – Matériel requis – photo 2](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/APA102.png)
 
@@ -266,7 +266,7 @@ Il existe plusieurs possibilités pour connecter une bande de LEDs au Raspberry 
 - WS281X-PWM: utilisé pour connecter directement des périphériques WS2812b et LED compatibles. Certaines plateformes rencontrent des problèmes avec ce type de connexion. Pour une mise en œuvre sans souci il est recommandé d’utiliser des LEDs de type APA102 (4 broches) pilotées en SPI;
 - Bus SPI: Utilisé pour connecter directement les bandes LPD6803, LPD8806, APA102 et WS2801, Ce type de connexion est recommandé à la place de PWM si vous le pouvez.
 - USB: utilisé pour AdaLight et SEDU;
-- GPIO: utilisé pour se connecter avec Pi-Blaster;
+- `GPIO`: utilisé pour se connecter avec Pi-Blaster;
 - UART: utilisé pour connecter directement WS2812b (mais la configuration s'est révélée être instable).
 
 Même si les LEDs ne consomment pas beaucoup, il vous faudra une alimentation externe pour alimenter la bande car la puissance délivrée par le Raspberry Pi ne sera pas suffisante. Ainsi pour une bande de 50 LEDs, il est nécessaire de prévoir une alimentation de 2A.
@@ -275,9 +275,9 @@ Dernière chose, suivant la taille de votre téléviseur, il vous faudra un nomb
 
 <h3 id="mise-en-oeuvre-materielle">Mise en oeuvre matérielle</h3>
 
-Le câblage est décrit dans la figure suivante. La broche 19 du GPIO est reliée à la broche **DataIn**(DI) de la bande de LEDs et la broche 23 du GPIO reliée à la broche **ClockIn**(CI). Les masses de l’alimentation externe pour les LEDS et celle du Raspberry Pi sont reliées.
+Le câblage est décrit dans la figure suivante. La `broche 19` du `GPIO` est reliée à la broche **DataIn**(DI) de la bande de LEDs et la `broche 23` du `GPIO` reliée à la broche **ClockIn**(CI). Les masses de l’alimentation externe pour les LEDS et celle du Raspberry Pi sont reliées.
 
-C'est ici que nos soudures sur le port GPIO de la carte PiFI nous permettent de connecter la bande de LEDs.
+C'est ici que nos soudures sur le port `GPIO` de la carte PiFI nous permettent de connecter la bande de LEDs.
 
 ![Créez votre "multimedia center" : Impression 3D, Pi3, Son SPDIF, – Mise en oeuvre matérielle – photo 1](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/hyperionAPA102SPI_Pi3_bb-1.png)
 
@@ -317,7 +317,7 @@ L’onglet « SSH » va nous permettre d’installer et mettre à jour Hyperion 
 
 Sur le côté droit de l’interface on retrouve un exemple de la configuration TV réalisée. L'image utilisée peut être modifiée en cliquant sur le téléviseur avec le bouton droit de la souris. Chaque petit rectangle représente une LED : le numéro représente sa position sur la bande de LEDs, et la position du rectangle indique la position d’éclairage autour de l’écran.
 
-Dans un premier temps, j’ai positionné physiquement ma bande de LEDs autour de l’écran et câblé cette dernière sur le Raspberry Pi en utilisant la méthode de pilotage par bus SPI. J’ai utilisé un écran de TV en 16/9. Vues les dimensions de la télévision (42") j’ai utilisé une bande de LEDs APA201 de 5m avec une densité de 30 LEDS au mètre. Cette bande LEDs consomme 10W au mètre et j’ai donc utilisé un peu plus de 3,6m de bande ce qui correspond à 108 LEDS. La consommation totale sera donc de 36W, j’ai donc opté pour une alimentation 5V 10A.Pour un meilleur rendu, il est bien sûr préférable de positionner les LEDs à l’arrière de l’écran et non autour.
+Dans un premier temps, j’ai positionné physiquement ma bande de LEDs autour de l’écran et câblé cette dernière sur le Raspberry Pi en utilisant la méthode de pilotage par bus SPI. J’ai utilisé un écran de TV en 16/9. Vues les dimensions de la télévision (42") j’ai utilisé une bande de LEDs APA201 de 5m avec une densité de 30 LEDS au mètre. Cette bande LEDs consomme 10W au mètre et j’ai donc utilisé un peu plus de 3,6m de bande ce qui correspond à 108 LEDS. La consommation totale sera donc de 36W, j’ai donc opté pour une alimentation `5V` 10A.Pour un meilleur rendu, il est bien sûr préférable de positionner les LEDs à l’arrière de l’écran et non autour.
 
 ![Créez votre "multimedia center" : Impression 3D, Pi3, Son SPDIF, – Hypercon pour la configuration – photo 2](/images/creez-votre-multimedia-center-pi3-son-spdif-librelec-et-hyperion/IMG_2513.JPG)
 

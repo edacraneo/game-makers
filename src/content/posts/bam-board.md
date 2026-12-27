@@ -59,31 +59,31 @@ Maisss concrètement, il fait quoi ce **PCB** !?
 
 <h2 id="bam-board">La BAM! Board V3.1</h2>
 
-Cette petite carte est avant tout **pratique**, elle permet un câblage **simple** et **rapide**. Elle est spécifique à **Recalbox©** et se **"BAM !**" (plug) directement sur les ports GPIO du raspberry PI (modèles 2 et 3, connecteur GPIO 40 broches).
+Cette petite carte est avant tout **pratique**, elle permet un câblage **simple** et **rapide**. Elle est spécifique à **Recalbox©** et se **"BAM !**" (plug) directement sur les ports `GPIO` du raspberry PI (modèles 2 et 3, connecteur `GPIO` 40 broches).
 
 > **À noter :** ce projet a été réalisé et testé avec un Raspberry Pi 2 ou 3 — les versions supérieures (Pi 4, Pi 5…) n'ont pas été testées.
 
 Elle permet :
 
-**- D'identifier clairement toutes les touches de fonctionnement de Recalbox© pour 1 ou 2 joueurs avec la configuration de base des GPIO (map1,2) de Recalbox©**. Plus besoin d'avoir le schéma de câblage des gpio sous les yeux, tout est écrit sur la carte, Il suffit de plug les connecteurs rapides sur les boutons correspondants. C'est simple, rapide et sans erreurs ! (PS: Si vous utilisez une configuration custom des gpio, certaines touches risquent de ne plus être aux emplacements indiqués sur la carte.)
+**- D'identifier clairement toutes les touches de fonctionnement de Recalbox© pour 1 ou 2 joueurs avec la configuration de base des `GPIO` (map1,2) de Recalbox©**. Plus besoin d'avoir le schéma de câblage des gpio sous les yeux, tout est écrit sur la carte, Il suffit de plug les connecteurs rapides sur les boutons correspondants. C'est simple, rapide et sans erreurs ! (PS: Si vous utilisez une configuration custom des gpio, certaines touches risquent de ne plus être aux emplacements indiqués sur la carte.)
 
 **- De plugger facilement vos joysticks**. La carte dispose de 2 types de connecteurs pour brancher vos joys : des borniers à vis ou des pins. Peu importe le câblage que vous avez , vous pouvez le brancher facilement dessus. Les directions sont clairement identifiées, vous ne pouvez pas vous tromper lors des branchements.
 
 **- De brancher et gérer l'intensité de Leds**. Un emplacement est prévu pour le branchement de Leds (attention à la limitation du courant par pin imposée par le chipset du raspberry pi, sous peine d'endommager celui-ci), une résistance variable vous permet de régler facilement la luminosité, il suffit de tourner la vis de réglage à l'aide d'un tournevis jusqu'à l'intensité désirée et Hop! C'est fini !
 
-**- De brancher et gérer la vitesse de rotation du ventilateur (bruit)**. Un emplacement est prévu pour le branchement d'un ventilateur 5v, une résistance variable vous permet de régler facilement la vitesse de rotation de celui-ci, il suffit de tourner la vis de réglage à l'aide d'un tournevis jusqu'à la vitesse désirée et Hop! C'est fini !
+**- De brancher et gérer la vitesse de rotation du ventilateur (bruit)**. Un emplacement est prévu pour le branchement d'un ventilateur `5v`, une résistance variable vous permet de régler facilement la vitesse de rotation de celui-ci, il suffit de tourner la vis de réglage à l'aide d'un tournevis jusqu'à la vitesse désirée et Hop! C'est fini !
 
 **- De disposer de 2 sorties audio (jack et bornier à vis) équipée de bobines qui filtrent les parasites dus à la boucle de masse**. Plus besoin de dénuder l'extrémité d'un câble jack pour récupérer les fils à mettre sur l'ampli (L.G.R), il suffit simplement de brancher votre câble jack sortant du Raspberry Pi dans l'entrée audio de la carte pour ressortir sur des borniers à vis ou une prise jack (la carte dispose de 2 sorties son), vous n'avez plus qu'à brancher 3 fils ou le câble jack dans la sortie dédiée jusqu'à votre amplificateur. le filtre GLI réduira de 80 à 90% les parasites, le son est légèrement atténué mais de meilleure qualité.
 
-**- De disposer de 2 ports : 5v et 3,3v.** Vous avez à disposition 2 borniers à vis qui délivrent du 5v et du 3,3v (attention à la limitation du courant par pin imposée par le chipset du raspberry pi, sous peine d'endommager celui-ci). ils peuvent être utilisés pour alimenter d'autres modules comme par exemple un mini LCD I2C en 5v.
+**- De disposer de 2 ports : `5v` et `3,3v`.** Vous avez à disposition 2 borniers à vis qui délivrent du `5v` et du `3,3v` (attention à la limitation du courant par pin imposée par le chipset du raspberry pi, sous peine d'endommager celui-ci). ils peuvent être utilisés pour alimenter d'autres modules comme par exemple un mini LCD `I2C` en `5v`.
 
 **- De choisir parmi 2 modes d'alimentation :**
 
 **1°) SOIT le Raspberry Pi alimente la BAM! board.** Si vous alimentez le Raspberry Pi via son port micro usb dédié (avec une alimentation 3 ampères), la BAM! Board et ses divers éléments seront alimentés également.
 
-**2°) SOIT la BAM! board alimente le Raspberry Pi.** Si vous alimentez la BAM! Board avec une alimentation à découpage sur le bornier 5V de celle-ci (bornier bleu), le Raspberry Pi sera alimenté également.
+**2°) SOIT la BAM! board alimente le Raspberry Pi.** Si vous alimentez la BAM! Board avec une alimentation à découpage sur le bornier `5V` de celle-ci (bornier bleu), le Raspberry Pi sera alimenté également.
 
-**ATTENTION**, si vous alimentez votre Raspberry Pi par la BAM! Board, vous devez **impérativement contrôler la tension de sortie de votre alimentation à 5,15v max** sous peine de griller votre Raspberry Pi. En effet, en passant par ce mode d'alimentation, le Pi ne dispose pas de protection contre les surtensions.
+**ATTENTION**, si vous alimentez votre Raspberry Pi par la BAM! Board, vous devez **impérativement contrôler la tension de sortie de votre alimentation à `5,15v` max** sous peine de griller votre Raspberry Pi. En effet, en passant par ce mode d'alimentation, le Pi ne dispose pas de protection contre les surtensions.
 
 =&gt; Cette nouvelle version de la BAM! Board concentre **les 2 cartes de la V2 en une**, l'épaisseur des **pistes en cuivre est doublée** pour diminuer la production de chaleur, la carte dispose maintenant de **plusieurs perforations** qui permettent de dissiper la chaleur de manière plus efficace.
 
@@ -96,7 +96,7 @@ Vous l'aurez compris, notre **BAM! Board** est avant tout pratique, permet un c�
 
 <h2 id="caracteristiques">Caractéristiques</h2>
 
-Carte spécifique à **Recalbox©**, qui se branche sur les ports GPIO d'un Raspberry Pi modèles 2 et 3 (connecteur GPIO 40 broches), vous devez activer l'option GPIO=1 dans le fichier .conf disponible dans **Recalbox©**.
+Carte spécifique à **Recalbox©**, qui se branche sur les ports `GPIO` d'un Raspberry Pi modèles 2 et 3 (connecteur `GPIO` 40 broches), vous devez activer l'option `GPIO`=1 dans le fichier .conf disponible dans **Recalbox©**.
 
 \- 18 connecteurs rapides type JST-XH 2 broches : 18 pour les boutons joueurs.
 \- 2 jumpers (**non fournis**). (**Ne pas laisser les jumpers sur la carte si vous n'utilisez pas les sorties LED et FAN**).

@@ -72,7 +72,7 @@ Ce support vous permettra de fixer divers éléments :
 Fixé sous le support Raspberry Pi (côté gauche), deux variantes à imprimer selon votre configuration :
 
 - **Variante Alimentation — `MODULE1_ALIM.stl`** : permet de visser directement une alimentation Mean Well RS-25-5 (celle utilisée dans notre [Bartop Minitel v2](/projets/bartop-minitel-v2/#alim)).
-- **Variante Universelle — `MODULE1_UNIV.stl`** : permet de fixer ce que vous voulez à l'aide de colliers de serrage (splitter HDMI différent, alim plus grande, …).
+- **Variante Universelle — `MODULE1_UNIV.stl`** : permet de fixer ce que vous voulez à l'aide de colliers de serrage (splitter `HDMI` différent, alim plus grande, …).
 
 ![Kit Minitel ! – MODULE 1 : Sous-support gauche (Alimentation ou Universel) – photo 1](/images/kit-minitel/img03-1_1.png) ![Kit Minitel ! – MODULE 1 : Sous-support gauche (Alimentation ou Universel) – photo 2](/images/kit-minitel/img04-1.png)
 
@@ -83,8 +83,8 @@ Fixé sous le support Raspberry Pi (côté gauche), deux variantes à imprimer s
 Fixé sous le support de la carte vidéo (côté droit), trois variantes à imprimer selon votre configuration :
 
 - **Variante Alimentation — `MODULE2_ALIM.stl`** : permet de visser directement une alimentation Mean Well RS-25-5 (celle utilisée dans notre [Bartop Minitel v2](/projets/bartop-minitel-v2/#alim)).
-- **Variante Splitter — `MODULE2_SPLITTER.stl`** : permet de fixer le splitter HDMI.
-- **Variante Universelle — `MODULE2_UNIV.stl`** : permet de fixer ce que vous voulez à l'aide de colliers de serrage (splitter HDMI différent, alim plus grande, …).
+- **Variante Splitter — `MODULE2_SPLITTER.stl`** : permet de fixer le splitter `HDMI`.
+- **Variante Universelle — `MODULE2_UNIV.stl`** : permet de fixer ce que vous voulez à l'aide de colliers de serrage (splitter `HDMI` différent, alim plus grande, …).
 
 ![Kit Minitel ! – MODULE 2 : Sous-support droit (Alimentation, Splitter ou Universel) – photo 1](/images/kit-minitel/img05_1.png) ![Kit Minitel ! – MODULE 2 : Sous-support droit (Alimentation, Splitter ou Universel) – photo 2](/images/kit-minitel/img06_1.png) ![Kit Minitel ! – MODULE 2 : Sous-support droit (Alimentation, Splitter ou Universel) – photo 3](/images/kit-minitel/img07_1.png)
 

@@ -93,21 +93,21 @@ Une version améliorée et autonome sur batterie a également été réalisée :
 <h3 id="structure-interne">La structure interne</h3>
 
 Je décide dans un premier temps, de réaliser une structure adaptée au minitel grâce à mon imprimante 3D, il sera plus facile de placer chaque élément sur une plateforme sur mesure.
-Il faudra caser le Raspberry Pi3, les alimentations, la carte du TFT et le Splitter HDMI, prévoir les passages de câble, anticiper les flux d'air pour une ventilation optimisée... Tout prend forme d'abord dans ma tête, puis dans l'application de modélisation 3D.
+Il faudra caser le Raspberry Pi3, les alimentations, la carte du TFT et le Splitter `HDMI`, prévoir les passages de câble, anticiper les flux d'air pour une ventilation optimisée... Tout prend forme d'abord dans ma tête, puis dans l'application de modélisation 3D.
 
 J'imprime les différents éléments qui s'emboîtent tous parfaitement entre eux.
 
 ---
 <h3 id="alimentation">L'alimentation</h3>
 
-Je ne veux pas que la bête manque de jus. Alors je prends deux blocs d'alimentation 5V de qualité de 2.5A et 3A, même si un seul pourrait sûrement suffire! Et je les fixe sur les supports de montage.
-Le montage électrique est on ne peut plus simple, l'alimentation 220V arrive au bouton "ON/OFF" d'origine, et les alimentations balancent le 5V pour les 4 appareils.
+Je ne veux pas que la bête manque de jus. Alors je prends deux blocs d'alimentation `5V` de qualité de 2.5A et 3A, même si un seul pourrait sûrement suffire! Et je les fixe sur les supports de montage.
+Le montage électrique est on ne peut plus simple, l'alimentation `220V` arrive au bouton "ON/OFF" d'origine, et les alimentations balancent le `5V` pour les 4 appareils.
 
-> **💡 Amélioration :** j'utilise désormais une alimentation Mean Well RS-25-5 à la place des deux blocs d'alimentation 5V de 2,5A et 3A. Cet upgrade est pris en compte dans le [Kit Minitel →](/projets/kit-minitel/) !
+> **💡 Amélioration :** j'utilise désormais une alimentation Mean Well RS-25-5 à la place des deux blocs d'alimentation `5V` de 2,5A et 3A. Cet upgrade est pris en compte dans le [Kit Minitel →](/projets/kit-minitel/) !
 
 J'ai commandé des interrupteurs quasi identiques à ceux d'origine afin de pouvoir démarrer et éteindre le minitel, les vieux ne tenant plus la position "ON".
 
-> **⚠ Attention au 220V : ne reliez jamais le câble secteur pendant le câblage de l'interrupteur ON/OFF et des alimentations 5V.**
+> **⚠ Attention au `220V` : ne reliez jamais le câble secteur pendant le câblage de l'interrupteur ON/OFF et des alimentations `5V`.**
 
 ![Bartop Minitel (v1) – L'alimentation – photo 1](/images/bartop-minitel-v1/img02-9.JPG) ![Bartop Minitel (v1) – L'alimentation – photo 2](/images/bartop-minitel-v1/img03-7.JPG)
 ![Bartop Minitel (v1) – L'alimentation – photo 3](/images/bartop-minitel-v1/img04-6.JPG) ![Bartop Minitel (v1) – L'alimentation – photo 4](/images/bartop-minitel-v1/img05-6.JPG)
@@ -140,7 +140,7 @@ Pour la gestion du volume, je voulais réutiliser la molette présente sur la ca
 Après réflexion, je décide de boucher les 2 trous 'hotkey' en façade: je les mettrai ailleurs.
 
 J'aime bien voir au fur et à mesure comment ça va rendre, alors je mets tout en place. Dans la plupart des projets que j'ai pu voir, le panel est fixé sur la partie basse de la coque. Moi, je choisis délibérément de fixer le panel sur la partie supérieure du minitel, pour avoir une surface plane et uniforme et du coup un aspect général du minitel encore amélioré! 
-Le câblage du joystick et des boutons sera réalisé avec des connecteurs AMP : si je dois séparer les deux parties pour une raison ou une autre, ça sera facile. Pensez également à activer les contrôles GPIO dans le fichier `recalbox.conf` (`controllers.gpio.enabled=1`).
+Le câblage du joystick et des boutons sera réalisé avec des connecteurs AMP : si je dois séparer les deux parties pour une raison ou une autre, ça sera facile. Pensez également à activer les contrôles `GPIO` dans le fichier `recalbox.conf` (`controllers.gpio.enabled=1`).
 
 ![Bartop Minitel (v1) – Le panel – photo 1](/images/bartop-minitel-v1/img15-5.JPG) ![Bartop Minitel (v1) – Le panel – photo 2](/images/bartop-minitel-v1/img16-5.JPG)
 ![Bartop Minitel (v1) – Le panel – photo 3](/images/bartop-minitel-v1/img17-5.JPG) ![Bartop Minitel (v1) – Le panel – photo 4](/images/bartop-minitel-v1/img18-6.JPG)
@@ -163,7 +163,7 @@ Je teste la mise en place sur le minitel, et tout est parfait !
 Quelques adaptations sont nécessaires pour accueillir boutons, joystick et autres prises.
 Je joue donc du Dremel pour faire un peu de place dans la partie avant du minitel pour pouvoir placer le Panel, le Joystick et les Boutons.
 
-A l'arrière, j'adapte la plaque pour recevoir la prise d'alimentation et le connecteur HDMI NeutriK. Je commence par reboucher les trous d'origine avec du mastic, puis je perce un trou de 24 mm pour accueillir la prise HDMI. Toujours avec le Dremel, je mets en forme le trou pour la prise d'alimentation.
+A l'arrière, j'adapte la plaque pour recevoir la prise d'alimentation et le connecteur `HDMI` NeutriK. Je commence par reboucher les trous d'origine avec du mastic, puis je perce un trou de 24 mm pour accueillir la prise `HDMI`. Toujours avec le Dremel, je mets en forme le trou pour la prise d'alimentation.
 
 Un petit nettoyage, une photo en vitesse, et les voila partis chez le carrossier!
 
@@ -173,7 +173,7 @@ Un petit nettoyage, une photo en vitesse, et les voila partis chez le carrossier
 ---
 <h3 id="ecran-finitions">L'écran et les finitions</h3>
 
-Les écrans, les splitter HDMI et la carte du TFT ont mis pas mal de temps à arriver, mettant par la même occasion ma patience à rude épreuve! Dès leur arrivée, je les ai tous mis à leur place, complétant parfaitement le puzzle!
+Les écrans, les splitter `HDMI` et la carte du TFT ont mis pas mal de temps à arriver, mettant par la même occasion ma patience à rude épreuve! Dès leur arrivée, je les ai tous mis à leur place, complétant parfaitement le puzzle!
 
 ![Bartop Minitel (v1) – L'écran et les finitions – photo 1](/images/bartop-minitel-v1/img25-5.JPG) ![Bartop Minitel (v1) – L'écran et les finitions – photo 2](/images/bartop-minitel-v1/img26-4.JPG) ![Bartop Minitel (v1) – L'écran et les finitions – photo 3](/images/bartop-minitel-v1/img27-4.JPG)
 ![Bartop Minitel (v1) – L'écran et les finitions – photo 4](/images/bartop-minitel-v1/img28-4.JPG) ![Bartop Minitel (v1) – L'écran et les finitions – photo 5](/images/bartop-minitel-v1/img29-4.JPG) ![Bartop Minitel (v1) – L'écran et les finitions – photo 6](/images/bartop-minitel-v1/img30-4.JPG)

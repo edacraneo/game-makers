@@ -72,7 +72,7 @@ Les pieds de l'odroid N2 sont à fixer directement sur le radiateur à l'aide de
 
 ![Votre \"multimedia center\" à base d'Odroid N2+ : Impression 3D, Son – 2. Montage des composants dans le boitier – photo 2](/images/votre-multimedia-center-a-base-dodroid-n2/IMG_20220222_132531--1--1.jpg)
 
-Nous allons ensuite câbler les GPIOs de la sortie son.  La sortie SPDIF est localisée sur le pin 7 (GPIO 13). Il faudra aussi cabler un +5V et une masse. J'ai choisi les Pin 4 (+5V) et Pin 6 (GND). 
+Nous allons ensuite câbler les GPIOs de la sortie son.  La sortie SPDIF est localisée sur le `pin 7` (`GPIO` 13). Il faudra aussi cabler un `+5V` et une masse. J'ai choisi les `Pin 4` (`+5V`) et `Pin 6` (`GND`). 
 
 ![Votre \"multimedia center\" à base d'Odroid N2+ : Impression 3D, Son – 2. Montage des composants dans le boitier – photo 3](/images/votre-multimedia-center-a-base-dodroid-n2/n2_pinmap.png)
 
@@ -80,13 +80,13 @@ La câblage de la PCB est donc très simple :
 
 ![Votre \"multimedia center\" à base d'Odroid N2+ : Impression 3D, Son – 2. Montage des composants dans le boitier – photo 4](/images/votre-multimedia-center-a-base-dodroid-n2/IMG_20220130_164335.jpg)
 
-On prépare ensuite le câblage de notre futur système ambilight via HyperionNG. Pour cela on va utiliser le même schéma que pour le Pi3 (cf. article précédent) car le GPIO de l'Odroid N2 est identique à celui du Pi3
+On prépare ensuite le câblage de notre futur système ambilight via HyperionNG. Pour cela on va utiliser le même schéma que pour le Pi3 (cf. article précédent) car le `GPIO` de l'Odroid N2 est identique à celui du Pi3
 
 Pour piloter la bande de LEDs APA102 avec HyperionNG
 
-- Pin 19 SPI0 MOSI
-- Pin 20 Masse
-- Pin 23 SPI0 SCLK
+- `Pin 19` SPI0 MOSI
+- `Pin 20` Masse
+- `Pin 23` SPI0 SCLK
 
 Le câble est donc le suivant :
 
@@ -118,7 +118,7 @@ sudo dd bs=1M if=CoreELEC-Amlogic-ng.arm-19.4-Matrix_rc3-Odroid_N2.img of=/dev/s
 
 Voilà c'est prêt. Si vous n'aimez pas trop Linux, vous pouvez passer par un utilitaire Windows, comme [Win32DiskImager ](https://sourceforge.net/projects/win32diskimager/)ou encore [BalenaEtcher ](https://www.balena.io/etcher/)pour créer la SD.
 
-On peut insérer la SD dans notre joli boitier, brancher la connectique : alimentation, HDMI, câble coaxial ou fibre pour votre ampli audio/vidéo. Je vous conseille, dans la phase de configuration de brancher un clavier USB pour pouvoir naviguer simplement dans les menus de Kodi.
+On peut insérer la SD dans notre joli boitier, brancher la connectique : alimentation, `HDMI`, câble coaxial ou fibre pour votre ampli audio/vidéo. Je vous conseille, dans la phase de configuration de brancher un clavier USB pour pouvoir naviguer simplement dans les menus de Kodi.
 
 L'installation est très rapide et les questions posées sont peu nombreuses et concernent principalement la sélection de la langue.
 

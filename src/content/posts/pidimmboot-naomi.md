@@ -570,7 +570,7 @@ Il existe deux façons de faire fonctionner le mode veille :
 - avec la gestion du rétroéclairage (pour les écrans qui gèrent cette fonction)
 - en affichant une image noire à l'écran (pour les écrans sans gestion du rétro-éclairage)
 
-Pour utiliser la première fonctionnalité, vous aurez besoin d'un écran tft avec gestion du rétro-éclairage. La plupart du temps, cela se fait par le biais du GPIO 18 et d'une commande PWM.
+Pour utiliser la première fonctionnalité, vous aurez besoin d'un écran tft avec gestion du rétro-éclairage. La plupart du temps, cela se fait par le biais du `GPIO` 18 et d'une commande PWM.
 
 Cette fonctionnalité a été développée pour les écrans tft Waveshare 3.5 revB et revC :
 

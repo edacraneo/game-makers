@@ -65,13 +65,13 @@ J'ai donc fabriqué plusieurs câbles personnalisés à base de connecteur AMP (
 Pour changer de système, il me suffit de débrancher les connecteurs AMP 'J' et 'K' sous le panel et de les relier au câblage du système désiré. Simple et efficace!
 
 
-Pour la ventilation, j'ai là encore utilisé mes connecteurs AMP: ça me permet de brancher les fils du ventilateur sur la carte mère du PC ou bien sur l’alimentation d'origine en 5v.
-Toujours dans l'optique de la polyvalence, j'ai recâblé la bête en 220v tout en conservant le 110V, en y intégrant un transformateur. Je peux donc brancher n'importe quel système en 220 et 110v.
-L'interrupteur général gère le 220V, si j'ai besoin de 110v j'ai juste à mettre en route le transfo avec un autre bouton.
+Pour la ventilation, j'ai là encore utilisé mes connecteurs AMP: ça me permet de brancher les fils du ventilateur sur la carte mère du PC ou bien sur l’alimentation d'origine en `5v`.
+Toujours dans l'optique de la polyvalence, j'ai recâblé la bête en `220v` tout en conservant le `110V`, en y intégrant un transformateur. Je peux donc brancher n'importe quel système en 220 et `110v`.
+L'interrupteur général gère le `220V`, si j'ai besoin de `110v` j'ai juste à mettre en route le transfo avec un autre bouton.
 
 
 Dans le PC, un proc G3258 overclocké à 4.2ghz qui marche nickel sous HyperSpin. Le G3258 (73 €) est un Pentium qui est plus ou moins débridé, qu'on peut overclocker facilement pour atteindre le même résultat qu'un I7 4790K à 360 euros (moyennant une consommation plus grande). Je confirme cette info: j'ai les deux :)
-Le Supergun est branché sur l'écran avec un converter SCART to HDMI avec un générateur de scanlines entre les deux, bien entendu.
+Le Supergun est branché sur l'écran avec un converter SCART to `HDMI` avec un générateur de scanlines entre les deux, bien entendu.
 
 ---
 

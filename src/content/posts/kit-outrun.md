@@ -18,7 +18,7 @@ Afin de faciliter la fabrication de notre [Mini OutRun](/projets/mini-sega-outru
 
 - **D-Pad** : pour la navigation dans les menus, elle se trouve sur le tableau de bord
 - **PCB de Contrôle** : pour les boutons A-B-X-Y-START-SELECT, qui se trouve en façade de la borne
-- **OutRun Master Board (OMB)** : sur laquelle toutes les autres PCB sont raccordées, elle se branche directement sur les ports GPIO d'un Raspberry Pi modèles 2 et 3 (connecteur GPIO 40 broches).
+- **OutRun Master Board (OMB)** : sur laquelle toutes les autres PCB sont raccordées, elle se branche directement sur les ports `GPIO` d'un Raspberry Pi modèles 2 et 3 (connecteur `GPIO` 40 broches).
 - **D-Sub IN** : qui se fixe à l'intérieur de la borne et permet de communiquer avec les différents éléments du pédalier à l'aide d'un câble DB-9 (RS232) DROIT (broche à broche, surtout pas croisé).
 - **D-Sub OUT** : qui se fixe à l'intérieur du pédalier et permet de communiquer avec la borne.
 
@@ -40,10 +40,10 @@ Afin de faciliter la fabrication de notre [Mini OutRun](/projets/mini-sega-outru
 
 <h2 id="chap-1">1. Principe de fonctionnement</h2>
 
-La simplicité même ! Il suffit de plugger les nappes de câbles JST sur les différentes PCB jusqu'à la Master Board qui est elle-même pluggée sur les GPIO du Raspberry Pi.
+La simplicité même ! Il suffit de plugger les nappes de câbles JST sur les différentes PCB jusqu'à la Master Board qui est elle-même pluggée sur les `GPIO` du Raspberry Pi.
 
 
-On active ensuite l'option GPIO=1 dans le Recalbox.conf et c'est terminé !
+On active ensuite l'option `GPIO`=1 dans le Recalbox.conf et c'est terminé !
 
 
 ![Kit OutRun – 1. Principe de fonctionnement – photo 1](/images/_commun/IMG_20201023_174308.jpg) ![Kit OutRun – 1. Principe de fonctionnement – photo 2](/images/_commun/IMG_20201023_174310.jpg)
@@ -55,10 +55,10 @@ On active ensuite l'option GPIO=1 dans le Recalbox.conf et c'est terminé !
 
 <h2 id="chap-2">2. OutRun Master Board (OMB)</h2>
 
-C'est la PCB principale, la Master Board est alimentée par du 5V à travers les connecteurs bleus et permet :
+C'est la PCB principale, la Master Board est alimentée par du `5V` à travers les connecteurs bleus et permet :
 
-\- D'alimenter le Raspberry Pi en 5v à travers les GPIO. (s'assurer de la bonne tension de l'alimentation)
-\- De brancher et contrôler la vitesse d'un ventilateur 5v, vous pouvez réduire le bruit et contrôler le flux d'air.
+\- D'alimenter le Raspberry Pi en `5v` à travers les `GPIO`. (s'assurer de la bonne tension de l'alimentation)
+\- De brancher et contrôler la vitesse d'un ventilateur `5v`, vous pouvez réduire le bruit et contrôler le flux d'air.
 \- De brancher et d'alimenter directement les leds de la borne (Topper)
 \- De supprimer les parasites sonores grâce aux filtres incorporés, il suffit de brancher la prise jack sortie du Raspberry Pi à la Master Board puis repartir vers l'amplificateur. Le son sera atténué mais pur !
 

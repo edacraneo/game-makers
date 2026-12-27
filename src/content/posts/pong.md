@@ -147,7 +147,7 @@ Je continue ensuite avec la PCB du Kit, je soude 2 fils partants des slots + et 
 Je m'occupe ensuite du POWERBOOST, je souhaite supprimer les Leds indicatrices de 'charge' et 'décharge' de la carte et déporter celles-ci sur la façade où j'ai déjà placé mes Leds.
 C'est une opération délicate car ce sont de petits composants mais avec une troisième main pas de problème ! Je renforce mes soudures à l'aide de colle résine sur les fils et la carte.
 Je place des connecteurs rapides sur les fils pour rendre les branchements plus simples.
-Je m'occupe ensuite du régulateur de tension, je le branche sur mon Powerboost qui est lui-même branché sur secteur et déscend la tension à l'aide de mon tournevis à 3,15V, l'équivalent de 2 piles en séries.
+Je m'occupe ensuite du régulateur de tension, je le branche sur mon Powerboost qui est lui-même branché sur secteur et déscend la tension à l'aide de mon tournevis à `3,15V`, l'équivalent de 2 piles en séries.
 Les branchements sont faits, je peux glisser les fils dans les trous et mettre la PCB dans sa boite.
 Je passe les fils 'mamba' destinés aux manettes dans le boîtier et soude les fils sur la PCB à l'emplacement prévu.
 
@@ -155,7 +155,7 @@ Je passe les fils 'mamba' destinés aux manettes dans le boîtier et soude les f
 ![PONG – Coque inférieure et électronique d'alimentation – photo 7](/images/pong/img20-7.JPG) ![PONG – Coque inférieure et électronique d'alimentation – photo 8](/images/pong/img21-6.JPG) ![PONG – Coque inférieure et électronique d'alimentation – photo 9](/images/pong/img22-6.JPG)
 ![PONG – Coque inférieure et électronique d'alimentation – photo 10](/images/pong/img23-5.JPG) ![PONG – Coque inférieure et électronique d'alimentation – photo 11](/images/pong/img24-6.JPG)
 
-En résumé, voici le schéma global du câblage de la console (alimentation Li-Ion 3,7V et connexions du kit Velleman MK191) :
+En résumé, voici le schéma global du câblage de la console (alimentation Li-Ion `3,7V` et connexions du kit Velleman MK191) :
 
 ![PONG – Coque inférieure et électronique d'alimentation – photo 12](/images/pong/pong-schema-cablage.jpg)
 

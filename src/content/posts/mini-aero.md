@@ -57,7 +57,7 @@ visible: true
 >
 > Lors de la remise en ligne des fichiers 3D, le châssis principal a évolué vers une **version V2** plus sûre et plus polyvalente — les fichiers V1 d'origine, illustrés dans ce récit de montage, restent disponibles.
 >
-> **Sécurité électrique :** sur la V1, l'arrivée `220V` utilisait une embase **C14** simple et un interrupteur à bascule **KCD11** séparé. Sur la V2, ces deux éléments sont remplacés par un **bloc filtre EMI secteur tout-en-un** (type **BSS2C-10A**, 10A/250V) intégrant l'embase C14, l'interrupteur général et un porte-fusible, ce qui réduit les soudures sous tension et améliore la protection ainsi que le filtrage des parasites.
+> **Sécurité électrique :** sur la V1, l'arrivée `220V` utilisait une embase **C14** simple et un interrupteur à bascule **KCD11** séparé. Sur la V2, ces deux éléments sont remplacés par un **bloc filtre EMI secteur tout-en-un** (type **BSS2C-10A**, 10A/`250V`) intégrant l'embase C14, l'interrupteur général et un porte-fusible, ce qui réduit les soudures sous tension et améliore la protection ainsi que le filtrage des parasites.
 >
 > **Compatibilité étendue :** le châssis V2 est décliné en **trois variantes** adaptées aux entraxes et connectiques des **Raspberry Pi 2/3**, **Raspberry Pi 4** et **Raspberry Pi 5**.
 >
@@ -257,7 +257,7 @@ _NB : l'appellation « carte vidéo » désigne la carte contrôleur fournie ave
 
 <h2 id="chap-3">3. Logiciel &amp; Habillage</h2>
 
-> **Version de Recalbox recommandée (100 % compatible avec le mini LCD I2C) :** ce montage et le script Python d'origine ont été développés et testés sur **Recalbox 6.1.1-DragonBlaze**. Cette version officielle reste téléchargeable depuis les [archives officielles de Recalbox](https://recalbox-releases.s3.nl-ams.scw.cloud/stable/index.html) (sélectionner l'image `rpi3` pour Raspberry Pi 3 / 3B+).
+> **Version de Recalbox recommandée (100 % compatible avec le mini LCD `I2C`) :** ce montage et le script Python d'origine ont été développés et testés sur **Recalbox 6.1.1-DragonBlaze**. Cette version officielle reste téléchargeable depuis les [archives officielles de Recalbox](https://recalbox-releases.s3.nl-ams.scw.cloud/stable/index.html) (sélectionner l'image `rpi3` pour Raspberry Pi 3 / 3B+).
 
 <h3 id="script-frakasss">Script Python de Frakasss</h3>
 
@@ -332,7 +332,7 @@ Attention, le `COM` n'est pas une masse : c'est le `+5V` commuté par le bouton,
 - **Panel :** Mettre en place et fixer le panel sur la borne en ayant pris soin de passer les différents fils dans les trous qui permettent d'atteindre l'intérieur de la borne, car il faudra les relier au Raspberry Pi et à l'alimentation.
 - **Liaisons vidéo et contrôles :**
     - Brancher la nappe entre l'écran et la carte vidéo.
-    - Relier le câble HDMI entre le Raspberry Pi et la carte vidéo.
+    - Relier le câble `HDMI` entre le Raspberry Pi et la carte vidéo.
     - Brancher les câbles des boutons de jeux du panel sur la `BAM! Board` (ou directement sur les broches `GPIO` du Pi).
 
 _NB : la dalle LCD se monte **tête en bas** dans le bezel (la nappe étant trop courte). À l'allumage, l'image apparaîtra donc à l'envers : si ce n'est pas déjà fait, appliquez le réglage `display_rotate=2` détaillé dans la section **Logiciel & Habillage** ci-dessus._
@@ -344,7 +344,7 @@ _NB : la dalle LCD se monte **tête en bas** dans le bezel (la nappe étant trop
     - Brancher ensuite les 2 fils (`+` rouge et `-` noir), le `+5V` et le `GND` du **PAM 8403** sur les `+5V` et `GND` de l'alimentation générale.
     - Relier le ventilateur 40×40×10 mm sur le bornier dédié de la `BAM! Board` (ou directement sur le `+5V`/`GND` de l'alimentation).
 - **Audio :** le `BAM! Board` (bornier audio `R`/`G`/`L`) est relié au socle jack **PJ-307C** (cosses `2` pour `L`, `1` pour `G`, `5` pour `R`), et le **PJ-307C** est relié à l'entrée `L` (jaune), `G` (bleu), `R` (vert) du **PAM 8403** (cosses `3` pour `L`, `1` pour `G`, `4` pour `R`). Voir « La sortie Jack ».
-> ⚠️ Avant de relier le Raspberry Pi, mesurez la sortie `5V` de l'alimentation au multimètre : elle ne doit pas dépasser **5,15 V**. Ajustez-la au besoin avec la petite vis de réglage (souvent marquée `V.ADJ`). Alimenté par la `BAM! Board` ou les `GPIO`, le Pi n'est pas protégé contre les surtensions. Attention, le bornier `220V` est sous tension pendant la mesure : ne le touchez pas.
+> ⚠️ Avant de relier le Raspberry Pi, mesurez la sortie `5V` de l'alimentation au multimètre : elle ne doit pas dépasser **`5,15 V`**. Ajustez-la au besoin avec la petite vis de réglage (souvent marquée `V.ADJ`). Alimenté par la `BAM! Board` ou les `GPIO`, le Pi n'est pas protégé contre les surtensions. Attention, le bornier `220V` est sous tension pendant la mesure : ne le touchez pas.
 
 - **Branchement du bouton Power lumineux sur le panel :** Ce bouton que nous avons préparé auparavant permet d'alimenter le Raspberry Pi. C'est un modèle à verrouillage : un appui allume, un second appui éteint. Il coupe ou rétablit le `+5V` entre l'alimentation et la `BAM! Board`, qui alimente elle-même le Raspberry Pi via ses `GPIO`. *Pensez à quitter Recalbox depuis le menu avant d'appuyer sur le bouton : il coupe directement l'alimentation, sans extinction propre.* Il faut donc fixer le fil rouge `NO` du bouton au `+5V` de l'alimentation, fixer ensuite le fil rouge du `COM` jusqu'au bornier `+5V` de la `BAM! Board` (`+` du bornier bleu) et enfin repartir du bornier `-` de la `BAM! Board` (`-` du bornier bleu) jusqu'au `GND` de l'alimentation.
 

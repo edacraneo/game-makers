@@ -169,7 +169,7 @@ Pas moins de 15 couches de blanc satiné et 5 couches de vernis pour que j'estim
 
 Le Bezel est imprimé en deux parties : la partie visible en façade, et une seconde partie qui permettra de maintenir l'écran.
 
-Je clipse tout de suite le câble HDMI dans l'écran : il faut absolument effectuer cette étape avant de fixer le Bezel à la coque supérieure.
+Je clipse tout de suite le câble `HDMI` dans l'écran : il faut absolument effectuer cette étape avant de fixer le Bezel à la coque supérieure.
 Ces deux éléments s'emboîtent au dixième de millimètre près et seront fixés à la colle forte un peu plus tard.
 
 ![StarOne – Bezel et Ecran – photo 1](/images/starone/img23-8.JPG) ![StarOne – Bezel et Ecran – photo 2](/images/starone/img24-9.JPG) ![StarOne – Bezel et Ecran – photo 3](/images/starone/img25-9.JPG)
@@ -183,8 +183,8 @@ Ces deux éléments s'emboîtent au dixième de millimètre près et seront fix�
 
 Ça sera encore une fois un RaspberryPi3 qui sera la base du bartop. Je décide de tout souder sur ce dernier (contrairement à d'autres projets pour lesquels j'avais fait le choix d'utiliser des connecteurs).
 
-Les fils rouge et noir soudés sur PP2 et PP5 alimenteront le PI.
-Pour gérer l'audio, 3 soudures de 3 fils supplémentaires sur PP6 (ground), PP26 et PP25 seront nécessaires.
+Les fils rouge et noir soudés sur `PP2` et `PP5` alimenteront le PI.
+Pour gérer l'audio, 3 soudures de 3 fils supplémentaires sur `PP6` (ground), `PP26` et `PP25` seront nécessaires.
 
 *NB : la tige du joystick Sanwa est allongée (et peinte en noir) pour compenser l'épaisseur de la coque imprimée.*
 
@@ -233,12 +233,12 @@ J'ai choisi la power bank IMUTO 30 000 mah car elle possède deux ports USB: un 
 > **Mise à jour — Disponibilité de la power bank iMuto X6 Pro :**
 > La batterie externe **iMuto X6 Pro 30 000 mAh** utilisée lors de la fabrication n'est plus commercialisée. Deux options s'offrent à vous pour monter le StarOne aujourd'hui :
 >
-> 1. **Fonctionnement sur secteur uniquement** : vous pouvez vous passer complètement de batterie et alimenter le bartop uniquement avec l'alimentation **Mean Well RS-25-5 (5 V / 5 A)** (l'interrupteur 3 positions et l'interrupteur batterie deviennent alors facultatifs, un simple interrupteur ON/OFF suffit).
-> 2. **Utiliser une autre power bank 30 000 mAh (sans déporter l'afficheur LCD)** : choisissez un modèle capable de fournir au moins **5 V / 3 A** (par exemple en 22,5 W ou plus) et n'installez pas le mini afficheur de pourcentage. Un **petit cache imprimé en 3D** sera ajouté aux fichiers STL sur MakerWorld pour masquer proprement l'emplacement prévu sur la coque supérieure.
+> 1. **Fonctionnement sur secteur uniquement** : vous pouvez vous passer complètement de batterie et alimenter le bartop uniquement avec l'alimentation **Mean Well RS-25-5 (`5 V` / 5 A)** (l'interrupteur 3 positions et l'interrupteur batterie deviennent alors facultatifs, un simple interrupteur ON/OFF suffit).
+> 2. **Utiliser une autre power bank 30 000 mAh (sans déporter l'afficheur LCD)** : choisissez un modèle capable de fournir au moins **`5 V` / 3 A** (par exemple en 22,5 W ou plus) et n'installez pas le mini afficheur de pourcentage. Un **petit cache imprimé en 3D** sera ajouté aux fichiers STL sur MakerWorld pour masquer proprement l'emplacement prévu sur la coque supérieure.
 
 Je me lance encore une fois dans la dangereuse étape du démontage de celle-ci pour en récupérer les batteries, la carte de gestion d'énergie et le mini LCD.
 
-> **⚠ Attention : le démontage d'une batterie externe (accus Li-ion) comporte des risques de court-circuit et d'incendie — manipulez les cellules avec une extrême prudence sans jamais percer ni court-circuiter les pôles. De même, ne reliez jamais l'alimentation Mean Well au secteur 220V durant le câblage.**
+> **⚠ Attention : le démontage d'une batterie externe (accus Li-ion) comporte des risques de court-circuit et d'incendie — manipulez les cellules avec une extrême prudence sans jamais percer ni court-circuiter les pôles. De même, ne reliez jamais l'alimentation Mean Well au secteur `220V` durant le câblage.**
 Je soude les différents fils sur la carte et sur le mini LCD puis je place ce dernier à sa place sur la coque supérieure.
 
 <p><strong>- #Test 03 - Vérification du bon fonctionnement du DIGIT. Je rebranche les batteries et le DIGIT, et je contrôle que l'écran avec le pourcentage de charge s'allume comme prévu. - #Test 03 - OK</strong></p>
@@ -258,9 +258,9 @@ Pour recharger ou pour jouer sur secteur, je préfère réaliser ma propre alime
 
 Je relie l'interrupteur 3 positions à 2 ports USB de la carte de gestion de l'énergie.
 
-**Interrupteur 3 positions ON-OFF-ON (DPDT 6 broches) :** il permet d'isoler complètement les deux sources d'alimentation (position centrale OFF) afin que le 5V de l'alimentation secteur Mean Well et le 5V de la batterie ne soient jamais reliés ensemble en parallèle.
+**Interrupteur 3 positions ON-OFF-ON (DPDT 6 broches) :** il permet d'isoler complètement les deux sources d'alimentation (position centrale OFF) afin que le `5V` de l'alimentation secteur Mean Well et le `5V` de la batterie ne soient jamais reliés ensemble en parallèle.
 
-Après ça je câble les boutons avec des connecteurs DUPONT qui iront se loger sur les ports GPIO du RaspberryPI3 suivant le schéma de cablage dispo sur le site Recalbox.
+Après ça je câble les boutons avec des connecteurs DUPONT qui iront se loger sur les ports `GPIO` du RaspberryPI3 suivant le schéma de cablage dispo sur le site Recalbox.
 Et pour avoir un câblage impeccable, je fixe les fils entre eux à l'aide de collier de serrage. La perfection réside dans les détails!
 
 ![StarOne – Câblage – photo 1](/images/starone/img57-4.JPG) ![StarOne – Câblage – photo 2](/images/starone/img58-3.JPG) ![StarOne – Câblage – photo 3](/images/starone/img59-3.JPG)

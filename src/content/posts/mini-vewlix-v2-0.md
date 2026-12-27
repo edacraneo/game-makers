@@ -149,7 +149,7 @@ C'est un peu la nouveauté, notre nouveau challenge d'intégrer ce mini LCD car 
 
 ---
 
-> **Version de Recalbox recommandée (100 % compatible avec le mini LCD I2C) :** ce montage et le script Python d'origine ont été développés et testés sur **Recalbox 6.1.1-DragonBlaze**. Cette version officielle reste téléchargeable depuis les [archives officielles de Recalbox](https://recalbox-releases.s3.nl-ams.scw.cloud/stable/index.html) (sélectionner l'image `rpi3` pour Raspberry Pi 3 / 3B+).
+> **Version de Recalbox recommandée (100 % compatible avec le mini LCD `I2C`) :** ce montage et le script Python d'origine ont été développés et testés sur **Recalbox 6.1.1-DragonBlaze**. Cette version officielle reste téléchargeable depuis les [archives officielles de Recalbox](https://recalbox-releases.s3.nl-ams.scw.cloud/stable/index.html) (sélectionner l'image `rpi3` pour Raspberry Pi 3 / 3B+).
 
 <h3 id="script-frakasss">Script Python de Frakasss</h3>
 
@@ -255,7 +255,7 @@ Je réalise les branchements sur les `GPIO` du Pi, puis relie les câbles d'alim
 
 Le ventilateur **40×40×7 mm** (`5V`) est branché au même endroit, sur l'entrée de commande du SSR (`5V` commuté).
 
-> **⚠ DANGER — 220 V : risque d'électrocution.** L'embase **IEC C14** et l'alimentation arcade sont reliées au secteur : travaillez **toujours hors tension, cordon secteur débranché**, pendant tout leur câblage. Isolez chaque cosse (gaine thermorétractable), vérifiez les connexions phase / neutre / terre et ne rebranchez la borne qu'une fois le câblage terminé et vérifié. Ne touchez jamais les bornes de l'alimentation lorsqu'elle est sous tension. En cas de doute, faites appel à une personne qualifiée.
+> **⚠ DANGER — `220 V` : risque d'électrocution.** L'embase **IEC C14** et l'alimentation arcade sont reliées au secteur : travaillez **toujours hors tension, cordon secteur débranché**, pendant tout leur câblage. Isolez chaque cosse (gaine thermorétractable), vérifiez les connexions phase / neutre / terre et ne rebranchez la borne qu'une fois le câblage terminé et vérifié. Ne touchez jamais les bornes de l'alimentation lorsqu'elle est sous tension. En cas de doute, faites appel à une personne qualifiée.
 
 Je prépare ensuite la prise **C14** qui sera connectée à l'alimentation.
 

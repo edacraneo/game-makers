@@ -280,7 +280,7 @@ Afin de faciliter la fabrication de notre mini OutRun, nous avons réalisé 5 PC
 
 - **D-Pad** : pour la navigation dans les menus, elle se trouve sur le tableau de bord
 - **PCB de Contrôle** : pour les boutons A-B-X-Y-START-SELECT, qui se trouve en façade de la borne et le levier de vitesse.
-- **OutRun Master Board (OMB)** : sur laquelle toutes les autres PCB sont raccordées, elle se branche directement sur les ports GPIO d'un Raspberry Pi modèle 2-3-4.
+- **OutRun Master Board (OMB)** : sur laquelle toutes les autres PCB sont raccordées, elle se branche directement sur les ports `GPIO` d'un Raspberry Pi modèle 2-3-4.
 - **D-Sub IN** : Qui se fixe à l'intérieur de la borne et permet de communiquer avec le pédalier avec un câble DB-9 (rs232).
 - **D-Sub OUT** : Qui se fixe à l'intérieur du pédalier et permet de communiquer avec la borne et les différents éléments (pédales, Leds, Breeze, etc).
 
@@ -290,9 +290,9 @@ Afin de faciliter la fabrication de notre mini OutRun, nous avons réalisé 5 PC
 
 **Principe de fonctionnement :**
 
-La simplicité même ! Il suffit de plug les nappes de câbles JST sur les différentes PCB jusqu'à la **Master Board** qui est elle-même pluggée sur les ports GPIO du Raspberry Pi.
+La simplicité même ! Il suffit de plug les nappes de câbles JST sur les différentes PCB jusqu'à la **Master Board** qui est elle-même pluggée sur les ports `GPIO` du Raspberry Pi.
 
-On active ensuite l'option GPIO=1 dans le Recalbox.conf et le tour est joué !
+On active ensuite l'option `GPIO`=1 dans le Recalbox.conf et le tour est joué !
 
 ![Mini OutRun – Conception de 5 PCB – photo 3](/images/_commun/IMG_20201023_174308.jpg) ![Mini OutRun – Conception de 5 PCB – photo 4](/images/_commun/IMG_20201023_174310.jpg)
 ![Mini OutRun – Conception de 5 PCB – photo 5](/images/_commun/IMG_20201023_174314.jpg) ![Mini OutRun – Conception de 5 PCB – photo 6](/images/_commun/IMG_20201023_174318.jpg)
@@ -303,11 +303,11 @@ On active ensuite l'option GPIO=1 dans le Recalbox.conf et le tour est joué !
 
 **OutRun Master Board  (OMB) :**
 
-C'est la PCB principale, la **Master Board** est alimentée par du 5V à travers le connecteur bleu et permet :
+C'est la PCB principale, la **Master Board** est alimentée par du `5V` à travers le connecteur bleu et permet :
 
-\- D'alimenter le Raspberry Pi en 5v à travers les GPIO. (s'assurer de la bonne tension de l'alimentation)
+\- D'alimenter le Raspberry Pi en `5v` à travers les `GPIO`. (s'assurer de la bonne tension de l'alimentation)
 
-\- De brancher et contrôler la vitesse d'un ventilateur 5v, vous pouvez réduire le bruit et contrôler le flux d'air.
+\- De brancher et contrôler la vitesse d'un ventilateur `5v`, vous pouvez réduire le bruit et contrôler le flux d'air.
 
 \- De brancher et d'alimenter directement les leds de la borne (Topper).
 
@@ -344,7 +344,7 @@ Le montage commence en fixant les différentes PCB à l'intérieur de la borne :
 
 \- Je visse ensuite la PCB **D-SUB IN** à l'arrière et enfin la PCB de l'amplificateur PAM 8610.
 
-\- J'en profite aussi pour visser mon ventilateur 12v dédié à la Breeze avec les deux orifices du haut prévus avec des vis de 2.5x30mm.
+\- J'en profite aussi pour visser mon ventilateur `12v` dédié à la Breeze avec les deux orifices du haut prévus avec des vis de 2.5x30mm.
 
 ***
 
@@ -355,9 +355,9 @@ Le montage commence en fixant les différentes PCB à l'intérieur de la borne :
 
 ***
 
-\- Je plug maintenant ma PCB **OutRun Master Board** (**OMB**) sur les GPIO de mon Raspberry PI.
+\- Je plug maintenant ma PCB **OutRun Master Board** (**OMB**) sur les `GPIO` de mon Raspberry PI.
 \- Je branche mon ventilateur sur le bornier de l'**OMB**.
-\- Je branche mon câble HDMI.
+\- Je branche mon câble `HDMI`.
 \- Je branche 1 câble Jack du PI à l'**OMB** puis un autre qui repart de la sortie de mon **OMB** jusqu'à la prise jack de l'amplificateur.
 
 ![Mini OutRun – Montage des PCB et divers éléments – photo 9](/images/mini-sega-outrun/IMG_20201222_153227.jpg) ![Mini OutRun – Montage des PCB et divers éléments – photo 10](/images/mini-sega-outrun/IMG_20201222_154449.jpg) ![Mini OutRun – Montage des PCB et divers éléments – photo 11](/images/mini-sega-outrun/IMG_20201222_153353.jpg)
@@ -367,11 +367,11 @@ Le montage commence en fixant les différentes PCB à l'intérieur de la borne :
 
 <h3 id="relais-breeze">Montage et réglage du relais pour la Breeze :</h3>
 
-La première étape consiste à brancher le relais sur une alimentation 5v afin de régler le timer ! Mais quel Timer ?
+La première étape consiste à brancher le relais sur une alimentation `5v` afin de régler le timer ! Mais quel Timer ?
 
 \- Afin de rendre le principe plus sympa nous avons utilisé un relais tempo, une sorte de retardateur qui permet de déclencher "la Breeze" qu'après une pression de 2 à 3 secondes sur la pédale.
 
-\- Pour réaliser cette étape, vous devez brancher le relais sur l'alimentation 5V et compter le temps que met le relais à se déclencher, un petit "CLAC" se fera entendre lors de son déclenchement.
+\- Pour réaliser cette étape, vous devez brancher le relais sur l'alimentation `5V` et compter le temps que met le relais à se déclencher, un petit "CLAC" se fera entendre lors de son déclenchement.
 
 \- Pour augmenter ou diminuer le délai, vous devez avant tout débrancher l'alimentation du secteur puis tourner plusieurs fois la petite vis qui se trouve à côté du relais à l'aide d'un tournevis adapté, un sens permet d'augmenter le délai, l'autre permet de le diminuer, à vous de trouver le bon sens !
 
@@ -385,7 +385,7 @@ La première étape consiste à brancher le relais sur une alimentation 5v afin 
 ![Mini OutRun – Montage et réglage du relais pour la Breeze – photo 4](/images/mini-sega-outrun/IMG_20201222_161004.jpg) ![Mini OutRun – Montage et réglage du relais pour la Breeze – photo 5](/images/mini-sega-outrun/IMG_20201222_161009.jpg)
 
 \- Brancher ensuite la phase du ventilateur (fil rouge) sur le deuxième slot du bornier du relais côté ventilateur breeze (connecteur 3 pins).
-\- Brancher un fil (rouge)  sur le premier slot du bornier (juste à côté de l'autre) qui sera relié au +12v de l'alimentation.
+\- Brancher un fil (rouge)  sur le premier slot du bornier (juste à côté de l'autre) qui sera relié au `+12v` de l'alimentation.
 \- Le fil noir du ventilateur sera directement relié au neutre de l'alimentation.
 \- Sur l'autre extrémité du relais tempo, là où se trouve le petit bornier (2 pins) bleu foncé, brancher un fil rouge qui sera relié au + de la pcb **D-SUB IN**.
 \- Brancher ensuite un fil noir qui sera relié au - de la pcb **D-SUB IN** comme dans les photos ci-dessus.
@@ -395,8 +395,8 @@ La première étape consiste à brancher le relais sur une alimentation 5v afin 
 <h3 id="alimentation">L'alimentation :</h3>
 
 >
->  **Attention au 220v !!**
->  L'alimentation ne doit en aucun cas être reliée au secteur durant ces opérations. Attention où vous mettez vos mains : du 220v circule dans l'alimentation, ne touchez surtout pas les borniers à vis.
+>  **Attention au `220v` !!**
+>  L'alimentation ne doit en aucun cas être reliée au secteur durant ces opérations. Attention où vous mettez vos mains : du `220v` circule dans l'alimentation, ne touchez surtout pas les borniers à vis.
 
 \- Mettre en place le module EMI (bloc électrique).
 \- Souder/fixer la phase, le neutre et la masse, puis mettre de la gaine thermo rétractable pour isoler et rendre sécuritaire cette partie.
@@ -419,22 +419,22 @@ La première étape consiste à brancher le relais sur une alimentation 5v afin 
 <h3 id="tests-alim">Tests et réglage de l'alimentation :</h3>
 
 >
->  **Attention au 220v !!**
+>  **Attention au `220v` !!**
 
-\- A l'aide d'un multimètre, contrôler la tension de la sortie 5V pour atteindre au maximum 5,20v.
+\- A l'aide d'un multimètre, contrôler la tension de la sortie `5V` pour atteindre au maximum `5,20v`.
 
 \- L'alimentation possède une petite vis permettant d'affiner le réglage. A l'aide d'un tournevis et d'un multimètre, vous pouvez changer la tension.
 
-\- Le 12V est prédéfinie, pas de réglage à faire mais ça ne vous empêche pas de contrôler la valeur de celle-ci.
+\- Le `12V` est prédéfinie, pas de réglage à faire mais ça ne vous empêche pas de contrôler la valeur de celle-ci.
 
 ***
 
 <h3 id="ampli">Amplificateur audio 12v PAM 8610 :</h3>
 
 >
->  **Attention au 220v !!**
+>  **Attention au `220v` !!**
 
-\- Brancher les câbles d'alimentation de l'amplificateur sur le 12v et le neutre de l'alimentation.
+\- Brancher les câbles d'alimentation de l'amplificateur sur le `12v` et le neutre de l'alimentation.
 
 ![Mini OutRun – Amplificateur audio 12v PAM 8610 – photo 1](/images/mini-sega-outrun/IMG_20201227_183340-3.jpg)
 
@@ -442,11 +442,11 @@ La première étape consiste à brancher le relais sur une alimentation 5v afin 
 
 <h3 id="neiman">Neiman :</h3>
 
-\- Le Neiman assure le démarrage du PI, des leds et divers composants 5V de la borne, il se clips tout simplement dans son logement.
+\- Le Neiman assure le démarrage du PI, des leds et divers composants `5V` de la borne, il se clips tout simplement dans son logement.
 
-\- Le +5v de l'alimentation arrive au Neiman, puis du Neiman jusqu'au connecteur bleu de la PCB **OMB**. Lorsque vous tournerez la clef, la pcb **OMB** sera alimentée en 5V.
+\- Le `+5v` de l'alimentation arrive au Neiman, puis du Neiman jusqu'au connecteur bleu de la PCB **OMB**. Lorsque vous tournerez la clef, la pcb **OMB** sera alimentée en `5V`.
 
-Le - (GND) de la pcb **OMB** va directement à la masse (- / COM) de l'alimentation.
+Le - (`GND`) de la pcb **OMB** va directement à la masse (- / COM) de l'alimentation.
 
 ![Mini OutRun – Neiman – photo 1](/images/mini-sega-outrun/IMG_20201221_210010.jpg) ![Mini OutRun – Neiman – photo 2](/images/mini-sega-outrun/IMG_20201221_210015.jpg) ![Mini OutRun – Neiman – photo 3](/images/mini-sega-outrun/IMG_20201221_210101.jpg)
 ![Mini OutRun – Neiman – photo 4](/images/mini-sega-outrun/IMG_20201221_210116.jpg) ![Mini OutRun – Neiman – photo 5](/images/mini-sega-outrun/IMG_20201221_210120-1.jpg)
@@ -470,9 +470,9 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 
 <h3 id="retro-eclairage">Rétro-éclairage des compteurs :</h3>
 
-\- Le rétro éclairage des compteurs est assuré par 2 leds 5v.
+\- Le rétro éclairage des compteurs est assuré par 2 leds `5v`.
 
-\- La tension préconisée est de 3.3v, il est donc nécessaire de mettre une résistance de 100 Ohms sur le montage.
+\- La tension préconisée est de `3.3v`, il est donc nécessaire de mettre une résistance de 100 Ohms sur le montage.
 
 \- Les leds se fixent sur le support à l'aide de 2 clips de maintien.
 
@@ -532,9 +532,9 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 
 \- Installer ensuite les 2 cartes de gestion du LCD sur les supports comme sur les photos ci-dessous.
 
-\- Brancher ensuite la carte au 12v directement sur l'alimentation.
+\- Brancher ensuite la carte au `12v` directement sur l'alimentation.
 
-\- Approcher l'ensemble et brancher le câble HDMI à la carte.
+\- Approcher l'ensemble et brancher le câble `HDMI` à la carte.
 
 ![Mini OutRun – Bezel – photo 1](/images/mini-sega-outrun/IMG_20201221_145542.jpg) ![Mini OutRun – Bezel – photo 2](/images/mini-sega-outrun/IMG_20201228_213008.jpg) ![Mini OutRun – Bezel – photo 3](/images/mini-sega-outrun/IMG_20201228_212142-1.jpg)
 
@@ -560,7 +560,7 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 
 \- Poser ensuite le Sticker sur la surface, il cachera la rainure et les 2 fils.
 
-\- Brancher le câble des LEDS avec un connecteur sur le câble 5v que l'on avait préparé, comme sur les photos ci-dessous.
+\- Brancher le câble des LEDS avec un connecteur sur le câble `5v` que l'on avait préparé, comme sur les photos ci-dessous.
 
 \- Poser l'ensemble dans les fixations prévues, vous devrez faire une sorte de "pivot" pour les insérer correctement, ils doivent s'insérer SANS FORCER. il faut légèrement tirer le bezel vers l'avant pour que les emboîtements trouvent bien leur place.
 
@@ -639,11 +639,11 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 
 \- Relier ensuite les différents fils à la PCB en respectant les fonctions qui sont inscrites dessus.
 
-> 2 possibilités pour la puissance des vibrations du moteur : le 3v ou le 5v.
-> Le 5 volts permet d'avoir des vibrations plus violentes que le 3v, au choix !
+> 2 possibilités pour la puissance des vibrations du moteur : le `3v` ou le `5v`.
+> Le 5 volts permet d'avoir des vibrations plus violentes que le `3v`, au choix !
 
-\- Si vous préférez utiliser le 5v, brancher le + du moteur sur le bornier noté "LED"
-\- Si vous préférez utiliser le 3v, brancher le + du moteur sur le bornier noté "B"
+\- Si vous préférez utiliser le `5v`, brancher le + du moteur sur le bornier noté "LED"
+\- Si vous préférez utiliser le `3v`, brancher le + du moteur sur le bornier noté "B"
 
 > Vous pouvez vérifier à l'aide d'un multimètre que chaque élément fonctionne correctement lorsque vous appuyez sur les pédales.
 

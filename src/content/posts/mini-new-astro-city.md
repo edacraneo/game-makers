@@ -264,13 +264,13 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 <h3 id="tests-alim">Tests et réglage de l'alimentation</h3>
 
 >
-> **ATTENTION au 220v !!**
+> **ATTENTION au `220v` !!**
 
-\- À l'aide d'un multimètre, contrôler la tension de la sortie 5V afin d'atteindre au maximum 5,15 V.
+\- À l'aide d'un multimètre, contrôler la tension de la sortie `5V` afin d'atteindre au maximum `5,15 V`.
 
 \- L'alimentation possède une petite vis permettant d'affiner le réglage. À l'aide d'un tournevis, vous pouvez changer la tension.
 
-\- Le 12V est prédéfini, pas de réglage à faire mais ça ne vous empêche pas de contrôler la valeur de celle-ci.
+\- Le `12V` est prédéfini, pas de réglage à faire mais ça ne vous empêche pas de contrôler la valeur de celle-ci.
 
 ![Mini New Astro City – Tests et réglage de l'alimentation – photo 1](/images/mini-new-astro-city/img48.JPG) ![Mini New Astro City – Tests et réglage de l'alimentation – photo 2](/images/mini-new-astro-city/img49.JPG)
 
@@ -278,13 +278,13 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 <h3 id="cablage-alim">Câblage de l'alimentation</h3>
 
 >
-> **ATTENTION au 220v !!**
+> **ATTENTION au `220v` !!**
 
-\- Vous pouvez brancher le ventilateur sur la partie 5v (attention à ne pas le relier au 12V réservé à la carte vidéo).
+\- Vous pouvez brancher le ventilateur sur la partie `5v` (attention à ne pas le relier au `12V` réservé à la carte vidéo).
 
-\- Il faudra un peu plus tard brancher le Raspberry pi sur le 5v ainsi que l'amplificateur.
+\- Il faudra un peu plus tard brancher le Raspberry pi sur le `5v` ainsi que l'amplificateur.
 
-\- Seule la carte qui contrôle le LCD 9,7" se branche sur le 12v.
+\- Seule la carte qui contrôle le LCD 9,7" se branche sur le `12v`.
 
 ![Mini New Astro City – Câblage de l'alimentation – photo 1](/images/mini-new-astro-city/img50.JPG)
 
@@ -320,15 +320,15 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- Pour aller plus vite et pour me passer de câbles spécifiques, je soude directement les fils sur le Raspberry Pi comme suit :
 
-\- 3 soudures à faire sur PP6 (ground), PP26 (right) ET PP25 (left), comme sur les photos.
+\- 3 soudures à faire sur `PP6` (ground), `PP26` (right) ET `PP25` (left), comme sur les photos.
 
 \- Souder ensuite les 3 fils sur notre ampli PAM8403 sur les emplacements prévus.
 
-\- Souder 2 fils : + et - pour alimenter l'ampli et les relier au 5v de l'alimentation.
+\- Souder 2 fils : + et - pour alimenter l'ampli et les relier au `5v` de l'alimentation.
 
 \- Souder ensuite 4 fils assez longs aux emplacements prévus sur l'ampli destinés aux HP puis souder les extrémités directement sur les HP, vous pouvez aussi utiliser des cosses.
 
-\- Souder 2 fils (+ et - de préférence rouge et noir) qui vont servir à alimenter le Raspberry PI sur les points PP2 et PP5, comme sur la photo.
+\- Souder 2 fils (+ et - de préférence rouge et noir) qui vont servir à alimenter le Raspberry PI sur les points `PP2` et `PP5`, comme sur la photo.
 
 \- Vous pouvez utiliser des câbles (jack, micro usb, etc.) si vous n'avez pas envie de souder sur le Raspberry Pi.
 
@@ -351,7 +351,7 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- Placer ensuite la carte sur son support.
 
-\- Brancher les fils ( + et -) sur l'alimentation dans les **borniers 12v**.
+\- Brancher les fils ( + et -) sur l'alimentation dans les **borniers `12v`**.
 
 ![Mini New Astro City – Carte vidéo – photo 1](/images/mini-new-astro-city/img62.JPG) ![Mini New Astro City – Carte vidéo – photo 2](/images/mini-new-astro-city/img62a.JPG)
 
@@ -376,9 +376,9 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- Insérer l'extrémité de l'extension carte SD dans le slot microSD du Pi.
 
-\- Brancher les 2 fils + et - (rouge et noir) qui vont alimenter le PI sur les **borniers 5v** de l'alimentation.
+\- Brancher les 2 fils + et - (rouge et noir) qui vont alimenter le PI sur les **borniers `5v`** de l'alimentation.
 
-\- Brancher le câble HDMI sur le Pi et la carte vidéo.
+\- Brancher le câble `HDMI` sur le Pi et la carte vidéo.
 
 ![Mini New Astro City – Raspberry Pi3 B+ – photo 1](/images/mini-new-astro-city/img68.JPG) ![Mini New Astro City – Raspberry Pi3 B+ – photo 2](/images/mini-new-astro-city/img69.JPG) ![Mini New Astro City – Raspberry Pi3 B+ – photo 3](/images/mini-new-astro-city/img70.JPG)
 ![Mini New Astro City – Raspberry Pi3 B+ – photo 4](/images/mini-new-astro-city/img71.JPG) ![Mini New Astro City – Raspberry Pi3 B+ – photo 5](/images/mini-new-astro-city/img72.JPG)
@@ -418,7 +418,7 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- Vous pouvez utiliser 2 nappes de câbles Dupont de 15 cm MAX chacune **soit 30-35CM max de longueur en tout**, il en faut une de type Male/Femelle et une de type Femelle/Femelle.
 
-\- Une fois le faisceau de câbles prêt, le relier aux GPIO du Raspberry Pi en suivant le schéma de câblage.
+\- Une fois le faisceau de câbles prêt, le relier aux `GPIO` du Raspberry Pi en suivant le schéma de câblage.
 
 \- Utiliser des colliers de serrage pour faire un montage propre.
 
@@ -482,7 +482,7 @@ Il existe 2 versions du bezel (fichiers .stl nommés « Bezel » et « Bezel no 
 
 \- Préparer la télécommande filaire qui est pluggée à la carte vidéo et la mettre à portée de main afin d'effectuer les réglages de l'écran facilement.
 
-> **\- ATTENTION où vous mettez vos mains, du 220v circule dans l'alimentation, faites attention à ne surtout pas toucher les borniers à vis.**
+> **\- ATTENTION où vous mettez vos mains, du `220v` circule dans l'alimentation, faites attention à ne surtout pas toucher les borniers à vis.**
 
 \- Mettre une carte SD avec Recalbox dans la rallonge SD qui se trouve derrière la borne.
 
@@ -492,7 +492,7 @@ Si toutes les étapes ont été respectées et que vous êtes sûr de vous, il e
 
 \- Le ventilateur et le Pi doivent fonctionner.
 
-\- L'écran va s'illuminer en bleu et afficher "VGA" à l'envers puis va s'éteindre au bout de quelques secondes, c'est tout à fait normal.
+\- L'écran va s'illuminer en bleu et afficher "`VGA`" à l'envers puis va s'éteindre au bout de quelques secondes, c'est tout à fait normal.
 
 \- Saisir la télécommande filaire de l'écran et appuyer sur le bouton microswitch afin de l'allumer de nouveau (voir le mode d'emploi de l'écran).
 

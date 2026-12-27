@@ -117,7 +117,7 @@ Devant, la carte de gestion d’énergie.
 <h3 id="support-middle">Support middle (en jaune)</h3>
 
 Le middle repose et maintient fermement les batteries qui se trouvent en dessous.
-Il accueille aussi l'alim 5V 5A sur secteur et sur la droite la carte de split HDMI qui distribue la vidéo sur l’écran principal et sur la sortie HDMI.
+Il accueille aussi l'alim `5V` 5A sur secteur et sur la droite la carte de split `HDMI` qui distribue la vidéo sur l’écran principal et sur la sortie `HDMI`.
 
 ![Bartop Minitel (v2) – Support middle (en jaune) – photo 1](/images/bartop-minitel-v2/img05-3.JPG) ![Bartop Minitel (v2) – Support middle (en jaune) – photo 2](/images/bartop-minitel-v2/img06-4.JPG) ![Bartop Minitel (v2) – Support middle (en jaune) – photo 3](/images/bartop-minitel-v2/img07-3.JPG)
 <h3 id="support-haut">Support haut (en vert)</h3>
@@ -127,13 +127,13 @@ Sur le support haut, je fixe le RPI3 ainsi que la carte de contrôle vidéo.
 ![Bartop Minitel (v2) – Support haut (en vert) – photo 1](/images/bartop-minitel-v2/img08-4.JPG) ![Bartop Minitel (v2) – Support haut (en vert) – photo 2](/images/bartop-minitel-v2/img09-4.JPG) ![Bartop Minitel (v2) – Support haut (en vert) – photo 3](/images/bartop-minitel-v2/img10-4.JPG)
 <h3 id="support-hp">Support des haut-parleurs</h3>
 
-Pour assurer l'extraction de l'air, je prévois de mettre un ventilateur 5V de 40×40×10 au centre. A gauche et à droite, il reste pile poil la place des Haut Parleurs qui se positionneront en face de la grille d'aération de la coque.
+Pour assurer l'extraction de l'air, je prévois de mettre un ventilateur `5V` de 40×40×10 au centre. A gauche et à droite, il reste pile poil la place des Haut Parleurs qui se positionneront en face de la grille d'aération de la coque.
 
 ![Bartop Minitel (v2) – Support des haut-parleurs – photo 1](/images/bartop-minitel-v2/img11-4.JPG) ![Bartop Minitel (v2) – Support des haut-parleurs – photo 2](/images/bartop-minitel-v2/img12-4.JPG) ![Bartop Minitel (v2) – Support des haut-parleurs – photo 3](/images/bartop-minitel-v2/img13-4.JPG)
 <h3 id="support-connectique">Support connectique</h3>
 
 Plutôt que de tout percer avec précision, reboucher, et poncer comme sur la version précédente, ben j'ai préféré créer une plaque arrière avec tous les trous de prêts ! Elle se fixe sur la partie arrière et est faite pour accueillir :
-\- Une prise HDMI
+\- Une prise `HDMI`
 \- Une prise électrique
 \- Une prise USB
 \- Une entrée Micro SD, super pratique : on peut changer de système sans rouvrir tout le minitel!
@@ -224,11 +224,11 @@ Dernière ligne droite: rassembler toutes les pièces! Ecran, structure, câblag
 ---
 <h3 id="schema">Schéma électrique simple des principaux éléments</h3>
 
-**Dans la version sans batteries :** L'interrupteur principal gère 2 lignes simultanément, lorsque vous appuyez sur le bouton, les 2 lignes sont alimentées en même temps. J'ai séparé les composants électroniques sur deux lignes séparées dans un ordre précis car au démarrage, le Raspberry et l’écran créent un pic de consommation de courant (Ampères) qui diminue quelques instants après mais provoque durant ce laps de temps une sous alimentation, ce qui n'est pas très bon pour notre alim 5V et les appareils eux-mêmes... Certains diront que ça n'a aucun intérêt de faire ça, moi j'ai remarqué la différence au multimètre et dans le comportement général.
+**Dans la version sans batteries :** L'interrupteur principal gère 2 lignes simultanément, lorsque vous appuyez sur le bouton, les 2 lignes sont alimentées en même temps. J'ai séparé les composants électroniques sur deux lignes séparées dans un ordre précis car au démarrage, le Raspberry et l’écran créent un pic de consommation de courant (Ampères) qui diminue quelques instants après mais provoque durant ce laps de temps une sous alimentation, ce qui n'est pas très bon pour notre alim `5V` et les appareils eux-mêmes... Certains diront que ça n'a aucun intérêt de faire ça, moi j'ai remarqué la différence au multimètre et dans le comportement général.
 
 **Dans la version avec batteries :** Un premier interrupteur gère la source, on sélectionne soit l'alimentation, soit la batterie. Le deuxième interrupteur permet le démarrage global des appareils. Dans mon schéma (ouais je sais il est moche !) on utilise une seule sortie USB 3,5A de la power bank, reliée au bouton de sélection via un câble USB mâle à fils dénudés — largement suffisant pour alimenter l'ensemble, et cela évite tout risque lié au branchement de deux sorties en parallèle. Je conseille aussi d'utiliser du fil de qualité ayant une section suffisante pour alimenter tout l'appareillage.
 
-> **⚠ Attention au 220V : ne reliez jamais l'embase C14 au secteur pendant le câblage de l'alimentation Mean Well RS-25-5.**
+> **⚠ Attention au `220V` : ne reliez jamais l'embase C14 au secteur pendant le câblage de l'alimentation Mean Well RS-25-5.**
 
 Je conseille aussi de mettre un **filtre** à la sortie de l'ampli afin de supprimer les grésillements ou de **la ferrite**.
 
@@ -239,10 +239,10 @@ Je conseille aussi de mettre un **filtre** à la sortie de l'ampli afin de suppr
 ---
 <h3 id="cablage-gpio">Le câblage GPIO sur le Raspberry PI 3</h3>
 
-Sur les GPIO du Raspberry PI 3
+Sur les `GPIO` du Raspberry PI 3
 
 Vous pouvez utiliser des connecteurs Dupont sur le Raspberry et des cosses côté boutons et joysticks.
-Il faut bien activer le mode GPIO dans le fichier `recalbox.conf` de Recalbox (`controllers.gpio.enabled=1`).
+Il faut bien activer le mode `GPIO` dans le fichier `recalbox.conf` de Recalbox (`controllers.gpio.enabled=1`).
 
 ![Bartop Minitel (v2) – Le câblage GPIO sur le Raspberry PI 3 – photo 1](/images/bartop-minitel-v2/img51-2.JPG)
 

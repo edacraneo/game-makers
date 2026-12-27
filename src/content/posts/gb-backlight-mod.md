@@ -137,14 +137,14 @@ Et là on est ok pour le _GameBoy Backlight_!
 ![GB Backlight MOD – Installation du GameBoy Backlight – photo 3](/images/gb-backlight-mod/img24-7.JPG) ![GB Backlight MOD – Installation du GameBoy Backlight – photo 4](/images/gb-backlight-mod/img25-7.JPG)
 <h3 id="installation-bivert">Installation du Game Boy DMG Bivert/Hex</h3>
 
-Je prends maintenant l'autre partie de ma GameBoy, et m'apprête à réaliser la seconde manipulation délicate du mod: dessouder et relever légèrement la **broche 6** et la **broche 7** du connecteur!
+Je prends maintenant l'autre partie de ma GameBoy, et m'apprête à réaliser la seconde manipulation délicate du mod: dessouder et relever légèrement la **`broche 6`** et la **`broche 7`** du connecteur!
 Lunettes sur le nez, fer à souder prêt, je chauffe doucement la broche (numéro 6) et à l'aide de mon scalpel je la relève légèrement jusqu'à ce qu'elle ne touche plus la PCB.
 
 Je recommence l'opération avec l'autre broche (la numéro 7).
 Muni de mon fer à souder, je dépose ensuite un peu d'étain sur trois pistes (entourées en rouge sur la photo) du _GameBoy DMG Bivert/Hex_.
 
 Je place correctement mon _Game Boy DMG Bivert/Hex_ sur la PCB de la GameBoy pour que les broches relevées du connecteur soient positionnées en face des pistes du _Game Boy DMG Bivert/Hex_. Je dépose de l'étain dans les trois trous, puis je soude les deux broches en veillant à ce qu'il n'y ait pas de contact entre elles.
-Et pour finir, je soude le fil rouge fourni en faisant attention à ne pas déposer d’étain sur les broches qui se trouvent sous le GND.
+Et pour finir, je soude le fil rouge fourni en faisant attention à ne pas déposer d’étain sur les broches qui se trouvent sous le `GND`.
 
 ![GB Backlight MOD – Installation du Game Boy DMG Bivert/Hex – photo 1](/images/gb-backlight-mod/img26_1.PNG) ![GB Backlight MOD – Installation du Game Boy DMG Bivert/Hex – photo 2](/images/gb-backlight-mod/img27.PNG) ![GB Backlight MOD – Installation du Game Boy DMG Bivert/Hex – photo 3](/images/gb-backlight-mod/img28.PNG)
 ![GB Backlight MOD – Installation du Game Boy DMG Bivert/Hex – photo 4](/images/gb-backlight-mod/img29.PNG) ![GB Backlight MOD – Installation du Game Boy DMG Bivert/Hex – photo 5](/images/gb-backlight-mod/img30-6.JPG) ![GB Backlight MOD – Installation du Game Boy DMG Bivert/Hex – photo 6](/images/gb-backlight-mod/img31-6.JPG)

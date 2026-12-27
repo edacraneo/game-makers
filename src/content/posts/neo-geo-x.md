@@ -95,8 +95,8 @@ Le câble se branche sur un des ports USB du Raspberry, ce qui nous force à pos
 ---
 
 **L'alimentation**
-Il faut une alimentation de 5v 3a pour faire fonctionner le PI 3 correctement, il est donc nécessaire de choisir un modèle de qualité et de remplacer le connecteur micro USB par un connecteur DC 4mm X 1.7mm pour se servir de la prise d'origine.
-Ce n'est pas tout ! Le fil utilisé pour le câblage interne du boitier et la mauvaise qualité du câble fourni font qu'à l'arrivée, nous n'avons pas 5V mais 4,80 aux bornes du Raspberry, le petit éclair de 'sous-alimentation' apparaît à l'écran...
+Il faut une alimentation de `5v` 3a pour faire fonctionner le PI 3 correctement, il est donc nécessaire de choisir un modèle de qualité et de remplacer le connecteur micro USB par un connecteur DC 4mm X 1.7mm pour se servir de la prise d'origine.
+Ce n'est pas tout ! Le fil utilisé pour le câblage interne du boitier et la mauvaise qualité du câble fourni font qu'à l'arrivée, nous n'avons pas `5V` mais 4,80 aux bornes du Raspberry, le petit éclair de 'sous-alimentation' apparaît à l'écran...
 
 ---
 
@@ -163,7 +163,7 @@ Je dois maintenant régler le flux d'air du ventilo, pour ça, je branche une al
 ---
 <h3 id="cable-alim">Câble d'alimentation</h3>
 
-J'ai précisé un peu plus haut que la tension aux bornes du Raspberry n'était pas de 5v mais de 4,80v, certainement à cause des pertes dues à la qualité et au nombre de brins des 2 câbles. Il est donc nécessaire d'adopter une autre méthode.
+J'ai précisé un peu plus haut que la tension aux bornes du Raspberry n'était pas de `5v` mais de `4,80v`, certainement à cause des pertes dues à la qualité et au nombre de brins des 2 câbles. Il est donc nécessaire d'adopter une autre méthode.
 Le connecteur jack d'origine destiné à la sortie vidéo ne me servira à rien, je décide donc de le supprimer pour laisser la place au câble d'alimentation destiné à alimenter le Raspberry.
 
 Je soude et tire une seconde ligne qui part du + et du - de la carte USB du boîtier (comme pour le ventilateur), sauf que j'utilise du câble de qualité de 20 AWG avec, à son extrémité, un connecteur micro USB, il servira uniquement à alimenter le Raspberry.
@@ -195,7 +195,7 @@ Je plug le câble micro USB destiné à l'alimentation sur le Raspberry et je fi
 J'emboîte les coques inférieures et supérieures ensemble en faisant attention de ne pas pincer les différents câbles et je remets les vis.
 
 Je plug le câble micro USB 'femelle' (celui qui est soudé au Raspberry) dans celui de la console 'mâle'.
-Je plug ensuite le câble HDMI ↔ mini HDMI entre le Pi et la console.
+Je plug ensuite le câble `HDMI` ↔ mini `HDMI` entre le Pi et la console.
 
 Je pose et fixe mon ventilateur sur le support avec 4 vis courtes et je rentre, en poussant avec une pince, le surplus de fil dans le trou.
 Je rajoute des patins plus épais sous la console pour la surélever un peu afin que l'air passe plus facilement.
@@ -219,7 +219,7 @@ Mon alim est prête elle aussi, c'est le moment de réaliser quelques tests !
 <h3 id="bonus-power">Bonus Power ON/OFF</h3>
 
 Après une longue nuit courte de sommeil, une idée me vint à l'esprit : Exploiter le bouton MENU pour allumer ou éteindre la console.
-Un peu de réflexion ... et je conçois un support qui s'emboîte dans le support de fixation du Raspberry, (patte en bas à droite). Il contient un microswitch positionné juste en dessous l'axe contrôlé par le bouton menu, sur lequel j'ai soudé 2 fils reliés aux GPIO 3 et Ground du Pi.
+Un peu de réflexion ... et je conçois un support qui s'emboîte dans le support de fixation du Raspberry, (patte en bas à droite). Il contient un microswitch positionné juste en dessous l'axe contrôlé par le bouton menu, sur lequel j'ai soudé 2 fils reliés aux `GPIO` 3 et Ground du Pi.
 
 Je vais maintenant dans le `recalbox.conf` de ma Recalbox afin d'activer le script permettant le power OFF et ON : `system.power.switch=PIN356ONOFFRESET`.
 Lorsque l'on presse ce bouton, la console s'allume ou s'éteint, c'est plutôt pratique !
@@ -237,7 +237,7 @@ Lorsque l'on presse ce bouton, la console s'allume ou s'éteint, c'est plutôt p
 <h3 id="resultat">Le résultat</h3>
 
 Je branche mon alimentation, j'appuie sur 'ON', le ventilateur tourne, le Raspberry fonctionne, je vois le logo Recalbox apparaître sur ma TV. J'arrive à naviguer dans les menus, donc mon câble USB ↔ micro USB fait maison fonctionne !
-La température interne est de 46°c, l'éclair de sous-alimentation a disparu, le pi est donc parfaitement alimenté ! (contrôlé à 5,10v). Je plug ensuite mon câble RJ45, parfait j'ai bien le net !
+La température interne est de 46°c, l'éclair de sous-alimentation a disparu, le pi est donc parfaitement alimenté ! (contrôlé à `5,10v`). Je plug ensuite mon câble RJ45, parfait j'ai bien le net !
 
 ![Neo Geo X – Le résultat – photo 1](/images/neo-geo-x/img68-3.JPG) ![Neo Geo X – Le résultat – photo 2](/images/neo-geo-x/img69-3.JPG) ![Neo Geo X – Le résultat – photo 3](/images/neo-geo-x/img70-3.JPG)
 ![Neo Geo X – Le résultat – photo 4](/images/neo-geo-x/img71-3.JPG) ![Neo Geo X – Le résultat – photo 5](/images/neo-geo-x/img72-3.JPG) ![Neo Geo X – Le résultat – photo 6](/images/neo-geo-x/img73-3.JPG)
