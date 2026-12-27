@@ -74,7 +74,7 @@ Il permet le rétroéclairage de l’écran avec la couleur de notre choix (blan
 Game Boy DMG Bivert/Hex
 Il augmente le contraste en introduisant (inversant) l'orientation des pixels de l’écran. Une fois installé, les pixels auront une apparence bleue et une saturation accrue.
 
-La couleur, c’est juste la couleur de la PCB…
+La couleur, c’est juste la couleur de la **PCB**…
 
 Game Boy DMG Glass Screen
 Vu les rayures de ma vitre actuelle, ça sera pas du luxe de la remplacer!
@@ -101,7 +101,7 @@ J’ai reçu mon kit 2 semaines plus tard. L'emballage était parfait, rien à r
 
 Je retire les piles et le jeu, puis j'ouvre la Game Boy en repérant bien où vont les vis.
 Je retire ensuite la nappe de l’écran... Délicatement...
-Après ça, je retire toutes les vis et je sors la PCB.
+Après ça, je retire toutes les vis et je sors la **PCB**.
 Il y a un carré où la poussière s’est accumulée: je le décolle, il ne sera plus utile. Je retire aussi tous les silicones que je remplacerai plus tard.
 
 ![GB Backlight MOD – Ouverture de la Game Boy – photo 1](/images/gb-backlight-mod/img16-7.JPG) ![GB Backlight MOD – Ouverture de la Game Boy – photo 2](/images/gb-backlight-mod/img17-7.JPG)
@@ -130,7 +130,7 @@ J'enlève le film protecteur, et place le Backlight derrière l'écran. Ça rent
 Je soude ensuite les fils sur le condensateur et fais passer le surplus de l’autre côté par le trou où est logé le condensateur (ou en coupant le surplus de fils).
 Pour placer le film polarisé, je retire les films protecteurs, et je le place entre le Backlight (carré blanc) et l’écran à cristaux liquides. Le contraste est plus clair ou plus foncé en fonction de l'orientation du film.
 
-Je remets les vis sur la nappe de l'écran et place les _GameBoy DMG Silicone Button Pads_ sur les pads et les boutons. Je réinstalle la PCB et le Haut-parleur dans la coque et visse le tout (pas trop fort pour ne pas faire de marques de l'autre côté de la coque).
+Je remets les vis sur la nappe de l'écran et place les _GameBoy DMG Silicone Button Pads_ sur les pads et les boutons. Je réinstalle la **PCB** et le Haut-parleur dans la coque et visse le tout (pas trop fort pour ne pas faire de marques de l'autre côté de la coque).
 Et là on est ok pour le _GameBoy Backlight_!
 
 ![GB Backlight MOD – Installation du GameBoy Backlight – photo 1](/images/gb-backlight-mod/img22-7.JPG) ![GB Backlight MOD – Installation du GameBoy Backlight – photo 2](/images/gb-backlight-mod/img23-6.JPG)
@@ -138,12 +138,12 @@ Et là on est ok pour le _GameBoy Backlight_!
 <h3 id="installation-bivert">Installation du Game Boy DMG Bivert/Hex</h3>
 
 Je prends maintenant l'autre partie de ma GameBoy, et m'apprête à réaliser la seconde manipulation délicate du mod: dessouder et relever légèrement la **`broche 6`** et la **`broche 7`** du connecteur!
-Lunettes sur le nez, fer à souder prêt, je chauffe doucement la broche (numéro 6) et à l'aide de mon scalpel je la relève légèrement jusqu'à ce qu'elle ne touche plus la PCB.
+Lunettes sur le nez, fer à souder prêt, je chauffe doucement la broche (numéro 6) et à l'aide de mon scalpel je la relève légèrement jusqu'à ce qu'elle ne touche plus la **PCB**.
 
 Je recommence l'opération avec l'autre broche (la numéro 7).
 Muni de mon fer à souder, je dépose ensuite un peu d'étain sur trois pistes (entourées en rouge sur la photo) du _GameBoy DMG Bivert/Hex_.
 
-Je place correctement mon _Game Boy DMG Bivert/Hex_ sur la PCB de la GameBoy pour que les broches relevées du connecteur soient positionnées en face des pistes du _Game Boy DMG Bivert/Hex_. Je dépose de l'étain dans les trois trous, puis je soude les deux broches en veillant à ce qu'il n'y ait pas de contact entre elles.
+Je place correctement mon _Game Boy DMG Bivert/Hex_ sur la **PCB** de la GameBoy pour que les broches relevées du connecteur soient positionnées en face des pistes du _Game Boy DMG Bivert/Hex_. Je dépose de l'étain dans les trois trous, puis je soude les deux broches en veillant à ce qu'il n'y ait pas de contact entre elles.
 Et pour finir, je soude le fil rouge fourni en faisant attention à ne pas déposer d’étain sur les broches qui se trouvent sous le `GND`.
 
 ![GB Backlight MOD – Installation du Game Boy DMG Bivert/Hex – photo 1](/images/gb-backlight-mod/img26_1.PNG) ![GB Backlight MOD – Installation du Game Boy DMG Bivert/Hex – photo 2](/images/gb-backlight-mod/img27.PNG) ![GB Backlight MOD – Installation du Game Boy DMG Bivert/Hex – photo 3](/images/gb-backlight-mod/img28.PNG)

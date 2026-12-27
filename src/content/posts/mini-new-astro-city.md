@@ -114,7 +114,7 @@ Nous tenons à remercier [**Art'Cab**](/partenaires#artcab) pour nous avoir four
 
 <h3 id="design">Le Design :</h3>
 
-Nous gardons les traits spécifiques de notre Candy préférée en y ajoutant un peu de modernité : un mini TFT marquee qui affichera vidéos et photos des jeux et systèmes. Big merci à **Ian57** qui a développé cette partie du projet et donc cette fonctionnalité géniale, incluse depuis Recalbox 7.0 (version 7.0 minimum nécessaire) !
+Nous gardons les traits spécifiques de notre Candy préférée en y ajoutant un peu de modernité : un mini TFT marquee qui affichera vidéos et photos des jeux et systèmes. Big merci à **Ian57** qui a développé cette partie du projet et donc cette fonctionnalité géniale, incluse depuis **Recalbox 7.0** (version 7.0 minimum nécessaire) !
 
 Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'original.
 
@@ -128,7 +128,7 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- Au total il faut compter plus d'une semaine pour imprimer la totalité des pièces !
 
-\- **Version V2 :** j'ai réalisé une seconde version du châssis dans laquelle l'embase secteur C14 et l'interrupteur KCD11 sont remplacés par un **bloc filtre EMI secteur** (embase C14 + interrupteur + fusible intégrés), afin de garantir une meilleure conformité électrique et éviter les parasites.
+\- **Version V2 :** j'ai réalisé une seconde version du châssis dans laquelle l'embase secteur C14 et l'interrupteur **KCD11** sont remplacés par un **bloc filtre EMI secteur** (embase C14 + interrupteur + fusible intégrés), afin de garantir une meilleure conformité électrique et éviter les parasites.
 
 \- Il existe aussi une version du châssis avec le **panel directement intégré**, imprimé en une seule pièce.
 
@@ -221,7 +221,7 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 > **⚠️ ATTENTION : L'alimentation ne doit en aucun cas être reliée au secteur durant cette opération !**
 
-\- **Installation mécanique :** Insérer le bloc filtre EMI (type BSS2C-10A) dans son emplacement à l'arrière du châssis et le fixer à l'aide de deux vis M3 et de leurs écrous.
+\- **Installation mécanique :** Insérer le **bloc filtre EMI** (type **BSS2C-10A**) dans son emplacement à l'arrière du châssis et le fixer à l'aide de deux vis M3 et de leurs écrous.
 
 \- **Repérage des broches :** Sur l'arrière du bloc filtre, repérer les trois cosses de sortie (généralement indiquées **L** pour la phase, **N** pour le neutre, et **E** ou le symbole terre **⏚** pour la terre). *Note : L'interrupteur et le fusible étant déjà intégrés en interne, il n'y a pas de pontage complexe à réaliser.*
 
@@ -280,9 +280,9 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 >
 > **ATTENTION au `220v` !!**
 
-\- Vous pouvez brancher le ventilateur sur la partie `5v` (attention à ne pas le relier au `12V` réservé à la carte vidéo).
+\- Vous pouvez brancher le ventilateur sur la partie `5v` (attention à ne pas le relier au `12V` réservé à la **carte vidéo**).
 
-\- Il faudra un peu plus tard brancher le Raspberry pi sur le `5v` ainsi que l'amplificateur.
+\- Il faudra un peu plus tard brancher le **Raspberry Pi** sur le `5v` ainsi que l'amplificateur.
 
 \- Seule la carte qui contrôle le LCD 9,7" se branche sur le `12v`.
 
@@ -299,9 +299,9 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- Prendre le sticker et découper le trou pour le joystick, collez-le ensuite de façon bien centrée et parfaitement alignée sur les contours, il cachera les 4 vis du joystick.
 
-\- Faire la découpe des trous puis insérer les boutons Sanwa verts.
+\- Faire la découpe des trous puis insérer les boutons **Sanwa** verts.
 
-\- Réaliser le câblage en soudant les fils avec des connecteurs Dupont femelles à l'extrémité qui permettront un montage rapide sur les pins du Raspberry PI.
+\- Réaliser le câblage en soudant les fils avec des connecteurs Dupont femelles à l'extrémité qui permettront un montage rapide sur les pins du **Raspberry Pi**.
 
 \- Une fois le câblage réalisé et testé, utiliser des colliers de serrage pour faire une nappe de fils uniforme, un beau faisceau bien propre quoi !
 
@@ -318,25 +318,25 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 ---
 <h3 id="ampli">Amplificateur</h3>
 
-\- Pour aller plus vite et pour me passer de câbles spécifiques, je soude directement les fils sur le Raspberry Pi comme suit :
+\- Pour aller plus vite et pour me passer de câbles spécifiques, je soude directement les fils sur le **Raspberry Pi** comme suit :
 
 \- 3 soudures à faire sur `PP6` (ground), `PP26` (right) ET `PP25` (left), comme sur les photos.
 
-\- Souder ensuite les 3 fils sur notre ampli PAM8403 sur les emplacements prévus.
+\- Souder ensuite les 3 fils sur notre ampli **PAM8403** sur les emplacements prévus.
 
 \- Souder 2 fils : + et - pour alimenter l'ampli et les relier au `5v` de l'alimentation.
 
 \- Souder ensuite 4 fils assez longs aux emplacements prévus sur l'ampli destinés aux HP puis souder les extrémités directement sur les HP, vous pouvez aussi utiliser des cosses.
 
-\- Souder 2 fils (+ et - de préférence rouge et noir) qui vont servir à alimenter le Raspberry PI sur les points `PP2` et `PP5`, comme sur la photo.
+\- Souder 2 fils (+ et - de préférence rouge et noir) qui vont servir à alimenter le **Raspberry Pi** sur les points `PP2` et `PP5`, comme sur la photo.
 
-\- Vous pouvez utiliser des câbles (jack, micro usb, etc.) si vous n'avez pas envie de souder sur le Raspberry Pi.
+\- Vous pouvez utiliser des câbles (jack, micro usb, etc.) si vous n'avez pas envie de souder sur le **Raspberry Pi**.
 
 \- Quelques fois, au niveau du potentiomètre de l'ampli, il y a une petite extension métallique qui peut empêcher que celui-ci repose parfaitement à plat sur la surface d'appui, il faut donc la couper ou la limer.
 
 \- Mettre en place l'ampli dans le trou prévu sur la borne, mettre l'écrou et serrer à l'aide d'une pince.
 
-\- Placer ensuite le Raspberry Pi sur son emplacement puis vissez-le à l'aide de 4 vis M2×6mm.
+\- Placer ensuite le **Raspberry Pi** sur son emplacement puis vissez-le à l'aide de 4 vis M**2×6mm**.
 
 ![Mini New Astro City – Amplificateur – photo 1](/images/mini-new-astro-city/img58.JPG) ![Mini New Astro City – Amplificateur – photo 2](/images/mini-new-astro-city/img59.JPG) ![Mini New Astro City – Amplificateur – photo 3](/images/mini-new-astro-city/img60.JPG)
 ![Mini New Astro City – Amplificateur – photo 4](/images/mini-new-astro-city/img61.JPG) ![Mini New Astro City – Amplificateur – photo 5](/images/mini-new-astro-city/img61a.JPG)
@@ -345,9 +345,9 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 ---
 <h3 id="carte-video">Carte vidéo</h3>
 
-*NB : l'appellation « carte vidéo » désigne la carte contrôleur fournie avec la dalle LCD.*
+*NB : l'appellation « **carte vidéo** » désigne la **carte contrôleur** fournie avec la dalle LCD.*
 
-\- Souder directement 2 fils sur la carte vidéo pour l'alimenter comme sur la photo ou utiliser un connecteur DC.
+\- Souder directement 2 fils sur la **carte vidéo** pour l'alimenter comme sur la photo ou utiliser un connecteur DC.
 
 \- Placer ensuite la carte sur son support.
 
@@ -378,7 +378,7 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- Brancher les 2 fils + et - (rouge et noir) qui vont alimenter le PI sur les **borniers `5v`** de l'alimentation.
 
-\- Brancher le câble `HDMI` sur le Pi et la carte vidéo.
+\- Brancher le câble `HDMI` sur le Pi et la **carte vidéo**.
 
 ![Mini New Astro City – Raspberry Pi3 B+ – photo 1](/images/mini-new-astro-city/img68.JPG) ![Mini New Astro City – Raspberry Pi3 B+ – photo 2](/images/mini-new-astro-city/img69.JPG) ![Mini New Astro City – Raspberry Pi3 B+ – photo 3](/images/mini-new-astro-city/img70.JPG)
 ![Mini New Astro City – Raspberry Pi3 B+ – photo 4](/images/mini-new-astro-city/img71.JPG) ![Mini New Astro City – Raspberry Pi3 B+ – photo 5](/images/mini-new-astro-city/img72.JPG)
@@ -387,7 +387,7 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 ---
 <h3 id="cablage-gpio">Câblage du panel sur les GPIO</h3>
 
-\- Bien suivre ce schéma (photo) pour réaliser le câblage du panel sur votre Raspberry Pi.
+\- Bien suivre ce schéma (photo) pour réaliser le câblage du panel sur votre **Raspberry Pi**.
 
 ![Mini New Astro City – Câblage du panel sur les GPIO – photo 1](/images/mini-new-astro-city/img74a.JPG) ![Mini New Astro City – Câblage du panel sur les GPIO – photo 2](/images/mini-new-astro-city/img74b.JPG)
 
@@ -418,7 +418,7 @@ Il s'est aussi chargé des stickers en s'assurant qu'ils soient fidèles à l'or
 
 \- Vous pouvez utiliser 2 nappes de câbles Dupont de 15 cm MAX chacune **soit 30-35CM max de longueur en tout**, il en faut une de type Male/Femelle et une de type Femelle/Femelle.
 
-\- Une fois le faisceau de câbles prêt, le relier aux `GPIO` du Raspberry Pi en suivant le schéma de câblage.
+\- Une fois le faisceau de câbles prêt, le relier aux `GPIO` du **Raspberry Pi** en suivant le schéma de câblage.
 
 \- Utiliser des colliers de serrage pour faire un montage propre.
 
@@ -467,7 +467,7 @@ Il existe 2 versions du bezel (fichiers .stl nommés « Bezel » et « Bezel no 
 
 \- Insérer l'écran LCD 9.7" dans le bezel.
 
-\- Insérer les vis M2x6mm dans les plots de serrage, il faut ensuite les visser à travers les trous des pattes de fixation métalliques de l'écran dans le bezel.
+\- Insérer les vis M**2x6mm** dans les plots de serrage, il faut ensuite les visser à travers les trous des pattes de fixation métalliques de l'écran dans le bezel.
 
 \- Il faut impérativement utiliser les plots de serrage au risque de traverser le Bezel.
 
@@ -478,15 +478,15 @@ Il existe 2 versions du bezel (fichiers .stl nommés « Bezel » et « Bezel no 
 
 \- Il est temps de réaliser un test fonctionnel ! Le but est de vérifier que le Pi, le ventilateur, l'ampli et l'écran 9.7" fonctionnent, le joystick et les boutons risquent de ne pas encore fonctionner correctement, c'est normal !
 
-\- Vérifier les branchements et les étapes précédentes, puis brancher l'écran LCD 9.7" à l'aide du câble fourni à la carte vidéo.
+\- Vérifier les branchements et les étapes précédentes, puis brancher l'écran LCD 9.7" à l'aide du câble fourni à la **carte vidéo**.
 
-\- Préparer la télécommande filaire qui est pluggée à la carte vidéo et la mettre à portée de main afin d'effectuer les réglages de l'écran facilement.
+\- Préparer la télécommande filaire qui est pluggée à la **carte vidéo** et la mettre à portée de main afin d'effectuer les réglages de l'écran facilement.
 
 > **\- ATTENTION où vous mettez vos mains, du `220v` circule dans l'alimentation, faites attention à ne surtout pas toucher les borniers à vis.**
 
 \- Mettre une carte SD avec Recalbox dans la rallonge SD qui se trouve derrière la borne.
 
-\- Brancher une manette (PS3 ou XBOX filaire) sur le Raspberry Pi.
+\- Brancher une manette (PS3 ou XBOX filaire) sur le **Raspberry Pi**.
 
 Si toutes les étapes ont été respectées et que vous êtes sûr de vous, il est temps de brancher la borne et d'allumer l'interrupteur général !
 
@@ -508,7 +508,7 @@ Si toutes les étapes ont été respectées et que vous êtes sûr de vous, il e
 
 \- Dans le cas contraire, revérifier toutes les étapes précédentes.
 
-\- Débrancher la télécommande filaire de la carte vidéo et gardez-la précieusement chez vous, vous pouvez aussi la laisser dedans en vous assurant qu'elle ne touche rien et ne bouge pas.
+\- Débrancher la télécommande filaire de la **carte vidéo** et gardez-la précieusement chez vous, vous pouvez aussi la laisser dedans en vous assurant qu'elle ne touche rien et ne bouge pas.
 
 \- Quittez Recalbox depuis le menu avant de couper l'interrupteur général.
 
@@ -521,7 +521,7 @@ Si toutes les étapes ont été respectées et que vous êtes sûr de vous, il e
 
 \- Avant de mettre en place le support HP, il faut tenir le faisceau de câbles destiné à être branché sur le mini TFT en fixant autour de celui-ci un collier de serrage avec un fil par exemple qui vous permettra de guider et tirer l'ensemble à travers l'orifice du support HP, comme sur la photo.
 
-\- Placer et visser les 4 vis M2X6mm dans le support HP pour solidifier l'ensemble.
+\- Placer et visser les 4 vis M**2X6mm** dans le support HP pour solidifier l'ensemble.
 
 \- Attention à ce que le faisceau de câble reste bien en place et ne retombe pas à l'intérieur de la borne.
 

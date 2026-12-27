@@ -157,7 +157,7 @@ Une fois la batterie dans son emplacement, je referme le couvercle et commence �
 
 D'abord je positionne le Raspberry Pi3 avec ses ports accessibles du haut de la console.
 Ensuite vient le ventilateur qui va extraire l'air chaud et créer un flux d'air sur le Rasp (qui chauffe hard!)
-Suivent le PAM 8403 et la carte TfT (qui chauffe aussi, mais raisonnablement).
+Suivent le **PAM 8403** et la **carte TfT** (qui chauffe aussi, mais raisonnablement).
 Au moment où j'installe la carte de la power bank, quelques pattes cassent. Je re-soude tout ça à même la carte, à la loupe!
 Je vire les plastiques sur les câbles USB, `HDMI`, micro USB pour gagner de la place.
 Je mets en place la prise jack casque et l'entrée DC pour le rechargement des batteries.
@@ -175,7 +175,7 @@ Je mets en place la prise jack casque et l'entrée DC pour le rechargement des b
 Coté supérieur de la console je positionne les hauts-parleurs.
 
 Pour les contrôles, je démonte deux manettes Super Nes et récupère la carte que je découpe en 3 parties : le D-Pad, les boutons Start et Select, et les quatre boutons.
-Je perce puis soude les fils sur les pistes... Une bonne galère, lors de la mise en place, car les soudures pètent les unes après les autres! Une fois toutes les soudures réparées, je fixe enfin chaque carte à l'emplacement prévu. (Les PCB découpés servent uniquement de supports pour les gommes conductrices : les fils soudés sur les pistes — avec une masse commune — sont reliés directement aux entrées `GPIO` du Raspberry Pi, en activant `controllers.gpio.enabled=1` dans `recalbox.conf`.)
+Je perce puis soude les fils sur les pistes... Une bonne galère, lors de la mise en place, car les soudures pètent les unes après les autres! Une fois toutes les soudures réparées, je fixe enfin chaque carte à l'emplacement prévu. (Les **PCB** découpés servent uniquement de supports pour les gommes conductrices : les fils soudés sur les pistes — avec une masse commune — sont reliés directement aux entrées `GPIO` du **Raspberry Pi**, en activant `controllers.gpio.enabled=1` dans `recalbox.conf`.)
 Je mets en place l'écran LCD pour l'affichage batterie, et enfin l'écran LCD 8" !
 
 ![La Big8 – Contrôles, haut-parleurs et écran – photo 1](/images/la-big8/mini35.JPG) ![La Big8 – Contrôles, haut-parleurs et écran – photo 2](/images/la-big8/mini36.JPG) ![La Big8 – Contrôles, haut-parleurs et écran – photo 3](/images/la-big8/mini37.JPG)

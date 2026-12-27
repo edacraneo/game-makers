@@ -15,7 +15,7 @@ license: false
 support: false
 watermark: false
 ---
-Cet article va vous permettre de construire votre propre "multimedia center" connecté, fournissant l'Ambilight sur votre TV et aussi une sortie son SPDIF numérique pour utiliser votre Home cinéma (en coaxial ou fibre optique). Il sera basé sur un Hardkernel Odroid N2+ et utilisera la distribution Coreelec (basée sur le très bon Kodi).
+Cet article va vous permettre de construire votre propre "multimedia center" connecté, fournissant l'Ambilight sur votre TV et aussi une sortie son SPDIF numérique pour utiliser votre Home cinéma (en coaxial ou fibre optique). Il sera basé sur un Hardkernel **Odroid N2+** et utilisera la distribution Coreelec (basée sur le très bon **Kodi**).
 
 <figure class="gm-embed"><iframe src="https://www.youtube.com/embed/U7QIuv42SUM" title="YouTube video" loading="lazy" allowfullscreen></iframe></figure>
 
@@ -56,7 +56,7 @@ Cet article va vous permettre de construire votre propre "multimedia center" con
 
 Le boitier est un remix de [https://www.thingiverse.com/thing:4731369](https://www.thingiverse.com/thing:4731369) et est disponible à l'adresse : [https://www.thingiverse.com/thing:5265172](https://www.thingiverse.com/thing:5265172)
 
-La conception a été réalisée sous Fusion 360 en modifiant les STL du projet initial. Impression réalisée sur une imprimante Creality Ender 5, en 0.2 et PLA noir
+La conception a été réalisée sous Fusion 360 en modifiant les STL du projet initial. Impression réalisée sur une imprimante **Creality Ender 5**, en 0.2 et PLA noir
 
 ![Votre \"multimedia center\" à base d'Odroid N2+ : Impression 3D, Son](/images/votre-multimedia-center-a-base-dodroid-n2/Capture-d--cran-2022-02-25-103216.png) ![Votre \"multimedia center\" à base d'Odroid N2+ : Impression 3D, Son – 1. Design et impression du boitier – photo 1](/images/votre-multimedia-center-a-base-dodroid-n2/Capture-d--cran-2022-02-25-103810.png) ![Votre \"multimedia center\" à base d'Odroid N2+ : Impression 3D, Son – 1. Design et impression du boitier – photo 2](/images/votre-multimedia-center-a-base-dodroid-n2/Capture-d--cran-2022-02-25-103828.png)
 ![Votre \"multimedia center\" à base d'Odroid N2+ : Impression 3D, Son – 1. Design et impression du boitier – photo 3](/images/votre-multimedia-center-a-base-dodroid-n2/Capture-d--cran-2022-02-25-103847.png) ![Votre \"multimedia center\" à base d'Odroid N2+ : Impression 3D, Son – 1. Design et impression du boitier – photo 4](/images/votre-multimedia-center-a-base-dodroid-n2/Capture-d--cran-2022-02-25-103900.png) ![Votre \"multimedia center\" à base d'Odroid N2+ : Impression 3D, Son – 1. Design et impression du boitier – photo 5](/images/votre-multimedia-center-a-base-dodroid-n2/IMG_20220222_132453--1-.jpg)
@@ -64,11 +64,11 @@ La conception a été réalisée sous Fusion 360 en modifiant les STL du projet 
 
 <h2 id="chap-2">2. Montage des composants dans le boitier</h2>
 
-On commence par récupérer la PCB de la sortie SPDIF afin de la fixer sur la face arrière du boitier
+On commence par récupérer la **PCB** de la sortie SPDIF afin de la fixer sur la face arrière du boitier
 
 ![Votre \"multimedia center\" à base d'Odroid N2+ : Impression 3D, Son – 2. Montage des composants dans le boitier – photo 1](/images/votre-multimedia-center-a-base-dodroid-n2/IMG_20220225_105337.jpg)
 
-Les pieds de l'odroid N2 sont à fixer directement sur le radiateur à l'aide de vis. J'ai utilisé des vis Teflon pour éviter tout problème de contact électrique du fait de vis métalliques.
+Les pieds de l'**Odroid** N2 sont à fixer directement sur le radiateur à l'aide de vis. J'ai utilisé des vis Teflon pour éviter tout problème de contact électrique du fait de vis métalliques.
 
 ![Votre \"multimedia center\" à base d'Odroid N2+ : Impression 3D, Son – 2. Montage des composants dans le boitier – photo 2](/images/votre-multimedia-center-a-base-dodroid-n2/IMG_20220222_132531--1--1.jpg)
 
@@ -76,13 +76,13 @@ Nous allons ensuite câbler les GPIOs de la sortie son.  La sortie SPDIF est lo
 
 ![Votre \"multimedia center\" à base d'Odroid N2+ : Impression 3D, Son – 2. Montage des composants dans le boitier – photo 3](/images/votre-multimedia-center-a-base-dodroid-n2/n2_pinmap.png)
 
-La câblage de la PCB est donc très simple :
+La câblage de la **PCB** est donc très simple :
 
 ![Votre \"multimedia center\" à base d'Odroid N2+ : Impression 3D, Son – 2. Montage des composants dans le boitier – photo 4](/images/votre-multimedia-center-a-base-dodroid-n2/IMG_20220130_164335.jpg)
 
-On prépare ensuite le câblage de notre futur système ambilight via HyperionNG. Pour cela on va utiliser le même schéma que pour le Pi3 (cf. article précédent) car le `GPIO` de l'Odroid N2 est identique à celui du Pi3
+On prépare ensuite le câblage de notre futur système ambilight via HyperionNG. Pour cela on va utiliser le même schéma que pour le Pi3 (cf. article précédent) car le `GPIO` de l'**Odroid N2** est identique à celui du Pi3
 
-Pour piloter la bande de LEDs APA102 avec HyperionNG
+Pour piloter la bande de LEDs **APA102** avec HyperionNG
 
 - `Pin 19` SPI0 MOSI
 - `Pin 20` Masse
@@ -103,11 +103,11 @@ Tout est prêt on peut refermer le boitier
 
 <h3 id="creation-sd">Création SD et premier boot</h3>
 
-CoreELEC est une distribution Linux légère conçue pour Kodi pour les matériels AMlogic 
+CoreELEC est une distribution Linux légère conçue pour **Kodi** pour les matériels AMlogic 
 
 ![Votre \"multimedia center\" à base d'Odroid N2+ : Impression 3D, Son – Création SD et premier boot – photo 1](/images/votre-multimedia-center-a-base-dodroid-n2/coreelecsupport.png)
 
-La version pour Odroid N2 est disponible à l'adresse : [https://github.com/CoreELEC/CoreELEC/releases/](https://github.com/CoreELEC/CoreELEC/releases/) et la version à l'écriture de ces lignes est la 19.4\_RC3 [https://github.com/CoreELEC/CoreELEC/releases/download/19.4-Matrix\_rc3/CoreELEC-Amlogic-ng.arm-19.4-Matrix\_rc3-Odroid\_N2.img.gz](https://github.com/CoreELEC/CoreELEC/releases/download/19.4-Matrix_rc3/CoreELEC-Amlogic-ng.arm-19.4-Matrix_rc3-Odroid_N2.img.gz)
+La version pour **Odroid N2** est disponible à l'adresse : [https://github.com/CoreELEC/CoreELEC/releases/](https://github.com/CoreELEC/CoreELEC/releases/) et la version à l'écriture de ces lignes est la 19.4\_RC3 [https://github.com/CoreELEC/CoreELEC/releases/download/19.4-Matrix\_rc3/CoreELEC-Amlogic-ng.arm-19.4-Matrix\_rc3-Odroid\_N2.img.gz](https://github.com/CoreELEC/CoreELEC/releases/download/19.4-Matrix_rc3/CoreELEC-Amlogic-ng.arm-19.4-Matrix_rc3-Odroid_N2.img.gz)
 
 On commence par désarchiver l'image de la distribution et on crée la SD:
 
@@ -118,11 +118,11 @@ sudo dd bs=1M if=CoreELEC-Amlogic-ng.arm-19.4-Matrix_rc3-Odroid_N2.img of=/dev/s
 
 Voilà c'est prêt. Si vous n'aimez pas trop Linux, vous pouvez passer par un utilitaire Windows, comme [Win32DiskImager ](https://sourceforge.net/projects/win32diskimager/)ou encore [BalenaEtcher ](https://www.balena.io/etcher/)pour créer la SD.
 
-On peut insérer la SD dans notre joli boitier, brancher la connectique : alimentation, `HDMI`, câble coaxial ou fibre pour votre ampli audio/vidéo. Je vous conseille, dans la phase de configuration de brancher un clavier USB pour pouvoir naviguer simplement dans les menus de Kodi.
+On peut insérer la SD dans notre joli boitier, brancher la connectique : alimentation, `HDMI`, câble coaxial ou fibre pour votre ampli audio/vidéo. Je vous conseille, dans la phase de configuration de brancher un clavier USB pour pouvoir naviguer simplement dans les menus de **Kodi**.
 
 L'installation est très rapide et les questions posées sont peu nombreuses et concernent principalement la sélection de la langue.
 
-Dans un premier temps on passe l'interface de Kodi en mode "Expert" afin d'avoir l'ensemble des réglages à disposition.
+Dans un premier temps on passe l'interface de **Kodi** en mode "Expert" afin d'avoir l'ensemble des réglages à disposition.
 
 Normalement, la résolution graphique s'est ajustée automatiquement à votre matériel et vous n'avez rien à configurer.
 
@@ -130,7 +130,7 @@ Normalement, la résolution graphique s'est ajustée automatiquement à votre ma
 
 <h3 id="config-son">Configuration de la sortie son</h3>
 
-Pour cela il suffit de se rendre dans la partie système de kodi et d'activer la sortie SPDIF. Mais peut-être que celle-ci fonctionne-t-elle déjà :
+Pour cela il suffit de se rendre dans la partie système de **Kodi** et d'activer la sortie SPDIF. Mais peut-être que celle-ci fonctionne-t-elle déjà :
 
 ![Votre \"multimedia center\" à base d'Odroid N2+ : Impression 3D, Son – Configuration de la sortie son – photo 1](/images/votre-multimedia-center-a-base-dodroid-n2/screenshot00004.png)
 
@@ -150,11 +150,11 @@ Après avoir réalisé le câblage des LEDS comme indiqué sur le schéma ci apr
 
 ![Votre \"multimedia center\" à base d'Odroid N2+ : Impression 3D, Son – 4. Ambilight et hyperion – photo 2](/images/votre-multimedia-center-a-base-dodroid-n2/hyperionAPA102SPI_odroidN2_bb-1.png)
 
-On installe l'extension Hyperion NG directement accessible depuis les dépôts Coreelec.
+On installe l'extension **Hyperion** NG directement accessible depuis les dépôts Coreelec.
 
 ![Votre \"multimedia center\" à base d'Odroid N2+ : Impression 3D, Son – 4. Ambilight et hyperion – photo 3](/images/votre-multimedia-center-a-base-dodroid-n2/screenshot00007.png)
 
-Puis on active le bus SPI de l'Odroid directement depuis l'interface Kodi. Ceci va nous permettre de rendre accessible le bus SPI qui permet de piloter la bande de LEDs :
+Puis on active le bus SPI de l'**Odroid** directement depuis l'interface **Kodi**. Ceci va nous permettre de rendre accessible le bus SPI qui permet de piloter la bande de LEDs :
 
 ![Votre \"multimedia center\" à base d'Odroid N2+ : Impression 3D, Son – 4. Ambilight et hyperion – photo 4](/images/votre-multimedia-center-a-base-dodroid-n2/screenshot00005.png)
 
@@ -196,7 +196,7 @@ Il est possible de configurer finement cette capture :
 
 ![Votre \"multimedia center\" à base d'Odroid N2+ : Impression 3D, Son – 4. Ambilight et hyperion – photo 9](/images/votre-multimedia-center-a-base-dodroid-n2/image-7.png)
 
-Lorsque vous réalisez vos réglages, utilisez le tableau de bord pour activer/désactiver Hyperion :
+Lorsque vous réalisez vos réglages, utilisez le tableau de bord pour activer/désactiver **Hyperion** :
 
 ![Votre \"multimedia center\" à base d'Odroid N2+ : Impression 3D, Son – 4. Ambilight et hyperion – photo 10](/images/votre-multimedia-center-a-base-dodroid-n2/image-5.png)
 
@@ -223,10 +223,10 @@ Voici mon fichier :
 <div >
 <a  href="/files/2022/02/Hyperion-2.0.12-Backup--My-Hyperion-Config--2022.02.25--1-.json" title="Download" download>
 <div >
-<div >Hyperion 2012 Backup My Hyperion Config 20220225 1</div>
+<div >**Hyperion** 2012 Backup My **Hyperion** Config 20220225 1</div>
 
 <div >
-<div >Hyperion-2.0.12-Backup (My Hyperion Config) 2022.02.25 (1).json</div>
+<div >**Hyperion**-2.0.12-Backup (My **Hyperion** Config) 2022.02.25 (1).json</div>
 <div >12 KB</div>
 </div>
 </div>
@@ -246,7 +246,7 @@ Quelques images de tests :
 
 <h2 id="chap-5">5. Chorus 2 l'interface web pour Kodi</h2>
 
-Afin de profiter de cette interface web de Kodi, il faut l'activer dans "Services" de la configuration de Kodi. Je vous conseille d'activer l'authentification
+Afin de profiter de cette interface web de **Kodi**, il faut l'activer dans "Services" de la configuration de **Kodi**. Je vous conseille d'activer l'authentification
 
 ![Votre \"multimedia center\" à base d'Odroid N2+ : Impression 3D, Son – 5. Chorus 2 l'interface web pour Kodi – photo 1](/images/votre-multimedia-center-a-base-dodroid-n2/screenshot00012.png)
 

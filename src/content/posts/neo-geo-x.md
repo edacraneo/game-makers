@@ -78,14 +78,14 @@ Tout n'est pas négatif dans cette histoire car des petits malins ont eu l'idée
 
 <h3 id="projet">Projet</h3>
 
-Il existe un 'MOD' simple de la Neo Geo X qui consiste à se servir du boîtier afin d'y intégrer un Raspberry PI. Il suffit simplement d'acheter un câble qui permet de relier le PI à la connectique d'origine de la console, sans modifier quoi que ce soit, le TOP quoi!
+Il existe un 'MOD' simple de la Neo Geo X qui consiste à se servir du boîtier afin d'y intégrer un **Raspberry Pi**. Il suffit simplement d'acheter un câble qui permet de relier le PI à la connectique d'origine de la console, sans modifier quoi que ce soit, le TOP quoi!
 
 Sauf qu'en réalité, on se heurte rapidement à quelques complications :
 
 ---
 <h3 id="chaleur">La chaleur</h3>
 
-Le Raspberry pi ne dispose que de très peu de place, il est enfermé dans le boitier sans aérations, l'air ne circule pas, ce qui provoque rapidement des problèmes de surchauffe. Certains utilisent un ventilateur directement positionné au-dessus du processeur, mais l'air brassé reste chaude...
+Le **Raspberry Pi** ne dispose que de très peu de place, il est enfermé dans le boitier sans aérations, l'air ne circule pas, ce qui provoque rapidement des problèmes de surchauffe. Certains utilisent un ventilateur directement positionné au-dessus du processeur, mais l'air brassé reste chaude...
 
 ---
 
@@ -178,7 +178,7 @@ Je prends et coupe ma rallonge RJ45 de façon à garder une dizaine de cm de lon
 ![Neo Geo X – Port RJ45 – photo 4](/images/neo-geo-x/img31-10.JPG) ![Neo Geo X – Port RJ45 – photo 5](/images/neo-geo-x/img32-10.JPG)
 
 Je prends ensuite un connecteur RJ45 à sertir, plug les fils en respectant l'ordre des couleurs de la norme standard T568B puis sertir le connecteur.
-Je plug ensuite mon câble RJ45 au Raspberry pi.
+Je plug ensuite mon câble RJ45 au **Raspberry Pi**.
 
 ![Neo Geo X – Port RJ45 – photo 6](/images/neo-geo-x/img33-9.JPG) ![Neo Geo X – Port RJ45 – photo 7](/images/neo-geo-x/img34-10.JPG) ![Neo Geo X – Port RJ45 – photo 8](/images/neo-geo-x/img35-8.JPG)
 ![Neo Geo X – Port RJ45 – photo 9](/images/neo-geo-x/img36-9.JPG) ![Neo Geo X – Port RJ45 – photo 10](/images/neo-geo-x/img37-9.JPG) ![Neo Geo X – Port RJ45 – photo 11](/images/neo-geo-x/img38-7.JPG)
@@ -191,7 +191,7 @@ Je plug ensuite mon câble RJ45 au Raspberry pi.
 
 <h3 id="montage">Montage des éléments</h3>
 
-Je plug le câble micro USB destiné à l'alimentation sur le Raspberry et je fixe celui-ci, sur les 4 plots de fixation avec des vis 6X2mm.
+Je plug le câble micro USB destiné à l'alimentation sur le Raspberry et je fixe celui-ci, sur les 4 plots de fixation avec des vis **6X2mm**.
 J'emboîte les coques inférieures et supérieures ensemble en faisant attention de ne pas pincer les différents câbles et je remets les vis.
 
 Je plug le câble micro USB 'femelle' (celui qui est soudé au Raspberry) dans celui de la console 'mâle'.
@@ -209,7 +209,7 @@ Voilà, tout est en place, la console est prête !
 <h3 id="alimentation">L'alimentation</h3>
 
 Je prends mon alimentation de qualité et je coupe le connecteur micro USB à l'extrémité.
-Je dénude les fils et les soude en respectant les polarités sur mon connecteur DC 4 X 1,7mm.
+Je dénude les fils et les soude en respectant les polarités sur mon connecteur DC **4 X 1,7mm**.
 
 Mon alim est prête elle aussi, c'est le moment de réaliser quelques tests !
 

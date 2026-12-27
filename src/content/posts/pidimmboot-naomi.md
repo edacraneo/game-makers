@@ -156,14 +156,14 @@ Voici un lien vers une image avec Naomi Netboot  déjà installée, basée sur 
 
 [https://mega.nz/file/o5UxXAzI#9PnPvnSd2mBdtCQsdxuxhTX19hvLYNJiyKRTCyd6jQM](https://mega.nz/file/o5UxXAzI#9PnPvnSd2mBdtCQsdxuxhTX19hvLYNJiyKRTCyd6jQM)
 
-Dézippez et gravez simplement l'image sur une carte µSD de 8GB, branchez-la et démarrez le Raspberry Pi 3.
+Dézippez et gravez simplement l'image sur une carte µSD de 8GB, branchez-la et démarrez le **Raspberry Pi 3**.
 
 ```
 unzip NaomiNetboot_Pi3_8Go.zip
 sudo dd if=NaomiNetboot_Pi3_8Go.img of=/dev/mmcblk0 bs=1M status=progress && sync
 ```
 
-sur mon NUC, `/dev/mmcblk0`   est le lecteur de carte SD. Vous pouvez utiliser win32diskimager ou Raspberry Pi Imager [https://www.raspberrypi.org/software/](https://www.raspberrypi.org/software/) pour créer la carte SD.
+sur mon NUC, `/dev/mmcblk0`   est le lecteur de carte SD. Vous pouvez utiliser win32diskimager ou **Raspberry Pi** Imager [https://www.raspberrypi.org/software/](https://www.raspberrypi.org/software/) pour créer la carte SD.
 
 **Attention** En fonction de votre écran, vous aurez peut-être besoin de recalibrer l'écran tactile. Veuillez vous référer au paragraphe sur la calibration ci-dessous pour connaître la procédure.
 
@@ -465,7 +465,7 @@ tmpfs /var/log tmpfs defaults,noatime,nosuid,mode=0755,size=10m 0 0
 ```
 <h3 id="ip-statique">Configuration IP statique</h3>
 
-Nous devons mettre notre raspberry pi et la Netdimm dans le même réseau pour les connecter. Nous allons donc fixer l'IP du raspberry pi à `192.168.1.99` et il faut fixer l'IP de la netdimm dans ce même réseau (par exemple `192.168.1.2`).
+Nous devons mettre notre **Raspberry Pi** et la Netdimm dans le même réseau pour les connecter. Nous allons donc fixer l'IP du **Raspberry Pi** à `192.168.1.99` et il faut fixer l'IP de la netdimm dans ce même réseau (par exemple `192.168.1.2`).
 
 Nous devons éditer le fichier `/etc/dhcpcd.conf`
 
@@ -501,7 +501,7 @@ Depuis un ordinateur windows dans le même réseau, vous pouvez transférer avec
 
 ![Naomi Netboot – Ajouter les roms dans Naomi Netboot – photo 1](/images/pidimmboot-naomi/winscp.png)
 
-Utilisez l'IP de raspberry pi `192.168.1.99` identifiant `pi` mot de passe  `raspberry`.
+Utilisez l'IP de **Raspberry Pi** `192.168.1.99` identifiant `pi` mot de passe  `raspberry`.
 
 ![Naomi Netboot – Ajouter les roms dans Naomi Netboot – photo 2](/images/pidimmboot-naomi/winscp2.png)
 

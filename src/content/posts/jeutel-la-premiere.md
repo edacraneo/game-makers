@@ -26,7 +26,7 @@ Bref c'est à ce moment précis que le projet se lance dans ma tête. Il faudrai
 Je laisse passer quelques jours, pensant (sans trop d'espoir) que l'envie me passera... Mais la petite flamme dans ma tête ne s'est pas éteinte, bien au contraire. C'est maintenant un incendie gigantesque!
 Je fouille sur le Bon Coin, et le destin s'en mêle: une Jeutel à vendre le jour même pour 250 euros! Négociation avec ma femme qui accepte, j'attelle la remorque et je me mets en route!
 
-J'arrive sur place et elle est là, juste dans le coin du salon. Street Fighter II' tourne dessus et la PCB de Cabal est juste posée à côté, parfait !
+J'arrive sur place et elle est là, juste dans le coin du salon. Street Fighter II' tourne dessus et la **PCB** de Cabal est juste posée à côté, parfait !
 _\- Je peux essayer ?_
 _\- Bien sûr, vas-y !_
 

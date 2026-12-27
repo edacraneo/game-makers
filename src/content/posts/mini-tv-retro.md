@@ -188,7 +188,7 @@ Ces prises seront masquées par les portes qu'on clipsera à l'aide des charniè
 <h3 id="corps">Le corps</h3>
 
 Là c’est la big impression : pratiquement 24 heures d’impression et un rouleau complet de 750 grammes pour faire cette pièce! Pas le droit à l’erreur. J'aurais pu la sectionner en plusieurs parties, mais l’aspect général aurait été moins réussi.
-Ce bloc est l'élément principal sur lequel seront fixés tous les autres modules, à l'aide de petites vis de 10X2mm et 6X2mm.
+Ce bloc est l'élément principal sur lequel seront fixés tous les autres modules, à l'aide de petites vis de **10X2mm** et **6X2mm**.
 Les aérations sont placées stratégiquement: le flux d’air doit passer sur le Raspberry, la carte de l’écran et la carte d’alimentation des batteries..
 
 ![MINI TV Rétro – Le corps – photo 1](/images/mini-tv-retro/img14-2.PNG) ![MINI TV Rétro – Le corps – photo 2](/images/mini-tv-retro/img15-3.PNG)
@@ -207,8 +207,8 @@ Les connectiques vidéo sont regroupées à gauche, la prise secteur et les bout
 
 On trouve sur le support les composants suivants :
 
-\- Le Raspberry PI 3
-\- La carte TFT de l'écran
+\- Le **Raspberry Pi 3**
+\- La **carte TfT** de l'écran
 \- Le module pour la batterie
 \- Un splitter son numérique vers analogique
 \- Une alimentation 50 w `5v` 10 ampères
@@ -245,7 +245,7 @@ L'écran est ensuite mis en place et fixé avec les pièces prévues. Je finalis
 Je m'attaque ensuite à la partie arrière sur laquelle j'installe les différents composants, chacun à sa place.
 Pour brancher des appareils extérieurs en `HDMI`, il faudra débrancher le Raspberry embarquée. Pour simplifier la saisie de la prise, j'ai fabriqué une extension en forme d'anneau sur lequel tirer pour débrancher.
 On retrouve cette bague sur le câble `HDMI` dans le rectangle rouge.
-Les deux petits boutons en bas à gauche servent à couper le jus sur le port USB `5V` et à alimenter ou éteindre le Raspberry PI.
+Les deux petits boutons en bas à gauche servent à couper le jus sur le port USB `5V` et à alimenter ou éteindre le **Raspberry Pi**.
 On voit aussi les 5 petits micro switchs de la télécommande filaire. J'ai remplacé ceux d'origine par des plus longs afin qu’ils traversent correctement la coque de la TV.
 Le bouton principal permet de sélectionner le mode secteur ou batterie.
 
@@ -256,13 +256,13 @@ Le bouton principal permet de sélectionner le mode secteur ou batterie.
 
 Après, je continue avec le bloc qui supportera la majorité des composants. Pourquoi cette forme ? Aucune idée. J’ai fait en sorte que ça rentre en essayant diverses combinaisons.
 _Si un ingénieur lit ce post, il va bien rigoler!_
-Le pack de batteries, le PI, la carte TFT, l’alimentation sont mis en place en premier. Sur le dessus, je place le splitter Son qui va convertir le signal audio numérique en analogique.
+Le pack de batteries, le PI, la **carte TfT**, l’alimentation sont mis en place en premier. Sur le dessus, je place le splitter Son qui va convertir le signal audio numérique en analogique.
 La batterie est protégée et enfermée sous l’alim.
 Enfin, j'installe les deux filtres de terre pour supprimer les parasites sur les HP et la prise casque.
 
 > **⚠ Attention : le démontage d'une power bank (accus Li-ion) et le câblage `220V` de l'alimentation Mean Well demandent une grande prudence — manipulez les accus sans jamais les percer ni court-circuiter les pôles, et ne branchez jamais la prise C14 au secteur pendant le câblage.**
 
-L'interrupteur 3 positions ON-OFF-ON (DPDT 6 broches) permet d'isoler totalement les deux sources (position centrale OFF) afin que le `5V` de l'alimentation secteur Mean Well et le `5V` de la batterie ne soient jamais reliés ensemble en parallèle.
+L'interrupteur 3 positions ON-OFF-ON (DPDT 6 broches) permet d'isoler totalement les deux sources (position centrale OFF) afin que le `5V` de l'alimentation secteur **Mean Well** et le `5V` de la batterie ne soient jamais reliés ensemble en parallèle.
 
 ![MINI TV Rétro – Bloc composants, batterie et audio – photo 1](/images/mini-tv-retro/img37-3.JPG) ![MINI TV Rétro – Bloc composants, batterie et audio – photo 2](/images/mini-tv-retro/img38-2.JPG) ![MINI TV Rétro – Bloc composants, batterie et audio – photo 3](/images/mini-tv-retro/img39-2.JPG)
 ![MINI TV Rétro – Bloc composants, batterie et audio – photo 4](/images/mini-tv-retro/img40-2.JPG) ![MINI TV Rétro – Bloc composants, batterie et audio – photo 5](/images/mini-tv-retro/img41-2.JPG)
@@ -271,7 +271,7 @@ L'interrupteur 3 positions ON-OFF-ON (DPDT 6 broches) permet d'isoler totalement
 <h3 id="assemblage-final">Assemblage final et tests</h3>
 
 Pendant ce temps, l’imprimante ne chômait pas ! Elle s’occupait du corps de la TV, pratiquement 24 h d’impression!
-Une fois toutes les pièces imprimées, il est temps de passer à l'assemblage. Je commence donc par assembler la face et le corps avec des vis 10X2 mm. Tout rentre nickel, mais il faut de petites mains car tout est serré à l’intérieur!
+Une fois toutes les pièces imprimées, il est temps de passer à l'assemblage. Je commence donc par assembler la face et le corps avec des vis **10X2 mm**. Tout rentre nickel, mais il faut de petites mains car tout est serré à l’intérieur!
 L'écran en place, je continue avec la mise en place des enceintes.
 Puis je glisse le support des composants dans la caisse, et je branche tout.
 **C’est le moment de tester, capot ouvert !**

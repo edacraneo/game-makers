@@ -117,7 +117,7 @@ Nous y avons mis tout notre cœur, notre but étant de la rendre la plus fidèle
 
 C'est la plus grosse pièce de la borne, elle est imprimée sur une **Creality CR-10 S5** (grand plateau) d'un seul tenant, ce qui permet d'avoir une plus jolie finition, sans raccords.
 
-_NB : pour les imprimantes à plateau standard (220×220 mm ou 256×256 mm), il est tout à fait possible de découper le châssis en plusieurs parties directement dans votre slicer (comme Bambu Studio ou OrcaSlicer) avant l'impression._
+_NB : pour les imprimantes à plateau standard (**220×220 mm** ou **256×256 mm**), il est tout à fait possible de découper le châssis en plusieurs parties directement dans votre slicer (comme Bambu Studio ou OrcaSlicer) avant l'impression._
 
 Il aura fallu beaucoup de temps pour l'impression, mais le résultat est plutôt top !
 
@@ -156,7 +156,7 @@ Attention à l'excédent de peinture qui risque d'empêcher certains emboîtemen
 
 <h3 id="montage-pi">Montage du Raspberry Pi</h3>
 
-Installer le Raspberry Pi avec des vis sur le support dédié, puis coller la tête (là où on insère la carte SD) de la rallonge SD dans le trou du support avec de la colle forte, et fixer également le ventilateur au châssis.
+Installer le **Raspberry Pi** avec des vis sur le support dédié, puis coller la tête (là où on insère la carte SD) de la rallonge SD dans le trou du support avec de la colle forte, et fixer également le ventilateur au châssis.
 
 ![Mini Aero City – Montage du Raspberry Pi – photo 1](/images/mini-aero/aero-img13.JPG) ![Mini Aero City – Montage du Raspberry Pi – photo 2](/images/mini-aero/aero-img14.JPG)
 
@@ -164,11 +164,11 @@ Installer le Raspberry Pi avec des vis sur le support dédié, puis coller la t�
 
 <h3 id="bam-board">Montage de la BAM! Board</h3>
 
-La [BAM! Board](https://game-makers.fr/projets/bam-board/) est une PCB (circuit imprimé) faite par nos soins qui se branche sur les pins `GPIO` du Raspberry Pi et permet le câblage rapide de tous les éléments importants du bartop sans effort.
+La [BAM! Board](https://game-makers.fr/projets/bam-board/) est une **PCB** (circuit imprimé) faite par nos soins qui se branche sur les pins `GPIO` du **Raspberry Pi** et permet le câblage rapide de tous les éléments importants du bartop sans effort.
 
-Si vous en avez une, l'insérer sur les pins `GPIO` du Raspberry Pi ! _On la voit sur les photos au-dessous du tableau._
+Si vous en avez une, l'insérer sur les pins `GPIO` du **Raspberry Pi** ! _On la voit sur les photos au-dessous du tableau._
 
-**À noter : la `BAM! Board` n'est pas indispensable** pour réaliser ce projet — il est tout à fait possible de câbler directement le joystick, les boutons et le mini LCD `I2C` sur les broches `GPIO` du Raspberry Pi à l'aide de câbles Dupont femelles, en tenant compte du bus `I2C` sur les `pins 3` et `5` et du remappage `customGPIO` pour les contrôles :
+**À noter : la `BAM! Board` n'est pas indispensable** pour réaliser ce projet — il est tout à fait possible de câbler directement le joystick, les boutons et le mini LCD `I2C` sur les broches `GPIO` du **Raspberry Pi** à l'aide de câbles Dupont femelles, en tenant compte du bus `I2C` sur les `pins 3` et `5` et du remappage `customGPIO` pour les contrôles :
 
 | **Élément** | **Fonction** | **Broche physique (Pin)** | **GPIO (BCM)** |
 | --- | --- | --- | --- |
@@ -188,10 +188,10 @@ Ligne correspondante à ajouter dans `recalbox.conf` : `controllers.gpio.args=ma
 
 <h3 id="ventilateur">Le ventilateur 40×40×10 mm</h3>
 
-Le ventilateur de **40×40×10 mm** assure l'extraction de l'air chaud à l'intérieur du châssis pour éviter toute surchauffe du Raspberry Pi durant les longues sessions de jeu.
+Le ventilateur de **40×40×10 mm** assure l'extraction de l'air chaud à l'intérieur du châssis pour éviter toute surchauffe du **Raspberry Pi** durant les longues sessions de jeu.
 
 - **Avec la `BAM! Board` :** brancher directement le fil rouge (`+5V`) et le fil noir (`GND`) sur le bornier dédié au ventilateur, et placer le cavalier `FAN` pour utiliser le réglage de vitesse. La `BAM! Board` dispose d'un potentiomètre permettant d'ajuster sa vitesse de rotation et de réduire le bruit de ventilation.
-- **Sans la `BAM! Board` (câblage direct) :** relier le fil rouge (`+`) et le fil noir (`-`) directement sur les bornes `+5V` et `GND` de l'alimentation arcade (ou sur les broches `GPIO` `Pin 4` et `Pin 6`/`9` du Raspberry Pi). _Attention : si vous utilisez un modèle de ventilateur `12V`, branchez-le impérativement sur la sortie `+12V` de l'alimentation._
+- **Sans la `BAM! Board` (câblage direct) :** relier le fil rouge (`+`) et le fil noir (`-`) directement sur les bornes `+5V` et `GND` de l'alimentation arcade (ou sur les broches `GPIO` `Pin 4` et `Pin 6`/`9` du **Raspberry Pi**). _Attention : si vous utilisez un modèle de ventilateur `12V`, branchez-le impérativement sur la sortie `+12V` de l'alimentation._
 
 **Sens de montage :** repérez les deux petites flèches moulées sur le côté du cadre du ventilateur : l'une indique le sens du flux d'air, l'autre le sens de rotation. Montez le ventilateur avec la flèche du flux d'air pointant vers l'extérieur de la borne, afin qu'il fonctionne en extraction d'air chaud. L'étiquette n'est pas un repère fiable, elle n'est pas toujours du même côté selon les modèles.
 
@@ -199,7 +199,7 @@ Le ventilateur de **40×40×10 mm** assure l'extraction de l'air chaud à l'int�
 
 <h3 id="ampli">L'amplificateur PAM 8403</h3>
 
-Préparer le câblage du **PAM 8403** en soudant des fils (avec un code couleur facilement repérable) directement sur la PCB ; une fois les fils soudés, le placer dans le logement (trou) prévu dans la borne, puis le fixer à la structure avec l'écrou fourni. Les fils que nous venons de souder seront reliés dans les prochaines étapes à l'alimentation, à la prise casque et enfin aux haut-parleurs.
+Préparer le câblage du **PAM 8403** en soudant des fils (avec un code couleur facilement repérable) directement sur la **PCB** ; une fois les fils soudés, le placer dans le logement (trou) prévu dans la borne, puis le fixer à la structure avec l'écrou fourni. Les fils que nous venons de souder seront reliés dans les prochaines étapes à l'alimentation, à la prise casque et enfin aux haut-parleurs.
 
 ![Mini Aero City – PAM 8403 – photo 1](/images/mini-aero/aero-img20.JPG) ![Mini Aero City – PAM 8403 – photo 2](/images/mini-aero/aero-img21.JPG) ![Mini Aero City – PAM 8403 – photo 3](/images/mini-aero/aero-img22.JPG) ![Mini Aero City – PAM 8403 – photo 4](/images/mini-aero/aero-img23.JPG) ![Mini Aero City – PAM 8403 – photo 5](/images/mini-aero/aero-img24.JPG)
 
@@ -207,13 +207,13 @@ Préparer le câblage du **PAM 8403** en soudant des fils (avec un code couleur 
 
 <h3 id="sortie-jack">La sortie Jack</h3>
 
-**Principe de fonctionnement :** le signal audio part du Raspberry Pi, passe par le connecteur jack à coupure placé en façade (qui bascule automatiquement le son dans le casque et coupe les haut-parleurs dès qu'on branche une prise), puis repart vers l'amplificateur **PAM 8403**.
+**Principe de fonctionnement :** le signal audio part du **Raspberry Pi**, passe par le connecteur jack à coupure placé en façade (qui bascule automatiquement le son dans le casque et coupe les haut-parleurs dès qu'on branche une prise), puis repart vers l'amplificateur **PAM 8403**.
 
 **Code couleur utilisé dans ce montage :** jaune = `L` (gauche), bleu = `G` (masse), vert = `R` (droite), identique sur la `BAM! Board`, le socle jack **PJ-307C** et le **PAM 8403**.
 
-- **Avec la** **[BAM! Board](/projets/bam-board/)** **:** Relier la sortie jack 3,5 mm du Raspberry Pi à l'entrée jack de la `BAM! Board` avec un câble jack 3,5 mm mâle-mâle. Ensuite, 3 fils audio (`Left`, `Ground`, `Right`) partent directement du bornier audio filtré de la `BAM! Board` (qui intègre un isolateur de boucle de masse) pour rejoindre le socle jack femelle 3,5 mm à coupure (réf. **PJ-307C**) en façade, puis 3 autres fils repartent de ce connecteur vers l'entrée de l'amplificateur **PAM 8403**. La sortie jack de la `BAM! Board` n'est pas utilisée ici.
-- **Sans la `BAM! Board` (câblage direct) :** cette carte n'est pas obligatoire. Il suffit de récupérer le signal audio directement sur les points de test du Raspberry Pi (`PP6` pour la masse/`GND`, `PP25` pour `Left`, `PP26` pour `Right`) ou via sa sortie jack, d'aller vers le socle jack 3,5 mm à coupure (**PJ-307C**), puis de repartir vers l'ampli **PAM 8403**. Vous pouvez retrouver le détail de ce branchement sur notre article dédié à la [Mini Vewlix v2.0](/projets/mini-vewlix-v2-0/).
-    - **Alternative sans soudure sur le Raspberry Pi :** vous pouvez vous passer des soudures sur le Raspberry Pi : relier sa sortie jack 3,5 mm au socle jack à coupure (**PJ-307C**) avec un câble jack 3,5 mm dont on coupe et dénude l'autre extrémité, soudée sur le socle, puis repartir de ce socle vers l'entrée de l'amplificateur **PAM 8403**.
+- **Avec la** **[BAM! Board](/projets/bam-board/)** **:** Relier la sortie **jack 3,5 mm** du **Raspberry Pi** à l'entrée jack de la `BAM! Board` avec un câble **jack 3,5 mm** mâle-mâle. Ensuite, 3 fils audio (`Left`, `Ground`, `Right`) partent directement du bornier audio filtré de la `BAM! Board` (qui intègre un isolateur de boucle de masse) pour rejoindre le socle jack femelle 3,5 mm à coupure (réf. **PJ-307C**) en façade, puis 3 autres fils repartent de ce connecteur vers l'entrée de l'amplificateur **PAM 8403**. La sortie jack de la `BAM! Board` n'est pas utilisée ici.
+- **Sans la `BAM! Board` (câblage direct) :** cette carte n'est pas obligatoire. Il suffit de récupérer le signal audio directement sur les points de test du **Raspberry Pi** (`PP6` pour la masse/`GND`, `PP25` pour `Left`, `PP26` pour `Right`) ou via sa sortie jack, d'aller vers le socle **jack 3,5 mm** à coupure (**PJ-307C**), puis de repartir vers l'ampli **PAM 8403**. Vous pouvez retrouver le détail de ce branchement sur notre article dédié à la [Mini Vewlix v2.0](/projets/mini-vewlix-v2-0/).
+    - **Alternative sans soudure sur le Raspberry Pi :** vous pouvez vous passer des soudures sur le **Raspberry Pi** : relier sa sortie **jack 3,5 mm** au socle jack à coupure (**PJ-307C**) avec un câble **jack 3,5 mm** dont on coupe et dénude l'autre extrémité, soudée sur le socle, puis repartir de ce socle vers l'entrée de l'amplificateur **PAM 8403**.
 
 **Branchement du socle PJ-307C :** ce socle a 5 cosses (numérotation de la fiche technique) :
 - `1` : la masse (`G`, fil bleu), commune à l'entrée et à la sortie ;
@@ -235,9 +235,9 @@ Chaque voie ressort donc du côté de sa cosse d'entrée (`2` vers `3`, `5` vers
 <h3 id="mini-lcd">Mini LCD I2C</h3>
 
 Le petit LCD permettra d'afficher fièrement notre logo Game Makers avec une petite animation, mais sa principale fonction est de donner le nom des jeux, des systèmes, le genre et le nombre de joueurs, etc. !  
-Il est relié aux `pins 2` (`5V`), `6` (`GND`), `3` (`SDA`) et `5` (`SCL`) du Raspberry Pi, ou bien directement sur le bornier dédié de la `BAM! Board` si vous en utilisez une. Il faut bien penser à régler le contraste avec la petite vis à l'arrière.
+Il est relié aux `pins 2` (`5V`), `6` (`GND`), `3` (`SDA`) et `5` (`SCL`) du **Raspberry Pi**, ou bien directement sur le bornier dédié de la `BAM! Board` si vous en utilisez une. Il faut bien penser à régler le contraste avec la petite vis à l'arrière.
 
-Pour fixer celui-ci à la pièce imprimée : 2 vis 2×6 mm.  
+Pour fixer celui-ci à la pièce imprimée : 2 vis **2×6 mm**.  
 Nous avons déjà réalisé cette étape sur notre [mini Vewlix 2.0](/projets/mini-vewlix-v2-0/).
 
 ![Mini Aero City – Mini LCD I2C – photo 1](/images/mini-aero/aero-img30.JPG)
@@ -246,9 +246,9 @@ Nous avons déjà réalisé cette étape sur notre [mini Vewlix 2.0](/projets/mi
 
 <h3 id="carte-video">Carte vidéo</h3>
 
-_NB : l'appellation « carte vidéo » désigne la carte contrôleur fournie avec la dalle LCD._
+_NB : l'appellation « **carte vidéo** » désigne la **carte contrôleur** fournie avec la dalle LCD._
 
-- Souder directement 2 fils (noir et rouge) sur la carte vidéo afin de l'alimenter directement en `12V`, comme sur la photo. Vous pouvez aussi utiliser le connecteur DC disponible sur cette carte.
+- Souder directement 2 fils (noir et rouge) sur la **carte vidéo** afin de l'alimenter directement en `12V`, comme sur la photo. Vous pouvez aussi utiliser le connecteur DC disponible sur cette carte.
 - La fixer ensuite sur son support.
 
 ![Mini Aero City – Carte vidéo – photo 1](/images/mini-aero/aero-img31.JPG)
@@ -307,7 +307,7 @@ Poser le sticker : j'utilise un spray avec un peu d'eau avant de le placer afin 
 Placer les différents boutons sur le panel (type arcade, boutons métalliques "start" et "select" et enfin le bouton Power lumineux).
 Réaliser le câblage des différents boutons : "arcade" c'est simple, il suffit de brancher les cosses dessus, "start" et "select" (boutons métalliques) c'est la même chose : `+` et `-`.
 
-**Préparation du câblage du bouton Power lumineux sur le panel (4 broches) :** Ce bouton permet d'alimenter le Raspberry Pi et possède une jolie LED bleue. **À cette étape du montage, l'alimentation n'est pas encore fixée à l'intérieur de la borne**, il faut donc simplement préparer le câblage de ce bouton en soudant/vissant 4 fils dessus :
+**Préparation du câblage du bouton Power lumineux sur le panel (4 broches) :** Ce bouton permet d'alimenter le **Raspberry Pi** et possède une jolie LED bleue. **À cette étape du montage, l'alimentation n'est pas encore fixée à l'intérieur de la borne**, il faut donc simplement préparer le câblage de ce bouton en soudant/vissant 4 fils dessus :
 
 - 3 fils rouges : le `+` de la LED, le `NO` (qui ira au `+5V` de l'alimentation) et le `COM` ;
 - 1 fil noir : le `-` de la LED (`GND`).
@@ -327,12 +327,12 @@ Attention, le `COM` n'est pas une masse : c'est le `+5V` commuté par le bouton,
 
 **1. Montage de l'écran, du bezel et du panel**
 
-- **Carte vidéo et écran :** La carte vidéo est déjà sur son support ; installer ensuite la dalle LCD dans le bezel avec les vis.
+- **Carte vidéo et écran :** La **carte vidéo** est déjà sur son support ; installer ensuite la dalle LCD dans le bezel avec les vis.
 - **Bezel + Écran :** Fixer le bezel sur la borne avec les 6 vis, puis coller la plaque de plexi fumée sur le bezel avec 4 petits points de colle dans chaque angle.
-- **Panel :** Mettre en place et fixer le panel sur la borne en ayant pris soin de passer les différents fils dans les trous qui permettent d'atteindre l'intérieur de la borne, car il faudra les relier au Raspberry Pi et à l'alimentation.
+- **Panel :** Mettre en place et fixer le panel sur la borne en ayant pris soin de passer les différents fils dans les trous qui permettent d'atteindre l'intérieur de la borne, car il faudra les relier au **Raspberry Pi** et à l'alimentation.
 - **Liaisons vidéo et contrôles :**
-    - Brancher la nappe entre l'écran et la carte vidéo.
-    - Relier le câble `HDMI` entre le Raspberry Pi et la carte vidéo.
+    - Brancher la nappe entre l'écran et la **carte vidéo**.
+    - Relier le câble `HDMI` entre le **Raspberry Pi** et la **carte vidéo**.
     - Brancher les câbles des boutons de jeux du panel sur la `BAM! Board` (ou directement sur les broches `GPIO` du Pi).
 
 _NB : la dalle LCD se monte **tête en bas** dans le bezel (la nappe étant trop courte). À l'allumage, l'image apparaîtra donc à l'envers : si ce n'est pas déjà fait, appliquez le réglage `display_rotate=2` détaillé dans la section **Logiciel & Habillage** ci-dessus._
@@ -340,15 +340,15 @@ _NB : la dalle LCD se monte **tête en bas** dans le bezel (la nappe étant trop
 **2. Branchements basse tension (`5V` et `12V`)**
 
 - **Alimentation des modules :**
-    - Relier la carte vidéo au bornier `12V` de l'alimentation (fil rouge `+` et fil noir `-`).
+    - Relier la **carte vidéo** au bornier `12V` de l'alimentation (fil rouge `+` et fil noir `-`).
     - Brancher ensuite les 2 fils (`+` rouge et `-` noir), le `+5V` et le `GND` du **PAM 8403** sur les `+5V` et `GND` de l'alimentation générale.
-    - Relier le ventilateur 40×40×10 mm sur le bornier dédié de la `BAM! Board` (ou directement sur le `+5V`/`GND` de l'alimentation).
+    - Relier le ventilateur **40×40×10 mm** sur le bornier dédié de la `BAM! Board` (ou directement sur le `+5V`/`GND` de l'alimentation).
 - **Audio :** le `BAM! Board` (bornier audio `R`/`G`/`L`) est relié au socle jack **PJ-307C** (cosses `2` pour `L`, `1` pour `G`, `5` pour `R`), et le **PJ-307C** est relié à l'entrée `L` (jaune), `G` (bleu), `R` (vert) du **PAM 8403** (cosses `3` pour `L`, `1` pour `G`, `4` pour `R`). Voir « La sortie Jack ».
 > ⚠️ Avant de relier le Raspberry Pi, mesurez la sortie `5V` de l'alimentation au multimètre : elle ne doit pas dépasser **`5,15 V`**. Ajustez-la au besoin avec la petite vis de réglage (souvent marquée `V.ADJ`). Alimenté par la `BAM! Board` ou les `GPIO`, le Pi n'est pas protégé contre les surtensions. Attention, le bornier `220V` est sous tension pendant la mesure : ne le touchez pas.
 
-- **Branchement du bouton Power lumineux sur le panel :** Ce bouton que nous avons préparé auparavant permet d'alimenter le Raspberry Pi. C'est un modèle à verrouillage : un appui allume, un second appui éteint. Il coupe ou rétablit le `+5V` entre l'alimentation et la `BAM! Board`, qui alimente elle-même le Raspberry Pi via ses `GPIO`. *Pensez à quitter Recalbox depuis le menu avant d'appuyer sur le bouton : il coupe directement l'alimentation, sans extinction propre.* Il faut donc fixer le fil rouge `NO` du bouton au `+5V` de l'alimentation, fixer ensuite le fil rouge du `COM` jusqu'au bornier `+5V` de la `BAM! Board` (`+` du bornier bleu) et enfin repartir du bornier `-` de la `BAM! Board` (`-` du bornier bleu) jusqu'au `GND` de l'alimentation.
+- **Branchement du bouton Power lumineux sur le panel :** Ce bouton que nous avons préparé auparavant permet d'alimenter le **Raspberry Pi**. C'est un modèle à verrouillage : un appui allume, un second appui éteint. Il coupe ou rétablit le `+5V` entre l'alimentation et la `BAM! Board`, qui alimente elle-même le **Raspberry Pi** via ses `GPIO`. *Pensez à quitter Recalbox depuis le menu avant d'appuyer sur le bouton : il coupe directement l'alimentation, sans extinction propre.* Il faut donc fixer le fil rouge `NO` du bouton au `+5V` de l'alimentation, fixer ensuite le fil rouge du `COM` jusqu'au bornier `+5V` de la `BAM! Board` (`+` du bornier bleu) et enfin repartir du bornier `-` de la `BAM! Board` (`-` du bornier bleu) jusqu'au `GND` de l'alimentation.
 
-- Sans `BAM! Board`, ce n'est pas grave : le principe reste le même, le bouton Power coupe ou laisse passer le `+5V` qui alimente le Pi. Utilisez un câble micro USB dénudé, qui remplace le bornier d'entrée `+5V`/`GND` de la `BAM! Board` : fil rouge (`+5V`) relié au `COM` du bouton, fil noir (`GND`) relié au `GND` de l'alimentation, l'autre extrémité du câble se branchant sur le Raspberry Pi. Autre possibilité : alimenter le Pi directement par ses `GPIO` (`+5V` sur la `pin 2` ou `4`, `GND` sur la `pin 6`), toujours en passant par le bouton. Dans ce cas, branchez le ventilateur directement sur l'alimentation pour laisser la `pin 4` libre. Utilisez l'un ou l'autre, jamais les deux en même temps.
+- Sans `BAM! Board`, ce n'est pas grave : le principe reste le même, le bouton Power coupe ou laisse passer le `+5V` qui alimente le Pi. Utilisez un câble micro USB dénudé, qui remplace le bornier d'entrée `+5V`/`GND` de la `BAM! Board` : fil rouge (`+5V`) relié au `COM` du bouton, fil noir (`GND`) relié au `GND` de l'alimentation, l'autre extrémité du câble se branchant sur le **Raspberry Pi**. Autre possibilité : alimenter le Pi directement par ses `GPIO` (`+5V` sur la `pin 2` ou `4`, `GND` sur la `pin 6`), toujours en passant par le bouton. Dans ce cas, branchez le ventilateur directement sur l'alimentation pour laisser la `pin 4` libre. Utilisez l'un ou l'autre, jamais les deux en même temps.
 
 - **Branchement de la LED `5V` du bouton lumineux :** ⚠ à l'achat du bouton, choisir impérativement la version **`5V`** de la LED — pas la `12V` ! Relier le `+` de la LED au `+5V` de la `BAM! Board` (bornier intitulé `LED`) et enfin le `-` de la LED au `GND` de la `BAM! Board` (bornier intitulé `LED`). Avec la `BAM! Board`, placez le cavalier `LED`. Si vous n'avez pas de `BAM! Board`, brancher les câbles sur l'alimentation (`5V`). _Le potentiomètre de la `BAM! Board` permet de réguler légèrement l'intensité de la LED — un second potentiomètre existe sur la carte pour le même réglage sur le ventilateur._
 
@@ -367,7 +367,7 @@ _NB : la dalle LCD se monte **tête en bas** dans le bezel (la nappe étant trop
 
 **4. Finitions, audio et fermeture**
 
-- **Fixation de l'alimentation :** Si le test est concluant, débrancher l'alimentation, fixer celle-ci sur son support en forme de "T" (pièce bleue visible sur la photo ci-dessous) avec 3 vis M3×6 mm (ou M2,5×6 mm selon le filetage de votre modèle d'alimentation arcade) puis insérer l'ensemble dans son logement. Fixer le support "T" à l'intérieur de la borne avec 4 vis.
+- **Fixation de l'alimentation :** Si le test est concluant, débrancher l'alimentation, fixer celle-ci sur son support en forme de "T" (pièce bleue visible sur la photo ci-dessous) avec 3 vis M**3×6 mm** (ou M**2,5×6 mm** selon le filetage de votre modèle d'alimentation arcade) puis insérer l'ensemble dans son logement. Fixer le support "T" à l'intérieur de la borne avec 4 vis.
 
 ![Mini Aero City – Assemblage final – photo 1](/images/mini-aero/aero-img50.JPG "support \"T\"")
 

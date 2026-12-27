@@ -141,7 +141,7 @@ Nous avons quelques idées pour améliorer l'expérience en jeu comme :
 
 <h3 id="breeze">La Breeze :</h3>
 
-Une des nouveautés que nous avons voulu absolument ajouter ! Mais c'est quoi la Breeze au fait ?
+Une des nouveautés que nous avons voulu absolument ajouter ! Mais c'est quoi la **Breeze** au fait ?
 
 >
 > \- C'est tout simplement un flux d'air assuré par un ventilateur puissant qui vous donne une immersion supplémentaire lorsque vous la sentez sur votre visage et vos mains !
@@ -263,7 +263,7 @@ Après une séance de ponçage intensive, un coup d'apprêt, ponçage de nouveau
 
 <h3 id="pose-stickers">Pose des stickers :</h3>
 
-On pose les différents stickers sur le corps de la borne **uniquement**, certains nécessitent d'être retouchés au scalpel comme ici pour réaliser les orifices du Raspberry Pi et du Neiman :
+On pose les différents stickers sur le corps de la borne **uniquement**, certains nécessitent d'être retouchés au scalpel comme ici pour réaliser les orifices du **Raspberry Pi** et du Neiman :
 
 ![Mini OutRun – Pose des stickers – photo 1](/images/mini-sega-outrun/20201207_114714.jpg) ![Mini OutRun – Pose des stickers – photo 2](/images/mini-sega-outrun/IMG_20201221_205847.jpg) ![Mini OutRun – Pose des stickers – photo 3](/images/mini-sega-outrun/IMG_20201221_205851.jpg)
 ![Mini OutRun – Pose des stickers – photo 4](/images/mini-sega-outrun/IMG_20201221_205856.jpg) ![Mini OutRun – Pose des stickers – photo 5](/images/mini-sega-outrun/IMG_20201221_205901.jpg)
@@ -276,13 +276,13 @@ Les stickers des Sides sont à mettre à la fin, lorsque la borne sera terminée
 
 <h3 id="pcb">Conception de 5 PCB :</h3>
 
-Afin de faciliter la fabrication de notre mini OutRun, nous avons réalisé 5 PCB :
+Afin de faciliter la fabrication de notre mini OutRun, nous avons réalisé 5 **PCB** :
 
 - **D-Pad** : pour la navigation dans les menus, elle se trouve sur le tableau de bord
 - **PCB de Contrôle** : pour les boutons A-B-X-Y-START-SELECT, qui se trouve en façade de la borne et le levier de vitesse.
-- **OutRun Master Board (OMB)** : sur laquelle toutes les autres PCB sont raccordées, elle se branche directement sur les ports `GPIO` d'un Raspberry Pi modèle 2-3-4.
-- **D-Sub IN** : Qui se fixe à l'intérieur de la borne et permet de communiquer avec le pédalier avec un câble DB-9 (rs232).
-- **D-Sub OUT** : Qui se fixe à l'intérieur du pédalier et permet de communiquer avec la borne et les différents éléments (pédales, Leds, Breeze, etc).
+- **OutRun Master Board (OMB)** : sur laquelle toutes les autres **PCB** sont raccordées, elle se branche directement sur les ports `GPIO` d'un **Raspberry Pi** modèle 2-3-4.
+- **D-Sub IN** : Qui se fixe à l'intérieur de la borne et permet de communiquer avec le pédalier avec un câble DB-9 (**RS232**).
+- **D-Sub OUT** : Qui se fixe à l'intérieur du pédalier et permet de communiquer avec la borne et les différents éléments (pédales, Leds, **Breeze**, etc).
 
 ![Mini OutRun – Conception de 5 PCB – photo 1](/images/_commun/IMG_20201023_173702.jpg) ![Mini OutRun – Conception de 5 PCB – photo 2](/images/_commun/IMG_20201023_173712-1.jpg)
 
@@ -290,7 +290,7 @@ Afin de faciliter la fabrication de notre mini OutRun, nous avons réalisé 5 PC
 
 **Principe de fonctionnement :**
 
-La simplicité même ! Il suffit de plug les nappes de câbles JST sur les différentes PCB jusqu'à la **Master Board** qui est elle-même pluggée sur les ports `GPIO` du Raspberry Pi.
+La simplicité même ! Il suffit de plug les nappes de câbles **JST** sur les différentes **PCB** jusqu'à la **Master Board** qui est elle-même pluggée sur les ports `GPIO` du **Raspberry Pi**.
 
 On active ensuite l'option `GPIO`=1 dans le Recalbox.conf et le tour est joué !
 
@@ -303,15 +303,15 @@ On active ensuite l'option `GPIO`=1 dans le Recalbox.conf et le tour est joué !
 
 **OutRun Master Board  (OMB) :**
 
-C'est la PCB principale, la **Master Board** est alimentée par du `5V` à travers le connecteur bleu et permet :
+C'est la **PCB** principale, la **Master Board** est alimentée par du `5V` à travers le connecteur bleu et permet :
 
-\- D'alimenter le Raspberry Pi en `5v` à travers les `GPIO`. (s'assurer de la bonne tension de l'alimentation)
+\- D'alimenter le **Raspberry Pi** en `5v` à travers les `GPIO`. (s'assurer de la bonne tension de l'alimentation)
 
 \- De brancher et contrôler la vitesse d'un ventilateur `5v`, vous pouvez réduire le bruit et contrôler le flux d'air.
 
 \- De brancher et d'alimenter directement les leds de la borne (Topper).
 
-\- De supprimer les parasites sonores grâce à des filtres incorporés, il suffit de brancher la prise jack sortie du Raspberry Pi à la **Master Board** puis repartir de celle-ci vers l'amplificateur. Le son sera atténué mais pur !
+\- De supprimer les parasites sonores grâce à des filtres incorporés, il suffit de brancher la prise jack sortie du **Raspberry Pi** à la **Master Board** puis repartir de celle-ci vers l'amplificateur. Le son sera atténué mais pur !
 
 \- Vous pouvez à partir d'un bouton branché sur le slot ON/OFF de la carte, utiliser la fonction Shut down présente dans Recalbox. En appuyant sur celui-ci, la borne s'éteint. ( il faut activer cette option dans le recalbox.conf)
 
@@ -321,7 +321,7 @@ C'est la PCB principale, la **Master Board** est alimentée par du `5V` à trave
 
 <h3 id="schema-borne">Schéma électrique simplifié de la borne:</h3>
 
-Ne pas oublier que le Raspberry Pi est alimenté par la pcb **OMB** !
+Ne pas oublier que le **Raspberry Pi** est alimenté par la pcb **OMB** !
 
 ![Mini OutRun – Schéma électrique simplifié de la borne – photo 1](/images/mini-sega-outrun/Breeze-1.png)
 
@@ -335,27 +335,27 @@ Ne pas oublier que le Raspberry Pi est alimenté par la pcb **OMB** !
 
 <h3 id="montage-pcb">Montage des PCB et divers éléments :</h3>
 
-Le montage commence en fixant les différentes PCB à l'intérieur de la borne :
+Le montage commence en fixant les différentes **PCB** à l'intérieur de la borne :
 
 ![Mini OutRun – Montage des PCB et divers éléments – photo 1](/images/mini-sega-outrun/20201130_205941-1.jpg) ![Mini OutRun – Montage des PCB et divers éléments – photo 2](/images/mini-sega-outrun/20201130_210023-1.jpg) ![Mini OutRun – Montage des PCB et divers éléments – photo 3](/images/mini-sega-outrun/IMG_20201130_205912-1.jpg)
 ![Mini OutRun – Montage des PCB et divers éléments – photo 4](/images/mini-sega-outrun/IMG_20201201_160721-1.jpg) ![Mini OutRun – Montage des PCB et divers éléments – photo 5](/images/mini-sega-outrun/IMG_20201201_160740-1.jpg)
 
-\- J'utilise des vis 2x6mm,  je place et visse la **PCB de contrôle** sur la face de la borne en ayant pris soin avant de mettre en place les boutons cylindriques.
+\- J'utilise des vis **2x6mm**,  je place et visse la **PCB de contrôle** sur la face de la borne en ayant pris soin avant de mettre en place les boutons cylindriques.
 
-\- Je visse ensuite la PCB **D-SUB IN** à l'arrière et enfin la PCB de l'amplificateur PAM 8610.
+\- Je visse ensuite la **PCB** **D-SUB IN** à l'arrière et enfin la **PCB** de l'amplificateur **PAM 8610**.
 
-\- J'en profite aussi pour visser mon ventilateur `12v` dédié à la Breeze avec les deux orifices du haut prévus avec des vis de 2.5x30mm.
+\- J'en profite aussi pour visser mon ventilateur `12v` dédié à la **Breeze** avec les deux orifices du haut prévus avec des vis de **2.5x30mm**.
 
 ***
 
 \- Je fixe ma rallonge SD dans l'orifice prévu à l'arrière avec un peu de colle.
-\- Je place ensuite mon Raspberry Pi, mon ventilateur 40X40X10 avec sa grille qui assurera la ventilation dans la borne.
+\- Je place ensuite mon **Raspberry Pi**, mon ventilateur 40X40X10 avec sa grille qui assurera la ventilation dans la borne.
 
 ![Mini OutRun – Montage des PCB et divers éléments – photo 6](/images/mini-sega-outrun/IMG_20201221_210856-1.jpg) ![Mini OutRun – Montage des PCB et divers éléments – photo 7](/images/mini-sega-outrun/IMG_20201221_210900-1.jpg) ![Mini OutRun – Montage des PCB et divers éléments – photo 8](/images/mini-sega-outrun/IMG_20201222_145900-1.jpg)
 
 ***
 
-\- Je plug maintenant ma PCB **OutRun Master Board** (**OMB**) sur les `GPIO` de mon Raspberry PI.
+\- Je plug maintenant ma **PCB** **OutRun Master Board** (**OMB**) sur les `GPIO` de mon **Raspberry Pi**.
 \- Je branche mon ventilateur sur le bornier de l'**OMB**.
 \- Je branche mon câble `HDMI`.
 \- Je branche 1 câble Jack du PI à l'**OMB** puis un autre qui repart de la sortie de mon **OMB** jusqu'à la prise jack de l'amplificateur.
@@ -369,7 +369,7 @@ Le montage commence en fixant les différentes PCB à l'intérieur de la borne :
 
 La première étape consiste à brancher le relais sur une alimentation `5v` afin de régler le timer ! Mais quel Timer ?
 
-\- Afin de rendre le principe plus sympa nous avons utilisé un relais tempo, une sorte de retardateur qui permet de déclencher "la Breeze" qu'après une pression de 2 à 3 secondes sur la pédale.
+\- Afin de rendre le principe plus sympa nous avons utilisé un relais tempo, une sorte de retardateur qui permet de déclencher "la **Breeze**" qu'après une pression de 2 à 3 secondes sur la pédale.
 
 \- Pour réaliser cette étape, vous devez brancher le relais sur l'alimentation `5V` et compter le temps que met le relais à se déclencher, un petit "CLAC" se fera entendre lors de son déclenchement.
 
@@ -444,7 +444,7 @@ La première étape consiste à brancher le relais sur une alimentation `5v` afi
 
 \- Le Neiman assure le démarrage du PI, des leds et divers composants `5V` de la borne, il se clips tout simplement dans son logement.
 
-\- Le `+5v` de l'alimentation arrive au Neiman, puis du Neiman jusqu'au connecteur bleu de la PCB **OMB**. Lorsque vous tournerez la clef, la pcb **OMB** sera alimentée en `5V`.
+\- Le `+5v` de l'alimentation arrive au Neiman, puis du Neiman jusqu'au connecteur bleu de la **PCB** **OMB**. Lorsque vous tournerez la clef, la pcb **OMB** sera alimentée en `5V`.
 
 Le - (`GND`) de la pcb **OMB** va directement à la masse (- / COM) de l'alimentation.
 
@@ -457,7 +457,7 @@ Le - (`GND`) de la pcb **OMB** va directement à la masse (- / COM) de l'aliment
 
 <h3 id="haut-parleurs">Les haut-parleurs :</h3>
 
-\- 2 haut-parleurs se fixent sur le support HP puis se glissent dans la borne, 4 vis 11x2mm assurent son bon maintien.
+\- 2 haut-parleurs se fixent sur le support HP puis se glissent dans la borne, 4 vis **11x2mm** assurent son bon maintien.
 
 \- Les relier à l'amplificateur en prenant garde aux polarités.
 
@@ -490,9 +490,9 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 
 \- Poser le sticker sur le tableau de bord
 
-\- Fixer la PCB **D-Pad** sur le panel.
+\- Fixer la **PCB** **D-Pad** sur le panel.
 
-\- Fixer le Cover ( le truc qui ressemble à des lunettes Zarby !) sur les compteurs et le panel avec 4 vis 2x6mm et 2 vis 11x6mm.
+\- Fixer le Cover ( le truc qui ressemble à des lunettes Zarby !) sur les compteurs et le panel avec 4 vis **2x6mm** et 2 vis **11x6mm**.
 
 ![Mini OutRun – Tableau de bord – photo 1](/images/mini-sega-outrun/IMG_20201226_134653.jpg) ![Mini OutRun – Tableau de bord – photo 2](/images/mini-sega-outrun/IMG_20201226_134646.jpg) ![Mini OutRun – Tableau de bord – photo 3](/images/mini-sega-outrun/IMG_20201226_134650.jpg)
 ![Mini OutRun – Tableau de bord – photo 4](/images/mini-sega-outrun/IMG_20201226_134935.jpg) ![Mini OutRun – Tableau de bord – photo 5](/images/mini-sega-outrun/IMG_20201226_134640.jpg) ![Mini OutRun – Tableau de bord – photo 6](/images/mini-sega-outrun/IMG_20201226_134657.jpg)
@@ -511,13 +511,13 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 
 \- Fixer le volant sur l'axe du "Spin Trak" avec les deux vis disponibles sur la tête du Spinner avec une clef hexagonale.
 
-\- Brancher le câble usb du spinner sur le Raspberry Pi.
+\- Brancher le câble usb du spinner sur le **Raspberry Pi**.
 
 ![Mini OutRun – Tableau de bord – photo 17](/images/mini-sega-outrun/IMG_20201228_212217.jpg) ![Mini OutRun – Tableau de bord – photo 18](/images/mini-sega-outrun/IMG_20201228_212204.jpg) ![Mini OutRun – Tableau de bord – photo 19](/images/mini-sega-outrun/IMG_20201226_194928.jpg)
 ![Mini OutRun – Tableau de bord – photo 20](/images/mini-sega-outrun/IMG_20201226_194939.jpg) ![Mini OutRun – Tableau de bord – photo 21](/images/mini-sega-outrun/IMG_20201226_165631-1.jpg)
 ![Mini OutRun – Tableau de bord – photo 22](/images/mini-sega-outrun/IMG_20201226_165635.jpg) ![Mini OutRun – Tableau de bord – photo 23](/images/mini-sega-outrun/IMG_20201226_165700.jpg)
 
-\- Fixer le panel avec 3 vis 2X20mm que vous placerez dans les orifices prévus, ceux-ci se trouvent dans l'encastrement où sera logé le Bezel un peu plus tard.
+\- Fixer le panel avec 3 vis **2X20mm** que vous placerez dans les orifices prévus, ceux-ci se trouvent dans l'encastrement où sera logé le Bezel un peu plus tard.
 
 ![Mini OutRun – Tableau de bord – photo 24](/images/mini-sega-outrun/IMG_20201226_233435.jpg) ![Mini OutRun – Tableau de bord – photo 25](/images/mini-sega-outrun/IMG_20201226_233439.jpg) ![Mini OutRun – Tableau de bord – photo 26](/images/mini-sega-outrun/IMG_20201226_233548.jpg)
 ![Mini OutRun – Tableau de bord – photo 27](/images/mini-sega-outrun/IMG_20201226_233552.jpg) ![Mini OutRun – Tableau de bord – photo 28](/images/mini-sega-outrun/IMG_20201226_233603.jpg)
@@ -528,7 +528,7 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 
 \- Placer le LCD 9.7 pouces dans le bezel.
 
-\- Mettre ensuite la pièce permettant de maintenir le LCD en place avec des vis de 2x6mm sans trop serrer, sinon vous risquez d'avoir des zones lumineuses à ces endroits.
+\- Mettre ensuite la pièce permettant de maintenir le LCD en place avec des vis de **2x6mm** sans trop serrer, sinon vous risquez d'avoir des zones lumineuses à ces endroits.
 
 \- Installer ensuite les 2 cartes de gestion du LCD sur les supports comme sur les photos ci-dessous.
 
@@ -538,7 +538,7 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 
 ![Mini OutRun – Bezel – photo 1](/images/mini-sega-outrun/IMG_20201221_145542.jpg) ![Mini OutRun – Bezel – photo 2](/images/mini-sega-outrun/IMG_20201228_213008.jpg) ![Mini OutRun – Bezel – photo 3](/images/mini-sega-outrun/IMG_20201228_212142-1.jpg)
 
-\- Tirer ensuite un câble (rouge-noir) qui part du bornier LED de l'**OMB** (pcb branchée sur le Raspberry pi), il servira à alimenter les Leds du Topper.
+\- Tirer ensuite un câble (rouge-noir) qui part du bornier LED de l'**OMB** (pcb branchée sur le **Raspberry Pi**), il servira à alimenter les Leds du Topper.
 
 \- Le faire passer à travers le support Haut-parleurs jusqu'en haut de la borne comme sur les photos ci-dessus/dessous.
 
@@ -556,7 +556,7 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 
 \- Faire passer les 2 fils dans le trou du topper.
 
-\- Fixer le Topper sur la partie haute de la borne avec 6 vis 11x2mm et positionner les 2 fils dans la rainure prévue jusqu'au trou puis les faire passer dedans.
+\- Fixer le Topper sur la partie haute de la borne avec 6 vis **11x2mm** et positionner les 2 fils dans la rainure prévue jusqu'au trou puis les faire passer dedans.
 
 \- Poser ensuite le Sticker sur la surface, il cachera la rainure et les 2 fils.
 
@@ -564,9 +564,9 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 
 \- Poser l'ensemble dans les fixations prévues, vous devrez faire une sorte de "pivot" pour les insérer correctement, ils doivent s'insérer SANS FORCER. il faut légèrement tirer le bezel vers l'avant pour que les emboîtements trouvent bien leur place.
 
-\- Mettre des vis 2X11mm de chaque côté.
+\- Mettre des vis **2X11mm** de chaque côté.
 
-\- Poser la vitre de protection du Topper avec 4 vis 2x11 mm.
+\- Poser la vitre de protection du Topper avec 4 vis **2x11 mm**.
 
 \- Mettre le sticker sur le Topper.
 
@@ -594,7 +594,7 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 ![Mini OutRun – Pédalier – photo 1](/images/mini-sega-outrun/IMG_20210101_143157.jpg) ![Mini OutRun – Pédalier – photo 2](/images/mini-sega-outrun/IMG_20210101_143226.jpg) ![Mini OutRun – Pédalier – photo 3](/images/mini-sega-outrun/IMG_20210101_015509.jpg)
 ![Mini OutRun – Pédalier – photo 4](/images/mini-sega-outrun/IMG_20210101_015502.jpg) ![Mini OutRun – Pédalier – photo 5](/images/mini-sega-outrun/IMG_20210101_015522.jpg) ![Mini OutRun – Pédalier – photo 6](/images/mini-sega-outrun/IMG_20210101_015529.jpg)
 
-\- Installer la grille de protection du HP avec les 4 vis 2x6mm
+\- Installer la grille de protection du HP avec les 4 vis **2x6mm**
 
 \- Démonter les pédales et les éléments à l'intérieur (microswitch etc)
 
@@ -615,7 +615,7 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 
 > Le but et de fixer cette petite pièce métallique qui va maintenir fermement le moteur afin qu'il ne se déloge pas de son emplacement lors des vibrations.
 
-\- Visser fermement (vis de 2X6mm) et vérifier que le moteur ne bouge pas.
+\- Visser fermement (vis de **2X6mm**) et vérifier que le moteur ne bouge pas.
 
 \- Passer l'ensemble des fils dans l'orifice à l'arrière de la pédale et descendre le faisceau de fil dans le boitier inférieur.
 
@@ -628,7 +628,7 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 ![Mini OutRun – Pédalier – photo 10](/images/mini-sega-outrun/IMG_20210101_144704.jpg) ![Mini OutRun – Pédalier – photo 11](/images/mini-sega-outrun/IMG_20210101_152959.jpg)
 ![Mini OutRun – Pédalier – photo 12](/images/mini-sega-outrun/IMG_20210101_153216.jpg) ![Mini OutRun – Pédalier – photo 13](/images/mini-sega-outrun/IMG_20210101_164322-1.jpg)
 
-\- Il faut maintenant installer les interrupteurs sur la partie supérieure du pédalier,  la poignée, les caches fils ainsi que le OutRun transparent (vis 2x6mm).
+\- Il faut maintenant installer les interrupteurs sur la partie supérieure du pédalier,  la poignée, les caches fils ainsi que le OutRun transparent (vis **2x6mm**).
 
 > Les 3 interrupteurs permettent d'activer ou de désactiver : La Breeze, Les Leds et les vibrations.
 
@@ -637,7 +637,7 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 ![Mini OutRun – Pédalier – photo 14](/images/mini-sega-outrun/IMG_20210101_155631.jpg) ![Mini OutRun – Pédalier – photo 15](/images/mini-sega-outrun/IMG_20210101_155634.jpg)
 ![Mini OutRun – Pédalier – photo 16](/images/mini-sega-outrun/IMG_20210101_155639.jpg) ![Mini OutRun – Pédalier – photo 17](/images/mini-sega-outrun/IMG_20210101_155643.jpg)
 
-\- Relier ensuite les différents fils à la PCB en respectant les fonctions qui sont inscrites dessus.
+\- Relier ensuite les différents fils à la **PCB** en respectant les fonctions qui sont inscrites dessus.
 
 > 2 possibilités pour la puissance des vibrations du moteur : le `3v` ou le `5v`.
 > Le 5 volts permet d'avoir des vibrations plus violentes que le `3v`, au choix !
@@ -647,7 +647,7 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 
 > Vous pouvez vérifier à l'aide d'un multimètre que chaque élément fonctionne correctement lorsque vous appuyez sur les pédales.
 
-Une fois les tests concluants, vous pouvez fermer le boîtier avec des vis 2x6mm.
+Une fois les tests concluants, vous pouvez fermer le boîtier avec des vis **2x6mm**.
 
 ![Mini OutRun – Pédalier – photo 18](/images/mini-sega-outrun/IMG_20210101_175609-1.jpg) ![Mini OutRun – Pédalier – photo 19](/images/mini-sega-outrun/IMG_20210101_175614-1.jpg) ![Mini OutRun – Pédalier – photo 20](/images/mini-sega-outrun/IMG_20210101_175605-1.jpg)
 
@@ -669,7 +669,7 @@ Câble droit — pins reliés 1 à 1 : OK !
 
 <h3 id="resultat">Résultat :</h3>
 
-Les proportions et la jouabilité sont plutôt bonnes ! La Breeze souffle sans être trop, les vibrations sont sympa même si j'avoue ne pas freiner beaucoup !
+Les proportions et la jouabilité sont plutôt bonnes ! La **Breeze** souffle sans être trop, les vibrations sont sympa même si j'avoue ne pas freiner beaucoup !
 Le pédalier est plutôt agréable si l'on se positionne bien au-dessus.
 
 Cette petite borne est une réussite, elle est toute aussi jolie qu'agréable à jouer !

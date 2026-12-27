@@ -162,18 +162,18 @@ Penchons-nous à présent sur le **Raspberry Pi 3** et la **carte TfT** qui gèr
 
 Cette fois, je préfère me passer de connecteurs et décide de souder tout directement sur le Pi.
 On soude pour commencer les fils qui vont alimenter le Pi `+` (rouge) et `-` (noir), `PP2` et `PP5`.
-La carte vidéo du LCD est aussi alimentée en `5V`.
+La **carte vidéo** du LCD est aussi alimentée en `5V`.
 
 Maintenant, on s'occupe de la partie **AUDIO**.
 3 soudures à faire sur `PP6` (`GND`), `PP26` et `PP25`.
-On soude ensuite les fils sur notre ampli **PAM 8403** sur les emplacements prévus, le `+` et le `-` du PAM 8403 vont sur le `+5V` et le `GND` de l'alimentation, puis les 4 sorties qui vont être reliées aux HP. La prise casque (**jack 3,5 mm** femelle de panneau) est câblée en parallèle sur ces trois signaux (gauche, droite, masse). Elle ne coupe pas les haut-parleurs.
+On soude ensuite les fils sur notre ampli **PAM 8403** sur les emplacements prévus, le `+` et le `-` du **PAM 8403** vont sur le `+5V` et le `GND` de l'alimentation, puis les 4 sorties qui vont être reliées aux HP. La prise casque (**jack 3,5 mm** femelle de panneau) est câblée en parallèle sur ces trois signaux (gauche, droite, masse). Elle ne coupe pas les haut-parleurs.
 
 ![Bartop NG – Raspberry Pi 3 et Audio – photo 1](/images/bartop-ng/img17-9.JPG) ![Bartop NG – Raspberry Pi 3 et Audio – photo 2](/images/bartop-ng/img18-9.JPG) ![Bartop NG – Raspberry Pi 3 et Audio – photo 3](/images/bartop-ng/img19-8.JPG)
 ![Bartop NG – Raspberry Pi 3 et Audio – photo 4](/images/bartop-ng/img20-9.JPG) ![Bartop NG – Raspberry Pi 3 et Audio – photo 5](/images/bartop-ng/img21-8.JPG) ![Bartop NG – Raspberry Pi 3 et Audio – photo 6](/images/bartop-ng/img22-8.JPG)
 
-Ensuite on place le raspberry PI dans le corps du bartop (bien centré) et on le fixe à l'aide des vis 2×6mm, on emboîte la rallonge micro SD et on relie l'extrémité au PI.
+Ensuite on place le **Raspberry Pi** dans le corps du bartop (bien centré) et on le fixe à l'aide des vis **2×6mm**, on emboîte la rallonge micro SD et on relie l'extrémité au PI.
 
-On clipse le câble `HDMI` dans les slots Pi ↔ carte TfT et on fixe celle-ci à son emplacement avec les vis 2×6mm.
+On clipse le câble `HDMI` dans les slots Pi ↔ **carte TfT** et on fixe celle-ci à son emplacement avec les vis **2×6mm**.
 Au tour de l'ampli de prendre sa place, légèrement incliné.
 
 C'est l'heure de réaliser un test, afin de s'assurer que tout fonctionne correctement ! apparemment c'est good !
@@ -213,7 +213,7 @@ Brochage Recalbox par défaut, sans bouton Hotkey.
 ![Bartop NG – Panel et contrôles – photo 4](/images/bartop-ng/img37-6.JPG) ![Bartop NG – Panel et contrôles – photo 5](/images/bartop-ng/img38-4.JPG)
 <h3 id="bezel-fermeture">Bezel, écran et fermeture</h3>
 
-Prenons notre Bezel et fixons l'écran à l'aide des clips avec les vis 2×6mm.
+Prenons notre Bezel et fixons l'écran à l'aide des clips avec les vis **2×6mm**.
 
 Fixez la télécommande de l'écran en dessous, entre les HP mais avant il est nécessaire de remplacer les **micro switches** par des plus grands (comme pour le minitel V2) afin qu'ils traversent le Bezel.
 Il faut maintenant brancher la nappe reliée à la **carte TfT** à l'**écran** ainsi que le câble de la **télécommande**.

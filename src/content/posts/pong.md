@@ -138,18 +138,18 @@ Rouge qui clignotte = Niveau batterie faible, Verte = batterie rechargée. La le
 <h3 id="coque-inferieure">Coque inférieure et électronique d'alimentation</h3>
 
 Je m'attaque ensuite à la coque inférieure et à la pièce qui servira de support aux prises RCA.
-Les deux pièces se fixent avec des vis 6X2mm, je mets en place l'interrupteur général (ON/OFF) pour voir s'il rentre bien.
+Les deux pièces se fixent avec des vis **6X2mm**, je mets en place l'interrupteur général (ON/OFF) pour voir s'il rentre bien.
 J'imprime aussi les serre-câble des manettes.
 
 ![PONG – Coque inférieure et électronique d'alimentation – photo 1](/images/pong/img14-6.JPG) ![PONG – Coque inférieure et électronique d'alimentation – photo 2](/images/pong/img15-6.JPG) ![PONG – Coque inférieure et électronique d'alimentation – photo 3](/images/pong/img16-6.JPG)
 
-Je continue ensuite avec la PCB du Kit, je soude 2 fils partants des slots + et - qui sont dédiés à la Led de fonctionnement de la carte et les relie à la Led rouge du boîtier supérieur.
+Je continue ensuite avec la **PCB** du Kit, je soude 2 fils partants des slots + et - qui sont dédiés à la Led de fonctionnement de la carte et les relie à la Led rouge du boîtier supérieur.
 Je m'occupe ensuite du POWERBOOST, je souhaite supprimer les Leds indicatrices de 'charge' et 'décharge' de la carte et déporter celles-ci sur la façade où j'ai déjà placé mes Leds.
 C'est une opération délicate car ce sont de petits composants mais avec une troisième main pas de problème ! Je renforce mes soudures à l'aide de colle résine sur les fils et la carte.
 Je place des connecteurs rapides sur les fils pour rendre les branchements plus simples.
 Je m'occupe ensuite du régulateur de tension, je le branche sur mon Powerboost qui est lui-même branché sur secteur et déscend la tension à l'aide de mon tournevis à `3,15V`, l'équivalent de 2 piles en séries.
-Les branchements sont faits, je peux glisser les fils dans les trous et mettre la PCB dans sa boite.
-Je passe les fils 'mamba' destinés aux manettes dans le boîtier et soude les fils sur la PCB à l'emplacement prévu.
+Les branchements sont faits, je peux glisser les fils dans les trous et mettre la **PCB** dans sa boite.
+Je passe les fils 'mamba' destinés aux manettes dans le boîtier et soude les fils sur la **PCB** à l'emplacement prévu.
 
 ![PONG – Coque inférieure et électronique d'alimentation – photo 4](/images/pong/img17-6.JPG) ![PONG – Coque inférieure et électronique d'alimentation – photo 5](/images/pong/img18-7.JPG) ![PONG – Coque inférieure et électronique d'alimentation – photo 6](/images/pong/img19-6.JPG)
 ![PONG – Coque inférieure et électronique d'alimentation – photo 7](/images/pong/img20-7.JPG) ![PONG – Coque inférieure et électronique d'alimentation – photo 8](/images/pong/img21-6.JPG) ![PONG – Coque inférieure et électronique d'alimentation – photo 9](/images/pong/img22-6.JPG)
@@ -163,7 +163,7 @@ En résumé, voici le schéma global du câblage de la console (alimentation Li-
 
 <h3 id="montage-manettes">Montage des manettes</h3>
 
-C'est au tour des manettes maintenant, je pose les PCB sur les socles blancs, j'ai avant ça désoudé le bouton 'Smash' qui est normalement placé sur le dessous des cartes, je vais le placer sur le côté des manettes ce qui rendra le jeux plus FUN.
+C'est au tour des manettes maintenant, je pose les **PCB** sur les socles blancs, j'ai avant ça désoudé le bouton 'Smash' qui est normalement placé sur le dessous des cartes, je vais le placer sur le côté des manettes ce qui rendra le jeux plus FUN.
 On pose et on visse les pcb, Il ne reste plus qu'à souder les fils 'mamba' des manettes et visser sur le socle les 'serres câbles' afin que les fils ne se décrochent pas sous la frénésie des rotations impulsives ! mouarf que c'est beau ce que je viens de dire ..... Bref
 On met en place le micro switch, le bouton dans le boîtier et on referme le tout.
 On enfonce le bouton rond dédié au potentiomètre et le tour est joué.
@@ -183,9 +183,9 @@ Je les fixe soigneusement, je souhaite pouvoir me passer des piles et jouer sur 
 
 ![PONG – Socle batterie et assemblage final – photo 1](/images/pong/img34-5.JPG)
 
-J'assemble maintenant le partie supérieure de la console avec la partie inférieure, j'ai placé mon bouton 'Selection' et mon bouton rond pour le 'contraste'. j'ai lancé pendant ce temps l'impression du Socle de la console. J'assemble ensuite le socle et le boîtier complet. Je place mes aimants 10x2mm dans les orifices afin de maintenir les manettes en place lorsque je veux les ranger.
+J'assemble maintenant le partie supérieure de la console avec la partie inférieure, j'ai placé mon bouton 'Selection' et mon bouton rond pour le 'contraste'. j'ai lancé pendant ce temps l'impression du Socle de la console. J'assemble ensuite le socle et le boîtier complet. Je place mes aimants **10x2mm** dans les orifices afin de maintenir les manettes en place lorsque je veux les ranger.
 J'imprime en "bois" les logos qui iront sur le capot de la console et les manettes.
-J'utilise des vis de 6X2mm et 10x2mm
+J'utilise des vis de **6X2mm** et **10x2mm**
 Il ne reste plus qu'à brancher les connecteurs du support batterie/secteur au socle de la console et de fixer l'ensemble.
 
 ![PONG – Socle batterie et assemblage final – photo 2](/images/pong/img35-3.JPG) ![PONG – Socle batterie et assemblage final – photo 3](/images/pong/img36-4.JPG) ![PONG – Socle batterie et assemblage final – photo 4](/images/pong/img37-4.JPG)

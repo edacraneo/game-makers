@@ -14,12 +14,12 @@ license: true
 support: false
 watermark: true
 ---
-Afin de faciliter la fabrication de notre [Mini OutRun](/projets/mini-sega-outrun/), nous avons réalisé 5 PCB :
+Afin de faciliter la fabrication de notre [Mini OutRun](/projets/mini-sega-outrun/), nous avons réalisé 5 **PCB** :
 
 - **D-Pad** : pour la navigation dans les menus, elle se trouve sur le tableau de bord
 - **PCB de Contrôle** : pour les boutons A-B-X-Y-START-SELECT, qui se trouve en façade de la borne
-- **OutRun Master Board (OMB)** : sur laquelle toutes les autres PCB sont raccordées, elle se branche directement sur les ports `GPIO` d'un Raspberry Pi modèles 2 et 3 (connecteur `GPIO` 40 broches).
-- **D-Sub IN** : qui se fixe à l'intérieur de la borne et permet de communiquer avec les différents éléments du pédalier à l'aide d'un câble DB-9 (RS232) DROIT (broche à broche, surtout pas croisé).
+- **OutRun Master Board (OMB)** : sur laquelle toutes les autres **PCB** sont raccordées, elle se branche directement sur les ports `GPIO` d'un **Raspberry Pi** modèles 2 et 3 (connecteur `GPIO` 40 broches).
+- **D-Sub IN** : qui se fixe à l'intérieur de la borne et permet de communiquer avec les différents éléments du pédalier à l'aide d'un câble DB-9 (**RS232**) DROIT (broche à broche, surtout pas croisé).
 - **D-Sub OUT** : qui se fixe à l'intérieur du pédalier et permet de communiquer avec la borne.
 
 > **À noter :** ce projet a été réalisé et testé avec un Raspberry Pi 2 ou 3 — les versions supérieures (Pi 4, Pi 5…) n'ont pas été testées.
@@ -40,7 +40,7 @@ Afin de faciliter la fabrication de notre [Mini OutRun](/projets/mini-sega-outru
 
 <h2 id="chap-1">1. Principe de fonctionnement</h2>
 
-La simplicité même ! Il suffit de plugger les nappes de câbles JST sur les différentes PCB jusqu'à la Master Board qui est elle-même pluggée sur les `GPIO` du Raspberry Pi.
+La simplicité même ! Il suffit de plugger les nappes de câbles **JST** sur les différentes **PCB** jusqu'à la **Master Board** qui est elle-même pluggée sur les `GPIO` du **Raspberry Pi**.
 
 
 On active ensuite l'option `GPIO`=1 dans le Recalbox.conf et c'est terminé !
@@ -55,12 +55,12 @@ On active ensuite l'option `GPIO`=1 dans le Recalbox.conf et c'est terminé !
 
 <h2 id="chap-2">2. OutRun Master Board (OMB)</h2>
 
-C'est la PCB principale, la Master Board est alimentée par du `5V` à travers les connecteurs bleus et permet :
+C'est la **PCB** principale, la **Master Board** est alimentée par du `5V` à travers les connecteurs bleus et permet :
 
-\- D'alimenter le Raspberry Pi en `5v` à travers les `GPIO`. (s'assurer de la bonne tension de l'alimentation)
+\- D'alimenter le **Raspberry Pi** en `5v` à travers les `GPIO`. (s'assurer de la bonne tension de l'alimentation)
 \- De brancher et contrôler la vitesse d'un ventilateur `5v`, vous pouvez réduire le bruit et contrôler le flux d'air.
 \- De brancher et d'alimenter directement les leds de la borne (Topper)
-\- De supprimer les parasites sonores grâce aux filtres incorporés, il suffit de brancher la prise jack sortie du Raspberry Pi à la Master Board puis repartir vers l'amplificateur. Le son sera atténué mais pur !
+\- De supprimer les parasites sonores grâce aux filtres incorporés, il suffit de brancher la prise jack sortie du **Raspberry Pi** à la **Master Board** puis repartir vers l'amplificateur. Le son sera atténué mais pur !
 
 ![Kit OutRun – 2. OutRun Master Board (OMB) – photo 1](/images/_commun/IMG_20201023_173841-2.jpg) ![Kit OutRun – 2. OutRun Master Board (OMB) – photo 2](/images/_commun/IMG_20201023_173846-2.jpg)
 
@@ -85,6 +85,6 @@ C'est la PCB principale, la Master Board est alimentée par du `5V` à travers l
 
 <h2 id="chap-5">5. Où les faire fabriquer ?</h2>
 
-Les PCB du kit seront présentés sur **JLCPCB** : vous pourrez les faire fabriquer vous-même en passant commande directement auprès de leur service de fabrication — aucun composant n'est fourni.
+Les **PCB** du kit seront présentés sur **JLCPCB** : vous pourrez les faire fabriquer vous-même en passant commande directement auprès de leur service de fabrication — aucun composant n'est fourni.
 
 <p class="gm-makerworld">BIENTÔT DISPONIBLE SUR JLCPCB !</p>

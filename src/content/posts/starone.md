@@ -186,9 +186,9 @@ Ces deux éléments s'emboîtent au dixième de millimètre près et seront fix�
 Les fils rouge et noir soudés sur `PP2` et `PP5` alimenteront le PI.
 Pour gérer l'audio, 3 soudures de 3 fils supplémentaires sur `PP6` (ground), `PP26` et `PP25` seront nécessaires.
 
-*NB : la tige du joystick Sanwa est allongée (et peinte en noir) pour compenser l'épaisseur de la coque imprimée.*
+*NB : la tige du joystick **Sanwa** est allongée (et peinte en noir) pour compenser l'épaisseur de la coque imprimée.*
 
-A l'autre extrémité de ces 3 fils se trouve l'ampli PAM8403. Sur ce dernier, je soude l'alimentation (le + et le -) ainsi que les 4 sorties qui seront reliées aux Haut-parleurs.
+A l'autre extrémité de ces 3 fils se trouve l'ampli **PAM8403**. Sur ce dernier, je soude l'alimentation (le + et le -) ainsi que les 4 sorties qui seront reliées aux Haut-parleurs.
 
 ![StarOne – Système – photo 1](/images/starone/img31-8.JPG) ![StarOne – Système – photo 2](/images/starone/img32-8.JPG) ![StarOne – Système – photo 3](/images/starone/img33-7.JPG)
 ![StarOne – Système – photo 4](/images/starone/img34-8.JPG) ![StarOne – Système – photo 5](/images/starone/img35-6.JPG) ![StarOne – Système – photo 6](/images/starone/img36-7.JPG)
@@ -198,7 +198,7 @@ A l'autre extrémité de ces 3 fils se trouve l'ampli PAM8403. Sur ce dernier, j
 
 La coque inférieure sert de support aux éléments suivants:
 
-\- Le RaspberryPi3 et l'ampli PAM8403 que je viens de souder
+\- Le RaspberryPi3 et l'ampli **PAM8403** que je viens de souder
 \- La rallonge microSD
 \- La prise casque
 \- L'interrupteur pour la batterie
@@ -247,7 +247,7 @@ Je soude les différents fils sur la carte et sur le mini LCD puis je place ce d
 
 Les tests étant concluants, je fixe la carte de gestion d'énergie sur la coque inférieure.
 
-Pour recharger ou pour jouer sur secteur, je préfère réaliser ma propre alimentation avec la Meanwell RS-25-5. Elle fournit 5A, ce qui est top pour faire fonctionner le bartop ET recharger la batterie en même temps.
+Pour recharger ou pour jouer sur secteur, je préfère réaliser ma propre alimentation avec la **Mean Well** **RS-25-5**. Elle fournit 5A, ce qui est top pour faire fonctionner le bartop ET recharger la batterie en même temps.
 
 ![StarOne – Alimentation electrique – photo 1](/images/starone/img48-5.JPG) ![StarOne – Alimentation electrique – photo 2](/images/starone/img49-5.JPG) ![StarOne – Alimentation electrique – photo 3](/images/starone/img50-5.JPG)
 ![StarOne – Alimentation electrique – photo 4](/images/starone/img51-5.JPG) ![StarOne – Alimentation electrique – photo 5](/images/starone/img52-4.JPG) ![StarOne – Alimentation electrique – photo 6](/images/starone/img53-4.JPG)
@@ -258,7 +258,7 @@ Pour recharger ou pour jouer sur secteur, je préfère réaliser ma propre alime
 
 Je relie l'interrupteur 3 positions à 2 ports USB de la carte de gestion de l'énergie.
 
-**Interrupteur 3 positions ON-OFF-ON (DPDT 6 broches) :** il permet d'isoler complètement les deux sources d'alimentation (position centrale OFF) afin que le `5V` de l'alimentation secteur Mean Well et le `5V` de la batterie ne soient jamais reliés ensemble en parallèle.
+**Interrupteur 3 positions ON-OFF-ON (DPDT 6 broches) :** il permet d'isoler complètement les deux sources d'alimentation (position centrale OFF) afin que le `5V` de l'alimentation secteur **Mean Well** et le `5V` de la batterie ne soient jamais reliés ensemble en parallèle.
 
 Après ça je câble les boutons avec des connecteurs DUPONT qui iront se loger sur les ports `GPIO` du RaspberryPI3 suivant le schéma de cablage dispo sur le site Recalbox.
 Et pour avoir un câblage impeccable, je fixe les fils entre eux à l'aide de collier de serrage. La perfection réside dans les détails!

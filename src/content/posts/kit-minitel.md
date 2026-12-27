@@ -56,8 +56,8 @@ Pour voir l'assemblage complet étape par étape, consultez également nos tutor
 **Fichier : `MODULE_SUPPORT.stl`**
 
 Ce support vous permettra de fixer divers éléments :
-- Le Raspberry Pi
-- La carte vidéo de l'écran LCD
+- Le **Raspberry Pi**
+- La **carte vidéo** de l'écran LCD
 - Le MODULE 1 *(à choisir parmi les variantes ci-dessous)*
 - Le MODULE 2 *(à choisir parmi les variantes ci-dessous)*
 
@@ -69,9 +69,9 @@ Ce support vous permettra de fixer divers éléments :
 
 <h3 id="module-1">MODULE 1 : Sous-support gauche (Alimentation ou Universel)</h3>
 
-Fixé sous le support Raspberry Pi (côté gauche), deux variantes à imprimer selon votre configuration :
+Fixé sous le support **Raspberry Pi** (côté gauche), deux variantes à imprimer selon votre configuration :
 
-- **Variante Alimentation — `MODULE1_ALIM.stl`** : permet de visser directement une alimentation Mean Well RS-25-5 (celle utilisée dans notre [Bartop Minitel v2](/projets/bartop-minitel-v2/#alim)).
+- **Variante Alimentation — `MODULE1_ALIM.stl`** : permet de visser directement une alimentation **Mean Well** **RS-25-5** (celle utilisée dans notre [Bartop Minitel v2](/projets/bartop-minitel-v2/#alim)).
 - **Variante Universelle — `MODULE1_UNIV.stl`** : permet de fixer ce que vous voulez à l'aide de colliers de serrage (splitter `HDMI` différent, alim plus grande, …).
 
 ![Kit Minitel ! – MODULE 1 : Sous-support gauche (Alimentation ou Universel) – photo 1](/images/kit-minitel/img03-1_1.png) ![Kit Minitel ! – MODULE 1 : Sous-support gauche (Alimentation ou Universel) – photo 2](/images/kit-minitel/img04-1.png)
@@ -80,9 +80,9 @@ Fixé sous le support Raspberry Pi (côté gauche), deux variantes à imprimer s
 
 <h3 id="module-2">MODULE 2 : Sous-support droit (Alimentation, Splitter ou Universel)</h3>
 
-Fixé sous le support de la carte vidéo (côté droit), trois variantes à imprimer selon votre configuration :
+Fixé sous le support de la **carte vidéo** (côté droit), trois variantes à imprimer selon votre configuration :
 
-- **Variante Alimentation — `MODULE2_ALIM.stl`** : permet de visser directement une alimentation Mean Well RS-25-5 (celle utilisée dans notre [Bartop Minitel v2](/projets/bartop-minitel-v2/#alim)).
+- **Variante Alimentation — `MODULE2_ALIM.stl`** : permet de visser directement une alimentation **Mean Well** **RS-25-5** (celle utilisée dans notre [Bartop Minitel v2](/projets/bartop-minitel-v2/#alim)).
 - **Variante Splitter — `MODULE2_SPLITTER.stl`** : permet de fixer le splitter `HDMI`.
 - **Variante Universelle — `MODULE2_UNIV.stl`** : permet de fixer ce que vous voulez à l'aide de colliers de serrage (splitter `HDMI` différent, alim plus grande, …).
 

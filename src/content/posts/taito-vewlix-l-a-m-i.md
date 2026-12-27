@@ -42,7 +42,7 @@ J'en ai profité pour virer la vitre de protection en verre Sécurit (!!) qui fa
 
 Ensuite, je me suis attaqué au panel.
 D'origine, elle était équipée d'un AMI, donc 1 joueur (les Vewlix L ami sont dédiées aux shoots). J'ai choisi un panel 2 joueurs et ai dû recâbler le tout en 2×8 boutons !
-J'ai pris du Sanwa et les derniers joysticks silence JLF-TPRG-8AYT _\- que je recommande grandement, plus jamais je ne changerai! -_
+J'ai pris du **Sanwa** et les derniers joysticks silence **JLF-TPRG-8AYT** _\- que je recommande grandement, plus jamais je ne changerai! -_
 
 ---
 
@@ -60,7 +60,7 @@ Pour ce faire, je voulais y mettre un PC avec HyperSpin, mais je voulais aussi g
 J'ai donc fabriqué plusieurs câbles personnalisés à base de connecteur AMP (connecteurs "type broche" rapides):
 \- Un Kick Harness J/K relié à un IPAC²
 \- Un Kick Harness J/K relié à la carte JVS Taito
-\- Un Kick Harness J/K relié à des PCB PS360+
+\- Un Kick Harness J/K relié à des **PCB** PS360+
 \- Un Kick Harness J/K relié à un Supergun
 Pour changer de système, il me suffit de débrancher les connecteurs AMP 'J' et 'K' sous le panel et de les relier au câblage du système désiré. Simple et efficace!
 

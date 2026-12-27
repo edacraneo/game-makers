@@ -239,7 +239,7 @@ Je conseille aussi de mettre un **filtre** à la sortie de l'ampli afin de suppr
 ---
 <h3 id="cablage-gpio">Le câblage GPIO sur le Raspberry PI 3</h3>
 
-Sur les `GPIO` du Raspberry PI 3
+Sur les `GPIO` du **Raspberry Pi 3**
 
 Vous pouvez utiliser des connecteurs Dupont sur le Raspberry et des cosses côté boutons et joysticks.
 Il faut bien activer le mode `GPIO` dans le fichier `recalbox.conf` de Recalbox (`controllers.gpio.enabled=1`).

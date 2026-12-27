@@ -165,7 +165,7 @@ La forme du trou étant un peu compliquée à reproduire à vue d'oeil, j'improv
 \- six emplacements pour des cartes micro-SD (il souhaite séparer ses systèmes de jeux "une SD pour les jeux PS, une SD pour N64 etc etc")
 \- emplacement pour une LED et son interrupteur (les cartes SD sont stockées à l'intérieur, l'éclairage permettra de choisir sa carte dans le noir)
 
-Je fixe le carter avec trois vis 6x2mm à mettre dans les trous percés lors de la préparation de la coque.
+Je fixe le carter avec trois vis **6x2mm** à mettre dans les trous percés lors de la préparation de la coque.
 j'ai rogné légèrement le bas du gros bloc USB de la rallonge double afin qu'il ne touche pas la coque inférieure lorsque j'assemblerai les deux coques. J'ai ensuite utilisé des serre-câbles pour bien maintenir les câbles ensemble.
 
 ![PSπ – Les pièces imprimées en 3D – photo 1](/images/psp/img16-11.JPG) ![PSπ – Les pièces imprimées en 3D – photo 2](/images/psp/img17-11.JPG) ![PSπ – Les pièces imprimées en 3D – photo 3](/images/psp/img18-11.JPG)
@@ -211,7 +211,7 @@ Après un passage en peinture, je prends les différents supports et j'y insére
 ---
 <h3 id="pcb-alimentation">PCB d'alimentation</h3>
 
-La PCB fournie avec le Kit est top car elle est équipée de résistances variables, on peut contrôler facilement la puissance des LEDs et la vitesse de ventilation.
+La **PCB** fournie avec le Kit est top car elle est équipée de résistances variables, on peut contrôler facilement la puissance des LEDs et la vitesse de ventilation.
 Le montage est simple avec les [instructions vidéo](https://www.youtube.com/watch?v=6eOFiuv2PGQ&t=1232s).
 
 ![PSπ – PCB d'alimentation – photo 1](/images/psp/img35-7.JPG) ![PSπ – PCB d'alimentation – photo 2](/images/psp/img36-8.JPG)
@@ -220,14 +220,14 @@ Le montage est simple avec les [instructions vidéo](https://www.youtube.com/wat
 <h3 id="led-interrupteur">LED et interrupteur du carter</h3>
 
 J'installe l'interrupteur sur le carter et je soude un fil rouge sur l'une de ses pattes.
-Je soude l'autre bout du fil rouge au _plus (+)_ sur la PCB d'alim (slot réservé au ventilateur).
+Je soude l'autre bout du fil rouge au _plus (+)_ sur la **PCB** d'alim (slot réservé au ventilateur).
 
 J'installe la LED dans le trou prévu dans le carter.
 Je soude un fil rouge sur la patte longue _plus (+)_ de la LED
 Je soude l'autre bout de ce fil sur la deuxième patte de l'interrupteur.
 
 Je soude un fil noir à la patte courte _moins (-)_ de la LED.
-L'autre bout du fil noir va sur la PCB, sur le slot _moins (-)_ réservé au ventilateur.
+L'autre bout du fil noir va sur la **PCB**, sur le slot _moins (-)_ réservé au ventilateur.
 
 _Pour mieux repérer les câbles, j'ai changé les couleurs: rouge devient violet, noir devient bleu._
 
@@ -248,7 +248,7 @@ Je les fixe ensuite sur la coque inférieure puis je relie les câbles USB au Ra
 
 ![PSπ – Les slots pour les manettes – photo 1](/images/psp/img42-7.JPG) ![PSπ – Les slots pour les manettes – photo 2](/images/psp/img43-7.JPG) ![PSπ – Les slots pour les manettes – photo 3](/images/psp/img44-7.JPG)
 
-Le ventilateur s'insère dans le double support qui permet de tenir à la fois la PCB et le ventilateur. Le flux d'air traverse la console. Il refroidit au passage les résistances variables et le Raspberry PI 3B+. L'air ressort enfin par les aérateurs latéraux.
+Le ventilateur s'insère dans le double support qui permet de tenir à la fois la **PCB** et le ventilateur. Le flux d'air traverse la console. Il refroidit au passage les résistances variables et le **Raspberry Pi 3B+**. L'air ressort enfin par les aérateurs latéraux.
 La console est parfaitement ventilée.
 
 ![PSπ – Les slots pour les manettes – photo 4](/images/psp/img45-7.JPG) ![PSπ – Les slots pour les manettes – photo 5](/images/psp/img46-7.JPG)
@@ -274,7 +274,7 @@ Tous les défis ont été relevés :
 \- Rendre le bouton Reset fonctionnel 
 \- Garder le bouton d'ouverture du capot fonctionnel
 \- Dissimuler le trou du lecteur CDrom et exploiter l'espace sous le capot
-\- Ventiler correctement le Raspberry PI 3B+
+\- Ventiler correctement le **Raspberry Pi 3B+**
 \- Gérer l'espace correctement pour ne pas gêner les différents mécanismes
 
 La gestion de l'espace n'était pas une étape évidente, dans les différents 'Mod' PlayStation disponibles sur le net, le 'Capot' et le bouton 'Reset' étaient condamnés tout simplement. Nous avons étudié minutieusement la disposition des différents éléments afin de ne pas gêner les mécanismes d'ouverture et fermeture de la console. Je pense qu'on a réussi !
