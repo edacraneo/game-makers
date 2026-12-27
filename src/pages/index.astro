@@ -11,7 +11,22 @@ const latest = posts.filter((p) => !FEATURED.includes(p.slug)).slice(0, 6);
 
 const count = posts.length;
 ---
-<Base title="Game Makers — Mini-bornes d’arcade, consoles et PCB sur mesure" description="Impression 3D, électronique et développement : nous imaginons et assemblons nos propres projets autour du jeu vidéo et du multimédia.">
+<Base title="Game Makers — Mini-bornes d’arcade, consoles et PCB sur mesure" description="Impression 3D, électronique et développement : nous imaginons et assemblons nos propres projets autour du jeu vidéo et du multimédia." image="/assets/robot-illustration.webp">
+  <script type="application/ld+json" set:html={`{
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Game Makers — Mini-bornes d’arcade, consoles et PCB sur mesure",
+    "description": "Impression 3D, électronique et développement : nous imaginons et assemblons nos propres projets autour du jeu vidéo et du multimédia.",
+    "url": "https://game-makers.fr/",
+    "primaryImageOfPage": {
+      "@type": "ImageObject",
+      "url": "https://game-makers.fr/assets/robot-illustration.webp"
+    },
+    "image": {
+      "@type": "ImageObject",
+      "url": "https://game-makers.fr/assets/robot-illustration.webp"
+    }
+  }`}></script>
   <!-- HERO -->
   <section class="relative overflow-hidden bg-blueprint">
     <div class="absolute inset-0 bg-[radial-gradient(ellipse_60%_50%_at_70%_0%,rgba(255,107,26,0.12),transparent_70%)]"></div>
