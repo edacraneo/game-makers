@@ -9,7 +9,7 @@ authors:
   - Frakasss
 featured: false
 feature: /images/pong/pong-atari-resultat.jpg
-excerpt: "Notre PONG : électronique, impression 3D et code réunis en hommage au premier jeu vidéo."
+excerpt: "Notre PONG : électronique, impression 3D et code réunis en hommage à l'un des jeux vidéo les plus mythiques."
 visible: true
 license: true
 support: true
@@ -24,13 +24,13 @@ Notre PONG est un petit projet, qui regroupe un peu l'électronique et la 3D. Po
 <table>
 <thead><tr><th>Catégorie</th><th>Composant &amp; Descriptif</th><th>Qté</th><th>Rechercher</th></tr></thead>
 <tbody>
-<tr><td>Électronique</td><td><img src="/images/bom/velleman-mk191.png" alt="Kit Velleman MK191">Kit à souder <strong>Velleman MK191</strong> « Mini Pong » — jeu TV 2 joueurs, manettes à potentiomètre, sortie vidéo composite PAL/NTSC</td><td>1</td><td><a href="https://www.google.com/search?q=velleman+MK191+kit+pong" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Électronique</td><td><img src="/images/bom/velleman-mk191.png" alt="Kit Velleman MK191">Kit à souder <strong>Velleman MK191</strong> « Mini Pong » (remplacé par le **Whadda WSG191**) — jeu TV 2 joueurs, manettes à potentiomètre, sortie vidéo composite PAL/NTSC</td><td>1</td><td><a href="https://www.google.com/search?q=velleman+MK191+OR+whadda+WSG191+kit+pong" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Alimentation</td><td><img src="/images/bom/powerboost-1000c.png" alt="PowerBoost 1000C"><strong>Adafruit PowerBoost 1000C</strong> — chargeur/boost LiPo 3,7V → 5V 1A, recharge micro-USB (ou modèle 500C)</td><td>1</td><td><a href="https://www.google.com/search?q=adafruit+powerboost+1000C" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Alimentation</td><td><img src="/images/bom/batterie-18650-6600.png" alt="Batterie Li-Ion 3,7V 6600mAh">Batterie Li-Ion <strong>3,7V 6600 mAh</strong> — pack cylindrique avec connecteur JST-PH 2 broches (Adafruit)</td><td>1</td><td><a href="https://www.google.com/search?q=batterie+lithium+3.7v+6600mah+JST" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Alimentation</td><td><img src="/images/bom/dcdc-lm2596.png" alt="Module DC-DC LM2596">Module abaisseur <strong>DC-DC LM2596S</strong> — réglable 1,25-35V / 3A max, réglé à 3,15V dans le projet</td><td>1</td><td><a href="https://www.google.com/search?q=module+LM2596+DC-DC+abaissable+regulateur" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Câblage</td><td><img src="/images/bom/cordon-spirale.png" alt="Cordon spiralé"><strong>Cordons spiralés</strong> type « Mamba » — câbles des 2 manettes</td><td>2</td><td><a href="https://www.google.com/search?q=cordon+spiral%C3%A9+cable+manette" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Câblage</td><td><img src="/images/bom/connecteur-jst-rcy.jpg" alt="Connecteurs JST-RCY rouges"><strong>Connecteurs JST-RCY 2 broches rouges</strong> (type BEC) — paires mâle/femelle pré-câblées, raccordement des éléments déportés</td><td>—</td><td><a href="https://www.google.com/search?q=connecteur+JST+RCY+2+broches+male+femelle+cable" target="_blank" rel="noopener">Rechercher</a></td></tr>
-<tr><td>Éclairage</td><td><img src="/images/bom/led-clignotante-fils.png" alt="LED clignotante pré-câblée"><img src="/images/bom/led-verte-3mm.png" alt="LED verte">LED verte <strong>5V Ø3mm</strong> + LED rouge <strong>clignotante 5V Ø5mm</strong> — LEDs d'état batterie déportées du PowerBoost</td><td>1 + 1</td><td><a href="https://www.google.com/search?q=led+5mm+clignotante+rouge+%2B+led+3mm+verte" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Éclairage</td><td><img src="/images/bom/led-clignotante-fils.png" alt="LED clignotante pré-câblée"><img src="/images/bom/led-verte-3mm.png" alt="LED verte">LED verte <strong>5V Ø3mm</strong> + LED rouge <strong>clignotante 5V Ø5mm</strong> + LED rouge <strong>5V Ø5mm</strong> (capot supérieur, sans résistance) — LEDs d'état batterie déportées du PowerBoost</td><td>1 + 1 + 1</td><td><a href="https://www.google.com/search?q=led+5mm+clignotante+rouge+%2B+led+3mm+verte+%2B+led+5mm+rouge" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Éclairage</td><td><img src="/images/bom/resistance-100ohm.png" alt="Résistance"><strong>Résistances</strong> pour les LEDs (~220-330Ω pour 5V)</td><td>2</td><td><a href="https://www.google.com/search?q=resistance+220+ohm+led" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Interrupteurs</td><td><img src="/images/bom/interrupteur-kcd11.png" alt="Interrupteur KCD11"><img src="/images/bom/kcd11-schema.png" alt="Schéma interrupteur KCD11"><strong>Interrupteur à bascule KCD11</strong> — SPST 2 broches, ON/OFF, 10×15mm, 3A/250V, noir</td><td>1</td><td><a href="https://www.google.com/search?q=interrupteur+bascule+KCD11+10x15mm+SPST" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Visserie</td><td><img src="/images/bom/vis-metal.png" alt="Vis métal">Vis métal <strong>6×2mm</strong> et <strong>10×2mm</strong></td><td>—</td><td><a href="https://www.google.com/search?q=vis+metal+6x2mm+10x2mm" target="_blank" rel="noopener">Rechercher</a></td></tr>
@@ -81,7 +81,7 @@ Il ne me reste plus qu'à créer un boîtier pour faire revivre ce jeu légendai
 
 <h3 id="design">Le Design</h3>
 
-Je veux reprendre la forme de la console d'origine et la rendre plus moderne sans trop la dénigrer. Elle doit être au goût du jour mais rétro.
+Je veux reprendre la forme de la console d'origine et la rendre plus moderne sans trop la dénaturer. Elle doit être au goût du jour mais rétro.
 Mon choix se porte sur le noir, le blanc et le bois que la marque ATAR.. a su si bien par la suite intégrer à ses consoles.
 
 ![PONG – Le Design – photo 1](/images/pong/pong-new-1.jpg) ![PONG – Le Design – photo 2](/images/pong/img04-7.JPG)
@@ -96,7 +96,7 @@ TENNIS ou PONG DIY, intégré dans un boîtier, fonctionnant avec des manettes a
 <p><strong><em>Fonctionnalités :</em></strong></p>
 
 Fonctionne sur secteur ou sur batterie, à 2 ou seul.
-Sortie vidéo composite, Réglage de la clareté, sortie audio, PAL ou NTSC, extinction automatique.
+Sortie vidéo composite, réglage de la luminosité, sortie audio, PAL ou NTSC, extinction automatique.
 
 <p><strong><em>Mesures :</em></strong></p>
 
@@ -105,7 +105,7 @@ Longueur: 115 mm
 \- Hauteur: 72 mm
 \- Poids: 400 g
 
-<p><strong><em>Elements de la structure :</em></strong></p>
+<p><strong><em>Éléments de la structure :</em></strong></p>
 
 ![PONG – Le cahier des charges – photo 1](/images/pong/pong-new-7.jpg)
 
@@ -123,14 +123,13 @@ J’ai donc divisé la console en plusieurs parties :
 
 <h3 id="soudure-velleman">Soudure du kit Velleman MK191 et coque supérieure</h3>
 
-Je commence par monter les composants du [kit VELLEMAN MK 191](https://www.velleman.eu/products/view/?country=fr&lang=fr&id=408380) (acheté sur la toile pour environ 30 euros) et réalise les soudures, rien de bien difficile. ce kit DIY est livré avec un mode d'emploi, il suffit de le suivre tout simplement et souder les composants avec de l'étain..
+Je commence par monter les composants du [kit VELLEMAN MK 191](https://whadda.com/product/classic-tv-tennis-game-with-analog-bats-wsg191/) (aujourd'hui Whadda WSG191, acheté sur la toile pour environ 30 euros) et réalise les soudures, rien de bien difficile. Ce kit DIY est livré avec un mode d'emploi, il suffit de le suivre tout simplement et souder les composants avec de l'étain.
 
 ![PONG – Soudure du kit Velleman MK191 et coque supérieure – photo 1](/images/pong/img07-6.JPG)
 
 Je m'occupe ensuite de l'impression des manettes : la partie supérieure et le socle.
-J'enchaine ensuite avec le boîtier supérieur qui sera le "haut" de la console.
-J'en profite ensuite pour incruster les Leds que je fixe avec de la colle chaude. Les Leds en façade servent à montrer le niveau de la batterie:
-Rouge qui clignotte = Niveau batterie faible, Verte = batterie rechargée. La led qui se trouve sur la partie supérieure de la coque s'allume lorsque la console est sous tension.
+J'enchaîne ensuite avec le boîtier supérieur qui sera le "haut" de la console.
+J'en profite ensuite pour incruster les Leds que je fixe avec de la colle chaude. Les Leds en façade servent à montrer le niveau de la batterie : Rouge qui clignote = Niveau batterie faible, Verte = batterie rechargée. La led qui se trouve sur la partie supérieure de la coque s'allume lorsque la console est sous tension (cette LED n'a pas besoin de résistance, elle est branchée directement).
 
 ![PONG – Soudure du kit Velleman MK191 et coque supérieure – photo 2](/images/pong/img08-7.JPG) ![PONG – Soudure du kit Velleman MK191 et coque supérieure – photo 3](/images/pong/img09-7.JPG) ![PONG – Soudure du kit Velleman MK191 et coque supérieure – photo 4](/images/pong/img10-7.JPG)
 ![PONG – Soudure du kit Velleman MK191 et coque supérieure – photo 5](/images/pong/img11-7.JPG) ![PONG – Soudure du kit Velleman MK191 et coque supérieure – photo 6](/images/pong/img12-7.JPG) ![PONG – Soudure du kit Velleman MK191 et coque supérieure – photo 7](/images/pong/img13-7.JPG)
@@ -143,11 +142,11 @@ J'imprime aussi les serre-câble des manettes.
 
 ![PONG – Coque inférieure et électronique d'alimentation – photo 1](/images/pong/img14-6.JPG) ![PONG – Coque inférieure et électronique d'alimentation – photo 2](/images/pong/img15-6.JPG) ![PONG – Coque inférieure et électronique d'alimentation – photo 3](/images/pong/img16-6.JPG)
 
-Je continue ensuite avec la **PCB** du Kit, je soude 2 fils partants des slots + et - qui sont dédiés à la Led de fonctionnement de la carte et les relie à la Led rouge du boîtier supérieur.
+Je continue ensuite avec la **PCB** du Kit, je soude 2 fils partant des slots + et - qui sont dédiés à la Led de fonctionnement de la carte et les relie à la Led rouge du boîtier supérieur.
 Je m'occupe ensuite du POWERBOOST, je souhaite supprimer les Leds indicatrices de 'charge' et 'décharge' de la carte et déporter celles-ci sur la façade où j'ai déjà placé mes Leds.
 C'est une opération délicate car ce sont de petits composants mais avec une troisième main pas de problème ! Je renforce mes soudures à l'aide de colle résine sur les fils et la carte.
 Je place des connecteurs rapides sur les fils pour rendre les branchements plus simples.
-Je m'occupe ensuite du régulateur de tension, je le branche sur mon Powerboost qui est lui-même branché sur secteur et déscend la tension à l'aide de mon tournevis à `3,15V`, l'équivalent de 2 piles en séries.
+Je m'occupe ensuite du régulateur de tension, je le branche sur mon Powerboost qui est lui-même branché sur secteur et descends la tension à l'aide de mon tournevis à `3,15V`, l'équivalent de 2 piles en série.
 Les branchements sont faits, je peux glisser les fils dans les trous et mettre la **PCB** dans sa boite.
 Je passe les fils 'mamba' destinés aux manettes dans le boîtier et soude les fils sur la **PCB** à l'emplacement prévu.
 
@@ -163,11 +162,11 @@ En résumé, voici le schéma global du câblage de la console (alimentation Li-
 
 <h3 id="montage-manettes">Montage des manettes</h3>
 
-C'est au tour des manettes maintenant, je pose les **PCB** sur les socles blancs, j'ai avant ça désoudé le bouton 'Smash' qui est normalement placé sur le dessous des cartes, je vais le placer sur le côté des manettes ce qui rendra le jeux plus FUN.
-On pose et on visse les pcb, Il ne reste plus qu'à souder les fils 'mamba' des manettes et visser sur le socle les 'serres câbles' afin que les fils ne se décrochent pas sous la frénésie des rotations impulsives ! mouarf que c'est beau ce que je viens de dire ..... Bref
+C'est au tour des manettes maintenant, je pose les **PCB** sur les socles blancs, j'ai avant ça désoudé le bouton 'Smash' qui est normalement placé sur le dessous des cartes, je vais le placer sur le côté des manettes ce qui rendra le jeu plus FUN.
+On pose et on visse les pcb, Il ne reste plus qu'à souder les fils 'mamba' des manettes et visser sur le socle les 'serre-câbles' afin que les fils ne se décrochent pas sous la frénésie des rotations impulsives ! mouarf que c'est beau ce que je viens de dire ..... Bref
 On met en place le micro switch, le bouton dans le boîtier et on referme le tout.
 On enfonce le bouton rond dédié au potentiomètre et le tour est joué.
-Pour que les manettes ne bougent pas lorsqu'elles sont placées sur le socle de la console j'y ai fixé des aimants, même chose derrière les manettes. (Veillez à bien vérifier le sens des pôles de vos aimants avant de les coller afin qu'ils s'attirent !) On les pose et ça ne bouge plus, quel inventeur je suis ! C'est bon, ne rigolez-pas !
+Pour que les manettes ne bougent pas lorsqu'elles sont placées sur le socle de la console j'y ai fixé des aimants, même chose derrière les manettes. (Veillez à bien vérifier le sens des pôles de vos aimants avant de les coller afin qu'ils s'attirent !) On les pose et ça ne bouge plus, quel inventeur je suis ! C'est bon, ne rigolez pas !
 
 ![PONG – Montage des manettes – photo 1](/images/pong/img25-6.JPG) ![PONG – Montage des manettes – photo 2](/images/pong/img26-5.JPG) ![PONG – Montage des manettes – photo 3](/images/pong/img27-5.JPG)
 ![PONG – Montage des manettes – photo 4](/images/pong/img28-5.JPG) ![PONG – Montage des manettes – photo 5](/images/pong/img29-5.JPG) ![PONG – Montage des manettes – photo 6](/images/pong/img30-5.JPG)
@@ -179,14 +178,14 @@ Je passe ensuite au socle de la console, je place les différents éléments des
 \- Batterie
 \- Powerboost
 \- Régulateur de tension
-Je les fixe soigneusement, je souhaite pouvoir me passer des piles et jouer sur batterie/secteur. j'ai fait quelques tests théoriques sur l'autonomie, d'après mes calculs on arrive à + de 20 jours non stop.....WTF ?!
+Je les fixe soigneusement, je souhaite pouvoir me passer des piles et jouer sur batterie/secteur. J'ai fait quelques tests théoriques sur l'autonomie, d'après mes calculs on arrive à plusieurs jours non stop.....WTF ?!
 
 ![PONG – Socle batterie et assemblage final – photo 1](/images/pong/img34-5.JPG)
 
-J'assemble maintenant le partie supérieure de la console avec la partie inférieure, j'ai placé mon bouton 'Selection' et mon bouton rond pour le 'contraste'. j'ai lancé pendant ce temps l'impression du Socle de la console. J'assemble ensuite le socle et le boîtier complet. Je place mes aimants **10x2mm** dans les orifices afin de maintenir les manettes en place lorsque je veux les ranger.
+J'assemble maintenant la partie supérieure de la console avec la partie inférieure, j'ai placé mon bouton 'Selection' et mon bouton rond pour le 'contraste'. J'ai lancé pendant ce temps l'impression du Socle de la console. J'assemble ensuite le socle et le boîtier complet. Je place mes aimants **10x2mm** dans les orifices afin de maintenir les manettes en place lorsque je veux les ranger.
 J'imprime en "bois" les logos qui iront sur le capot de la console et les manettes.
 J'utilise des vis de **6X2mm** et **10x2mm**
-Il ne reste plus qu'à brancher les connecteurs du support batterie/secteur au socle de la console et de fixer l'ensemble.
+Il ne reste plus qu'à brancher les connecteurs du support batterie/secteur au socle de la console et à fixer l'ensemble.
 
 ![PONG – Socle batterie et assemblage final – photo 2](/images/pong/img35-3.JPG) ![PONG – Socle batterie et assemblage final – photo 3](/images/pong/img36-4.JPG) ![PONG – Socle batterie et assemblage final – photo 4](/images/pong/img37-4.JPG)
 
@@ -196,7 +195,7 @@ Il ne reste plus qu'à brancher les connecteurs du support batterie/secteur au s
 
 <h3 id="resultat">Résultat</h3>
 
-Je pense avoir réussi mon pari.. je trouve l'ensemble parfaitement harmonieux et fonctionel. L'alliage du bois, du noir et du blanc font un mélange plutôt sympathique.
+Je pense avoir réussi mon pari. je trouve l'ensemble parfaitement harmonieux et fonctionnel. L'alliage du bois, du noir et du blanc fait un mélange plutôt sympathique.
 
 ![PONG – Résultat – photo 1](/images/pong/pong-atari-resultat.jpg)
 
