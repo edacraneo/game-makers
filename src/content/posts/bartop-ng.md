@@ -156,6 +156,9 @@ il faut à présent régler le `5V`, l'alimentation dispose d'une vis de réglag
 
 ![Bartop NG – Alimentation 220V et réglage du 5V – photo 1](/images/bartop-ng/img11-9.JPG) ![Bartop NG – Alimentation 220V et réglage du 5V – photo 2](/images/bartop-ng/img12-10.JPG) ![Bartop NG – Alimentation 220V et réglage du 5V – photo 3](/images/bartop-ng/img13-10.JPG)
 ![Bartop NG – Alimentation 220V et réglage du 5V – photo 4](/images/bartop-ng/img14-9.JPG) ![Bartop NG – Alimentation 220V et réglage du 5V – photo 5](/images/bartop-ng/img15-9.JPG) ![Bartop NG – Alimentation 220V et réglage du 5V – photo 6](/images/bartop-ng/img16-9.JPG)
+
+![Schéma électrique — câblage complet des composants (alimentation, Raspberry Pi, vidéo, audio &amp; contrôles)](/images/bartop-ng/schema-electrique.jpg)
+
 <h3 id="pi-audio">Raspberry Pi 3 et Audio</h3>
 
 Penchons-nous à présent sur le **Raspberry Pi 3** et la **carte vidéo** qui gère l'écran :
