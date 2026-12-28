@@ -222,6 +222,14 @@ Ce bloc sera logé au centre de la TV, l’espace de travail est petit, chaud po
 ![MINI TV Rétro – Le support composant – photo 1](/images/mini-tv-retro/img19-1.PNG) ![MINI TV Rétro – Le support composant – photo 2](/images/mini-tv-retro/img20-1.PNG) ![MINI TV Rétro – Le support composant – photo 3](/images/mini-tv-retro/img18-1.PNG)
 
 ---
+
+**Fixation des circuits imprimés (système de clips) :**
+
+Pour maintenir fermement les différentes cartes électroniques (notamment la platine des micro-switchs de la télécommande filaire et le PCB du splitter HDMI) sans avoir à coller les composants, le design intègre de petites pièces imprimées en 3D baptisées **« clips »**.
+
+Leur fonctionnement est similaire à celui d'une rondelle excentrée ou d'une bride de serrage : il suffit de passer la vis de fixation à travers le clip, puis de venir plaquer le rebord de ce dernier contre la tranche du circuit imprimé. Une fois la vis serrée dans le châssis, le PCB est parfaitement immobilisé tout en restant facilement démontable en cas de maintenance.
+
+---
 <h3 id="finitions">Finitions</h3>
 
 Et pour une finition parfaite, j'ajoute les bezels imprimés en bois, et une antenne factice sur le dessus de la télé.
