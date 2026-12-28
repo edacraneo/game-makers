@@ -2,6 +2,7 @@
 title: Mini New Astro City
 slug: mini-new-astro-city
 date: 2020-05-19
+updated: 2026-12-28
 tags:
   - BARTOPS
 authors:

@@ -2,6 +2,7 @@
 title: La deuxième WDK
 slug: la-deuxieme-wdk
 date: 2015-08-22
+updated: 2026-12-28
 tags:
   - BORNES
 authors:

@@ -2,6 +2,7 @@
 title: New Astro City
 slug: new-astro-city
 date: 2016-04-15
+updated: 2026-12-28
 tags:
   - BORNES
 authors:

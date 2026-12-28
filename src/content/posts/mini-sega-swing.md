@@ -2,6 +2,7 @@
 title: Mini Sega Swing
 slug: mini-sega-swing
 date: 2021-03-23
+updated: 2026-12-28
 tags:
   - PROJETS
 authors:

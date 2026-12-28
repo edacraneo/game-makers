@@ -2,6 +2,7 @@
 title: MINI TV Rétro
 slug: mini-tv-retro
 date: 2017-01-21
+updated: 2026-12-28
 tags:
   - CONSOLES
 authors:

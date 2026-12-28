@@ -2,6 +2,7 @@
 title: JEUTEL, la deuxième !
 slug: jeutel-la-deuxieme
 date: 2015-10-22
+updated: 2026-12-28
 tags:
   - BORNES
 authors:

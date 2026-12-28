@@ -2,6 +2,7 @@
 title: Sega Blast City
 slug: sega-blast-city
 date: 2016-04-22
+updated: 2026-12-28
 tags:
   - BORNES
 authors:

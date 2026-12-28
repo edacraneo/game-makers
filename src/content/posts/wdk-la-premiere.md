@@ -2,6 +2,7 @@
 title: WDK, la première
 slug: wdk-la-premiere
 date: 2015-06-12
+updated: 2026-12-28
 tags:
   - BORNES
 authors:

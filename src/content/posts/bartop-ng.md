@@ -2,6 +2,7 @@
 title: Bartop NG
 slug: bartop-ng
 date: 2017-05-21
+updated: 2026-12-28
 tags:
   - BARTOPS
 authors:

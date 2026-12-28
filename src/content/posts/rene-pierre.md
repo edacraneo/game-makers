@@ -2,6 +2,7 @@
 title: René PIERRE
 slug: rene-pierre
 date: 2015-12-10
+updated: 2026-12-28
 tags:
   - BORNES
 authors:

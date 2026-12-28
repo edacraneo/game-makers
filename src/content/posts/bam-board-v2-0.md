@@ -2,6 +2,7 @@
 title: BAM! Board V2.0
 slug: bam-board-v2-0
 date: 2018-01-22
+updated: 2026-12-28
 tags:
   - CIRCUITS IMPRIMÉS
 authors:

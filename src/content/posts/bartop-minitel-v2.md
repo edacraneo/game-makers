@@ -2,6 +2,7 @@
 title: Bartop Minitel (v2)
 slug: bartop-minitel-v2
 date: 2016-12-15
+updated: 2026-12-28
 tags:
   - BARTOPS
 authors:

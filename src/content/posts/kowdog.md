@@ -2,6 +2,7 @@
 title: KowDog
 slug: kowdog
 date: 2017-02-20
+updated: 2026-12-28
 tags:
   - JEUX
 authors:

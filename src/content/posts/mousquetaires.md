@@ -2,6 +2,7 @@
 title: Mousquetaires
 slug: mousquetaires
 date: 2017-10-21
+updated: 2026-12-28
 tags:
   - JEUX
 authors:

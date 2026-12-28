@@ -2,6 +2,7 @@
 title: Rpi2DMD Framekit P5
 slug: rpi2dmd-framekit-p5
 date: 2019-06-22
+updated: 2026-12-28
 tags:
   - TECH MULTIMÉDIA
 authors:

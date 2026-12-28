@@ -2,6 +2,7 @@
 title: StarOne
 slug: starone
 date: 2017-06-21
+updated: 2026-12-28
 tags:
   - BARTOPS
 authors:

@@ -2,6 +2,7 @@
 title: La Cocktail
 slug: la-cocktail
 date: 2016-01-15
+updated: 2026-12-28
 tags:
   - BORNES
 authors:

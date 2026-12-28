@@ -2,6 +2,7 @@
 title: Street Boxer II
 slug: street-boxer-ii
 date: 2017-08-21
+updated: 2026-12-28
 tags:
   - JEUX
 authors:

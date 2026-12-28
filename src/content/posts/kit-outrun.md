@@ -2,6 +2,7 @@
 title: Kit OutRun
 slug: kit-outrun
 date: 2021-01-25
+updated: 2026-12-28
 tags:
   - CIRCUITS IMPRIMÉS
 authors:

@@ -2,6 +2,7 @@
 title: Duck Hunt
 slug: duck-hunt
 date: 2016-09-28
+updated: 2026-12-28
 tags:
   - JEUX
 authors:

@@ -2,6 +2,7 @@
 title: Kit Minitel !
 slug: kit-minitel
 date: 2017-01-28
+updated: 2026-12-28
 tags:
   - BARTOPS
 authors:

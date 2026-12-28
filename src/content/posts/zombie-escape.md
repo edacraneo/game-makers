@@ -2,6 +2,7 @@
 title: Zombie Escape
 slug: zombie-escape
 date: 2016-07-22
+updated: 2026-12-28
 tags:
   - JEUX
 authors:

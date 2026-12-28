@@ -2,6 +2,7 @@
 title: Le Mini PC Zotac
 slug: pc-zotac
 date: 2016-04-15
+updated: 2026-12-28
 tags:
   - CONSOLES
 authors:

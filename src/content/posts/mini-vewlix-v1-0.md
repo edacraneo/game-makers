@@ -2,6 +2,7 @@
 title: Mini Vewlix v1.0
 slug: mini-vewlix-v1-0
 date: 2018-08-21
+updated: 2026-12-28
 tags:
   - BARTOPS
 authors:

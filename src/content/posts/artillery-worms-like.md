@@ -2,6 +2,7 @@
 title: Artillery (Worms like)
 slug: artillery-worms-like
 date: 2017-11-22
+updated: 2026-12-28
 tags:
   - JEUX
 authors:

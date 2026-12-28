@@ -2,6 +2,7 @@
 title: Naomi Netboot
 slug: pidimmboot-naomi
 date: 2021-10-02
+updated: 2026-12-28
 tags:
   - TECH MULTIMÉDIA
 authors:

@@ -2,6 +2,7 @@
 title: JEUTEL, la première
 slug: jeutel-la-premiere
 date: 2015-05-01
+updated: 2026-12-28
 tags:
   - BORNES
 authors:

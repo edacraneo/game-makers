@@ -2,6 +2,7 @@
 title: Copter Strike
 slug: copter-strike
 date: 2017-04-15
+updated: 2026-12-28
 tags:
   - JEUX
 authors:

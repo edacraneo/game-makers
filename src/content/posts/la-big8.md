@@ -2,6 +2,7 @@
 title: La Big8"
 slug: la-big8
 date: 2017-03-05
+updated: 2026-12-28
 tags:
   - CONSOLES
 authors:

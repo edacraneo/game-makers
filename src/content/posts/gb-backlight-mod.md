@@ -2,6 +2,7 @@
 title: GB Backlight MOD
 slug: gb-backlight-mod
 date: 2016-06-21
+updated: 2026-12-28
 tags:
   - CONSOLES
 authors:

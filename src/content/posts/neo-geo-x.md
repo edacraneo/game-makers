@@ -2,6 +2,7 @@
 title: Neo Geo X
 slug: neo-geo-x
 date: 2017-05-21
+updated: 2026-12-28
 tags:
   - CONSOLES
 authors:

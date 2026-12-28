@@ -2,6 +2,7 @@
 title: PONG
 slug: pong
 date: 2017-02-08
+updated: 2026-12-28
 tags:
   - CONSOLES
 authors:

@@ -2,6 +2,7 @@
 title: Rave Racer
 slug: rave-racer
 date: 2015-11-22
+updated: 2026-12-28
 tags:
   - BORNES
 authors:
