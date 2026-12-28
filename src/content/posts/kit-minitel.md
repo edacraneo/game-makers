@@ -20,7 +20,11 @@ Nous avons conçu un ensemble complet de pièces modulaires imprimables en 3D po
 
 Les fichiers .STL de tous ces modules :
 
-<p class="gm-makerworld">BIENTÔT DISPONIBLE SUR MAKERWORLD !</p>
+<p class="gm-dl"><a class="gm-dl-btn" href="https://makerworld.com/fr/models/3944716-minitel-arcade" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 21 7.5v9l-9 5-9-5v-9z"/><path d="M3.5 7.5 12 12l8.5-4.5M12 12v9.5"/></svg><span>KIT MINITEL SUR MAKERWORLD<small>Fichiers STL · profils d'impression — cliquez pour télécharger</small></span></a></p>
+
+Pour concevoir un Bartop Minitel secteur sur mesure, sélectionnez les options voulues dans le profil `Bartop_Minitel_Secteur_Options` sur MakerWorld.
+
+Pour voir l'assemblage complet étape par étape, consultez également nos tutoriels dédiés : [Bartop Minitel (v2) →](/projets/bartop-minitel-v2/) et [Bartop Minitel (v1) →](/projets/bartop-minitel-v1/).
 
 Pour voir l'assemblage complet étape par étape, consultez également nos tutoriels dédiés : [Bartop Minitel (v2) →](/projets/bartop-minitel-v2/) et [Bartop Minitel (v1) →](/projets/bartop-minitel-v1/).
 

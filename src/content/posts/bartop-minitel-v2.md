@@ -69,7 +69,11 @@ Les fichiers .STL, les stickers, etc :
 
 Pour vous concevoir un Bartop Minitel sur mesure, toutes les pièces modulaires imprimables en 3D sont détaillées dans notre [Kit Minitel →](/projets/kit-minitel/) — **attention : ce kit est prévu pour une alimentation simple (Mean Well RS-25-5, comme la v1) ; il n'inclut pas les pièces spécifiques au montage sur batterie de cette v2 (power bank, sélecteur, jauge).**
 
-<p class="gm-makerworld">BIENTÔT DISPONIBLE SUR MAKERWORLD !</p>
+Deux profils d'impression prêts à l'emploi sont disponibles sur notre page MakerWorld :
+• **Version autonome Batterie & Secteur (cette v2) :** téléchargez le profil `Bartop_Minitel_v2_Batterie` — il regroupe l'ensemble des pièces définitives de cette v2 (supports bas/middle/haut, plaque arrière avec sélecteur, bezel, panel, jauge 4 LEDs et gabarits), prêt à imprimer de bout en bout.
+• **Version 100 % secteur sur mesure (sans batterie) :** consultez notre Kit Minitel → pour choisir vos modules et cochez uniquement les plateaux correspondants dans le profil `Bartop_Minitel_Secteur_Options`.
+
+<p class="gm-dl"><a class="gm-dl-btn" href="https://makerworld.com/fr/models/3944716-minitel-arcade" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 21 7.5v9l-9 5-9-5v-9z"/><path d="M3.5 7.5 12 12l8.5-4.5M12 12v9.5"/></svg><span>BARTOP MINITEL SUR MAKERWORLD<small>Fichiers STL · profils d'impression — cliquez pour télécharger</small></span></a></p>
 
 ---
 
