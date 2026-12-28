@@ -26,8 +26,6 @@ Pour concevoir un Bartop Minitel secteur sur mesure, sélectionnez les options v
 
 Pour voir l'assemblage complet étape par étape, consultez également nos tutoriels dédiés : [Bartop Minitel (v2) →](/projets/bartop-minitel-v2/) et [Bartop Minitel (v1) →](/projets/bartop-minitel-v1/).
 
-Pour voir l'assemblage complet étape par étape, consultez également nos tutoriels dédiés : [Bartop Minitel (v2) →](/projets/bartop-minitel-v2/) et [Bartop Minitel (v1) →](/projets/bartop-minitel-v1/).
-
 ## Pré-requis
 
 - **Avoir un Minitel type La Radiotechnique** — *pas évident à trouver, et à des prix parfois exorbitants…*
