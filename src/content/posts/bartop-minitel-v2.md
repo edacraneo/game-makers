@@ -140,6 +140,8 @@ Plutôt que de tout percer avec précision, reboucher, et poncer comme sur la ve
 \- Une entrée Micro SD, super pratique : on peut changer de système sans rouvrir tout le minitel!
 Avec un sticker sur mesure, ça habille bien!
 
+> **À noter :** Note sur les photos ci-dessous : les premiers visuels montrent différents prototypes de plaques arrière que j'ai conçus et testés lors de la mise au point du projet (aujourd'hui obsolètes). Le fichier 3D partagé correspond uniquement à la version définitive et spécifique de cette v2, qui intègre l'emplacement dédié au sélecteur batterie/secteur.
+
 ![Bartop Minitel (v2) – Support connectique – photo 1](/images/bartop-minitel-v2/img14-3.JPG) ![Bartop Minitel (v2) – Support connectique – photo 2](/images/bartop-minitel-v2/img15-3.JPG) ![Bartop Minitel (v2) – Support connectique – photo 3](/images/bartop-minitel-v2/img16-3.JPG)
 ![Bartop Minitel (v2) – Support connectique – photo 4](/images/bartop-minitel-v2/img17-3.JPG) ![Bartop Minitel (v2) – Support connectique – photo 5](/images/bartop-minitel-v2/img18-4.JPG)
 
