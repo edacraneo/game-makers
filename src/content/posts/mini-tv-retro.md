@@ -49,6 +49,7 @@ watermark: true
 <tr><td>Son</td><td><img src="/images/bom/isolateur-ground-loop.png" alt="Isolateur de boucle de masse"><strong>Isolateurs de boucle de masse audio</strong> — supprime les grésillements (ground loop isolator)</td><td>2</td><td><a href="https://www.google.com/search?q=isolateur+boucle+masse+audio+ground+loop" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Son</td><td><img src="/images/bom/rca-femelle-panel.png" alt="Prise RCA femelle panneau"><strong>Prise RCA femelle rouge</strong> + rallonge — entrée audio</td><td>1</td><td><a href="https://www.google.com/search?q=prise+rca+femelle+rouge+panneau" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Son</td><td><img src="/images/bom/rallonge-jack-mm.png" alt="Câble jack 3,5mm mâle mâle"><strong>Câbles jack 3,5mm</strong> mâle/mâle</td><td>4</td><td><a href="https://www.google.com/search?q=cable+jack+3.5mm+male+male" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Son</td><td><img src="/images/bom/resistance-1k.png" alt="Résistance 1 kΩ"><strong>Résistances 1 kΩ</strong> (1/4 W) — isolation des signaux audio RCA / HDMI</td><td>2</td><td><a href="https://www.google.com/search?q=resistance+1k+ohm+1-4W" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Connectique</td><td><img src="/images/bom/rallonge-usb-double.png" alt="Rallonge double USB panel mount"><strong>Rallonge double USB type mount</strong> — 2 ports façade</td><td>1</td><td><a href="https://www.google.com/search?q=rallonge+double+usb+panel+mount" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Connectique</td><td><img src="/images/bom/rallonge-usb-mount.png" alt="Rallonge USB panel mount"><strong>Rallonges USB</strong> type mount, fixation par vis</td><td>2</td><td><a href="https://www.google.com/search?q=rallonge+usb+male+femelle" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Connectique</td><td><img src="/images/bom/rallonge-rj45.png" alt="Rallonge RJ45 panel mount"><strong>Rallonge RJ45 type mount</strong> CAT5, fixation par vis</td><td>1</td><td><a href="https://www.google.com/search?q=rallonge+rj45+panel+mount" target="_blank" rel="noopener">Rechercher</a></td></tr>
@@ -260,6 +261,18 @@ _Si un ingénieur lit ce post, il va bien rigoler!_
 Le pack de batteries, le PI, la **carte TfT**, l’alimentation sont mis en place en premier. Sur le dessus, je place le splitter Son qui va convertir le signal audio numérique en analogique.
 La batterie est protégée et enfermée sous l’alim.
 Enfin, j'installe les deux filtres de terre pour supprimer les parasites sur les HP et la prise casque.
+
+---
+
+**Routage audio (RCA et HDMI) :**
+
+Pour la gestion du son, la prise RCA femelle rouge (dédiée aux consoles rétro externes) est raccordée sur une seule voie de l'amplificateur **PAM 8403**, ce qui assure une diffusion en mono sur cette entrée auxiliaire.
+
+Cette même voie d'entrée de l'amplificateur est couplée en parallèle avec la sortie analogique de l'extracteur audio HDMI (qui récupère le son du **Raspberry Pi** ou d'une source HDMI externe). Les deux appareils n'étant jamais alimentés simultanément, ce montage fonctionne sans conflit de signal à l'usage.
+
+*Conseil électronique : pour un montage dans les règles de l'art et éviter tout retour de courant d'une source active vers la sortie d'une source éteinte, il est fortement recommandé d'insérer une résistance de **1 kΩ** en série sur chaque ligne de signal (avant leur point de jonction).*
+
+---
 
 > **⚠ Attention : le démontage d'une power bank (accus Li-ion) et le câblage `220V` de l'alimentation Mean Well demandent une grande prudence — manipulez les accus sans jamais les percer ni court-circuiter les pôles, et ne branchez jamais la prise C14 au secteur pendant le câblage.**
 
