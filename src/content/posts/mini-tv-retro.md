@@ -273,7 +273,7 @@ La batterie est protégée et enfermée sous l’alim.
 > La batterie externe **iMuto X6 Pro 30 000 mAh** utilisée lors de la fabrication n'est plus commercialisée. Deux options s'offrent à vous pour monter la MINI TV Rétro aujourd'hui :
 >
 > 1. **Fonctionnement sur secteur uniquement** : vous pouvez vous passer complètement de batterie et alimenter la TV uniquement avec l'alimentation **Mean Well RS-50-5 (`5 V` / 10 A)** (l'interrupteur 3 positions et l'interrupteur batterie deviennent alors facultatifs, un simple interrupteur ON/OFF suffit).
-> 2. **Utiliser une autre power bank 30 000 mAh (sans déporter l'afficheur LCD)** : choisissez un modèle capable de fournir au moins **`5 V` / 3 A** (par exemple en 22,5 W ou plus) et n'installez pas le mini afficheur de pourcentage. Un **petit cache imprimé en 3D** sera ajouté aux fichiers STL sur MakerWorld pour masquer proprement l'emplacement prévu sur la coque supérieure.
+> 2. **Utiliser une autre power bank 30 000 mAh (sans déporter l'afficheur LCD)** : choisissez un modèle capable de fournir au moins **`5 V` / 3 A** (par exemple en 22,5 W ou plus) et imprimez directement la **variante de façade sans afficheur (`Face_No_Mini_BATTERY_LCD.stl`)** disponible sur MakerWorld, qui supprime proprement l'emplacement prévu en façade pour un rendu lisse et uniforme.
 
 Enfin, j'installe les deux filtres de terre pour supprimer les parasites sur les HP et la prise casque.
 
