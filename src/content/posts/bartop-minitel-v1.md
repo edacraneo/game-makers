@@ -43,6 +43,7 @@ watermark: true
 <tr><td>Contrôles</td><td><img src="/images/bom/seimitsu-30-vert.png" alt="Bouton Seimitsu 30mm vert"><strong>Boutons Seimitsu Ø30mm</strong> verts — chez SmallCab</td><td>6</td><td><a href="https://www.google.com/search?q=seimitsu+bouton+30mm+vert" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Connectique</td><td><img src="/images/bom/rallonge-usb-mount.png" alt="Rallonge USB panel mount"><strong>Rallonge USB</strong> type mount, fixation par vis</td><td>1</td><td><a href="https://www.google.com/search?q=rallonge+usb+male+femelle+panel+mount" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Visserie</td><td><img src="/images/bom/vis-metal.png" alt="Vis métal">Vis métal <strong>2×10mm</strong> et <strong>2×6mm</strong> + connecteurs rapides + colle sans solvant</td><td>—</td><td><a href="https://www.google.com/search?q=vis+metal+2x10mm+2x6mm" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Finitions</td><td><strong>Plaque de verre synthétique</strong> (polystyrène transparent lisse) — ép. 1,2 mm (type L.50 × l.40 cm, réf. Leroy Merlin 70073563) — à découper aux ciseaux et thermoformer sur le tube CRT d'origine</td><td>1</td><td><a href="https://www.google.com/search?q=polystyrene+transparent+1.2mm+thermoformage" target="_blank" rel="noopener">Rechercher</a></td></tr>
 </table>
 </details>
 
@@ -179,6 +180,10 @@ Un petit nettoyage, une photo en vitesse, et les voila partis chez le carrossier
 <h3 id="ecran-finitions">L'écran et les finitions</h3>
 
 Les écrans, les splitter `HDMI` et la carte du TFT ont mis pas mal de temps à arriver, mettant par la même occasion ma patience à rude épreuve! Dès leur arrivée, je les ai tous mis à leur place, complétant parfaitement le puzzle!
+
+Pour la vitre de protection, j'utilise une plaque de verre synthétique (polystyrène transparent lisse) de 1,2 mm d'épaisseur (type plaque L.50 × l.40 cm ép. 1,2 mm chez Leroy Merlin, réf. 70073563). À cette épaisseur, elle se découpe très facilement aux ciseaux aux dimensions exactes de la coque.
+
+Pour lui donner exactement le même bombé que l'écran d'origine sans dénaturer l'aspect du Minitel, j'utilise l'ancien tube cathodique (CRT) en verre démonté du Minitel comme moule : je pose la plaque découpée directement dessus et je chauffe progressivement au décapeur thermique. En ramollissant, la plaque épouse parfaitement la courbure du tube CRT et conserve cette forme bombée authentique une fois refroidie.
 
 ![Bartop Minitel (v1) – L'écran et les finitions – photo 1](/images/bartop-minitel-v1/img25-5.JPG) ![Bartop Minitel (v1) – L'écran et les finitions – photo 2](/images/bartop-minitel-v1/img26-4.JPG) ![Bartop Minitel (v1) – L'écran et les finitions – photo 3](/images/bartop-minitel-v1/img27-4.JPG)
 ![Bartop Minitel (v1) – L'écran et les finitions – photo 4](/images/bartop-minitel-v1/img28-4.JPG) ![Bartop Minitel (v1) – L'écran et les finitions – photo 5](/images/bartop-minitel-v1/img29-4.JPG) ![Bartop Minitel (v1) – L'écran et les finitions – photo 6](/images/bartop-minitel-v1/img30-4.JPG)

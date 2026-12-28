@@ -47,6 +47,7 @@ watermark: true
 <tr><td>Indicateurs</td><td><img src="/images/bom/leds-jauge.png" alt="LEDs multicolores"><strong>4 LEDs</strong> — rose, bleu, vert, jaune — jauge de niveau batterie sur le côté</td><td>4</td><td><a href="https://www.google.com/search?q=leds+5mm+diffusantes+couleurs" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Connectique</td><td><img src="/images/bom/rallonge-usb-mount.png" alt="Rallonge USB panel mount"><strong>Rallonge USB</strong> type mount, fixation par vis — plaque arrière</td><td>1</td><td><a href="https://www.google.com/search?q=rallonge+usb+male+femelle+panel+mount" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Visserie</td><td><img src="/images/bom/vis-metal.png" alt="Vis métal">Vis métal + <strong>rondelles + écrous</strong> (fixation vitre plexi) + mastic + colle sans solvant</td><td>—</td><td><a href="https://www.google.com/search?q=vis+metal+2x10mm+2x6mm" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Finitions</td><td><strong>Plaque de verre synthétique</strong> (polystyrène transparent lisse) — ép. 1,2 mm (type L.50 × l.40 cm, réf. Leroy Merlin 70073563) — à découper aux ciseaux et thermoformer sur le tube CRT d'origine</td><td>1</td><td><a href="https://www.google.com/search?q=polystyrene+transparent+1.2mm+thermoformage" target="_blank" rel="noopener">Rechercher</a></td></tr>
 </table>
 </details>
 
@@ -178,6 +179,10 @@ J'incorpore donc 4 vis sur la face que je camoufle en faisant un trou conique et
 Mettre ou changer la vitre est maintenant super simple: une vis, une rondelle, un écrou. Lorsque je serre l'écrou, ça appuie sur la rondelle qui répartit la force sur une plus grande surface de plexy, qui finit par épouser les courbures.
 
 Une fois les 4 vis bien serrées, on retrouve l'aspect bombé, ça fait propre et ça évite les galères de fissures sur le Plexy.
+
+Pour fabriquer cette vitre, j'utilise une plaque de verre synthétique (polystyrène transparent lisse) de 1,2 mm d'épaisseur (type plaque L.50 × l.40 cm ép. 1,2 mm chez Leroy Merlin, réf. 70073563). L'avantage de cette faible épaisseur est qu'elle se découpe très facilement aux ciseaux sur mesure.
+
+Pour lui donner exactement le même bombé que l'écran d'origine sans dénaturer l'aspect du Minitel, j'ai utilisé une astuce simple : je pose la plaque découpée directement sur l'ancien tube cathodique (CRT) en verre démonté du Minitel, puis je chauffe progressivement au décapeur thermique. La plaque épouse alors parfaitement la courbure du tube CRT en refroidissant, offrant un rendu bombé fidèle à la machine d'origine.
 
 ![Bartop Minitel (v2) – La @#*! de vitre de protection – photo 1](/images/bartop-minitel-v2/img24-4.JPG) ![Bartop Minitel (v2) – La @#*! de vitre de protection – photo 2](/images/bartop-minitel-v2/img25-3.JPG) ![Bartop Minitel (v2) – La @#*! de vitre de protection – photo 3](/images/bartop-minitel-v2/img26-2.JPG)
 
