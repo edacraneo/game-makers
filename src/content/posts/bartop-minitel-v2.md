@@ -233,6 +233,10 @@ Pour un résultat de qualité, je fais à nouveau peindre toute la coque par un 
 
 Dernière ligne droite: rassembler toutes les pièces! Ecran, structure, câblage, boutons, joystick, stickers...
 
+Pour le réglage du volume, le potentiomètre de l'ampli PAM 8403 est fixé directement sur le petit circuit imprimé (PCB) latéral d'origine du Minitel : il suffit de retirer l'ancien potentiomètre, d'agrandir légèrement son perçage et d'y visser la tête filetée du PAM 8403. Il retrouve ainsi exactement sa position d'origine dans la coque, et il ne reste plus qu'à emboîter la molette imprimée en 3D (Wheel Audio) adaptée au diamètre de son axe.
+
+![Bartop Minitel (v2) – Montage potentiomètre PAM 8403](/images/bartop-minitel-v2/montage-potentiometre-pam8403.jpg)
+
 ![Bartop Minitel (v2) – L'assemblage – photo 1](/images/bartop-minitel-v2/img42-2.JPG) ![Bartop Minitel (v2) – L'assemblage – photo 2](/images/bartop-minitel-v2/img43-2.JPG) ![Bartop Minitel (v2) – L'assemblage – photo 3](/images/bartop-minitel-v2/img44-2.JPG)
 ![Bartop Minitel (v2) – L'assemblage – photo 4](/images/bartop-minitel-v2/img45-2.JPG) ![Bartop Minitel (v2) – L'assemblage – photo 5](/images/bartop-minitel-v2/img46-2.JPG)
 ![Bartop Minitel (v2) – L'assemblage – photo 6](/images/bartop-minitel-v2/img47-2.JPG) ![Bartop Minitel (v2) – L'assemblage – photo 7](/images/bartop-minitel-v2/img48-2.JPG)
