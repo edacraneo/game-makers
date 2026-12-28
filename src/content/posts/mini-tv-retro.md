@@ -268,6 +268,13 @@ Après, je continue avec le bloc qui supportera la majorité des composants. Pou
 _Si un ingénieur lit ce post, il va bien rigoler!_
 Le pack de batteries, le PI, la **carte TfT**, l’alimentation sont mis en place en premier. Sur le dessus, je place le splitter Son qui va convertir le signal audio numérique en analogique.
 La batterie est protégée et enfermée sous l’alim.
+
+> **Mise à jour — Disponibilité de la power bank iMuto X6 Pro :**
+> La batterie externe **iMuto X6 Pro 30 000 mAh** utilisée lors de la fabrication n'est plus commercialisée. Deux options s'offrent à vous pour monter la MINI TV Rétro aujourd'hui :
+>
+> 1. **Fonctionnement sur secteur uniquement** : vous pouvez vous passer complètement de batterie et alimenter la TV uniquement avec l'alimentation **Mean Well RS-50-5 (`5 V` / 10 A)** (l'interrupteur 3 positions et l'interrupteur batterie deviennent alors facultatifs, un simple interrupteur ON/OFF suffit).
+> 2. **Utiliser une autre power bank 30 000 mAh (sans déporter l'afficheur LCD)** : choisissez un modèle capable de fournir au moins **`5 V` / 3 A** (par exemple en 22,5 W ou plus) et n'installez pas le mini afficheur de pourcentage. Un **petit cache imprimé en 3D** sera ajouté aux fichiers STL sur MakerWorld pour masquer proprement l'emplacement prévu sur la coque supérieure.
+
 Enfin, j'installe les deux filtres de terre pour supprimer les parasites sur les HP et la prise casque.
 
 ---
