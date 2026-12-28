@@ -1,5 +1,5 @@
 // Compile les fichiers Markdown (Decap CMS) vers src/data/site.json
-import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs';
+import { readFileSync, writeFileSync, readdirSync, existsSync, statSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import YAML from 'yaml';
@@ -59,12 +59,14 @@ function readDir(dir) {
   return readdirSync(dir, { withFileTypes: true })
     .filter((d) => d.isFile() && d.name.endsWith('.md'))
     .map((d) => {
-      const content = readFileSync(join(dir, d.name), 'utf8');
+      const filePath = join(dir, d.name);
+      const content = readFileSync(filePath, 'utf8');
       const parts = content.split(/^---\s*$/m);
       if (parts.length < 3) return null;
       const front = YAML.parse(parts[1]) || {};
       const body = parts.slice(2).join('---').trim();
-      return { ...front, body, slug: front.slug || d.name.replace('.md', '') };
+      const mtime = statSync(filePath).mtime;
+      return { ...front, body, slug: front.slug || d.name.replace('.md', ''), mtime };
     })
     .filter(Boolean);
 }
@@ -75,27 +77,40 @@ function isoDate(d) {
   return isNaN(dt) ? String(d) : dt.toISOString().slice(0, 10);
 }
 
+// Date du jour au format ISO (YYYY-MM-DD)
+const today = new Date().toISOString().slice(0, 10);
+
 const posts = readDir(join(CONTENT_DIR, 'posts'))
-  .map((p) => ({
-    slug: p.slug,
-    title: p.title,
-    kind: 'post',
-    date: isoDate(p.date),
-    updated: isoDate(p.updated),
-    tags: (Array.isArray(p.tags) ? p.tags : []).map((s) => ({
-      name: TAG_NAMES[s] || String(s),
-      slug: String(s),
-    })),
-    authors: Array.isArray(p.authors) && p.authors.length ? p.authors : ['Game Makers'],
-    feature: p.feature || null,
-    excerpt: p.excerpt || '',
-    featured: p.featured === true,
-    visible: p.visible !== false,
-    license: p.license === true,
-    watermark: p.watermark !== false,
-    support: p.support === true,
-    html: renderBody(p.body),
-  }))
+  .map((p) => {
+    const date = isoDate(p.date);
+    // Si pas de date updated explicite dans le frontmatter, on utilise la date de modification du fichier
+    // Si updated existe déjà dans le frontmatter, on la conserve (permet de garder une date fixe si besoin)
+    let updated = p.updated ? isoDate(p.updated) : null;
+    if (!updated && p.mtime) {
+      updated = p.mtime.toISOString().slice(0, 10);
+    }
+    if (!updated) updated = today;
+    return {
+      slug: p.slug,
+      title: p.title,
+      kind: 'post',
+      date,
+      updated,
+      tags: (Array.isArray(p.tags) ? p.tags : []).map((s) => ({
+        name: TAG_NAMES[s] || String(s),
+        slug: String(s),
+      })),
+      authors: Array.isArray(p.authors) && p.authors.length ? p.authors : ['Game Makers'],
+      feature: p.feature || null,
+      excerpt: p.excerpt || '',
+      featured: p.featured === true,
+      visible: p.visible !== false,
+      license: p.license === true,
+      watermark: p.watermark !== false,
+      support: p.support === true,
+      html: renderBody(p.body),
+    };
+  })
   .sort((a, b) => (b.date || '').localeCompare(a.date || ''));
 
 const pages = readDir(join(CONTENT_DIR, 'pages')).map((p) => ({
@@ -103,6 +118,7 @@ const pages = readDir(join(CONTENT_DIR, 'pages')).map((p) => ({
   title: p.title,
   kind: 'page',
   date: isoDate(p.date),
+  updated: p.updated ? isoDate(p.updated) : (p.mtime ? p.mtime.toISOString().slice(0, 10) : today),
   tags: [],
   authors: ['Game Makers'],
   feature: null,
