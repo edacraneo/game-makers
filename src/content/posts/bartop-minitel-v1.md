@@ -144,6 +144,22 @@ Après réflexion, je décide de boucher les 2 trous 'hotkey' en façade: je les
 J'aime bien voir au fur et à mesure comment ça va rendre, alors je mets tout en place. Dans la plupart des projets que j'ai pu voir, le panel est fixé sur la partie basse de la coque. Moi, je choisis délibérément de fixer le panel sur la partie supérieure du minitel, pour avoir une surface plane et uniforme et du coup un aspect général du minitel encore amélioré! 
 Le câblage du joystick et des boutons sera réalisé avec des connecteurs AMP : si je dois séparer les deux parties pour une raison ou une autre, ça sera facile. Pensez également à activer les contrôles `GPIO` dans le fichier `recalbox.conf` (`controllers.gpio.enabled=1`).
 
+| Contrôle | Pin | GPIO |
+| --- | --- | --- |
+| Haut | 7 | 4 |
+| Bas | 11 | 17 |
+| Gauche | 13 | 27 |
+| Droite | 15 | 22 |
+| Start | 19 | 10 |
+| Select | 21 | 9 |
+| A | 22 | 25 |
+| B | 18 | 24 |
+| X | 10 | 15 |
+| Y | 12 | 18 |
+| Masse commune | 6, 9, 14, 20, 25, 30, 34 ou 39 | GND |
+
+Brochage Recalbox par défaut, sans bouton Hotkey.
+
 ![Bartop Minitel (v1) – Le panel – photo 1](/images/bartop-minitel-v1/img15-5.JPG) ![Bartop Minitel (v1) – Le panel – photo 2](/images/bartop-minitel-v1/img16-5.JPG)
 ![Bartop Minitel (v1) – Le panel – photo 3](/images/bartop-minitel-v1/img17-5.JPG) ![Bartop Minitel (v1) – Le panel – photo 4](/images/bartop-minitel-v1/img18-6.JPG)
 

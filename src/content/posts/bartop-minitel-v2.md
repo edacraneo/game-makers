@@ -260,6 +260,22 @@ Sur les `GPIO` du **Raspberry Pi 3**
 Vous pouvez utiliser des connecteurs Dupont sur le Raspberry et des cosses côté boutons et joysticks.
 Il faut bien activer le mode `GPIO` dans le fichier `recalbox.conf` de Recalbox (`controllers.gpio.enabled=1`).
 
+| Contrôle | Pin | GPIO |
+| --- | --- | --- |
+| Haut | 7 | 4 |
+| Bas | 11 | 17 |
+| Gauche | 13 | 27 |
+| Droite | 15 | 22 |
+| Start | 19 | 10 |
+| Select | 21 | 9 |
+| A | 22 | 25 |
+| B | 18 | 24 |
+| X | 10 | 15 |
+| Y | 12 | 18 |
+| Masse commune | 6, 9, 14, 20, 25, 30, 34 ou 39 | GND |
+
+Brochage Recalbox par défaut, sans bouton Hotkey.
+
 ![Bartop Minitel (v2) – Le câblage GPIO sur le Raspberry PI 3 – photo 1](/images/bartop-minitel-v2/img51-2.JPG)
 
 ---
