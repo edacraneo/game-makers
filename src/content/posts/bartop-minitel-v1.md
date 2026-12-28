@@ -154,6 +154,10 @@ Même principe, j'ai récupéré le Bezel créé par [Glook](https://forum.recal
 
 Je teste la mise en place sur le minitel, et tout est parfait !
 
+La dalle LCD est maintenue à l'arrière du bezel grâce aux 8 clips imprimés en 3D (DIVERS_CLIPS / CLIPS LCD), vissés tout autour de l'écran.
+
+![Bartop Minitel (v1) – Fixation LCD au bezel](/images/bartop-minitel-v1/fixation-lcd-bezel.jpg)
+
 ![Bartop Minitel (v1) – Le bezel – photo 1](/images/bartop-minitel-v1/img19-5.JPG) ![Bartop Minitel (v1) – Le bezel – photo 2](/images/bartop-minitel-v1/img20-6.JPG)
 
 ---

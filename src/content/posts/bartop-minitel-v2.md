@@ -162,6 +162,10 @@ Une fois imprimé, séance mastic et ponçage!
 
 J'innove un peu en faisant un Bezel avec le logo S..A en triangle.
 
+La dalle LCD est maintenue à l'arrière du bezel grâce aux 8 clips imprimés en 3D (CLIPS LCD), vissés tout autour de l'écran.
+
+![Bartop Minitel (v2) – Fixation LCD au bezel](/images/bartop-minitel-v2/fixation-lcd-bezel.jpg)
+
 ![Bartop Minitel (v2) – Le Bezel – photo 1](/images/bartop-minitel-v2/img23-3.JPG)
 
 ---
