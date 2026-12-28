@@ -132,8 +132,6 @@ Pour la gestion du volume, je voulais réutiliser la molette présente sur la ca
 
 Pour fixer le réglage du volume à l'emplacement exact d'origine, je récupère le petit circuit imprimé (PCB) latéral du Minitel qui supportait l'ancien potentiomètre : après avoir dessoudé ce dernier et agrandi son trou de fixation, j'y visse directement l'axe fileté du potentiomètre de l'ampli PAM 8403. Il se retrouve ainsi parfaitement aligné avec l'ouverture de la coque, prêt à recevoir la molette imprimée en 3D (DIVERS_WHEEL) calibrée au diamètre de son axe.
 
-![Bartop Minitel (v1) – Montage potentiomètre PAM 8403](/images/bartop-minitel-v1/montage-potentiometre-pam8403.jpg)
-
 ![Bartop Minitel (v1) – Le support des Haut-parleurs et le son – photo 1](/images/bartop-minitel-v1/img10-6.JPG) ![Bartop Minitel (v1) – Le support des Haut-parleurs et le son – photo 2](/images/bartop-minitel-v1/img11-6.JPG) ![Bartop Minitel (v1) – Le support des Haut-parleurs et le son – photo 3](/images/bartop-minitel-v1/img12-6.JPG)
 ![Bartop Minitel (v1) – Le support des Haut-parleurs et le son – photo 4](/images/bartop-minitel-v1/img13-6.JPG) ![Bartop Minitel (v1) – Le support des Haut-parleurs et le son – photo 5](/images/bartop-minitel-v1/img14-5.JPG)
 
