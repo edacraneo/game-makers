@@ -37,7 +37,7 @@ watermark: true
 <tr><td>Image</td><td><img src="/images/bom/ecran-5-geeekpi.png" alt="Écran GeeekPi 5 pouces"><strong>Écran TFT 5" tactile 800×480</strong> — GeeekPi, alimenté via le câble HDMI — difficile à trouver : dispo <a href="https://52pi.com/products/52pi-5-inch-hdmi-lcd-touch-screen-800-480-tft-display-for-raspberry-pi-4b-3b-3b-2-model-b-pc-free-driver-plug-and-play" target="_blank" rel="noopener">ici</a></td><td>1</td><td><a href="https://www.google.com/search?q=geeekpi+ecran+5+pouces+hdmi+800x480+tactile" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Image</td><td><img src="/images/bom/flat-hdmi-fpv.png" alt="Câble HDMI FPV plat"><strong>Câble HDMI FPV plat</strong> — connecteurs A2 + A1</td><td>1</td><td><a href="https://www.google.com/search?q=cable+hdmi+fpv+plat+a2+a1" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Son</td><td><img src="/images/bom/pam-8403.png" alt="Ampli PAM 8403"><img src="/images/bom/capuchon-potentiometre.png" alt="Capuchon potentiomètre"><strong>Module ampli PAM 8403</strong> + potentiomètre + <strong>capuchon blanc/noir</strong></td><td>1</td><td><a href="https://www.google.com/search?q=module+ampli+pam+8403+potentiometre" target="_blank" rel="noopener">Rechercher</a></td></tr>
-<tr><td>Son</td><td><img src="/images/bom/prise-jack-35.png" alt="Prise jack 3,5 stéréo à écrou"><strong>Prise jack 3,5mm stéréo chassis à écrou</strong> — sortie casque façade</td><td>1</td><td><a href="https://www.google.com/search?q=prise+jack+3.5mm+chassis+panel+mount" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Son</td><td><img src="/images/bom/prise-jack-35.png" alt="Prise jack 3,5 stéréo à écrou"><strong>Prise jack 3,5mm stéréo chassis à écrou</strong> — sortie casque arrière</td><td>1</td><td><a href="https://www.google.com/search?q=prise+jack+3.5mm+chassis+panel+mount" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Son</td><td><img src="/images/bom/hp-3w-8ohm.png" alt="Mini haut-parleurs 3W 8 ohms"><img src="/images/bom/hp-mini-3w.png" alt="Mini haut-parleur 3W câblé"><strong>2 mini haut-parleurs 3W 8Ω</strong> — 28×31×15mm</td><td>2</td><td><a href="https://www.google.com/search?q=mini+haut+parleur+3w+8+ohm+28x31mm" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Contrôles</td><td><img src="/images/bom/joystick-sanwa-jlf-tp-8y.png" alt="Joystick Sanwa JLF-TP-8Y"><img src="/images/bom/tige-sanwa.png" alt="Tige joystick"><strong>Joystick Sanwa JLF-TP-8Y</strong> « chez SmallCab » + <strong>tige allongée</strong> (à peindre en noir)</td><td>1</td><td><a href="https://www.google.com/search?q=joystick+sanwa+jlf-tp-8y+tige+allongee" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Contrôles</td><td><img src="/images/bom/seimitsu-24-blanc.png" alt="Boutons Seimitsu 24mm blanc"><strong>6 boutons Seimitsu Ø24mm blancs pourtour noir</strong> « chez SmallCab »</td><td>6</td><td><a href="https://www.google.com/search?q=bouton+seimitsu+24mm+blanc+pourtour+noir" target="_blank" rel="noopener">Rechercher</a></td></tr>
@@ -50,6 +50,9 @@ watermark: true
 
 
 Les fichiers .STL, les stickers, etc :
+
+- **`StarOne.3mf`** : profil complet avec l'emplacement sur la coque supérieure pour le mini afficheur LCD (pourcentage de batterie).
+- **`StarOne_No_LCD.3mf`** (pièce `Coque Sup No LCD.stl`) : profil sans emplacement LCD sur la coque supérieure (pour montage sans batterie ou avec une batterie externe de remplacement), incluant également le boîtier 3D pour l'alimentation externe Mean Well.
 
 <p class="gm-dl"><a class="gm-dl-btn" href="https://makerworld.com/fr/models/3966352-starone#profileId-4624827" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 21 7.5v9l-9 5-9-5v-9z"/><path d="M3.5 7.5 12 12l8.5-4.5M12 12v9.5"/></svg><span>STARONE SUR MAKERWORLD<small>Fichiers STL · stickers · profils d'impression — cliquez pour télécharger</small></span></a></p>
 
@@ -191,9 +194,9 @@ Pour gérer l'audio, 3 soudures de 3 fils supplémentaires sur `PP6` (ground), `
 | --- | --- | --- | --- |
 | **PP2** | Alimentation **+5 V** | Fil **rouge** vers sortie +5 V du sélecteur DPDT | Régler la Mean Well à **5,15 V max** au multimètre (contourne le polyfuse). |
 | **PP5** | Masse (**GND**) | Fil **noir** vers sortie GND du sélecteur DPDT | Soudure courte pour éviter tout court-circuit. |
-| **PP6** | Masse Audio (**GND**) | Vers broche **GND** du socle jack 3,5 mm (puis PAM8403) | Masse commune au signal audio. |
-| **PP25** | Audio **Canal Gauche (L)** | Vers entrée **L** du socle jack 3,5 mm | Signal analogique stéréo. |
-| **PP26** | Audio **Canal Droit (R)** | Vers entrée **R** du socle jack 3,5 mm | Signal analogique stéréo. |
+| **PP6** | Masse Audio (**GND**) | Vers broche **GND** du socle jack 3,5 mm arrière (puis PAM8403) | Masse commune au signal audio. |
+| **PP25** | Audio **Canal Gauche (L)** | Vers entrée **L** du socle jack 3,5 mm arrière | Signal analogique stéréo. |
+| **PP26** | Audio **Canal Droit (R)** | Vers entrée **R** du socle jack 3,5 mm arrière | Signal analogique stéréo. |
 
 *NB : la tige du joystick **Sanwa** est allongée (et peinte en noir) pour compenser l'épaisseur de la coque imprimée.*
 
@@ -274,12 +277,9 @@ Et pour avoir un câblage impeccable, je fixe les fils entre eux à l'aide de co
 
 ![StarOne – Schéma électrique complet (Batterie / Secteur)](/images/starone/schema-electrique-batterie-secteur.jpg)
 
-**Câblage audio avec prise casque à coupure :**
+**Câblage audio avec prise jack 3,5 mm :**
 
-Le signal audio issu du Raspberry Pi (`PP6`, `PP25`, `PP26`) passe d'abord par le **socle jack 3,5 mm femelle à coupure** installé en façade avant de rejoindre l'ampli **PAM8403**.
-
-- **Sans casque** : les lamelles internes du jack restent fermées et transmettent le signal (`L`, `R`, `GND`) vers l'ampli **PAM8403** et les deux haut-parleurs 3 W.
-- **Avec casque branché** : l'insertion de la fiche écarte les lamelles internes et coupe automatiquement le son des haut-parleurs.
+Le signal audio issu du Raspberry Pi (`PP6`, `PP25`, `PP26`) passe par le **socle jack 3,5 mm femelle** installé à l'arrière du bartop avant de rejoindre l'ampli **PAM8403**.
 
 | Contrôle StarOne | Fonction Recalbox | Broche physique (Pin) | Numéro BCM (GPIO) |
 | --- | --- | --- | --- |
