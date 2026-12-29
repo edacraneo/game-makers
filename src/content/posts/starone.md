@@ -51,12 +51,7 @@ watermark: true
 
 Les fichiers .STL, les stickers, etc :
 
-Deux profils `.3mf` sont disponibles sur MakerWorld :
-
-- **`StarOne.3mf`** : version originale avec l'emplacement sur la coque supérieure pour le mini afficheur LCD (digit) indiquant le pourcentage de batterie.
-- **`StarOne_No_LCD.3mf`** (incluant la pièce `Coque Sup No LCD.stl`) : version sans découpe pour le mini afficheur LCD, prévue pour un montage sans batterie ou avec une batterie externe de remplacement sans afficheur déporté.
-
-Les fichiers incluent également le **boîtier conçu en 3D pour loger l'alimentation externe Mean Well RS-25-5** (5 V / 5 A) mentionné dans la liste du matériel.
+<p class="gm-dl"><a class="gm-dl-btn" href="https://makerworld.com/fr/models/3966352-starone#profileId-4624827" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 21 7.5v9l-9 5-9-5v-9z"/><path d="M3.5 7.5 12 12l8.5-4.5M12 12v9.5"/></svg><span>STARONE SUR MAKERWORLD<small>Fichiers STL · stickers · profils d'impression — cliquez pour télécharger</small></span></a></p>
 
 ---
 
