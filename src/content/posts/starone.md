@@ -187,6 +187,14 @@ Ces deux éléments s'emboîtent au dixième de millimètre près et seront fix�
 Les fils rouge et noir soudés sur `PP2` et `PP5` alimenteront le PI.
 Pour gérer l'audio, 3 soudures de 3 fils supplémentaires sur `PP6` (ground), `PP26` et `PP25` seront nécessaires.
 
+| Point de test | Fonction | Destination / Câblage | Précaution |
+| --- | --- | --- | --- |
+| **PP2** | Alimentation **+5 V** | Fil **rouge** vers sortie +5 V du sélecteur DPDT | Régler la Mean Well à **5,15 V max** au multimètre (contourne le polyfuse). |
+| **PP5** | Masse (**GND**) | Fil **noir** vers sortie GND du sélecteur DPDT | Soudure courte pour éviter tout court-circuit. |
+| **PP6** | Masse Audio (**GND**) | Vers broche **GND** du socle jack 3,5 mm (puis PAM8403) | Masse commune au signal audio. |
+| **PP25** | Audio **Canal Gauche (L)** | Vers entrée **L** du socle jack 3,5 mm | Signal analogique stéréo. |
+| **PP26** | Audio **Canal Droit (R)** | Vers entrée **R** du socle jack 3,5 mm | Signal analogique stéréo. |
+
 *NB : la tige du joystick **Sanwa** est allongée (et peinte en noir) pour compenser l'épaisseur de la coque imprimée.*
 
 A l'autre extrémité de ces 3 fils se trouve l'ampli **PAM8403**. Sur ce dernier, je soude l'alimentation (le + et le -) ainsi que les 4 sorties qui seront reliées aux Haut-parleurs.
@@ -263,6 +271,33 @@ Je relie l'interrupteur 3 positions à 2 ports USB de la carte de gestion de l'�
 
 Après ça je câble les boutons avec des connecteurs DUPONT qui iront se loger sur les ports `GPIO` du RaspberryPI3 suivant le schéma de cablage dispo sur le site Recalbox.
 Et pour avoir un câblage impeccable, je fixe les fils entre eux à l'aide de collier de serrage. La perfection réside dans les détails!
+
+![StarOne – Schéma électrique complet (Batterie / Secteur)](/images/starone/schema-electrique-batterie-secteur.jpg)
+
+**Câblage audio avec prise casque à coupure :**
+
+Le signal audio issu du Raspberry Pi (`PP6`, `PP25`, `PP26`) passe d'abord par le **socle jack 3,5 mm femelle à coupure** installé en façade avant de rejoindre l'ampli **PAM8403**.
+
+- **Sans casque** : les lamelles internes du jack restent fermées et transmettent le signal (`L`, `R`, `GND`) vers l'ampli **PAM8403** et les deux haut-parleurs 3 W.
+- **Avec casque branché** : l'insertion de la fiche écarte les lamelles internes et coupe automatiquement le son des haut-parleurs.
+
+| Contrôle StarOne | Fonction Recalbox | Broche physique (Pin) | Numéro BCM (GPIO) |
+| --- | --- | --- | --- |
+| **Joystick Haut** | Up | **Pin 7** | GPIO 4 |
+| **Joystick Bas** | Down | **Pin 11** | GPIO 17 |
+| **Joystick Gauche** | Left | **Pin 13** | GPIO 27 |
+| **Joystick Droite** | Right | **Pin 15** | GPIO 22 |
+| **Bouton 1** | B | **Pin 18** | GPIO 24 |
+| **Bouton 2** | A | **Pin 22** | GPIO 25 |
+| **Bouton 3** | Y | **Pin 12** | GPIO 18 |
+| **Bouton 4** | X | **Pin 10** | GPIO 15 |
+| **Bouton 5** | L1 | **Pin 8** | GPIO 14 |
+| **Bouton 6** | R1 | **Pin 16** | GPIO 23 |
+| **Bouton RAFI 1** | **START** | **Pin 19** | GPIO 10 |
+| **Bouton RAFI 2** | **SELECT / COIN** | **Pin 21** | GPIO 9 |
+| **Masse commune** | **GND** | **Pin 6** (ou autre GND) | GND |
+
+*(Note : Penser à activer le pilote GPIO dans `recalbox.conf` via `controllers.gpio.enabled=1`.)*
 
 ![StarOne – Câblage – photo 1](/images/starone/img57-4.JPG) ![StarOne – Câblage – photo 2](/images/starone/img58-3.JPG) ![StarOne – Câblage – photo 3](/images/starone/img59-3.JPG)
 ![StarOne – Câblage – photo 4](/images/starone/img60-3.JPG) ![StarOne – Câblage – photo 5](/images/starone/img61-3.JPG) ![StarOne – Câblage – photo 6](/images/starone/img62-3.JPG)
