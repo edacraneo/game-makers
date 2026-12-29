@@ -51,7 +51,12 @@ watermark: true
 
 Les fichiers .STL, les stickers, etc :
 
-<p class="gm-makerworld">BIENTÔT DISPONIBLE SUR MAKERWORLD !</p>
+Deux profils `.3mf` sont disponibles sur MakerWorld :
+
+- **`StarOne.3mf`** : version originale avec l'emplacement sur la coque supérieure pour le mini afficheur LCD (digit) indiquant le pourcentage de batterie.
+- **`StarOne_No_LCD.3mf`** (incluant la pièce `Coque Sup No LCD.stl`) : version sans découpe pour le mini afficheur LCD, prévue pour un montage sans batterie ou avec une batterie externe de remplacement sans afficheur déporté.
+
+Les fichiers incluent également le **boîtier conçu en 3D pour loger l'alimentation externe Mean Well RS-25-5** (5 V / 5 A) mentionné dans la liste du matériel.
 
 ---
 
@@ -242,8 +247,8 @@ J'ai choisi la power bank IMUTO 30 000 mah car elle possède deux ports USB: un 
 > **Mise à jour — Disponibilité de la power bank iMuto X6 Pro :**
 > La batterie externe **iMuto X6 Pro 30 000 mAh** utilisée lors de la fabrication n'est plus commercialisée. Deux options s'offrent à vous pour monter le StarOne aujourd'hui :
 >
-> 1. **Fonctionnement sur secteur uniquement** : vous pouvez vous passer complètement de batterie et alimenter le bartop uniquement avec l'alimentation **Mean Well RS-25-5 (`5 V` / 5 A)** (l'interrupteur 3 positions et l'interrupteur batterie deviennent alors facultatifs, un simple interrupteur ON/OFF suffit).
-> 2. **Utiliser une autre power bank 30 000 mAh (sans déporter l'afficheur LCD)** : choisissez un modèle capable de fournir au moins **`5 V` / 3 A** (par exemple en 22,5 W ou plus) et n'installez pas le mini afficheur de pourcentage. Un **petit cache imprimé en 3D** sera ajouté aux fichiers STL sur MakerWorld pour masquer proprement l'emplacement prévu sur la coque supérieure.
+> 1. **Fonctionnement sur secteur uniquement (sans batterie)** : utilisez le profil **`StarOne_No_LCD.3mf`** (`Coque Sup No LCD.stl`) et remplacez l'interrupteur sélecteur 3 positions (DPDT Batterie/Off/Secteur) par un **interrupteur à bascule ON/OFF de mêmes dimensions (21,5 × 15 mm)**. Le bartop fonctionne alors exclusivement avec l'alimentation externe **Mean Well RS-25-5 (5 V / 5 A)** insérée dans son boîtier 3D dédié (inclus dans les fichiers STL/3MF).
+> 2. **Utiliser une autre power bank 30 000 mAh (sans déporter l'afficheur LCD)** : choisissez un modèle capable de fournir au moins **`5 V` / 3 A** (par exemple en 22,5 W ou plus) et imprimez directement le profil **`StarOne_No_LCD.3mf`** (`Coque Sup No LCD.stl`) qui supprime proprement l'emplacement du mini afficheur sur la coque supérieure.
 
 Je me lance encore une fois dans la dangereuse étape du démontage de celle-ci pour en récupérer les batteries, la carte de gestion d'énergie et le mini LCD.
 
