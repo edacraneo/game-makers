@@ -35,9 +35,10 @@ Le projet Big8" a vu le jour en coopération avec mon pote Frakasss; de discussi
 <tr><td>Système</td><td><img src="/images/bom/rallonge-microsd-tf.png" alt="Rallonge microSD TF"><strong>Rallonge microSD</strong> — déporte le slot</td><td>1</td><td><a href="https://www.google.com/search?q=rallonge+extension+micro+sd" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Système</td><td><img src="/images/bom/ventilateur-20x20x10.png" alt="Ventilateur 20x20x10mm 5V"><strong>Ventilateur 20×20×10mm 5V</strong> — brushless 0,10A, connecteur 2 broches</td><td>1</td><td><a href="https://www.google.com/search?q=ventilateur+20x20x10mm+5v" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Alimentation</td><td><img src="/images/bom/powerbank-imuto.png" alt="Power bank iMuto X6 Pro"><strong>Power bank iMuto X6 Pro</strong> ~30 000 mAh — sorties USB</td><td>1</td><td><a href="https://www.google.com/search?q=imuto+X6+pro+power+bank+30000mah" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Alimentation</td><td><img src="/images/bom/alim-starone-5v5a.png" alt="Chargeur secteur 5V/3A"><strong>Chargeur secteur 5 V / 3 A (connecteur Jack DC 5,5 × 2,1 mm)</strong> — recharge de la batterie via l'embase DC femelle</td><td>1</td><td><a href="https://www.google.com/search?q=chargeur+secteur+5v+3a+jack+dc+5.5x2.1" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Alimentation</td><td><img src="/images/bom/fil-20awg.png" alt="Fil 20 AWG"><img src="/images/bom/gaine-thermo.png" alt="Gaine thermo rétractable"><strong>Fil 20 AWG</strong> + <strong>gaine thermo rétractable</strong></td><td>—</td><td><a href="https://www.google.com/search?q=fil+20+awg+gaine+thermo+retractable" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Alimentation</td><td><img src="/images/bom/prise-dc-5521.png" alt="Embase DC femelle montage panneau"><strong>Embase DC femelle à écrou</strong> — jack 5,5×2,1mm montage panneau (+ fiche mâle)</td><td>1 paire</td><td><a href="https://www.google.com/search?q=embase+DC+5.5x2.1+montage+panneau+ecrou" target="_blank" rel="noopener">Rechercher</a></td></tr>
-<tr><td>Interrupteurs</td><td><img src="/images/bom/interrupteur-4dpst.png" alt="Interrupteur bascule 4 broches DPST"><strong>Interrupteur à bascule DPST 4 broches</strong> — corps 19×13mm, cadre 21×15mm, ~6A/250V</td><td>1</td><td><a href="https://www.google.com/search?q=interrupteur+bascule+4+broches+DPST+19x13mm" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Interrupteurs</td><td><img src="/images/bom/interrupteur-4dpst.png" alt="Interrupteur bascule 4 broches DPST"><strong>Interrupteur à bascule DPST 4 broches</strong> — corps 19×13mm, cadre 21×15mm, ~6A/250V : interrupteur général ON/OFF coupant l'alimentation en sortie de la batterie</td><td>1</td><td><a href="https://www.google.com/search?q=interrupteur+bascule+4+broches+DPST+19x13mm" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Image</td><td><img src="/images/bom/lcd-8p-4-3-controleur.png" alt="Dalle LCD 8 pouces 4/3 avec carte contrôleur et télécommande"><strong>Dalle TFT LCD 8" 4/3</strong> + carte contrôleur (entrées HDMI/VGA/AV) + télécommande IR</td><td>1</td><td><a href="https://www.google.com/search?q=ecran+lcd+8+pouces+4%3A3+carte+controleur+hdmi+vga" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Image</td><td><img src="/images/bom/cable-hdmi-plat.png" alt="Câble HDMI plat"><strong>Câble HDMI court</strong> — liaison Pi → carte écran</td><td>1</td><td><a href="https://www.google.com/search?q=cable+hdmi+court+30cm" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Son</td><td><img src="/images/bom/pam-8403.png" alt="Module ampli PAM 8403 + potentiomètre">Module ampli <strong>PAM 8403</strong> stéréo 2×3W classe D + potentiomètre</td><td>1</td><td><a href="https://www.google.com/search?q=PAM8403+module+ampli+potentiometre" target="_blank" rel="noopener">Rechercher</a></td></tr>
@@ -52,6 +53,9 @@ Le projet Big8" a vu le jour en coopération avec mon pote Frakasss; de discussi
 </details>
 
 > **À noter :** ce projet a été réalisé et testé avec un Raspberry Pi 2 ou 3 — les versions supérieures (Pi 4, Pi 5…) n'ont pas été testées.
+
+> **Mise à jour — Disponibilité de la power bank iMuto X6 Pro :**
+> La batterie externe **iMuto X6 Pro ~30 000 mAh** utilisée lors de la fabrication n'est plus commercialisée. Il est possible d'utiliser une autre power bank 30 000 mAh (minimum 5 V / 3 A) sans déporter l'afficheur LCD.
 
 
 ---
@@ -110,7 +114,7 @@ Console _nomade_ équipée d'un grand écran qui permettra de faire tourner prin
 En facade, on trouvera un afficheur LCD (indiquant en pourcentages le niveau de batterie), un grand écran LCD de 8 pouces en 4/3, un pad digital, six boutons (A, B, X, Y, select et start), deux sorties hauts-parleurs. Une 'casquette' viendra entourer l'écran sur trois côté pour une meilleure protection, mais aussi améliorer la visibilité.
 
 Sur le dessus, molette de réglage du volume, prise casque, connectique Raspberry, grille pour l'extracteur d'air, connectique de rechargement de la batterie.
-Au dos, quatre boutons (L1, R1, et deux boutons hotkey pour l'accès aux options de la RecalBox) et un réceptacle pour la batterie de 26.000 mah.
+Au dos, quatre boutons (L1, R1, et deux boutons hotkey pour l'accès aux options de la RecalBox) et un réceptacle pour la batterie de 30 000 mAh.
 
 <p><strong><em>Mesures:</em></strong></p>
 
@@ -158,7 +162,7 @@ Une fois la batterie dans son emplacement, je referme le couvercle et commence �
 
 D'abord je positionne le Raspberry Pi3 avec ses ports accessibles du haut de la console.
 Ensuite vient le ventilateur qui va extraire l'air chaud et créer un flux d'air sur le Rasp (qui chauffe hard!)
-Suivent le **PAM 8403** et la **carte TfT** (qui chauffe aussi, mais raisonnablement).
+Suivent le **PAM 8403** et la **carte contrôleur de l'écran LCD 8"** (qui chauffe aussi, mais raisonnablement). Ces trois éléments (Raspberry Pi 3, PAM 8403 et carte contrôleur de l'écran) sont tous alimentés en 5 V.
 Au moment où j'installe la carte de la power bank, quelques pattes cassent. Je re-soude tout ça à même la carte, à la loupe!
 Je vire les plastiques sur les câbles USB, `HDMI`, micro USB pour gagner de la place.
 Je mets en place la prise jack casque et l'entrée DC pour le rechargement des batteries.
