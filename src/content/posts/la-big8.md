@@ -181,6 +181,25 @@ Coté supérieur de la console je positionne les hauts-parleurs.
 
 Pour les contrôles, je démonte deux manettes Super Nes et récupère la carte que je découpe en 3 parties : le D-Pad, les boutons Start et Select, et les quatre boutons.
 Je perce puis soude les fils sur les pistes... Une bonne galère, lors de la mise en place, car les soudures pètent les unes après les autres! Une fois toutes les soudures réparées, je fixe enfin chaque carte à l'emplacement prévu. (Les **PCB** découpés servent uniquement de supports pour les gommes conductrices : les fils soudés sur les pistes — avec une masse commune — sont reliés directement aux entrées `GPIO` du **Raspberry Pi**, en activant `controllers.gpio.enabled=1` dans `recalbox.conf`.)
+
+| Contrôle La Big8 | Fonction Recalbox | Broche physique (Pin) | Numéro BCM (GPIO) |
+| --- | --- | --- | --- |
+| **D-Pad Haut** | Up | **Pin 7** | GPIO 4 |
+| **D-Pad Bas** | Down | **Pin 11** | GPIO 17 |
+| **D-Pad Gauche** | Left | **Pin 13** | GPIO 27 |
+| **D-Pad Droite** | Right | **Pin 15** | GPIO 22 |
+| **Bouton B** | B | **Pin 18** | GPIO 24 |
+| **Bouton A** | A | **Pin 22** | GPIO 25 |
+| **Bouton Y** | Y | **Pin 12** | GPIO 18 |
+| **Bouton X** | X | **Pin 10** | GPIO 15 |
+| **Gâchette L1 (dos)** | L1 | **Pin 8** | GPIO 14 |
+| **Gâchette R1 (dos)** | R1 | **Pin 16** | GPIO 23 |
+| **Bouton START** | START | **Pin 19** | GPIO 10 |
+| **Bouton SELECT** | SELECT | **Pin 21** | GPIO 9 |
+| **Bouton Hotkey (dos)** | HOTKEY | **Pin 3** (ou Pin 24) | GPIO 2 (ou GPIO 8) |
+| **Masse commune** | GND | **Pin 6** (ou autre GND) | GND |
+
+*(Note : Penser à activer le pilote GPIO dans `recalbox.conf` via `controllers.gpio.enabled=1`.)*
 Je mets en place l'écran LCD pour l'affichage batterie, et enfin l'écran LCD 8" !
 
 ![La Big8 – Contrôles, haut-parleurs et écran – photo 1](/images/la-big8/mini35.JPG) ![La Big8 – Contrôles, haut-parleurs et écran – photo 2](/images/la-big8/mini36.JPG) ![La Big8 – Contrôles, haut-parleurs et écran – photo 3](/images/la-big8/mini37.JPG)
