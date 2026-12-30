@@ -62,7 +62,7 @@ Le projet Big8" a vu le jour en coopération avec mon pote Frakasss; de discussi
 
 Les fichiers .STL, les stickers, etc :
 
-<p class="gm-makerworld">BIENTÔT DISPONIBLE SUR MAKERWORLD !</p>
+<p class="gm-dl"><a class="gm-dl-btn" href="https://makerworld.com/fr/models/3975347-big-8#profileId-4638266" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 21 7.5v9l-9 5-9-5v-9z"/><path d="M3.5 7.5 12 12l8.5-4.5M12 12v9.5"/></svg><span>LA BIG8 SUR MAKERWORLD<small>Fichiers STL · stickers · profils d'impression — cliquez pour télécharger</small></span></a>
 
 > **Note :** les pièces imprimées ont légèrement évolué et sont passées en version V3 (`Big8 V3.3mf`) afin de faciliter le montage : il peut donc y avoir quelques légères différences visuelles par rapport aux photos du prototype d'origine, mais l'architecture et l'assemblage restent globalement identiques.
 
