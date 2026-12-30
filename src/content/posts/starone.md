@@ -28,9 +28,10 @@ watermark: true
 <tr><td>Système</td><td><img src="/images/bom/microsd-recalbox.png" alt="Carte microSD"><strong>Carte microSD</strong> — Recalbox</td><td>1</td><td><a href="https://www.google.com/search?q=carte+micro+sd+raspberry+pi" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Système</td><td><img src="/images/bom/rallonge-microsd-tf.png" alt="Rallonge microSD"><strong>Rallonge microSD</strong> — lecteur de carte accessible sans démontage</td><td>1</td><td><a href="https://www.google.com/search?q=rallonge+micro+sd+extension" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Système</td><td><img src="/images/bom/ventilateur-40x40x20.png" alt="Ventilateur 40mm"><strong>Ventilateur 40×40×7mm 5V</strong></td><td>1</td><td><a href="https://www.google.com/search?q=ventilateur+40x40x7mm+5v" target="_blank" rel="noopener">Rechercher</a></td></tr>
-<tr><td>Alimentation</td><td><img src="/images/bom/alim-5v3a-dc5521.png" alt="Chargeur secteur 5V/5A"><strong>Chargeur secteur 5 V / 5 A (sortie Micro-USB)</strong> — alimentation directe du bartop + recharge de la batterie</td><td>1</td><td><a href="https://www.google.com/search?q=chargeur+secteur+5v+5a+micro+usb" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Alimentation</td><td><img src="/images/bom/alim-starone-5v5a.png" alt="Alimentation secteur 5V/5A"><strong>Alimentation secteur 5 V / 5 A (connecteur Jack DC 5,5 × 2,1 mm)</strong> — alimentation directe du bartop + recharge simultanée de la batterie</td><td>1</td><td><a href="https://www.google.com/search?q=alimentation+secteur+5v+5a+jack+dc+5.5x2.1" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Alimentation</td><td><img src="/images/bom/powerbank-imuto.png" alt="Power bank iMuto"><strong>Power bank iMuto X6 Pro 30 000mAh</strong> — 2 sorties USB 3,5A/2,5A — démontée : batteries + carte de gestion d'énergie + mini LCD</td><td>1</td><td><a href="https://www.google.com/search?q=power+bank+imuto+x6+pro+30000mah" target="_blank" rel="noopener">Rechercher</a></td></tr>
-<tr><td>Interrupteurs</td><td><img src="/images/bom/interrupteur-onoffon.png" alt="Interrupteur ON-OFF-ON"><strong>Interrupteur à bascule ON-OFF-ON</strong> ×2 — 6 broches DPDT ~21,5×15mm 10A : sélecteur Batterie/Off/Secteur + interrupteur batterie</td><td>2</td><td><a href="https://www.google.com/search?q=interrupteur+bascule+on+off+on+6+broches+dpdt+10a" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Alimentation</td><td><img src="/images/bom/connecteur-dc-5521-femelle.png" alt="Connecteur DC femelle 5,5/2,1"><strong>Connecteur DC femelle 5,5 / 2,1 mm</strong> — prise d'alimentation externe fixée sur la coque inférieure</td><td>1</td><td><a href="https://www.google.com/search?q=connecteur+dc+femelle+5.5x2.1+panel+mount" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Interrupteurs</td><td><img src="/images/bom/interrupteur-onoffon.png" alt="Interrupteur ON-OFF-ON"><strong>Interrupteur à bascule ON-OFF-ON</strong> — 6 broches DPDT ~21,5×15mm 10A : sélecteur d'alimentation Batterie / Off / Secteur</td><td>1</td><td><a href="https://www.google.com/search?q=interrupteur+bascule+on+off+on+6+broches+dpdt+10a" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Interrupteurs</td><td><img src="/images/bom/interrupteur-kcd11.png" alt="Interrupteur KCD11"><img src="/images/bom/kcd11-schema.png" alt="Schéma interrupteur KCD11"><strong>Interrupteur à bascule KCD11</strong> — SPST 2 broches, ON/OFF, 10×15mm, 3A/250V : active/coupe le circuit de recharge de la batterie depuis le chargeur secteur</td><td>1</td><td><a href="https://www.google.com/search?q=interrupteur+bascule+kcd11+spst+on+off" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Câblage</td><td><img src="/images/bom/fil-20awg.png" alt="Fil 20 AWG"><strong>Fil 20 AWG</strong> + connecteurs Dupont (GPIO) + colliers de serrage</td><td>—</td><td><a href="https://www.google.com/search?q=fil+20+awg+connecteurs+dupont" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Image</td><td><img src="/images/bom/ecran-5-geeekpi.png" alt="Écran GeeekPi 5 pouces"><strong>Écran TFT 5" tactile 800×480</strong> — GeeekPi, alimenté via le câble HDMI — difficile à trouver : dispo <a href="https://52pi.com/products/52pi-5-inch-hdmi-lcd-touch-screen-800-480-tft-display-for-raspberry-pi-4b-3b-3b-2-model-b-pc-free-driver-plug-and-play" target="_blank" rel="noopener">ici</a></td><td>1</td><td><a href="https://www.google.com/search?q=geeekpi+ecran+5+pouces+hdmi+800x480+tactile" target="_blank" rel="noopener">Rechercher</a></td></tr>
@@ -212,8 +213,9 @@ La coque inférieure sert de support aux éléments suivants:
 \- Le RaspberryPi3 et l'ampli **PAM8403** que je viens de souder
 \- La rallonge microSD
 \- La prise casque
-\- L'interrupteur pour la batterie
+\- L'interrupteur KCD11 (pour activer/couper la recharge de la batterie)
 \- L'interrupteur 3 positions (pour choisir le type d'alimentation du StarOne \[Batterie -- Off -- Secteur\])
+\- Le connecteur DC femelle 5,5 / 2,1 mm (prise d'alimentation externe)
 
 Tout se place comme je l'ai prévu.
 
@@ -241,20 +243,20 @@ Je mets en place boutons et Joystick.
 
 J'ai choisi la power bank IMUTO 30 000 mah car elle possède deux ports USB: un de 3,5A et un de 2,5A. C'est parfait pour alimenter le PI, l'écran, le ventilateur et l'ampli.
 
-Pour recharger ou pour jouer sur secteur, j'utilise un **chargeur secteur 5 V / 5 A (sortie Micro-USB)** qui permet à la fois d'alimenter directement le bartop et de recharger la batterie simultanément grâce à sa capacité de 5 A.
+Pour recharger ou pour jouer sur secteur, j'utilise une **alimentation secteur 5 V / 5 A (connecteur Jack DC 5,5 × 2,1 mm)** qui permet à la fois d'alimenter directement le bartop et de recharger la batterie simultanément grâce à sa capacité de 5 A. Le branchement s'effectue sur la prise châssis DC femelle fixée sur la coque inférieure.
 
 Le câblage des alimentations repose sur deux interrupteurs pour gérer les différents scénarios d'utilisation :
 
 - **Jeu nomade (sélecteur DPDT sur Batterie, KCD11 sur OFF)** : le bartop puise son énergie uniquement sur la batterie iMuto.
-- **Jeu sur secteur seul (sélecteur DPDT sur Secteur, KCD11 sur OFF)** : le bartop est alimenté directement par le chargeur 5 V / 5 A sans solliciter ni recharger la batterie.
-- **Jeu sur secteur + recharge simultanée (sélecteur DPDT sur Secteur, KCD11 sur ON)** : grâce à sa capacité de 5 A, le chargeur alimente le bartop en fonctionnement tout en rechargeant la batterie iMuto en même temps.
+- **Jeu sur secteur seul (sélecteur DPDT sur Secteur, KCD11 sur OFF)** : le bartop est alimenté directement par l'alimentation 5 V / 5 A sans solliciter ni recharger la batterie.
+- **Jeu sur secteur + recharge simultanée (sélecteur DPDT sur Secteur, KCD11 sur ON)** : grâce à sa capacité de 5 A, l'alimentation secteur alimente le bartop en fonctionnement tout en rechargeant la batterie iMuto en même temps.
 
-La position centrale OFF du sélecteur DPDT garantit une isolation de sécurité : les sorties 5 V de la batterie et du chargeur ne sont jamais reliées ensemble en parallèle.
+La position centrale OFF du sélecteur DPDT garantit une isolation de sécurité : les sorties 5 V de la batterie et de l'alimentation secteur ne sont jamais reliées ensemble en parallèle.
 
 > **Mise à jour — Disponibilité de la power bank iMuto X6 Pro :**
 > La batterie externe **iMuto X6 Pro 30 000 mAh** utilisée lors de la fabrication n'est plus commercialisée. Deux options s'offrent à vous pour monter le StarOne aujourd'hui :
 >
-> 1. **Fonctionnement sur secteur uniquement (sans batterie)** : utilisez le profil **`StarOne_No_LCD.3mf`** (`Coque Sup No LCD.stl`) et remplacez l'interrupteur sélecteur 3 positions (DPDT Batterie/Off/Secteur) par un **interrupteur à bascule ON/OFF de mêmes dimensions (21,5 × 15 mm)**. Le bartop fonctionne alors exclusivement avec le chargeur secteur 5 V / 5 A (sortie Micro-USB).
+> 1. **Fonctionnement sur secteur uniquement (sans batterie)** : utilisez le profil **`StarOne_No_LCD.3mf`** (`Coque Sup No LCD.stl`) et remplacez l'interrupteur sélecteur 3 positions (DPDT Batterie/Off/Secteur) par un **interrupteur à bascule ON/OFF de mêmes dimensions (21,5 × 15 mm)**. Le bartop fonctionne alors exclusivement avec l'alimentation secteur 5 V / 5 A (connecteur Jack DC 5,5 × 2,1 mm).
 > 2. **Utiliser une autre power bank 30 000 mAh (sans déporter l'afficheur LCD)** : choisissez un modèle capable de fournir au moins **`5 V` / 3 A** (par exemple en 22,5 W ou plus) et imprimez directement le profil **`StarOne_No_LCD.3mf`** (`Coque Sup No LCD.stl`) qui supprime proprement l'emplacement du mini afficheur sur la coque supérieure.
 
 Je me lance encore une fois dans la dangereuse étape du démontage de celle-ci pour en récupérer les batteries, la carte de gestion d'énergie et le mini LCD.
@@ -267,8 +269,6 @@ Je soude les différents fils sur la carte et sur le mini LCD puis je place ce d
 <p><strong>- #Test 04 - Vérification du bon fonctionnement des batteries. Je connecte mon téléphone pour vérifier que la charge s'y fait correctement. - #Test 04 - OK</strong></p>
 
 Les tests étant concluants, je fixe la carte de gestion d'énergie sur la coque inférieure.
-
-Pour recharger ou pour jouer sur secteur, je préfère réaliser ma propre alimentation avec la **Mean Well** **RS-25-5**. Elle fournit 5A, ce qui est top pour faire fonctionner le bartop ET recharger la batterie en même temps.
 
 ![StarOne – Alimentation electrique – photo 1](/images/starone/img48-5.JPG) ![StarOne – Alimentation electrique – photo 2](/images/starone/img49-5.JPG) ![StarOne – Alimentation electrique – photo 3](/images/starone/img50-5.JPG)
 ![StarOne – Alimentation electrique – photo 4](/images/starone/img51-5.JPG) ![StarOne – Alimentation electrique – photo 5](/images/starone/img52-4.JPG) ![StarOne – Alimentation electrique – photo 6](/images/starone/img53-4.JPG)
@@ -286,7 +286,7 @@ Et pour avoir un câblage impeccable, je fixe les fils entre eux à l'aide de co
 
 ![StarOne – Schéma électrique complet (Batterie / Secteur)](/images/starone/schema-electrique-batterie-secteur.jpg)
 
-Le schéma électrique ci-dessus montre la double liaison du chargeur 5 V / 5 A : il alimente le bartop via le sélecteur DPDT et peut recharger la batterie iMuto indépendamment ou simultanément via l'interrupteur KCD11 (selon la position de ce dernier).
+Le schéma électrique ci-dessus montre la double liaison de l'alimentation secteur 5 V / 5 A : elle alimente le bartop via le sélecteur DPDT et peut recharger la batterie iMuto indépendamment ou simultanément via l'interrupteur KCD11 (selon la position de ce dernier).
 
 **Câblage audio avec prise jack 3,5 mm :**
 
