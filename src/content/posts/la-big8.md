@@ -45,7 +45,7 @@ Le projet Big8" a vu le jour en coopération avec mon pote Frakasss; de discussi
 <tr><td>Son</td><td><img src="/images/bom/hp-8ohm-05w.png" alt="Mini haut-parleurs 8 ohms 0.5W"><img src="/images/bom/hp-28mm-05w-schema.png" alt="Schéma mini haut-parleur Ø28mm"><strong>Mini haut-parleurs 8Ω 0,5W</strong> — membrane fine, câblés JST</td><td>2</td><td><a href="https://www.google.com/search?q=mini+haut+parleur+8+ohm+0.5w+jst" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Son</td><td><img src="/images/bom/prise-jack-35.png" alt="Prise jack 3,5mm chassis"><strong>Prise jack 3,5mm stéréo</strong> chassis à écrou — sortie casque</td><td>1</td><td><a href="https://www.google.com/search?q=prise+jack+3.5mm+stereo+chassis" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Son</td><td><img src="/images/bom/rallonge-jack-mm.png" alt="Câble jack 3,5mm mâle mâle"><strong>Câble jack 3,5mm</strong> mâle/mâle</td><td>1</td><td><a href="https://www.google.com/search?q=cable+jack+3.5mm+male+male" target="_blank" rel="noopener">Rechercher</a></td></tr>
-<tr><td>Contrôles</td><td><img src="/images/bom/manette-snes-usb.png" alt="Manette USB SNES"><strong>Manettes USB type SNES</strong> (modèles originaux, mod 1 et mod 2)</td><td>2</td><td><a href="https://www.google.com/search?q=manette+usb+snes+originale" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Contrôles</td><td><img src="/images/bom/manette-snes-usb.png" alt="Manette SNES"><strong>Manettes type SNES</strong> : originales ou modèles génériques compatibles</td><td>2</td><td><a href="https://www.google.com/search?q=manette+super+nintendo+snes" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Visserie</td><td><img src="/images/bom/vis-metal.png" alt="Vis métal">Vis métal <strong>2×6mm</strong></td><td>—</td><td><a href="https://www.google.com/search?q=vis+metal+2x6mm" target="_blank" rel="noopener">Rechercher</a></td></tr>
 </tbody>
 </table>
@@ -55,7 +55,7 @@ Le projet Big8" a vu le jour en coopération avec mon pote Frakasss; de discussi
 > **À noter :** ce projet a été réalisé et testé avec un Raspberry Pi 2 ou 3 — les versions supérieures (Pi 4, Pi 5…) n'ont pas été testées.
 
 > **Mise à jour — Disponibilité de la power bank iMuto X6 Pro :**
-> La batterie externe **iMuto X6 Pro ~30 000 mAh** utilisée lors de la fabrication n'est plus commercialisée. Il est possible d'utiliser une autre power bank 30 000 mAh (minimum 5 V / 3 A) sans déporter l'afficheur LCD.
+> La batterie externe **iMuto X6 Pro ~30 000 mAh** utilisée lors de la fabrication n'est plus commercialisée. Il est possible d'utiliser une autre power bank 30 000 mAh (minimum 5 V / 3 A) sans déporter son afficheur LCD ; on perd seulement l'affichage de la charge en façade.
 
 
 ---
@@ -92,7 +92,7 @@ Voici, en résumé, les étapes par lesquelles nous sommes passés:
 
 <h3 id="design">Le design</h3>
 
-Tout au long de la conception, nous avons beaucoup échangé. Je lui indiquais les contraintes techniques, mais aussi les points sur lesquels je ne négocierais pas ( un BIG ECRAN! ). Il revenait avec des idées que je gardais ou pas. Comme il est toujours difficile d'expliquer par les mots un concept de design, il m'envoyait des schémas dessinés rapidement sur le coin d'un bureau, et envoyé par mail.
+Tout au long de la conception, nous avons beaucoup échangé. Je lui indiquais les contraintes techniques, mais aussi les points sur lesquels je ne négocierais pas (un BIG ÉCRAN !). Il revenait avec des idées que je gardais ou pas. Comme il est toujours difficile d'expliquer par les mots un concept de design, il m'envoyait des schémas dessinés rapidement sur le coin d'un bureau, et envoyés par mail.
 
 ![La Big8 – Le design – photo 1](/images/la-big8/img02-7.JPG) ![La Big8 – Le design – photo 2](/images/la-big8/img03-6.JPG) ![La Big8 – Le design – photo 3](/images/la-big8/img04-5.JPG)
 ![La Big8 – Le design – photo 4](/images/la-big8/img05-5.JPG) ![La Big8 – Le design – photo 5](/images/la-big8/img06-5.JPG) ![La Big8 – Le design – photo 6](/images/la-big8/img07-4.JPG)
@@ -107,14 +107,14 @@ Au cours de ces conversations, nous avons également validé le cahier des charg
 
 <p><strong><em>Descriptif:</em></strong></p>
 
-Console _nomade_ équipée d'un grand écran qui permettra de faire tourner principalement les jeux 8 et 16 bits (peut être 32, mais à la manette).
+Console _nomade_ équipée d'un grand écran qui permettra de faire tourner principalement les jeux 8 et 16 bits (peut-être 32, mais à la manette).
 
 <p><strong><em>Détails techniques:</em></strong></p>
 
-En facade, on trouvera un afficheur LCD (indiquant en pourcentages le niveau de batterie), un grand écran LCD de 8 pouces en 4/3, un pad digital, six boutons (A, B, X, Y, select et start), deux sorties hauts-parleurs. Une 'casquette' viendra entourer l'écran sur trois côté pour une meilleure protection, mais aussi améliorer la visibilité.
+En façade, on trouvera un afficheur LCD (indiquant en pourcentages le niveau de batterie), un grand écran LCD de 8 pouces en 4/3, un pad digital, six boutons (A, B, X, Y, select et start), deux sorties haut-parleurs. Une 'casquette' viendra entourer l'écran sur trois côtés pour une meilleure protection, mais aussi améliorer la visibilité.
 
 Sur le dessus, molette de réglage du volume, prise casque, connectique Raspberry, grille pour l'extracteur d'air, connectique de rechargement de la batterie.
-Au dos, quatre boutons (L1, R1, et deux boutons hotkey pour l'accès aux options de la RecalBox) et un réceptacle pour la batterie de 30 000 mAh.
+Au dos, deux boutons (L1 et R1) et un réceptacle pour la batterie de 30 000 mAh. L'accès aux options de Recalbox se fait par la combinaison Start + Select.
 
 <p><strong><em>Mesures:</em></strong></p>
 
@@ -149,9 +149,9 @@ Je commence par imprimer les trois plus grosses pièces de la console: la coque 
 
 <h3 id="batteries">Les batteries</h3>
 
-Pour alimenter la bête, je décortique une Power Bank et je récupère les accumulateurs, la carte _(en rouge sur l'image)_ et l'affichage LCD _(en jaune sur l'image)_. Je désoude ce dernier pour pouvoir le déporter sur la coque supérieure. Je rallonge également les câbles entre les accus et la carte. C'est petit tous ces composants, je soude donc à la loupe!
-
 > **⚠ Attention : modifier une power bank est déconseillé car particulièrement dangereux ! Ce type de batterie est relativement instable en cas de perforation ou de mauvaise utilisation. Quelques vidéos visionnées sur internet montrent qu'elles peuvent s'enflammer ou exploser... Bref, à manipuler avec beaucoup de précautions!!**
+
+Pour alimenter la bête, je décortique une Power Bank et je récupère les accumulateurs, la carte _(en rouge sur l'image)_ et l'affichage LCD _(en jaune sur l'image)_. Je désoude ce dernier pour pouvoir le déporter sur la coque supérieure. Je rallonge également les câbles entre les accus et la carte. C'est petit tous ces composants, je soude donc à la loupe!
 
 ![La Big8 – Les batteries – photo 1](/images/la-big8/img22-4.JPG)
 
@@ -165,7 +165,7 @@ Une fois la batterie dans son emplacement, je referme le couvercle et commence �
 D'abord je positionne le Raspberry Pi3 avec ses ports accessibles du haut de la console.
 Ensuite vient le ventilateur qui va extraire l'air chaud et créer un flux d'air sur le Rasp (qui chauffe hard!)
 Suivent le **PAM 8403** et la **carte contrôleur de l'écran LCD 8"** (qui chauffe aussi, mais raisonnablement). Ces trois éléments (Raspberry Pi 3, PAM 8403 et carte contrôleur de l'écran) sont tous alimentés en 5 V.
-Au moment où j'installe la carte de la power bank, quelques pattes cassent. Je re-soude tout ça à même la carte, à la loupe!
+Au moment où j'installe la carte de la power bank, quelques pattes cassent. Je ressoude tout ça à même la carte, à la loupe!
 Je vire les plastiques sur les câbles USB, `HDMI`, micro USB pour gagner de la place.
 Je mets en place la prise jack casque et l'entrée DC pour le rechargement des batteries.
 
@@ -179,10 +179,12 @@ Je mets en place la prise jack casque et l'entrée DC pour le rechargement des b
 
 <h3 id="controles-hp-ecran">Contrôles, haut-parleurs et écran</h3>
 
-Coté supérieur de la console je positionne les hauts-parleurs.
+Côté supérieur de la console je positionne les haut-parleurs.
 
 Pour les contrôles, je démonte deux manettes Super Nes et récupère la carte que je découpe en 3 parties : le D-Pad, les boutons Start et Select, et les quatre boutons.
 Je perce puis soude les fils sur les pistes... Une bonne galère, lors de la mise en place, car les soudures pètent les unes après les autres! Une fois toutes les soudures réparées, je fixe enfin chaque carte à l'emplacement prévu. (Les **PCB** découpés servent uniquement de supports pour les gommes conductrices : les fils soudés sur les pistes — avec une masse commune — sont reliés directement aux entrées `GPIO` du **Raspberry Pi**, en activant `controllers.gpio.enabled=1` dans `recalbox.conf`.)
+
+Les boutons L1 et R1, au dos, sont des boutons SNES ronds, comme A, B, X et Y.
 
 | Contrôle La Big8 | Fonction Recalbox | Broche physique (Pin) | Numéro BCM (GPIO) |
 | --- | --- | --- | --- |
@@ -198,10 +200,8 @@ Je perce puis soude les fils sur les pistes... Une bonne galère, lors de la mis
 | **Gâchette R1 (dos)** | R1 | **Pin 16** | GPIO 23 |
 | **Bouton START** | START | **Pin 19** | GPIO 10 |
 | **Bouton SELECT** | SELECT | **Pin 21** | GPIO 9 |
-| **Bouton Hotkey (dos)** | HOTKEY | **Pin 3** (ou Pin 24) | GPIO 2 (ou GPIO 8) |
 | **Masse commune** | GND | **Pin 6** (ou autre GND) | GND |
 
-*(Note : Penser à activer le pilote GPIO dans `recalbox.conf` via `controllers.gpio.enabled=1`.)*
 Je mets en place l'écran LCD pour l'affichage batterie, et enfin l'écran LCD 8" !
 
 ![La Big8 – Contrôles, haut-parleurs et écran – photo 1](/images/la-big8/mini35.JPG) ![La Big8 – Contrôles, haut-parleurs et écran – photo 2](/images/la-big8/mini36.JPG) ![La Big8 – Contrôles, haut-parleurs et écran – photo 3](/images/la-big8/mini37.JPG)
@@ -229,7 +229,7 @@ Son et molette = Ok
 
 Au final c'est un monstre! L'écran est gigantesque! C'est génial!
 
-Au niveau du poids, elle fait quand même 1Kg200... Il faut poser les avant-bras sur les genoux ou sur la table, mais c'est jouable.
+Au niveau du poids, elle fait quand même 1,2 kg... Il faut poser les avant-bras sur les genoux ou sur la table, mais c'est jouable.
 Niveau autonomie, j'avais un peu peur au vu des résultats du minitel v2... Mais avec une moyenne de 7% de la batterie consommée par heure de jeux, on arrive à près de 14 heures de jeu par charge!!
 
 Pour moi, c'est un succès! Après deux mois de travail intensif, le résultat correspond bien à ce qu'on avait défini au départ! Et j'avoue, je prends mon pied à voir la tête des amis à qui je la montre!!!
