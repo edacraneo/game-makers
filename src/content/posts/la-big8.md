@@ -155,6 +155,8 @@ Pour alimenter la bête, je décortique une Power Bank et je récupère les accu
 
 ![La Big8 – Les batteries – photo 1](/images/la-big8/img22-4.JPG)
 
+![La Big8 – Schéma électrique (Batterie uniquement)](/images/la-big8/schema-electrique-batterie.jpg)
+
 ---
 <h3 id="integration-electronique">Intégration de l'électronique</h3>
 
