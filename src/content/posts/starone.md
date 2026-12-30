@@ -60,7 +60,7 @@ Les fichiers .STL, les stickers, etc :
 
 **Présentation du projet :**
 
-L'univers Star Wars est un incontournable. Les films, les séries, les produits dérivés, les jeux vidéos sont légions.
+L'univers Star Wars est un incontournable. Les films, les séries, les produits dérivés, les jeux vidéo sont légion.
 Nous avons été déçus de ne pas voir aboutir le superbe projet StarForcePi _(lui-même inspiré du StarForce, Grandstand de 1984)_ sur Kickstarter.
 
 Du coup, quoi de plus logique que de nous lancer, à notre niveau, dans un nouveau projet de bartop inspiré de ces réalisations?!?
@@ -127,14 +127,14 @@ Mini bartop autonome, compact, avec un design proche des Stormtroopers.
 
 Afin d'être certain de ne pas manquer de place, j'ai commencé par simuler en 3D les divers éléments techniques qui doivent prendre place dans le bartop.
 
-Ensuite, à l'aide de photos du StarForce, j'ai modélisé les éléments à imprimer à l'imprimante 3D. Pour optimiser la qualité du rendu final, j'ai limité le nombre de pièces au stricte minimum.
+Ensuite, à l'aide de photos du StarForce, j'ai modélisé les éléments à imprimer à l'imprimante 3D. Pour optimiser la qualité du rendu final, j'ai limité le nombre de pièces au strict minimum.
 
 ![StarOne – Conception de la Structure – photo 1](/images/starone/img03-11.JPG) ![StarOne – Conception de la Structure – photo 2](/images/starone/img04-9.JPG)
 
 ---
 <h3 id="impression-3d">Impression 3D</h3>
 
-Le fait de réduire le nombre de pièce implique que les différentes parties sont bien plus grandes... Et du coup les impressions sont longues... Très longues :
+Le fait de réduire le nombre de pièces implique que les différentes parties sont bien plus grandes... Et du coup les impressions sont longues... Très longues :
 
 \- Deux jours pour la coque supérieure
 \- Deux jours pour la coque inférieure
@@ -185,14 +185,14 @@ Ces deux éléments s'emboîtent au dixième de millimètre près et seront fix�
 
 <h3 id="systeme">Système</h3>
 
-Ça sera encore une fois un RaspberryPi3 qui sera la base du bartop. Je décide de tout souder sur ce dernier (contrairement à d'autres projets pour lesquels j'avais fait le choix d'utiliser des connecteurs).
+Ça sera encore une fois un **Raspberry Pi 3 modèle B** qui sera la base du bartop. Je décide de tout souder sur ce dernier (contrairement à d'autres projets pour lesquels j'avais fait le choix d'utiliser des connecteurs).
 
 Les fils rouge et noir soudés sur `PP2` et `PP5` alimenteront le PI.
 Pour gérer l'audio, 3 soudures de 3 fils supplémentaires sur `PP6` (ground), `PP26` et `PP25` seront nécessaires.
 
 | Point de test | Fonction | Destination / Câblage | Précaution |
 | --- | --- | --- | --- |
-| **PP2** | Alimentation **+5 V** | Fil **rouge** vers sortie +5 V du sélecteur DPDT | Arrivée du +5 V depuis le sélecteur (Batterie ou Secteur). |
+| **PP2** | Alimentation **+5 V** | Fil **rouge** vers sortie +5 V du sélecteur DPDT | ⚠️ PP2 est en amont du polyfuse (PP7 est en aval) : ce câblage contourne la protection. Recommandé : installer un fusible en ligne. |
 | **PP5** | Masse (**GND**) | Fil **noir** vers sortie GND du sélecteur DPDT | Soudure courte pour éviter tout court-circuit. |
 | **PP6** | Masse Audio (**GND**) | Vers broche **GND** du socle jack 3,5 mm côté droit (puis PAM8403) | Masse commune au signal audio. |
 | **PP25** | Audio **Canal Gauche (L)** | Vers entrée **L** du socle jack 3,5 mm côté droit | Signal analogique stéréo. |
@@ -200,7 +200,7 @@ Pour gérer l'audio, 3 soudures de 3 fils supplémentaires sur `PP6` (ground), `
 
 *NB : la tige du joystick **Sanwa** est allongée (et peinte en noir) pour compenser l'épaisseur de la coque imprimée.*
 
-A l'autre extrémité de ces 3 fils se trouve l'ampli **PAM8403**. Sur ce dernier, je soude l'alimentation (le + et le -) ainsi que les 4 sorties qui seront reliées aux Haut-parleurs.
+A l'autre extrémité de ces 3 fils se trouve l'ampli **PAM8403**. Sur ce dernier, je soude l'alimentation (le + et le -) ainsi que les 4 sorties qui seront reliées aux haut-parleurs. L'ampli **PAM8403** et le ventilateur 40×40×7mm 5V sont tous deux alimentés par la sortie du sélecteur DPDT (secteur ou batterie).
 
 ![StarOne – Système – photo 1](/images/starone/img31-8.JPG) ![StarOne – Système – photo 2](/images/starone/img32-8.JPG) ![StarOne – Système – photo 3](/images/starone/img33-7.JPG)
 ![StarOne – Système – photo 4](/images/starone/img34-8.JPG) ![StarOne – Système – photo 5](/images/starone/img35-6.JPG) ![StarOne – Système – photo 6](/images/starone/img36-7.JPG)
@@ -210,7 +210,7 @@ A l'autre extrémité de ces 3 fils se trouve l'ampli **PAM8403**. Sur ce dernie
 
 La coque inférieure sert de support aux éléments suivants:
 
-\- Le RaspberryPi3 et l'ampli **PAM8403** que je viens de souder
+\- Le Raspberry Pi 3 modèle B et l'ampli **PAM8403** que je viens de souder
 \- La rallonge microSD
 \- La prise casque
 \- L'interrupteur KCD11 (pour activer/couper la recharge de la batterie)
@@ -239,9 +239,9 @@ Je mets en place boutons et Joystick.
 ![StarOne – Boutons et Joystick – photo 1](/images/starone/img47-6.JPG)
 
 ---
-<h3 id="alimentation">Alimentation electrique</h3>
+<h3 id="alimentation">Alimentation électrique</h3>
 
-J'ai choisi la power bank IMUTO 30 000 mah car elle possède deux ports USB: un de 3,5A et un de 2,5A. C'est parfait pour alimenter le PI, l'écran, le ventilateur et l'ampli.
+J'ai choisi la power bank IMUTO 30 000 mAh car elle possède deux ports USB : un de 3,5A et un de 2,5A. C'est parfait pour alimenter le PI, l'écran, le ventilateur et l'ampli.
 
 Pour recharger ou pour jouer sur secteur, j'utilise une **alimentation secteur 5 V / 5 A (connecteur Jack DC 5,5 × 2,1 mm)** qui permet à la fois d'alimenter directement le bartop et de recharger la batterie simultanément grâce à sa capacité de 5 A. Le branchement s'effectue sur la prise châssis DC femelle fixée sur la coque inférieure.
 
@@ -256,12 +256,12 @@ La position centrale OFF du sélecteur DPDT garantit une isolation de sécurité
 > **Mise à jour — Disponibilité de la power bank iMuto X6 Pro :**
 > La batterie externe **iMuto X6 Pro 30 000 mAh** utilisée lors de la fabrication n'est plus commercialisée. Deux options s'offrent à vous pour monter le StarOne aujourd'hui :
 >
-> 1. **Fonctionnement sur secteur uniquement (sans batterie)** : utilisez le profil **`StarOne_No_LCD.3mf`** (`Coque Sup No LCD.stl`) et remplacez l'interrupteur sélecteur 3 positions (DPDT Batterie/Off/Secteur) par un **interrupteur à bascule ON/OFF de mêmes dimensions (21,5 × 15 mm)**. Le bartop fonctionne alors exclusivement avec l'alimentation secteur 5 V / 5 A (connecteur Jack DC 5,5 × 2,1 mm).
-> 2. **Utiliser une autre power bank 30 000 mAh (sans déporter l'afficheur LCD)** : choisissez un modèle capable de fournir au moins **`5 V` / 3 A** (par exemple en 22,5 W ou plus) et imprimez directement le profil **`StarOne_No_LCD.3mf`** (`Coque Sup No LCD.stl`) qui supprime proprement l'emplacement du mini afficheur sur la coque supérieure.
+> 1. **Fonctionnement sur secteur uniquement (sans batterie)** : utilisez le profil **`StarOne_No_LCD.3mf`** (`Coque Sup No LCD.stl`) et remplacez l'interrupteur sélecteur 3 positions (DPDT Batterie/Off/Secteur) par un **interrupteur à bascule ON/OFF de mêmes dimensions (21,5 × 15 mm)**. Le KCD11 devient alors inutile. Le bartop fonctionne exclusivement avec l'alimentation secteur 5 V / 5 A (connecteur Jack DC 5,5 × 2,1 mm) et le nouvel interrupteur coupe le +5 V entre le jack DC et le Pi, l'ampli et le ventilateur.
+> 2. **Utiliser une autre power bank 30 000 mAh (sans déporter l'afficheur LCD)** : choisissez un modèle capable de fournir au moins **`5 V` / 3 A** (par exemple en 22,5 W ou plus) qui gère la charge et la décharge simultanées pour jouer en rechargeant, et imprimez directement le profil **`StarOne_No_LCD.3mf`** (`Coque Sup No LCD.stl`) qui supprime proprement l'emplacement du mini afficheur sur la coque supérieure.
+
+> **⚠ Attention : le démontage d'une batterie externe (accus Li-ion) comporte des risques de court-circuit et d'incendie — manipulez les cellules avec une extrême prudence sans jamais percer ni court-circuiter les pôles. Isolez chaque fil dessoudé (scotch isolant ou gaine thermorétractable) avant de poursuivre.**
 
 Je me lance encore une fois dans la dangereuse étape du démontage de celle-ci pour en récupérer les batteries, la carte de gestion d'énergie et le mini LCD.
-
-> **⚠ Attention : le démontage d'une batterie externe (accus Li-ion) comporte des risques de court-circuit et d'incendie — manipulez les cellules avec une extrême prudence sans jamais percer ni court-circuiter les pôles.**
 Je soude les différents fils sur la carte et sur le mini LCD puis je place ce dernier à sa place sur la coque supérieure.
 
 <p><strong>- #Test 03 - Vérification du bon fonctionnement du DIGIT. Je rebranche les batteries et le DIGIT, et je contrôle que l'écran avec le pourcentage de charge s'allume comme prévu. - #Test 03 - OK</strong></p>
@@ -281,12 +281,14 @@ Je relie l'interrupteur 3 positions à 2 ports USB de la carte de gestion de l'�
 
 **Interrupteur 3 positions ON-OFF-ON (DPDT 6 broches) :** il permet d'isoler complètement les deux sources d'alimentation (position centrale OFF) afin que le `5V` du chargeur secteur et le `5V` de la batterie ne soient jamais reliés ensemble en parallèle.
 
-Après ça je câble les boutons avec des connecteurs DUPONT qui iront se loger sur les ports `GPIO` du RaspberryPI3 suivant le schéma de cablage dispo sur le site Recalbox.
+Après ça je câble les boutons avec des connecteurs DUPONT qui iront se loger sur les ports `GPIO` du RaspberryPI3 suivant le schéma de câblage dispo sur le site Recalbox.
 Et pour avoir un câblage impeccable, je fixe les fils entre eux à l'aide de collier de serrage. La perfection réside dans les détails!
 
 ![StarOne – Schéma électrique complet (Batterie / Secteur)](/images/starone/schema-electrique-batterie-secteur.jpg)
 
 Le schéma électrique ci-dessus montre la double liaison de l'alimentation secteur 5 V / 5 A : elle alimente le bartop via le sélecteur DPDT et peut recharger la batterie iMuto indépendamment ou simultanément via l'interrupteur KCD11 (selon la position de ce dernier).
+
+L'ampli **PAM8403** et le ventilateur 40×40×7mm 5V sont tous deux alimentés par la sortie du sélecteur DPDT (secteur ou batterie).
 
 **Câblage audio avec prise jack 3,5 mm :**
 
@@ -309,6 +311,19 @@ Le signal audio issu du Raspberry Pi (`PP6`, `PP25`, `PP26`) passe par le **socl
 | **Masse commune** | **GND** | **Pin 6** (ou autre GND) | GND |
 
 *(Note : Penser à activer le pilote GPIO dans `recalbox.conf` via `controllers.gpio.enabled=1`.)*
+
+<h4>Logiciel</h4>
+
+Le bartop fonctionne avec **Recalbox 4.0.x** (version stable de l'époque).
+
+- **Carte microSD** : 8 Go ou plus conseillés.
+- **GPIO** : activer `controllers.gpio.enabled=1` dans `recalbox.conf`.
+- **Résolution écran** : si l'image n'est pas à la bonne résolution, modifier `config.txt` :
+  ```
+  hdmi_group=2
+  hdmi_mode=87
+  hdmi_cvt=800 480 60 6 0 0 0
+  ```
 
 ![StarOne – Câblage – photo 1](/images/starone/img57-4.JPG) ![StarOne – Câblage – photo 2](/images/starone/img58-3.JPG) ![StarOne – Câblage – photo 3](/images/starone/img59-3.JPG)
 ![StarOne – Câblage – photo 4](/images/starone/img60-3.JPG) ![StarOne – Câblage – photo 5](/images/starone/img61-3.JPG) ![StarOne – Câblage – photo 6](/images/starone/img62-3.JPG)
@@ -334,7 +349,7 @@ Une fois les batteries en place, je referme le boitier pour les maintenir bien e
 
 <h3 id="son">Du son!</h3>
 
-J'ai prévu deux supports pour réhausser les hauts-parleurs pour qu'ils soient bien en face des sorties prévues sur la coque supérieure.
+J'ai prévu deux supports pour rehausser les haut-parleurs pour qu'ils soient bien en face des sorties prévues sur la coque supérieure.
 Une fois ces supports fixés sur le capot du compartiment batteries, il suffit d'emboîter les haut-parleurs à leur place.
 
 ![StarOne – Du son! – photo 1](/images/starone/img78-2.JPG) ![StarOne – Du son! – photo 2](/images/starone/img79-1.JPG) ![StarOne – Du son! – photo 3](/images/starone/img80-1.JPG)
@@ -342,7 +357,7 @@ Une fois ces supports fixés sur le capot du compartiment batteries, il suffit d
 ---
 <h3 id="derniers-tests">Derniers Tests</h3>
 
-<p><strong>- #Test 05 - Test global avant de refermer le StarOne. Tout tourne comme prévu, on va pouvoir refermer!. - #Test 05 - OK</strong></p>
+<p><strong>- #Test 05 - Test global avant de refermer le StarOne. Tout tourne comme prévu, on va pouvoir refermer ! - #Test 05 - OK</strong></p>
 
 Je fixe enfin la coque supérieure et la coque inférieure à l'aide de vis 10x2. Pour un plus grand confort, je mets aussi des patins transparents en dessous (ça évitera que le bartop s'en aille lors de parties un peu mouvementées).
 
@@ -369,3 +384,4 @@ Nous allons maintenant présenter le résultat de notre travail à Dark Vador...
 <figure class="gm-embed"><iframe width="560" height="315" src="https://www.youtube.com/embed/kp9E6sOM90w" frameborder="0" allowfullscreen=""></iframe></figure>
 
 ---
+
