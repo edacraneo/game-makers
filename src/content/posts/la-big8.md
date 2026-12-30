@@ -75,7 +75,7 @@ Voici, en résumé, les étapes par lesquelles nous sommes passés:
 1. [Conception &amp; Impression 3D](#chap-1)
    - [Le design](#design)
    - [Le cahier des charges](#cahier-des-charges)
-   - [La structure](#structure)
+   - [Structure et assemblage des pièces imprimées](#structure)
    - [L'impression](#impression)
 2. [Batterie &amp; Électronique interne](#chap-2)
    - [Les batteries](#batteries)
@@ -128,14 +128,16 @@ Poids: entre 800g et 1kg
 ![La Big8 – Le cahier des charges – photo 1](/images/la-big8/img13-5.JPG)
 
 ---
-<h3 id="structure">La structure</h3>
+<h3 id="structure">Structure et assemblage des pièces imprimées</h3>
 
 A l'aide des schémas et du cahier des charges, j'ai réalisé en 3D la structure à construire avec l'imprimante 3D. J'ai même modélisé les différents éléments (Rasp, batterie, cartes diverses) pour ajuster les dimensions au mieux. Pour optimiser, j'ai réduit le nombre de pièces au maximum!
 
-![La Big8 – La structure – photo 1](/images/la-big8/img18-5.JPG) ![La Big8 – La structure – photo 2](/images/la-big8/img14-4.JPG) ![La Big8 – La structure – photo 3](/images/la-big8/img15-4.JPG)
+![La Big8 – Structure et assemblage – photo 1](/images/la-big8/img18-5.JPG) ![La Big8 – La structure – photo 2](/images/la-big8/img14-4.JPG) ![La Big8 – La structure – photo 3](/images/la-big8/img15-4.JPG)
 ![La Big8 – La structure – photo 4](/images/la-big8/img16-4.JPG) ![La Big8 – La structure – photo 5](/images/la-big8/img17-4.JPG)
 
-![La Big8 – La structure – photo 6](/images/la-big8/img19-4.JPG)
+![La Big8 – Structure et assemblage – photo 1](/images/la-big8/img19-4-new-1.JPG) ![La Big8 – Structure et assemblage – photo 2](/images/la-big8/img19-4-new-2.JPG) ![La Big8 – Structure et assemblage – photo 3](/images/la-big8/img19-4-new-3.JPG)
+![La Big8 – Structure et assemblage – photo 4](/images/la-big8/img19-4-new-4.JPG) ![La Big8 – Structure et assemblage – photo 5](/images/la-big8/img19-4-new-5.JPG)
+![La Big8 – Structure et assemblage – photo 6](/images/la-big8/img19-4-new-6.JPG) ![La Big8 – Structure et assemblage – photo 7](/images/la-big8/img19-4-new-7.JPG)
 
 ---
 <h3 id="impression">L'impression</h3>
