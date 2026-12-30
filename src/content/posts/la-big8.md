@@ -118,7 +118,7 @@ Console _nomade_ équipée d'un grand écran qui permettra de faire tourner prin
 En façade, on trouvera un afficheur LCD (indiquant en pourcentages le niveau de batterie), un grand écran LCD de 8 pouces en 4/3, un pad digital, six boutons (A, B, X, Y, select et start), deux sorties haut-parleurs. Une 'casquette' viendra entourer l'écran sur trois côtés pour une meilleure protection, mais aussi améliorer la visibilité.
 
 Sur le dessus, molette de réglage du volume, prise casque, connectique Raspberry, grille pour l'extracteur d'air, connectique de rechargement de la batterie.
-Au dos, quatre boutons (L1, R1 et deux boutons désactivés) et un réceptacle pour la batterie de 30 000 mAh. L'accès aux options de Recalbox se fait par la combinaison Start + Select.
+Au dos, quatre boutons (L1, R1 et deux hotkeys) et un réceptacle pour la batterie de 30 000 mAh. L'accès aux options de Recalbox se fait par la combinaison Start + Select.
 
 <p><strong><em>Mesures:</em></strong></p>
 
@@ -193,7 +193,7 @@ Côté supérieur de la console je positionne les haut-parleurs.
 Pour les contrôles, je démonte deux manettes Super Nes et récupère la carte que je découpe en 3 parties : le D-Pad, les boutons Start et Select, et les quatre boutons.
 Je perce puis soude les fils sur les pistes... Une bonne galère, lors de la mise en place, car les soudures pètent les unes après les autres! Une fois toutes les soudures réparées, je fixe enfin chaque carte à l'emplacement prévu. La découpe des PCB SNES demande de la minutie et de la patience : il faut procéder progressivement (lime / Dremel) et tester régulièrement l'ajustement jusqu'à obtenir la forme exacte permettant de les insérer parfaitement dans les logements prévus sur la coque. (Les **PCB** découpés servent uniquement de supports pour les gommes conductrices : les fils soudés sur les pistes — avec une masse commune — sont reliés directement aux entrées `GPIO` du **Raspberry Pi**, en activant `controllers.gpio.enabled=1` dans `recalbox.conf`.)
 
-Au dos, il y a quatre boutons SNES ronds, comme A, B, X et Y : L1, R1 et deux autres. Ces derniers devaient servir de hotkeys, puis de L2 et R2, mais, mal placés, ils perturbaient le jeu : un appui par erreur nous faisait quitter la partie. Nous les avons finalement désactivés.
+Au dos, il y a quatre boutons SNES ronds, comme A, B, X et Y : L1, R1 et deux autres qui sont les hotkeys.
 
 | Contrôle La Big8 | Fonction Recalbox | Broche physique (Pin) | Numéro BCM (GPIO) |
 | --- | --- | --- | --- |
@@ -207,6 +207,7 @@ Au dos, il y a quatre boutons SNES ronds, comme A, B, X et Y : L1, R1 et deux au
 | **Bouton X** | X | **Pin 10** | GPIO 15 |
 | **Gâchette L1 (dos)** | L1 | **Pin 8** | GPIO 14 |
 | **Gâchette R1 (dos)** | R1 | **Pin 16** | GPIO 23 |
+| **Bouton Hotkey (dos)** | HOTKEY | **Pin 3** | GPIO 2 |
 | **Bouton START** | START | **Pin 19** | GPIO 10 |
 | **Bouton SELECT** | SELECT | **Pin 21** | GPIO 9 |
 | **Masse commune** | GND | **Pin 6** (ou autre GND) | GND |
