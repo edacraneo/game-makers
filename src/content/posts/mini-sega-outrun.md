@@ -32,10 +32,10 @@ watermark: true
 <tr><td>Système</td><td><img src="/images/bom/rallonge-microsd-tf.png" alt="Rallonge microSD TF"><strong>Rallonge microSD</strong> — déporte le slot</td><td>1</td><td><a href="https://www.google.com/search?q=rallonge+extension+micro+sd+TF" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Système</td><td><img src="/images/bom/pcb-outrun.png" alt="PCB OutRun Game Makers"><strong>5 PCB OutRun</strong> — cartes maison Game Makers (**D-SUB IN**, ampli, etc.)</td><td>5</td><td>—</td></tr>
 <tr><td>Câblage</td><td><strong>Nappes JST</strong> pour connexion PCB (longueurs variées selon l'emplacement)</td><td>—</td><td><a href="https://www.google.com/search?q=nappes+jst+connexion+pcb" target="_blank" rel="noopener">Rechercher</a></td></tr>
-<tr><td>Système</td><td><img src="/images/bom/ventilateur-40x40x20.png" alt="Ventilateur 40mm"><strong>Ventilateur 40×40×10mm 5V</strong></td><td>1</td><td><a href="https://www.google.com/search?q=ventilateur+40x40x10mm+5v" target="_blank" rel="noopener">Rechercher</a></td></tr>
-<tr><td>Système</td><td><img src="/images/bom/ventilateur-60x60x25-sunon.png" alt="Ventilateur Sunon 60x60x25 12V"><strong>Ventilateur Sunon MF60251VX-1000U-A99</strong> — 60×60×25mm, 12V DC 1,56W, 5200 tr/min, 45,9 m³/h « Breeze »</td><td>1</td><td><a href="https://www.google.com/search?q=Sunon+MF60251VX+ventilateur+60x60x25+12v" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Système</td><td><img src="/images/bom/ventilateur-40x40x20.png" alt="Ventilateur 40mm"><strong>Ventilateur 40×40×10mm 5V</strong></td><td>1</td><td><a href="https://www.google.com/search?q=ventilateur+40x40x10mm+5V" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Système</td><td><img src="/images/bom/ventilateur-60x60x25-sunon.png" alt="Ventilateur Sunon 60x60x25 12V"><strong>Ventilateur Sunon MF60251VX-1000U-A99</strong> — 60×60×25mm, 12V DC 1,56W, 5200 tr/min, 45,9 m³/h « Breeze »</td><td>1</td><td><a href="https://www.google.com/search?q=Sunon+MF60251VX+ventilateur+60x60x25+12V" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Système</td><td><img src="/images/bom/grille-ventilateur-40.png" alt="Grille ventilateur 40mm"><strong>Grille de protection</strong> métal ventilateur 40×40mm</td><td>1</td><td><a href="https://www.google.com/search?q=grille+protection+ventilateur+40mm" target="_blank" rel="noopener">Rechercher</a></td></tr>
-<tr><td>Alimentation</td><td><img src="/images/bom/alim-arcade-5v-12v.png" alt="Alimentation arcade 5V/12V"><img src="/images/bom/alim-arcade-schema.png" alt="Schéma de câblage alimentation arcade"><strong>Alimentation arcade 5V 3A / 12V 3A</strong> à découpage — entrée 220V, bornier à vis — chez SmallCab</td><td>1</td><td><a href="https://www.google.com/search?q=alimentation+arcade+5v+3a+12v+3a" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Alimentation</td><td><img src="/images/bom/alim-arcade-5V-12V.png" alt="Alimentation arcade 5V/12V"><img src="/images/bom/alim-arcade-schema.png" alt="Schéma de câblage alimentation arcade"><strong>Alimentation arcade 5V 3A / 12V 3A</strong> à découpage — entrée 220V, bornier à vis — chez SmallCab</td><td>1</td><td><a href="https://www.google.com/search?q=alimentation+arcade+5V+3a+12V+3a" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Alimentation</td><td><img src="/images/bom/emi-filtre-c14.png" alt="Bloc filtre EMI + C14 + interrupteur"><strong>Bloc filtre EMI secteur</strong> — embase C14 + interrupteur + fusible intégrés, 10A/250V</td><td>1</td><td><a href="https://www.google.com/search?q=filtre+EMI+embase+C14+interrupteur+10a+BSS2C" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Alimentation</td><td><img src="/images/bom/fil-20awg.png" alt="Fil 20 AWG"><strong>Fil 20 AWG</strong> — section puissance</td><td>—</td><td><a href="https://www.google.com/search?q=cable+20+AWG" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Interrupteurs</td><td><img src="/images/bom/interrupteur-kcd11.png" alt="Interrupteur KCD11"><img src="/images/bom/kcd11-schema.png" alt="Schéma interrupteur KCD11"><strong>Interrupteurs à bascule KCD11</strong> — SPST 2 broches, ON/OFF, 10×15mm, 3A/250V</td><td>3</td><td><a href="https://www.google.com/search?q=interrupteur+bascule+KCD11+10x15mm+SPST" target="_blank" rel="noopener">Rechercher</a></td></tr>
@@ -43,10 +43,10 @@ watermark: true
 <tr><td>Interrupteurs</td><td><img src="/images/bom/microswitch-zhida.png" alt="Micro-switch ZHIDA"><strong>Micro-switchs</strong> (type ZHIDA) — fin de course, levier à cosses</td><td>2</td><td><a href="https://www.google.com/search?q=micro+switch+fin+de+course+arcade" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Image</td><td><img src="/images/bom/lcd-9p7-1024x768.png" alt="Dalle LCD 9,7 pouces + contrôleur"><strong>Dalle LCD 9,7" 1024×768 4/3</strong> (LP097X02-SLAA / LTN097XL01-H01) + carte contrôleur HDMI/VGA + télécommande IR</td><td>1</td><td><a href="https://www.google.com/search?q=dalle+lcd+9.7+1024x768+LP097X02+controleur+hdmi" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Image</td><td><img src="/images/bom/cable-hdmi-plat.png" alt="Câble HDMI plat"><strong>Câble HDMI</strong> — Pi → carte contrôleur</td><td>1</td><td><a href="https://www.google.com/search?q=cable+hdmi+court" target="_blank" rel="noopener">Rechercher</a></td></tr>
-<tr><td>Éclairage</td><td><img src="/images/bom/bande-led-rgb.png" alt="Bande LED 5V RGB"><strong>Bande LED 5V RGB</strong> adressable — chez Action</td><td>1</td><td><a href="https://www.google.com/search?q=bande+led+5v+rgb" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Éclairage</td><td><img src="/images/bom/bande-led-rgb.png" alt="Bande LED 5V RGB"><strong>Bande LED 5V RGB</strong> adressable — chez Action</td><td>1</td><td><a href="https://www.google.com/search?q=bande+led+5V+rgb" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Éclairage</td><td><img src="/images/bom/led-xpe-t6.png" alt="LED XPE T6 sur PCB étoile"><strong>LEDs haute puissance XML XPE T6</strong> 1-3W sur PCB étoile alu Ø20mm, blanc chaud — rétroéclairage des compteurs</td><td>2</td><td><a href="https://www.google.com/search?q=led+XPE+T6+1w+3w+PCB+etoile+20mm+blanc+chaud" target="_blank" rel="noopener">Rechercher</a></td></tr>
-<tr><td>Son</td><td><img src="/images/bom/pam-8610.png" alt="Module ampli PAM 8610">Module ampli <strong>PAM 8610</strong> stéréo 2×15W 12V classe D + potentiomètre de volume</td><td>1</td><td><a href="https://www.google.com/search?q=PAM8610+module+ampli+12v+potentiometre" target="_blank" rel="noopener">Rechercher</a></td></tr>
-<tr><td>Son</td><td><img src="/images/bom/hp-60mm-10w.png" alt="Haut-parleur 60mm 10W"><img src="/images/bom/hp-60mm-8ohm-schema.png" alt="Schéma haut-parleur Ø60mm"><strong>Haut-parleurs Ø60mm 8Ω 10W</strong> — fixation carrée 4 trous — chez SmallCab</td><td>3</td><td><a href="https://www.google.com/search?q=haut+parleur+60mm+8+ohm+10w" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Son</td><td><img src="/images/bom/pam-8610.png" alt="Module ampli PAM 8610">Module ampli <strong>PAM 8610</strong> stéréo 2×15W 12V classe D + potentiomètre de volume</td><td>1</td><td><a href="https://www.google.com/search?q=PAM8610+module+ampli+12V+potentiometre" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Son</td><td><img src="/images/bom/hp-60mm-10w.png" alt="haut-parleur 60mm 10W"><img src="/images/bom/hp-60mm-8ohm-schema.png" alt="Schéma haut-parleur Ø60mm"><strong>haut-parleurs Ø60mm 8Ω 10W</strong> — fixation carrée 4 trous — chez SmallCab</td><td>3</td><td><a href="https://www.google.com/search?q=haut+parleur+60mm+8+ohm+10w" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Son</td><td><img src="/images/bom/rallonge-jack-mm.png" alt="Câble jack 3,5mm mâle mâle"><strong>Câbles jack 3,5mm</strong> mâle/mâle</td><td>2</td><td><a href="https://www.google.com/search?q=cable+jack+3.5mm+male+male" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Contrôles</td><td><img src="/images/bom/spinner-spintrak.png" alt="Spinner Spin Trak"><strong>Spinner Spin Trak</strong> — spinner optique arcade + bouton (volant) — chez SmallCab</td><td>1</td><td><a href="https://www.google.com/search?q=spinner+spintrak+arcade+smallcab" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Contrôles</td><td><img src="/images/bom/pedale-microswitch.png" alt="Pédale avec microswitch"><strong>Pédales</strong> de commande avec microswitch intégré — accélérateur / frein</td><td>2</td><td><a href="https://www.google.com/search?q=pedale+commande+au+pied+microswitch" target="_blank" rel="noopener">Rechercher</a></td></tr>
@@ -54,8 +54,8 @@ watermark: true
 <tr><td>Contrôles</td><td><img src="/images/bom/boutons-a101-6x6.png" alt="Boutons A101 6x6"><strong>Boutons ronds à capuchon A101</strong> multicolores (Ø4,5×7,4mm) sur interrupteur tactile 6×6mm</td><td>4</td><td><a href="https://www.google.com/search?q=bouton+poussoir+rond+micro+switch" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Contrôles</td><td><img src="/images/bom/boutons-a05.png" alt="Boutons A05"><strong>Boutons rectangulaires noirs à capuchon A05</strong> sur interrupteur tactile</td><td>4</td><td><a href="https://www.google.com/search?q=bouton+poussoir+rectangulaire+noir+micro+switch" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Contrôles</td><td><img src="/images/bom/capuchon-potentiometre.png" alt="Capuchon de potentiomètre"><strong>Capuchon de potentiomètre</strong> rouge — volume</td><td>1</td><td><a href="https://www.google.com/search?q=capuchon+potentiometre+rouge" target="_blank" rel="noopener">Rechercher</a></td></tr>
-<tr><td>Électronique</td><td><img src="/images/bom/relais-temporise-5v.png" alt="Module relais temporisé 5V"><strong>Module relais temporisé 5V</strong> (type SRD-05VDC-SL-C, réglable 0-10s) — déclenche le ventilateur Breeze en différé à l'accélération (effet vent)</td><td>1</td><td><a href="https://www.google.com/search?q=module+relais+temporise+5v+retard+enclenchement" target="_blank" rel="noopener">Rechercher</a></td></tr>
-<tr><td>Électronique</td><td><img src="/images/bom/moteur-vibration-m20.png" alt="Moteur vibrant M20"><strong>Moteur vibrant M20</strong> — roue excentrique laiton, DC 1,5-6V ~1000 tr/min — retour de force (rumble)</td><td>1</td><td><a href="https://www.google.com/search?q=moteur+vibrant+5v+vibration" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Électronique</td><td><img src="/images/bom/relais-temporise-5V.png" alt="Module relais temporisérisé 5V"><strong>Module relais temporisérisé 5V</strong> (type SRD-05VDC-SL-C, réglable 0-10s) — déclenche le ventilateur Breeze en différé à l'accélération (effet vent)</td><td>1</td><td><a href="https://www.google.com/search?q=module+relais+temporise+5V+retard+enclenchement" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Électronique</td><td><img src="/images/bom/moteur-vibration-m20.png" alt="Moteur vibrant M20"><strong>Moteur vibrant M20</strong> — roue excentrique laiton, DC 1,5-6V ~1000 tr/min — retour de force (rumble)</td><td>1</td><td><a href="https://www.google.com/search?q=moteur+vibrant+5V+vibration" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Électronique</td><td><img src="/images/bom/resistance-100ohm.png" alt="Résistance 100 ohms"><strong>Résistance 100Ω</strong> — pour les LEDs</td><td>1</td><td><a href="https://www.google.com/search?q=resistance+100+ohms" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Câblage</td><td><img src="/images/bom/cable-rs232-db9.png" alt="Câble RS-232 DB9"><strong>Câble RS-232 DB9 mâle-mâle droit</strong> ~3m (type Nanocable 10.14.0103) — liaison des compteurs</td><td>1</td><td><a href="https://www.google.com/search?q=cable+rs232+droit+male+male" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Câblage</td><td><img src="/images/bom/rallonge-usb-mount.png" alt="Rallonge USB panel mount"><img src="/images/bom/rallonge-rj45.png" alt="Rallonge RJ45 panel mount"><strong>Rallonge USB</strong> + <strong>rallonge RJ45</strong> type mount, fixation par vis</td><td>1+1</td><td><a href="https://www.google.com/search?q=rallonge+usb+%2B+rallonge+rj45" target="_blank" rel="noopener">Rechercher</a></td></tr>
@@ -107,11 +107,11 @@ Nous tenons à remercier **[Art'Cab](/partenaires#artcab)** pour nous avoir four
    - [Montage et réglage du relais pour la Breeze](#relais-breeze)
    - [L'alimentation](#alimentation)
    - [Tests et réglage de l'alimentation](#tests-alim)
-   - [Amplificateur audio 12v PAM 8610](#ampli)
+   - [Amplificateur audio 12V PAM 8610](#ampli)
    - [Neiman](#neiman)
 4. [Assemblage final & Résultat](#chap-4)
    - [Les haut-parleurs](#haut-parleurs)
-   - [Rétro-éclairage des compteurs](#retro-eclairage)
+   - [Rétroéclairage des compteurs](#retro-eclairage)
    - [Tableau de bord](#tableau-de-bord)
    - [Bezel](#bezel)
    - [Topper](#topper)
@@ -202,7 +202,7 @@ _Le Corps ci-dessous :_
 
 <h3 id="stickers">Les Stickers :</h3>
 
-Nous avons réalisé et reproduit des stickers sur adobe Illustrator, avec l'aide de **Ian57**, nous avons réussi à sortir des planches de grande qualité voici quelques exemples et tests que nous avons réalisé :
+Nous avons réalisé et reproduit des stickers sur Adobe Illustrator, avec l'aide de **Ian57**, nous avons réussi à sortir des planches de grande qualité ; voici quelques exemples et tests que nous avons réalisés :
 
 ![Mini OutRun – Les Stickers – photo 1](/images/mini-sega-outrun/OR.jpg) ![Mini OutRun – Les Stickers – photo 2](/images/mini-sega-outrun/gfdown.png)
 ![Mini OutRun – Les Stickers – photo 3](/images/mini-sega-outrun/unknfdsdfsown.png) ![Mini OutRun – Les Stickers – photo 4](/images/mini-sega-outrun/sdfown.png)
@@ -242,7 +242,7 @@ _La seule pièce concernée par cette étape est le "Corps", les autres pièces 
 - Appliquer ensuite généreusement l'apprêt 2 couches minimum, il faut que les défauts ne soient plus visibles.
 - Poncer ensuite avec du papier sec de grain 500.
 - Poncer à nouveau avec du papier à l'eau de grain 800.
-- A cette étape la borne doit être parfaitement lisse. **La matière utilisée est du PLA, au-dessus de 60°c il fond et n'aime pas les UV! Je vous conseille fortement de faire attention avec la ponceuse, le séchage au soleil est à proscrire !**
+- À cette étape la borne doit être parfaitement lisse. **La matière utilisée est du PLA, au-dessus de 60 °C il fond et n'aime pas les UV! Je vous conseille fortement de faire attention avec la ponceuse, le séchage au soleil est à proscrire !**
 
 ![Mini OutRun – Ponçage et préparation – photo 1](/images/mini-sega-outrun/20201117_202401.jpg) ![Mini OutRun – Ponçage et préparation – photo 2](/images/mini-sega-outrun/IMG_20201118_151104.jpg) ![Mini OutRun – Ponçage et préparation – photo 3](/images/mini-sega-outrun/IMG_20201118_151110.jpg)
 ![Mini OutRun – Ponçage et préparation – photo 4](/images/mini-sega-outrun/IMG_20201118_151114.jpg) ![Mini OutRun – Ponçage et préparation – photo 5](/images/mini-sega-outrun/IMG_20201118_174459.jpg) ![Mini OutRun – Ponçage et préparation – photo 6](/images/mini-sega-outrun/IMG_20201118_174503.jpg)
@@ -307,15 +307,15 @@ On active ensuite l'option `controllers.gpio.enabled=1` dans le Recalbox.conf et
 
 C'est la **PCB** principale, la **Master Board** est alimentée par du `5V` à travers le connecteur bleu et permet :
 
-\- D'alimenter le **Raspberry Pi** en `5v` à travers les `GPIO`. (s'assurer de la bonne tension de l'alimentation)
+\- D'alimenter le **Raspberry Pi** en `5V` à travers les `GPIO`. (s'assurer de la bonne tension de l'alimentation)
 
-\- De brancher et contrôler la vitesse d'un ventilateur `5v`, vous pouvez réduire le bruit et contrôler le flux d'air.
+\- De brancher et contrôler la vitesse d'un ventilateur `5V`, vous pouvez réduire le bruit et contrôler le flux d'air.
 
-\- De brancher et d'alimenter directement les leds de la borne (Topper).
+\- De brancher et d'alimenter directement les LED de la borne (Topper).
 
 \- De supprimer les parasites sonores grâce à des filtres incorporés, il suffit de brancher la prise jack sortie du **Raspberry Pi** à la **Master Board** puis repartir de celle-ci vers l'amplificateur. Le son sera atténué mais pur !
 
-\- Vous pouvez à partir d'un bouton branché sur le slot ON/OFF de la carte, utiliser la fonction Shut down présente dans Recalbox. En appuyant sur celui-ci, la borne s'éteint. ( il faut activer cette option dans le recalbox.conf)
+\- Vous pouvez à partir d'un bouton branché sur le slot ON/OFF de la carte, utiliser la fonction Shutdown présente dans Recalbox. En appuyant sur celui-ci, la borne s'éteint. ( il faut activer cette option dans le recalbox.conf)
 
 ![Mini OutRun – Conception de 5 PCB – photo 10](/images/_commun/IMG_20201023_173841-2.jpg) ![Mini OutRun – Conception de 5 PCB – photo 11](/images/_commun/IMG_20201023_173846-2.jpg)
 
@@ -342,22 +342,22 @@ Le montage commence en fixant les différentes **PCB** à l'intérieur de la bor
 ![Mini OutRun – Montage des PCB et divers éléments – photo 1](/images/mini-sega-outrun/20201130_205941-1.jpg) ![Mini OutRun – Montage des PCB et divers éléments – photo 2](/images/mini-sega-outrun/20201130_210023-1.jpg) ![Mini OutRun – Montage des PCB et divers éléments – photo 3](/images/mini-sega-outrun/IMG_20201130_205912-1.jpg)
 ![Mini OutRun – Montage des PCB et divers éléments – photo 4](/images/mini-sega-outrun/IMG_20201201_160721-1.jpg) ![Mini OutRun – Montage des PCB et divers éléments – photo 5](/images/mini-sega-outrun/IMG_20201201_160740-1.jpg)
 
-\- J'utilise des vis **2x6mm**,  je place et visse la **PCB de contrôle** sur la face de la borne en ayant pris soin avant de mettre en place les boutons cylindriques.
+\- J'utilise des vis **2×6mm**,  je place et visse la **PCB de contrôle** sur la face de la borne en ayant pris soin avant de mettre en place les boutons cylindriques.
 
 \- Je visse ensuite la **PCB** **D-SUB IN** à l'arrière et enfin la **PCB** de l'amplificateur **PAM 8610**.
 
-\- J'en profite aussi pour visser mon ventilateur `12v` dédié à la **Breeze** avec les deux orifices du haut prévus avec des vis de **2.5x30mm**.
+\- J'en profite aussi pour visser mon ventilateur `12V` dédié à la **Breeze** avec les deux orifices du haut prévus avec des vis de **2.5x30mm**.
 
 ***
 
 \- Je fixe ma rallonge SD dans l'orifice prévu à l'arrière avec un peu de colle.
-\- Je place ensuite mon **Raspberry Pi**, mon ventilateur 40X40X10 avec sa grille qui assurera la ventilation dans la borne.
+\- Je place ensuite mon **Raspberry Pi**, mon ventilateur 40×40×10 avec sa grille qui assurera la ventilation dans la borne.
 
 ![Mini OutRun – Montage des PCB et divers éléments – photo 6](/images/mini-sega-outrun/IMG_20201221_210856-1.jpg) ![Mini OutRun – Montage des PCB et divers éléments – photo 7](/images/mini-sega-outrun/IMG_20201221_210900-1.jpg) ![Mini OutRun – Montage des PCB et divers éléments – photo 8](/images/mini-sega-outrun/IMG_20201222_145900-1.jpg)
 
 ***
 
-\- Je plug maintenant ma **PCB** **OutRun Master Board** (**OMB**) sur les `GPIO` de mon **Raspberry Pi**.
+\- Je branchez maintenant ma **PCB** **OutRun Master Board** (**OMB**) sur les `GPIO` de mon **Raspberry Pi**.
 \- Je branche mon ventilateur sur le bornier de l'**OMB**.
 \- Je branche mon câble `HDMI`.
 \- Je branche 1 câble Jack du PI à l'**OMB** puis un autre qui repart de la sortie de mon **OMB** jusqu'à la prise jack de l'amplificateur.
@@ -369,9 +369,9 @@ Le montage commence en fixant les différentes **PCB** à l'intérieur de la bor
 
 <h3 id="relais-breeze">Montage et réglage du relais pour la Breeze :</h3>
 
-La première étape consiste à brancher le relais sur une alimentation `5v` afin de régler le timer ! Mais quel Timer ?
+La première étape consiste à brancher le relais sur une alimentation `5V` afin de régler le timer ! Mais quel Timer ?
 
-\- Afin de rendre le principe plus sympa nous avons utilisé un relais tempo, une sorte de retardateur qui permet de déclencher "la **Breeze**" qu'après une pression de 2 à 3 secondes sur la pédale.
+\- Afin de rendre le principe plus sympa nous avons utilisé un relais temporisé, une sorte de retardateur qui permet de déclencher "la **Breeze**" qu'après une pression de 2 à 3 secondes sur la pédale.
 
 \- Pour réaliser cette étape, vous devez brancher le relais sur l'alimentation `5V` et compter le temps que met le relais à se déclencher, un petit "CLAC" se fera entendre lors de son déclenchement.
 
@@ -387,9 +387,9 @@ La première étape consiste à brancher le relais sur une alimentation `5v` afi
 ![Mini OutRun – Montage et réglage du relais pour la Breeze – photo 4](/images/mini-sega-outrun/IMG_20201222_161004.jpg) ![Mini OutRun – Montage et réglage du relais pour la Breeze – photo 5](/images/mini-sega-outrun/IMG_20201222_161009.jpg)
 
 \- Brancher ensuite le + du ventilateur (fil rouge) sur le deuxième slot du bornier du relais côté ventilateur Breeze (connecteur 3 pins).
-\- Brancher un fil (rouge)  sur le premier slot du bornier (juste à côté de l'autre) qui sera relié au `+12v` de l'alimentation.
+\- Brancher un fil (rouge)  sur le premier slot du bornier (juste à côté de l'autre) qui sera relié au `+12V` de l'alimentation.
 \- Le fil noir du ventilateur sera directement relié au GND (-V / COM) de l'alimentation.
-\- Sur l'autre extrémité du relais tempo, là où se trouve le petit bornier (2 pins) bleu foncé, brancher un fil rouge qui sera relié au + de la pcb **D-SUB IN**.
+\- Sur l'autre extrémité du relais temporisé, là où se trouve le petit bornier (2 pins) bleu foncé, brancher un fil rouge qui sera relié au + de la pcb **D-SUB IN**.
 \- Brancher ensuite un fil noir qui sera relié au - de la pcb **D-SUB IN** comme dans les photos ci-dessus.
 
 ***
@@ -411,49 +411,34 @@ La première étape consiste à brancher le relais sur une alimentation `5v` afi
 
 <h3 id="alimentation">L'alimentation :</h3>
 
->
 >  **Attention au `220v` !!**
 >  L'alimentation ne doit en aucun cas être reliée au secteur durant ces opérations. Attention où vous mettez vos mains : du `220v` circule dans l'alimentation, ne touchez surtout pas les borniers à vis.
 
-\- Mettre en place le module EMI (bloc électrique).
-\- Souder/fixer la phase, le neutre et la masse, puis mettre de la gaine thermo rétractable pour isoler et rendre sécuritaire cette partie.
+- Mettre en place le module EMI (bloc électrique).
+- Souder/fixer la phase, le neutre et la masse, puis mettre de la gaine thermo rétractable pour isoler et rendre sécuritaire cette partie.
 
-\- Faire glisser la prise dans son logement et passer les vis de 3mm dans les trous, ne pas hésiter à repercer si les trous sont trop petits.
+- Faire glisser la prise dans son logement et passer les vis de 3mm dans les trous, ne pas hésiter à repercer si les trous sont trop petits.
 
-\- Mettre les écrous et visser raisonnablement.
+- Mettre les écrous et visser raisonnablement.
 
-\- Fixer ensuite l’alimentation au châssis, vous devez utiliser deux vis de diam 2,5 mm et de 10 mm de longueur environ, que vous passerez par l'arrière de la borne.
- \- Positionner l'alimentation dans son logement et visser raisonnablement.
+- Fixer ensuite l'alimentation au châssis, vous devez utiliser deux vis de diam 2,5 mm et de 10 mm de longueur environ, que vous passerez par l'arrière de la borne.
+ - Positionner l'alimentation dans son logement et visser raisonnablement.
 
-\- Réaliser ensuite les branchements de la phase, neutre et terre.
+- Réaliser ensuite les branchements de la phase, neutre et terre.
 
 ![Mini OutRun – L'alimentation – photo 1](/images/mini-sega-outrun/IMG_20201226_230916.jpg) ![Mini OutRun – L'alimentation – photo 2](/images/mini-sega-outrun/IMG_20201226_230925.jpg) ![Mini OutRun – L'alimentation – photo 3](/images/mini-sega-outrun/IMG_20201226_230958.jpg)
-![Mini OutRun – L'alimentation – photo 4](/images/mini-sega-outrun/IMG_20201226_231148.jpg) ![Mini OutRun – L'alimentation – photo 5](/images/mini-sega-outrun/IMG_20201226_231156.jpg)
-![Mini OutRun – L'alimentation – photo 6](/images/mini-sega-outrun/IMG_20201226_232600.jpg) ![Mini OutRun – L'alimentation – photo 7](/images/mini-sega-outrun/IMG_20201226_232611.jpg)
+![Mini OutRun – L'alimentation – photo 4](/images/mini-sega-outrun/IMG_20201226_231148.jpg) ![Mini OutRun – L'alimentation – photo 5](/images/mini-sega-outrun/IMG_20201226_231156.jpg) ![Mini OutRun – L'alimentation – photo 6](/images/mini-sega-outrun/IMG_20201226_232600.jpg) ![Mini OutRun – L'alimentation – photo 7](/images/mini-sega-outrun/IMG_20201226_232611.jpg)
 
 ***
 
-<h3 id="tests-alim">Tests et réglage de l'alimentation :</h3>
-
->
->  **Attention au `220v` !!**
-
-\- A l'aide d'un multimètre, contrôler la tension de la sortie `5V` pour atteindre au maximum `5,20v`.
-
-\- L'alimentation possède une petite vis permettant d'affiner le réglage. A l'aide d'un tournevis et d'un multimètre, vous pouvez changer la tension.
-
-\- Le `12V` est prédéfinie, pas de réglage à faire mais ça ne vous empêche pas de contrôler la valeur de celle-ci.
-
-***
-
-<h3 id="ampli">Amplificateur audio 12v PAM 8610 :</h3>
+<h3 id="ampli">Amplificateur audio 12V PAM 8610 :</h3>
 
 >
 >  **Attention au `220v` !!**
 
 \- Brancher les câbles d'alimentation de l'amplificateur sur le `12V` et le GND (-V / COM) de l'alimentation.
 
-![Mini OutRun – Amplificateur audio 12v PAM 8610 – photo 1](/images/mini-sega-outrun/IMG_20201227_183340-3.jpg)
+![Mini OutRun – Amplificateur audio 12V PAM 8610 – photo 1](/images/mini-sega-outrun/IMG_20201227_183340-3.jpg)
 
 ***
 
@@ -461,7 +446,7 @@ La première étape consiste à brancher le relais sur une alimentation `5v` afi
 
 \- Le Neiman assure le démarrage du PI, des leds et divers composants `5V` de la borne, il se clipse tout simplement dans son logement.
 
-\- Le `+5v` de l'alimentation arrive au Neiman, puis du Neiman jusqu'au connecteur bleu de la **PCB** **OMB**. Lorsque vous tournerez la clef, la pcb **OMB** sera alimentée en `5V`.
+\- Le `+5V` de l'alimentation arrive au Neiman, puis du Neiman jusqu'au connecteur bleu de la **PCB** **OMB**. Lorsque vous tournerez la clef, la pcb **OMB** sera alimentée en `5V`.
 
 Le - (`GND`) de la pcb **OMB** va directement à la masse (- / COM) de l'alimentation.
 
@@ -489,22 +474,22 @@ Le spinner est reconnu nativement par MAME. Configurez-le dans les paramètres d
 
 <h3 id="haut-parleurs">Les haut-parleurs :</h3>
 
-\- 2 haut-parleurs se fixent sur le support HP puis se glissent dans la borne, 4 vis **11x2mm** assurent son bon maintien.
+\- 2 haut-parleurs se fixent sur le support HP puis se glissent dans la borne, 4 vis **11×2mm** assurent son bon maintien.
 
 \- Les relier à l'amplificateur en prenant garde aux polarités.
 
-Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornier gauche "L" de l'ampli avec un des HP de la borne. Il y aura donc une sortie de l'ampli qui alimentera 2 haut-parleurs en même temps.
+Le 3e haut-parleur qui lui sera dans le pédalier sera branché sur le bornier gauche "L" de l'ampli avec l'un des HP de la borne. Il y aura donc une sortie de l'ampli qui alimentera 2 haut-parleurs en même temps.
 
 ![Mini OutRun – Les haut-parleurs – photo 1](/images/mini-sega-outrun/IMG_20201227_183329.jpg) ![Mini OutRun – Les haut-parleurs – photo 2](/images/mini-sega-outrun/IMG_20201227_183335.jpg)
 ![Mini OutRun – Les haut-parleurs – photo 3](/images/mini-sega-outrun/IMG_20201227_184916.jpg) ![Mini OutRun – Les haut-parleurs – photo 4](/images/mini-sega-outrun/IMG_20201227_184922.jpg)
 
 ***
 
-<h3 id="retro-eclairage">Rétro-éclairage des compteurs :</h3>
+<h3 id="retro-eclairage">Rétroéclairage des compteurs :</h3>
 
-\- Le rétro éclairage des compteurs est assuré par 2 leds `5v`.
+\- Le rétroéclairage des compteurs est assuré par 2 LED `5V`.
 
-\- La tension préconisée est de `3.3v`, il est donc nécessaire de mettre une résistance de 100 Ohms sur le montage.
+\- La tension préconisée est de `3,3V`, il est donc nécessaire de mettre une résistance de 100 ohms sur le montage.
 
 \- Les leds se fixent sur le support à l'aide de 2 clips de maintien.
 
@@ -512,9 +497,9 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 
 \- Vous verrez quelques photos supplémentaires dans les prochaines étapes.
 
-![Mini OutRun – Rétro-éclairage des compteurs – photo 1](/images/mini-sega-outrun/IMG_20201226_164253-1.jpg) ![Mini OutRun – Rétro-éclairage des compteurs – photo 2](/images/mini-sega-outrun/IMG_20201226_164301-1.jpg) ![Mini OutRun – Rétro-éclairage des compteurs – photo 3](/images/mini-sega-outrun/IMG_20201226_164309-1.jpg)
-![Mini OutRun – Rétro-éclairage des compteurs – photo 4](/images/mini-sega-outrun/IMG_20201226_164645-1.jpg) ![Mini OutRun – Rétro-éclairage des compteurs – photo 5](/images/mini-sega-outrun/IMG_20201226_164652-1.jpg) ![Mini OutRun – Rétro-éclairage des compteurs – photo 6](/images/mini-sega-outrun/IMG_20201226_164901-1.jpg)
-![Mini OutRun – Rétro-éclairage des compteurs – photo 7](/images/mini-sega-outrun/IMG_20201226_164947-2.jpg) ![Mini OutRun – Rétro-éclairage des compteurs – photo 8](/images/mini-sega-outrun/IMG_20201226_165417.jpg)
+![Mini OutRun – Rétroéclairage des compteurs – photo 1](/images/mini-sega-outrun/IMG_20201226_164253-1.jpg) ![Mini OutRun – Rétroéclairage des compteurs – photo 2](/images/mini-sega-outrun/IMG_20201226_164301-1.jpg) ![Mini OutRun – Rétroéclairage des compteurs – photo 3](/images/mini-sega-outrun/IMG_20201226_164309-1.jpg)
+![Mini OutRun – Rétroéclairage des compteurs – photo 4](/images/mini-sega-outrun/IMG_20201226_164645-1.jpg) ![Mini OutRun – Rétroéclairage des compteurs – photo 5](/images/mini-sega-outrun/IMG_20201226_164652-1.jpg) ![Mini OutRun – Rétroéclairage des compteurs – photo 6](/images/mini-sega-outrun/IMG_20201226_164901-1.jpg)
+![Mini OutRun – Rétroéclairage des compteurs – photo 7](/images/mini-sega-outrun/IMG_20201226_164947-2.jpg) ![Mini OutRun – Rétroéclairage des compteurs – photo 8](/images/mini-sega-outrun/IMG_20201226_165417.jpg)
 
 ***
 
@@ -524,7 +509,7 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 
 \- Fixer la **PCB** **D-Pad** sur le panel.
 
-\- Fixer le Cover ( le truc qui ressemble à des lunettes Zarby !) sur les compteurs et le panel avec 4 vis **2x6mm** et 2 vis **11x6mm**.
+\- Fixer le Cover (le truc qui ressemble à des lunettes Zarby !) sur les compteurs et le panel avec 4 vis **2×6mm** et 2 vis **11x6mm**.
 
 ![Mini OutRun – Tableau de bord – photo 1](/images/mini-sega-outrun/IMG_20201226_134653.jpg) ![Mini OutRun – Tableau de bord – photo 2](/images/mini-sega-outrun/IMG_20201226_134646.jpg) ![Mini OutRun – Tableau de bord – photo 3](/images/mini-sega-outrun/IMG_20201226_134650.jpg)
 ![Mini OutRun – Tableau de bord – photo 4](/images/mini-sega-outrun/IMG_20201226_134935.jpg) ![Mini OutRun – Tableau de bord – photo 5](/images/mini-sega-outrun/IMG_20201226_134640.jpg) ![Mini OutRun – Tableau de bord – photo 6](/images/mini-sega-outrun/IMG_20201226_134657.jpg)
@@ -541,15 +526,15 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 
 \- Le levier de vitesse aura comme commandes : X et Y, les fils de celui-ci sont reliés aux bornes prévues sur la **PCB contrôle** (photos ci-dessous).
 
-\- Fixer le volant sur l'axe du "Spin Trak" avec les deux vis disponibles sur la tête du Spinner avec une clef hexagonale.
+\- Fixer le volant sur l'axe du "Spin Trak" avec les deux vis disponibles sur la tête du Spinner avec une clé hexagonale.
 
-\- Brancher le câble usb du spinner sur le **Raspberry Pi**.
+\- Brancher le câble USB du spinner sur le **Raspberry Pi**.
 
 ![Mini OutRun – Tableau de bord – photo 17](/images/mini-sega-outrun/IMG_20201228_212217.jpg) ![Mini OutRun – Tableau de bord – photo 18](/images/mini-sega-outrun/IMG_20201228_212204.jpg) ![Mini OutRun – Tableau de bord – photo 19](/images/mini-sega-outrun/IMG_20201226_194928.jpg)
 ![Mini OutRun – Tableau de bord – photo 20](/images/mini-sega-outrun/IMG_20201226_194939.jpg) ![Mini OutRun – Tableau de bord – photo 21](/images/mini-sega-outrun/IMG_20201226_165631-1.jpg)
 ![Mini OutRun – Tableau de bord – photo 22](/images/mini-sega-outrun/IMG_20201226_165635.jpg) ![Mini OutRun – Tableau de bord – photo 23](/images/mini-sega-outrun/IMG_20201226_165700.jpg)
 
-\- Fixer le panel avec 3 vis **2X20mm** que vous placerez dans les orifices prévus, ceux-ci se trouvent dans l'encastrement où sera logé le Bezel un peu plus tard.
+\- Fixer le panel avec 3 vis **2×20mm** que vous placerez dans les orifices prévus, ceux-ci se trouvent dans l'encastrement où sera logé le Bezel un peu plus tard.
 
 ![Mini OutRun – Tableau de bord – photo 24](/images/mini-sega-outrun/IMG_20201226_233435.jpg) ![Mini OutRun – Tableau de bord – photo 25](/images/mini-sega-outrun/IMG_20201226_233439.jpg) ![Mini OutRun – Tableau de bord – photo 26](/images/mini-sega-outrun/IMG_20201226_233548.jpg)
 ![Mini OutRun – Tableau de bord – photo 27](/images/mini-sega-outrun/IMG_20201226_233552.jpg) ![Mini OutRun – Tableau de bord – photo 28](/images/mini-sega-outrun/IMG_20201226_233603.jpg)
@@ -558,13 +543,13 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 
 <h3 id="bezel">Bezel :</h3>
 
-\- Placer le LCD 9.7 pouces dans le bezel.
+\- Placer le LCD 9,7 pouces dans le bezel.
 
 \- Mettre ensuite la pièce permettant de maintenir le LCD en place avec des vis de **2x6mm** sans trop serrer, sinon vous risquez d'avoir des zones lumineuses à ces endroits.
 
 \- Installer ensuite les 2 cartes de gestion du LCD sur les supports comme sur les photos ci-dessous.
 
-\- Brancher ensuite la carte au `12v` directement sur l'alimentation.
+\- Brancher ensuite la carte au `12V` directement sur l'alimentation.
 
 \- Approcher l'ensemble et brancher le câble `HDMI` à la carte.
 
@@ -572,7 +557,7 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 
 \- Tirer ensuite un câble (rouge-noir) qui part du bornier LED de l'**OMB** (pcb branchée sur le **Raspberry Pi**), il servira à alimenter les Leds du Topper.
 
-\- Le faire passer à travers le support Haut-parleurs jusqu'en haut de la borne comme sur les photos ci-dessus/dessous.
+\- Le faire passer à travers le support haut-parleurs jusqu'en haut de la borne comme sur les photos ci-dessus/dessous.
 
 \- Mettre un connecteur rapide pour la suite, de votre choix.
 
@@ -588,17 +573,17 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 
 \- Faire passer les 2 fils dans le trou du topper.
 
-\- Fixer le Topper sur la partie haute de la borne avec 6 vis **11x2mm** et positionner les 2 fils dans la rainure prévue jusqu'au trou puis les faire passer dedans.
+\- Fixer le Topper sur la partie haute de la borne avec 6 vis **11×2mm** et positionner les 2 fils dans la rainure prévue jusqu'au trou puis les faire passer dedans.
 
 \- Poser ensuite le Sticker sur la surface, il cachera la rainure et les 2 fils.
 
-\- Brancher le câble des LEDS avec un connecteur sur le câble `5v` que l'on avait préparé, comme sur les photos ci-dessous.
+\- Brancher le câble des LEDS avec un connecteur sur le câble `5V` que l'on avait préparé, comme sur les photos ci-dessous.
 
 \- Poser l'ensemble dans les fixations prévues, vous devrez faire une sorte de "pivot" pour les insérer correctement, ils doivent s'insérer SANS FORCER. il faut légèrement tirer le bezel vers l'avant pour que les emboîtements trouvent bien leur place.
 
-\- Mettre des vis **2X11mm** de chaque côté.
+\- Mettre des vis **2×11mm** de chaque côté.
 
-\- Poser la vitre de protection du Topper avec 4 vis **2x11 mm**.
+\- Poser la vitre de protection du Topper avec 4 vis **2×11mm**.
 
 \- Mettre le sticker sur le Topper.
 
@@ -626,14 +611,14 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 ![Mini OutRun – Pédalier – photo 1](/images/mini-sega-outrun/IMG_20210101_143157.jpg) ![Mini OutRun – Pédalier – photo 2](/images/mini-sega-outrun/IMG_20210101_143226.jpg) ![Mini OutRun – Pédalier – photo 3](/images/mini-sega-outrun/IMG_20210101_015509.jpg)
 ![Mini OutRun – Pédalier – photo 4](/images/mini-sega-outrun/IMG_20210101_015502.jpg) ![Mini OutRun – Pédalier – photo 5](/images/mini-sega-outrun/IMG_20210101_015522.jpg) ![Mini OutRun – Pédalier – photo 6](/images/mini-sega-outrun/IMG_20210101_015529.jpg)
 
-\- Installer la grille de protection du HP avec les 4 vis **2x6mm**
+\- Installer la grille de protection du HP avec les 4 vis **2×6mm**
 
-\- Démonter les pédales et les éléments à l'intérieur (microswitch etc)
+\- Démonter les pédales et les éléments à l'intérieur (microswitchs, etc)
 
 \- Fixer ensuite la partie inférieure des pédales avec 4 vis+écrous (photos)
 
 >
-> Les pédales possèdent à l'origine un seul microswitch, nous allons en installer 2 par pédale en utilisant des vis un peu plus grandes tout simplement. Les microswitchs de la pédale de gauche serviront à activer les vibrations et le freinage. Les microswitchss sur la pédale de droite serviront à activer La Breeze et à accélérer.
+> Les pédales possèdent à l'origine un seul microswitch, nous allons en installer 2 par pédale en utilisant des vis un peu plus grandes tout simplement. Les microswitchs de la pédale de gauche serviront à activer les vibrations et le freinage. Les microswitchs sur la pédale de droite serviront à activer La Breeze et à accélérer.
 
 \- Installer et fixer les 2 microswitchs en utilisant 2 vis plus grandes (qui traversent les 2 microswitchs) mais en gardant le même principe de fixation sur le support d'origine.
 
@@ -643,13 +628,13 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 
 \- Prendre la petite patte métallique (qui était à l'origine dans la pédale pour maintenir le câble) et la poser sur le moteur comme sur les photos ci-dessous.
 
-\- Percer un trou de diam 1.5 en utilisant le trou de la pièce métallique comme guide.
+\- Percer un trou de diamètre 1,5 mm en utilisant le trou de la pièce métallique comme guide.
 
 > Le but est de fixer cette petite pièce métallique qui va maintenir fermement le moteur afin qu'il ne se déloge pas de son emplacement lors des vibrations.
 
-\- Visser fermement (vis de **2X6mm**) et vérifier que le moteur ne bouge pas.
+\- Visser fermement (vis de **2×6mm**) et vérifier que le moteur ne bouge pas.
 
-\- Passer l'ensemble des fils dans l'orifice à l'arrière de la pédale et descendre le faisceau de fil dans le boitier inférieur.
+\- Passer l'ensemble des fils dans l'orifice à l'arrière de la pédale et descendre le faisceau de fil dans le boîtier inférieur.
 
 \- Remettre ensuite la partie supérieure de la pédale avec son axe métallique ainsi que la petite vis qui va en dessous, celle-ci permet de maintenir l'axe en place.
 
@@ -660,7 +645,7 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 ![Mini OutRun – Pédalier – photo 10](/images/mini-sega-outrun/IMG_20210101_144704.jpg) ![Mini OutRun – Pédalier – photo 11](/images/mini-sega-outrun/IMG_20210101_152959.jpg)
 ![Mini OutRun – Pédalier – photo 12](/images/mini-sega-outrun/IMG_20210101_153216.jpg) ![Mini OutRun – Pédalier – photo 13](/images/mini-sega-outrun/IMG_20210101_164322-1.jpg)
 
-\- Il faut maintenant installer les interrupteurs sur la partie supérieure du pédalier,  la poignée, les caches fils ainsi que le OutRun transparent (vis **2x6mm**).
+\- Il faut maintenant installer les interrupteurs sur la partie supérieure du pédalier,  la poignée, les caches fils ainsi que la pièce OutRun transparente (vis **2×6mm**).
 
 > Les 3 interrupteurs permettent d'activer ou de désactiver : La Breeze, Les Leds et les vibrations.
 
@@ -671,15 +656,15 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 
 \- Relier ensuite les différents fils à la **PCB** en respectant les fonctions qui sont inscrites dessus.
 
-> 2 possibilités pour la puissance des vibrations du moteur : le `3v` ou le `5v`.
-> Le 5 volts permet d'avoir des vibrations plus violentes que le `3v`, au choix !
+> 2 possibilités pour la puissance des vibrations du moteur : le `3V` ou le `5V`.
+> Le 5 volts permet d'avoir des vibrations plus violentes que le `3V`, au choix !
 
-\- Si vous préférez utiliser le `5v`, brancher le + du moteur sur le bornier noté "LED"
-\- Si vous préférez utiliser le `3v`, brancher le + du moteur sur le bornier noté "B"
+\- Si vous préférez utiliser le `5V`, brancher le + du moteur sur le bornier noté "LED"
+\- Si vous préférez utiliser le `3V`, brancher le + du moteur sur le bornier noté "B"
 
 > Vous pouvez vérifier à l'aide d'un multimètre que chaque élément fonctionne correctement lorsque vous appuyez sur les pédales.
 
-Une fois les tests concluants, vous pouvez fermer le boîtier avec des vis **2x6mm**.
+Une fois les tests concluants, vous pouvez fermer le boîtier avec des vis **2×6mm**.
 
 ![Mini OutRun – Pédalier – photo 18](/images/mini-sega-outrun/IMG_20210101_175609-1.jpg) ![Mini OutRun – Pédalier – photo 19](/images/mini-sega-outrun/IMG_20210101_175614-1.jpg) ![Mini OutRun – Pédalier – photo 20](/images/mini-sega-outrun/IMG_20210101_175605-1.jpg)
 
