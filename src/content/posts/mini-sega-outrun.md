@@ -26,11 +26,12 @@ watermark: true
 <details class="gm-bom"><summary>📋 Voir la liste détaillée du matériel (BOM)</summary>
 <table>
 <tr><th>Catégorie</th><th>Composant &amp; Descriptif précis</th><th>Qté</th><th>Rechercher</th></tr>
-<tr><td>Système</td><td><img src="/images/bom/raspberry-pi-3b.png" alt="Raspberry Pi 3 B+"><strong>Raspberry Pi 3 modèle B+</strong></td><td>1</td><td><a href="https://www.google.com/search?q=raspberry+pi+3+modele+B%2B" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Système</td><td><img src="/images/bom/raspberry-pi-3b.png" alt="Raspberry Pi 3 B+"><strong>Raspberry Pi 3 modèle B+</strong> (seul modèle testé)</td><td>1</td><td><a href="https://www.google.com/search?q=raspberry+pi+3+modele+B%2B" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Système</td><td><img src="/images/bom/radiateurs-pi.png" alt="Kit radiateurs Raspberry Pi"><strong>Kit de radiateurs</strong> pour Raspberry Pi</td><td>1 lot</td><td><a href="https://www.google.com/search?q=kit+radiateurs+raspberry+pi" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Système</td><td><img src="/images/bom/microsd-recalbox.png" alt="Carte microSD Recalbox"><strong>Carte microSD classe 10</strong> — système Recalbox</td><td>1</td><td><a href="https://www.google.com/search?q=carte+micro+sd+classe+10+raspberry" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Système</td><td><img src="/images/bom/rallonge-microsd-tf.png" alt="Rallonge microSD TF"><strong>Rallonge microSD</strong> — déporte le slot</td><td>1</td><td><a href="https://www.google.com/search?q=rallonge+extension+micro+sd+TF" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Système</td><td><img src="/images/bom/pcb-outrun.png" alt="PCB OutRun Game Makers"><strong>5 PCB OutRun</strong> — cartes maison Game Makers (**D-SUB IN**, ampli, etc.)</td><td>5</td><td>—</td></tr>
+<tr><td>Câblage</td><td><strong>Nappes JST</strong> pour connexion PCB (longueurs variées selon l'emplacement)</td><td>—</td><td><a href="https://www.google.com/search?q=nappes+jst+connexion+pcb" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Système</td><td><img src="/images/bom/ventilateur-40x40x20.png" alt="Ventilateur 40mm"><strong>Ventilateur 40×40×10mm 5V</strong></td><td>1</td><td><a href="https://www.google.com/search?q=ventilateur+40x40x10mm+5v" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Système</td><td><img src="/images/bom/ventilateur-60x60x25-sunon.png" alt="Ventilateur Sunon 60x60x25 12V"><strong>Ventilateur Sunon MF60251VX-1000U-A99</strong> — 60×60×25mm, 12V DC 1,56W, 5200 tr/min, 45,9 m³/h « Breeze »</td><td>1</td><td><a href="https://www.google.com/search?q=Sunon+MF60251VX+ventilateur+60x60x25+12v" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Système</td><td><img src="/images/bom/grille-ventilateur-40.png" alt="Grille ventilateur 40mm"><strong>Grille de protection</strong> métal ventilateur 40×40mm</td><td>1</td><td><a href="https://www.google.com/search?q=grille+protection+ventilateur+40mm" target="_blank" rel="noopener">Rechercher</a></td></tr>
@@ -56,14 +57,14 @@ watermark: true
 <tr><td>Électronique</td><td><img src="/images/bom/relais-temporise-5v.png" alt="Module relais temporisé 5V"><strong>Module relais temporisé 5V</strong> (type SRD-05VDC-SL-C, réglable 0-10s) — déclenche le ventilateur Breeze en différé à l'accélération (effet vent)</td><td>1</td><td><a href="https://www.google.com/search?q=module+relais+temporise+5v+retard+enclenchement" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Électronique</td><td><img src="/images/bom/moteur-vibration-m20.png" alt="Moteur vibrant M20"><strong>Moteur vibrant M20</strong> — roue excentrique laiton, DC 1,5-6V ~1000 tr/min — retour de force (rumble)</td><td>1</td><td><a href="https://www.google.com/search?q=moteur+vibrant+5v+vibration" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Électronique</td><td><img src="/images/bom/resistance-100ohm.png" alt="Résistance 100 ohms"><strong>Résistance 100Ω</strong> — pour les LEDs</td><td>1</td><td><a href="https://www.google.com/search?q=resistance+100+ohms" target="_blank" rel="noopener">Rechercher</a></td></tr>
-<tr><td>Câblage</td><td><img src="/images/bom/cable-rs232-db9.png" alt="Câble RS-232 DB9"><strong>Câble RS-232 DB9 mâle-mâle droit</strong> ~3m (type Nanocable 10.14.0103) — liaison des compteurs</td><td>1</td><td><a href="https://www.google.com/search?q=cable+rs232+droit+male+femelle" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Câblage</td><td><img src="/images/bom/cable-rs232-db9.png" alt="Câble RS-232 DB9"><strong>Câble RS-232 DB9 mâle-mâle droit</strong> ~3m (type Nanocable 10.14.0103) — liaison des compteurs</td><td>1</td><td><a href="https://www.google.com/search?q=cable+rs232+droit+male+male" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Câblage</td><td><img src="/images/bom/rallonge-usb-mount.png" alt="Rallonge USB panel mount"><img src="/images/bom/rallonge-rj45.png" alt="Rallonge RJ45 panel mount"><strong>Rallonge USB</strong> + <strong>rallonge RJ45</strong> type mount, fixation par vis</td><td>1+1</td><td><a href="https://www.google.com/search?q=rallonge+usb+%2B+rallonge+rj45" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Visserie</td><td><img src="/images/bom/vis-metal.png" alt="Vis métal">Vis métal <strong>2×10mm</strong>, <strong>2×6mm</strong> et <strong>2×(2,5×30mm)</strong> pour le ventilateur 12V</td><td>—</td><td><a href="https://www.google.com/search?q=vis+metal+2x10mm+2x6mm" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Fixation</td><td><img src="/images/bom/patins.png" alt="Patins antidérapants"><strong>Patins Ø11mm</strong></td><td>4</td><td><a href="https://www.google.com/search?q=patins+11mm" target="_blank" rel="noopener">Rechercher</a></td></tr>
 </table>
 </details>
 
-> **À noter :** ce projet a été réalisé et testé avec un Raspberry Pi 2 ou 3 — les versions supérieures (Pi 4, Pi 5…) n'ont pas été testées.
+> **À noter :** ce projet a été réalisé et testé avec un Raspberry Pi 3 modèle B+ uniquement. L'OMB mentionne la compatibilité Pi 2-3-4, mais seul le 3B+ a été utilisé.
 
 
 Les fichiers .STL, les stickers, etc :
@@ -74,8 +75,8 @@ Les fichiers .STL, les stickers, etc :
 
 **Présentation du projet :**
 
-La borne originale OutRun a fait un véritable carton à sa sortie en 1986 au japon !
-Ce jeu mythique nous a toujours passionné et reste indémodable ! C'était donc normal de lui rendre un hommage digne de ce nom en réalisant une version "mini" équipée de quelques gadgets plutôt sympa !
+La borne originale OutRun a fait un véritable carton à sa sortie en 1986 au Japon !
+Ce jeu mythique passionnés et reste indémodable ! C'était donc normal de lui rendre un hommage digne de ce nom en réalisant une version "mini" équipée de quelques gadgets plutôt sympas !
 
 ![Mini OutRun – photo 1](/images/mini-sega-outrun/The-proposed-OutRun-cabinet-car.png)
 
@@ -211,7 +212,7 @@ Nous avons réalisé et reproduit des stickers sur adobe Illustrator, avec l'aid
 ![Mini OutRun – Les Stickers – photo 11](/images/mini-sega-outrun/IMG_20201230_170843.jpg) ![Mini OutRun – Les Stickers – photo 12](/images/mini-sega-outrun/unkfdnown.png)
 
 Le but est de couvrir intégralement la borne sur les faces visibles.
-Certains stickers sont laminés afin d'être encore plus résistant.
+Certains stickers sont laminés afin d'être encore plus résistants.
 
 ***
 
@@ -256,7 +257,7 @@ Après une séance de ponçage intensive, un coup d'apprêt, ponçage de nouveau
 
 \- Attention à l'excédent de peinture qui risque d'empêcher certains emboîtements.
 
-\- Une fois sèche, vous pouvez poser les 4 pâtins.
+\- Une fois sèche, vous pouvez poser les 4 patins.
 
 ![Mini OutRun – Peinture – photo 1](/images/mini-sega-outrun/20201129_171751-1.jpg) ![Mini OutRun – Peinture – photo 2](/images/mini-sega-outrun/20201129_171846-1.jpg) ![Mini OutRun – Peinture – photo 3](/images/mini-sega-outrun/20201129_171920-1.jpg)
 
@@ -281,7 +282,7 @@ Afin de faciliter la fabrication de notre mini OutRun, nous avons réalisé 5 **
 
 - **D-Pad** : pour la navigation dans les menus, elle se trouve sur le tableau de bord
 - **PCB de Contrôle** : pour les boutons A-B-X-Y-START-SELECT, qui se trouve en façade de la borne et le levier de vitesse.
-- **OutRun Master Board (OMB)** : sur laquelle toutes les autres **PCB** sont raccordées, elle se branche directement sur les ports `GPIO` d'un **Raspberry Pi** modèle 2-3-4.
+- **OutRun Master Board (OMB)** : sur laquelle toutes les autres **PCB** sont raccordées, elle se branche directement sur les ports `GPIO` d'un Raspberry Pi 3 modèle B+ (seul modèle testé).
 - **D-Sub IN** : Qui se fixe à l'intérieur de la borne et permet de communiquer avec le pédalier avec un câble DB-9 (**RS232**).
 - **D-Sub OUT** : Qui se fixe à l'intérieur du pédalier et permet de communiquer avec la borne et les différents éléments (pédales, Leds, **Breeze**, etc).
 
@@ -293,7 +294,7 @@ Afin de faciliter la fabrication de notre mini OutRun, nous avons réalisé 5 **
 
 La simplicité même ! Il suffit de plug les nappes de câbles **JST** sur les différentes **PCB** jusqu'à la **Master Board** qui est elle-même pluggée sur les ports `GPIO` du **Raspberry Pi**.
 
-On active ensuite l'option `GPIO`=1 dans le Recalbox.conf et le tour est joué !
+On active ensuite l'option `controllers.gpio.enabled=1` dans le Recalbox.conf et le tour est joué !
 
 ![Mini OutRun – Conception de 5 PCB – photo 3](/images/_commun/IMG_20201023_174308.jpg) ![Mini OutRun – Conception de 5 PCB – photo 4](/images/_commun/IMG_20201023_174310.jpg)
 ![Mini OutRun – Conception de 5 PCB – photo 5](/images/_commun/IMG_20201023_174314.jpg) ![Mini OutRun – Conception de 5 PCB – photo 6](/images/_commun/IMG_20201023_174318.jpg)
@@ -385,11 +386,26 @@ La première étape consiste à brancher le relais sur une alimentation `5v` afi
 ![Mini OutRun – Montage et réglage du relais pour la Breeze – photo 1](/images/mini-sega-outrun/IMG_20201222_145842.jpg) ![Mini OutRun – Montage et réglage du relais pour la Breeze – photo 2](/images/mini-sega-outrun/IMG_20201222_145845.jpg) ![Mini OutRun – Montage et réglage du relais pour la Breeze – photo 3](/images/mini-sega-outrun/IMG_20201222_160945.jpg)
 ![Mini OutRun – Montage et réglage du relais pour la Breeze – photo 4](/images/mini-sega-outrun/IMG_20201222_161004.jpg) ![Mini OutRun – Montage et réglage du relais pour la Breeze – photo 5](/images/mini-sega-outrun/IMG_20201222_161009.jpg)
 
-\- Brancher ensuite la phase du ventilateur (fil rouge) sur le deuxième slot du bornier du relais côté ventilateur breeze (connecteur 3 pins).
+\- Brancher ensuite le + du ventilateur (fil rouge) sur le deuxième slot du bornier du relais côté ventilateur Breeze (connecteur 3 pins).
 \- Brancher un fil (rouge)  sur le premier slot du bornier (juste à côté de l'autre) qui sera relié au `+12v` de l'alimentation.
-\- Le fil noir du ventilateur sera directement relié au neutre de l'alimentation.
+\- Le fil noir du ventilateur sera directement relié au GND (-V / COM) de l'alimentation.
 \- Sur l'autre extrémité du relais tempo, là où se trouve le petit bornier (2 pins) bleu foncé, brancher un fil rouge qui sera relié au + de la pcb **D-SUB IN**.
 \- Brancher ensuite un fil noir qui sera relié au - de la pcb **D-SUB IN** comme dans les photos ci-dessus.
+
+***
+
+<h3 id="tests-alim">Tests et réglage de l'alimentation :</h3>
+
+>
+>  **Attention au `220v` !!**
+
+> **IMPORTANT : régler la tension 5V AVANT de brancher l'OMB et le Raspberry Pi. Laissez-les débranchés pendant cette étape.**
+
+- A l'aide d'un multimètre, contrôler la tension de la sortie `5V` pour atteindre au maximum `5,20v`.
+
+- L'alimentation possède une petite vis permettant d'affiner le réglage. A l'aide d'un tournevis et d'un multimètre, vous pouvez changer la tension.
+
+- Le `12V` est prédéfini, pas de réglage à faire mais ça ne vous empêche pas de contrôler la valeur de celle-ci.
 
 ***
 
@@ -435,7 +451,7 @@ La première étape consiste à brancher le relais sur une alimentation `5v` afi
 >
 >  **Attention au `220v` !!**
 
-\- Brancher les câbles d'alimentation de l'amplificateur sur le `12v` et le neutre de l'alimentation.
+\- Brancher les câbles d'alimentation de l'amplificateur sur le `12V` et le GND (-V / COM) de l'alimentation.
 
 ![Mini OutRun – Amplificateur audio 12v PAM 8610 – photo 1](/images/mini-sega-outrun/IMG_20201227_183340-3.jpg)
 
@@ -443,7 +459,7 @@ La première étape consiste à brancher le relais sur une alimentation `5v` afi
 
 <h3 id="neiman">Neiman :</h3>
 
-\- Le Neiman assure le démarrage du PI, des leds et divers composants `5V` de la borne, il se clips tout simplement dans son logement.
+\- Le Neiman assure le démarrage du PI, des leds et divers composants `5V` de la borne, il se clipse tout simplement dans son logement.
 
 \- Le `+5v` de l'alimentation arrive au Neiman, puis du Neiman jusqu'au connecteur bleu de la **PCB** **OMB**. Lorsque vous tournerez la clef, la pcb **OMB** sera alimentée en `5V`.
 
@@ -453,6 +469,21 @@ Le - (`GND`) de la pcb **OMB** va directement à la masse (- / COM) de l'aliment
 ![Mini OutRun – Neiman – photo 4](/images/mini-sega-outrun/IMG_20201221_210116.jpg) ![Mini OutRun – Neiman – photo 5](/images/mini-sega-outrun/IMG_20201221_210120-1.jpg)
 
 ***
+
+***
+
+<h3 id="config-recalbox">Configuration Recalbox :</h3>
+
+Pour utiliser les contrôles GPIO de l'OMB, ajoutez dans `recalbox.conf` :
+
+`controllers.gpio.enabled=1`
+
+Le spinner est reconnu nativement par MAME. Configurez-le dans les paramètres de MAME :
+
+- **A** = accélérateur
+- **B** = frein
+- **X** et **Y** = vitesses
+- **Select + Start** = quitter le jeu
 
 <h2 id="chap-4">4. Assemblage final &amp; Résultat</h2>
 
@@ -584,7 +615,7 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 
 <h3 id="pedalier">Pédalier :</h3>
 
-\- Retirer les 8 patins en caoutchouc des pédales puis les insérer dans les 8 orifices de la partie inférieure du pédalier.; vous pouvez utiliser un point de colle afin qu'ils ne bougent plus.
+\- Retirer les 8 patins en caoutchouc des pédales puis les insérer dans les 8 orifices de la partie inférieure du pédalier ; vous pouvez utiliser un point de colle afin qu'ils ne bougent plus.
 
 \- Insérer et visser la pcb "**D-SUB OUT**".
 
@@ -602,7 +633,7 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 \- Fixer ensuite la partie inférieure des pédales avec 4 vis+écrous (photos)
 
 >
-> Les pédales possèdent à l'origine un seul microswitch, nous allons en installer 2 par pédale en utilisant des vis un peu plus grandes tout simplement. Les microswitch de la pédale de gauche serviront à activer les vibrations et le freinage. Les microswitchs sur la pédale de droite serviront à activer La Breeze et à accélérer.
+> Les pédales possèdent à l'origine un seul microswitch, nous allons en installer 2 par pédale en utilisant des vis un peu plus grandes tout simplement. Les microswitchs de la pédale de gauche serviront à activer les vibrations et le freinage. Les microswitchss sur la pédale de droite serviront à activer La Breeze et à accélérer.
 
 \- Installer et fixer les 2 microswitchs en utilisant 2 vis plus grandes (qui traversent les 2 microswitchs) mais en gardant le même principe de fixation sur le support d'origine.
 
@@ -614,7 +645,7 @@ Le 3ème Haut-parleur qui lui sera dans le pédalier sera branché sur le bornie
 
 \- Percer un trou de diam 1.5 en utilisant le trou de la pièce métallique comme guide.
 
-> Le but et de fixer cette petite pièce métallique qui va maintenir fermement le moteur afin qu'il ne se déloge pas de son emplacement lors des vibrations.
+> Le but est de fixer cette petite pièce métallique qui va maintenir fermement le moteur afin qu'il ne se déloge pas de son emplacement lors des vibrations.
 
 \- Visser fermement (vis de **2X6mm**) et vérifier que le moteur ne bouge pas.
 
@@ -670,10 +701,10 @@ Câble droit — pins reliés 1 à 1 : OK !
 
 <h3 id="resultat">Résultat :</h3>
 
-Les proportions et la jouabilité sont plutôt bonnes ! La **Breeze** souffle sans être trop, les vibrations sont sympa même si j'avoue ne pas freiner beaucoup !
+Les proportions et la jouabilité sont plutôt bonnes ! La **Breeze** souffle sans être trop, les vibrations sont sympas même si j'avoue ne pas freiner beaucoup !
 Le pédalier est plutôt agréable si l'on se positionne bien au-dessus.
 
-Cette petite borne est une réussite, elle est toute aussi jolie qu'agréable à jouer !
+Cette petite borne est une réussite, elle est tout aussi jolie qu'agréable à jouer !
 
 ![Mini OutRun – Résultat – photo 1](/images/mini-sega-outrun/20210104_131231.jpg) ![Mini OutRun – Résultat – photo 2](/images/mini-sega-outrun/IMG_20201230_134421.jpg) ![Mini OutRun – Résultat – photo 3](/images/mini-sega-outrun/IMG_20201230_134429.jpg)
 ![Mini OutRun – Résultat – photo 4](/images/mini-sega-outrun/IMG_20201230_134440.jpg) ![Mini OutRun – Résultat – photo 5](/images/mini-sega-outrun/IMG_20201230_134447.jpg)
