@@ -64,7 +64,11 @@ Les fichiers .STL, les stickers, etc :
 
 <p class="gm-makerworld">BIENTÔT DISPONIBLE SUR MAKERWORLD !</p>
 
+> **Note :** les pièces imprimées ont légèrement évolué et sont passées en version V3 (`Big8 V3.3mf`) afin de faciliter le montage : il peut donc y avoir quelques légères différences visuelles par rapport aux photos du prototype d'origine, mais l'architecture et l'assemblage restent globalement identiques.
+
 ---
+
+> **Note :** ce guide de montage s'appuie principalement sur une galerie photo détaillée étape par étape et sur le schéma électrique complet pour accompagner l'assemblage.
 
 Voici, en résumé, les étapes par lesquelles nous sommes passés:
 
@@ -165,8 +169,11 @@ Pour alimenter la bête, je décortique une Power Bank et je récupère les accu
 Une fois la batterie dans son emplacement, je referme le couvercle et commence à installer l'électronique.
 
 D'abord je positionne le Raspberry Pi3 avec ses ports accessibles du haut de la console.
-Ensuite vient le ventilateur qui va extraire l'air chaud et créer un flux d'air sur le Rasp (qui chauffe hard!)
+Ensuite vient le ventilateur qui va extraire l'air chaud et créer un flux d'air sur le Rasp (qui chauffe hard!).
+Le **petit ventilateur 5 V (20×20×10mm)** — qui n'est pas représenté sur le schéma électrique par souci de clarté — est câblé exactement comme les autres composants (Raspberry Pi 3, carte contrôleur LCD 8" et ampli PAM 8403), c'est-à-dire directement en parallèle sur la sortie 5 V de l'interrupteur général (bouton Power).
 Suivent le **PAM 8403** et la **carte contrôleur de l'écran LCD 8"** (qui chauffe aussi, mais raisonnablement). Ces trois éléments (Raspberry Pi 3, PAM 8403 et carte contrôleur de l'écran) sont tous alimentés en 5 V.
+
+*(Note technique : veillez à bien choisir une carte contrôleur pour la dalle LCD 8" fonctionnant en 5 V (comme sur notre montage) afin de pouvoir l'alimenter directement depuis la power bank sans convertisseur 12 V.)*
 Au moment où j'installe la carte de la power bank, quelques pattes cassent. Je ressoude tout ça à même la carte, à la loupe!
 Je vire les plastiques sur les câbles USB, `HDMI`, micro USB pour gagner de la place.
 Je mets en place la prise jack casque et l'entrée DC pour le rechargement des batteries.
@@ -184,7 +191,7 @@ Je mets en place la prise jack casque et l'entrée DC pour le rechargement des b
 Côté supérieur de la console je positionne les haut-parleurs.
 
 Pour les contrôles, je démonte deux manettes Super Nes et récupère la carte que je découpe en 3 parties : le D-Pad, les boutons Start et Select, et les quatre boutons.
-Je perce puis soude les fils sur les pistes... Une bonne galère, lors de la mise en place, car les soudures pètent les unes après les autres! Une fois toutes les soudures réparées, je fixe enfin chaque carte à l'emplacement prévu. (Les **PCB** découpés servent uniquement de supports pour les gommes conductrices : les fils soudés sur les pistes — avec une masse commune — sont reliés directement aux entrées `GPIO` du **Raspberry Pi**, en activant `controllers.gpio.enabled=1` dans `recalbox.conf`.)
+Je perce puis soude les fils sur les pistes... Une bonne galère, lors de la mise en place, car les soudures pètent les unes après les autres! Une fois toutes les soudures réparées, je fixe enfin chaque carte à l'emplacement prévu. La découpe des PCB SNES demande de la minutie et de la patience : il faut procéder progressivement (lime / Dremel) et tester régulièrement l'ajustement jusqu'à obtenir la forme exacte permettant de les insérer parfaitement dans les logements prévus sur la coque. (Les **PCB** découpés servent uniquement de supports pour les gommes conductrices : les fils soudés sur les pistes — avec une masse commune — sont reliés directement aux entrées `GPIO` du **Raspberry Pi**, en activant `controllers.gpio.enabled=1` dans `recalbox.conf`.)
 
 Au dos, il y a quatre boutons SNES ronds, comme A, B, X et Y : L1, R1 et deux autres. Ces derniers devaient servir de hotkeys, puis de L2 et R2, mais, mal placés, ils perturbaient le jeu : un appui par erreur nous faisait quitter la partie. Nous les avons finalement désactivés.
 
