@@ -58,13 +58,14 @@ watermark: true
 <tr><td>Électronique</td><td><img src="/images/bom/moteur-vibration-m20.png" alt="Moteur vibrant M20"><strong>Moteur vibrant M20</strong> — roue excentrique laiton, DC 1,5-6V ~1000 tr/min — retour de force (rumble)</td><td>1</td><td><a href="https://www.google.com/search?q=moteur+vibrant+5V+vibration" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Électronique</td><td><img src="/images/bom/resistance-100ohm.png" alt="Résistance 100 ohms"><strong>Résistance 100Ω</strong> — pour les LEDs</td><td>1</td><td><a href="https://www.google.com/search?q=resistance+100+ohms" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Câblage</td><td><img src="/images/bom/cable-rs232-db9.png" alt="Câble RS-232 DB9"><strong>Câble RS-232 DB9 mâle-mâle droit</strong> ~3m (type Nanocable 10.14.0103) — liaison des compteurs</td><td>1</td><td><a href="https://www.google.com/search?q=cable+rs232+droit+male+male" target="_blank" rel="noopener">Rechercher</a></td></tr>
-<tr><td>Câblage</td><td><img src="/images/bom/rallonge-usb-mount.png" alt="Rallonge USB panel mount"><img src="/images/bom/rallonge-rj45.png" alt="Rallonge RJ45 panel mount"><strong>Rallonge USB</strong> + <strong>rallonge RJ45</strong> type mount, fixation par vis</td><td>1+1</td><td><a href="https://www.google.com/search?q=rallonge+usb+%2B+rallonge+rj45" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Câblage</td><td><img src="/images/bom/rallonge-usb-mount.png" alt="Rallonge USB panel mount"><strong>Rallonge USB</strong> type mount, fixation par vis — déporte le port USB du Raspberry Pi sur le côté du châssis Body V3</td><td>1</td><td><a href="https://www.google.com/search?q=rallonge+usb+male+femelle+panel+mount" target="_blank" rel="noopener">Rechercher</a></td></tr>
+<tr><td>Câblage</td><td><img src="/images/bom/rallonge-rj45.png" alt="Rallonge RJ45 panel mount"><strong>Rallonge RJ45</strong> type mount CAT5, fixation par vis — déporte le port Ethernet RJ45 du Raspberry Pi sur le côté du châssis Body V3</td><td>1</td><td><a href="https://www.google.com/search?q=rallonge+rj45+panel+mount" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Visserie</td><td><img src="/images/bom/vis-metal.png" alt="Vis métal">Vis métal <strong>2×10mm</strong>, <strong>2×6mm</strong> et <strong>2×(2,5×30mm)</strong> pour le ventilateur 12V</td><td>—</td><td><a href="https://www.google.com/search?q=vis+metal+2x10mm+2x6mm" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Fixation</td><td><img src="/images/bom/patins.png" alt="Patins antidérapants"><strong>Patins Ø11mm</strong></td><td>4</td><td><a href="https://www.google.com/search?q=patins+11mm" target="_blank" rel="noopener">Rechercher</a></td></tr>
 </table>
 </details>
 
-> **À noter :** ce projet a été réalisé et testé avec un Raspberry Pi 3 modèle B+ uniquement. L'OMB mentionne la compatibilité Pi 2-3-4, mais seul le 3B+ a été utilisé.
+> **À noter :** ce projet a été réalisé et testé avec un Raspberry Pi 3 modèle B+ (châssis V2). Une **nouvelle version universelle du corps principal (Body V3)** permet désormais d'utiliser **n'importe quel modèle de Raspberry Pi (Pi 2, 3, 4, 5…)** grâce à un montage interne et des rallonges USB/RJ45 panel-mount.
 
 
 Les fichiers .STL, les stickers, etc :
@@ -164,6 +165,14 @@ Une des nouveautés que nous avons voulu absolument ajouter ! Mais c'est quoi la
 ***
 
 <h3 id="structure">La structure :</h3>
+
+> **💡 Évolution V3 : Corps principal universel (compatible tous Raspberry Pi)**
+>
+> **Pourquoi cette évolution :** Sur l'ancienne version (Body V2), le Raspberry Pi se fixait directement contre la paroi droite pour que ses ports USB et RJ45 affleurent à travers les découpes extérieures. C'était pratique, mais cela imposait de modifier et d'imprimer une version différente du corps principal selon le modèle de Raspberry Pi utilisé.
+>
+> **Ce qui change sur le Body V3 :** Le support à 4 plots du Raspberry Pi est désormais recentré à l'intérieur du châssis, et la paroi droite accueille deux emplacements normalisés pour visser une **rallonge USB type mount** et une **rallonge RJ45 type mount CAT5** reliées au Pi. Le châssis devient ainsi **100 % universel** quel que soit le modèle de Raspberry Pi.
+>
+> **Déport de la carte contrôleur LCD (`Support Carte.stl`) :** Pour libérer l'espace interne nécessaire au recentrage du Raspberry Pi sur le Body V3, l'emplacement de la carte contrôleur LCD (auparavant situé au fond du châssis à côté du Pi sur le Body V2) a été supprimé et déporté directement à l'arrière du bezel grâce à une nouvelle pièce à double fonction : **`Support Carte.stl`**. Cette pièce se visse dans le bezel (vis type Phillips) pour **maintenir l'écran LCD 9,7" bien plaqué** tout en servant de **support de fixation à la carte contrôleur LCD**.
 
 \- Elle se compose de plusieurs parties dont le "corps" est la principale pièce, la plus grosse et la plus longue à imprimer. Il aura fallu 5 jours en 0,2 mm avec un taux de remplissage à 30% !
 
@@ -336,6 +345,8 @@ Ne pas oublier que le **Raspberry Pi** est alimenté par la pcb **OMB** !
 ***
 
 <h3 id="montage-pcb">Montage des PCB et divers éléments :</h3>
+
+> **💡 Version Body V3 :** le Raspberry Pi se visse sur les 4 plots centraux et se raccorde aux rallonges USB et RJ45 panel-mount fixées sur la paroi droite.
 
 Le montage commence en fixant les <a href="/projets/kit-outrun/" class="gm-pcb-link" style="color: var(--color-neon-300); text-decoration: underline; text-decoration-color: rgba(255, 107, 26, 0.5); text-underline-offset: 3px; background: rgba(255, 107, 26, 0.12); padding: 0.15em 0.4em; border-radius: 4px; font-weight: 600; transition: background 0.15s ease, color 0.15s ease;" onmouseover="this.style.background='rgba(255, 107, 26, 0.25)'" onmouseout="this.style.background='rgba(255, 107, 26, 0.12)'">5 PCB OutRun</a> à l'intérieur de la borne :
 
@@ -542,6 +553,8 @@ Le 3e haut-parleur qui lui sera dans le pédalier sera branché sur le bornier g
 ***
 
 <h3 id="bezel">Bezel :</h3>
+
+> **💡 Version Body V3 :** la pièce de maintien d'origine est remplacée par `Support Carte.stl` (fixée par vis type Phillips), qui maintient l'écran LCD et porte la carte contrôleur directement derrière le bezel.
 
 \- Placer le LCD 9,7 pouces dans le bezel.
 
