@@ -179,12 +179,6 @@ _Corps principal Body V3 (universel) : support Pi recentré sur 4 plots internes
 
 _Ancien corps principal Body V2 : accès direct aux ports du Pi sur le côté droit et support de carte contrôleur LCD intégré au fond du châssis._
 
-![Mini OutRun – Support Carte.stl](/images/mini-sega-outrun/support-carte-bezel.jpg)
-
-_Nouvelle pièce « Support Carte.stl » (en jaune) fixée à l'arrière du bezel : plaque la dalle LCD 9,7" et accueille la carte contrôleur vidéo._
-
-\- Elle se compose de plusieurs parties dont le "corps" est la principale pièce, la plus grosse et la plus longue à imprimer. Il aura fallu 5 jours en 0,2 mm avec un taux de remplissage à 30% !
-
 _Le Corps ci-dessous :_
 
 ![Mini OutRun – La structure – photo 1](/images/mini-sega-outrun/IMG_20201108_210303-1.jpg)
