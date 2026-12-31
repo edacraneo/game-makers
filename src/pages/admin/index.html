@@ -8,5 +8,11 @@
   </head>
   <body>
     <script src="https://unpkg.com/@sveltia/cms/dist/sveltia-cms.js"></script>
+    <script>
+      // Styles d'aperçu calqués sur le rendu réel du site : améliore la
+      // lisibilité du panneau d'aperçu et la synchronisation de défilement
+      // (hauteurs d'images proches du site, plus de décalage éditeur/aperçu).
+      window.CMS.registerPreviewStyle('/admin/preview.css');
+    </script>
   </body>
 </html>

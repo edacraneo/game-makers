@@ -1,0 +1,202 @@
+/*
+ * Styles d'aperçu Sveltia CMS — calqués sur le rendu réel du site
+ * (src/styles/global.css, bloc .gm-content) pour que la synchronisation
+ * de défilement éditeur/aperçu reste cohérente.
+ */
+
+:root {
+  --color-ink-950: #0b0b10;
+  --color-ink-900: #12121a;
+  --color-ink-850: #171722;
+  --color-ink-800: #1c1c28;
+  --color-ink-700: #2a2a3a;
+  --color-ink-600: #3a3a4e;
+  --color-ink-400: #8a8a9e;
+  --color-ink-200: #c8c8d4;
+  --color-ink-100: #e4e4ec;
+  --color-neon-500: #ff6b1a;
+  --color-neon-400: #ff8c47;
+  --color-neon-300: #ffa86e;
+  --color-cyanx-300: #6ee7e7;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+html, body {
+  background: var(--color-ink-950) !important;
+  color: var(--color-ink-200) !important;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+body {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 1.5rem 2rem;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--color-ink-100);
+  font-weight: 700;
+  line-height: 1.25;
+  margin: 1.6em 0 0.6em;
+}
+h1 { font-size: 1.9em; }
+h2 { font-size: 1.55em; }
+h3 { font-size: 1.25em; color: var(--color-neon-300); }
+h4 { font-size: 1.1em; }
+
+p { margin: 1em 0; }
+
+a { color: var(--color-neon-400); text-decoration: underline; text-underline-offset: 3px; }
+
+strong { color: var(--color-ink-100); }
+
+/* Images : contraintes comme sur le site pour garder des hauteurs
+   d'aperçu proches de la réalité (synchro de scroll). */
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  border: 1px solid var(--color-ink-700);
+  background: var(--color-ink-900);
+}
+img.gm-partner-logo {
+  height: 96px;
+  width: auto;
+  max-width: 220px;
+  object-fit: contain;
+  padding: 10px 14px;
+  background: #fff;
+}
+figure { margin: 2em 0; }
+figcaption, .gm-figure figcaption {
+  font-size: 0.85em;
+  color: var(--color-ink-400);
+  text-align: center;
+  margin-top: 0.5em;
+}
+
+/* Galeries d'images consécutives du site : rangée de 2-3 */
+.gm-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 2em 0;
+}
+.gm-gallery img, .gm-gallery figure { flex: 1 1 30%; max-width: 32%; margin: 0; }
+
+ul, ol { margin: 1em 0; padding-left: 1.6em; }
+ul { list-style: disc; }
+ul > li::marker, ol > li::marker { color: var(--color-neon-500); }
+li { margin: 0.35em 0; }
+
+blockquote {
+  border-left: 3px solid var(--color-neon-500);
+  background: linear-gradient(90deg, rgba(255, 107, 26, 0.07), transparent 70%);
+  padding: 1em 1.4em;
+  border-radius: 0 10px 10px 0;
+  color: var(--color-ink-200);
+  margin: 1.5em 0;
+}
+blockquote strong { color: var(--color-neon-300); }
+
+.gm-warning {
+  border: 1px solid rgba(245, 158, 11, 0.3);
+  border-left: 3px solid #f59e0b;
+  background: linear-gradient(90deg, rgba(245, 158, 11, 0.08), transparent 75%);
+  border-radius: 0 10px 10px 0;
+  padding: 1em 1.4em;
+}
+.gm-warning strong { color: #fbbf24; }
+
+hr {
+  border: none;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--color-ink-600), transparent);
+  margin: 2.5em 0;
+}
+
+code {
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+  background: var(--color-ink-850);
+  border: 1px solid var(--color-ink-700);
+  border-radius: 5px;
+  padding: 0.15em 0.4em;
+  color: var(--color-cyanx-300);
+}
+pre {
+  background: var(--color-ink-900);
+  border: 1px solid var(--color-ink-700);
+  border-radius: 10px;
+  padding: 1em 1.2em;
+  overflow-x: auto;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: var(--color-cyanx-300);
+}
+pre code { background: none; border: none; padding: 0; font-size: inherit; color: inherit; }
+
+/* Tableaux (BOM) */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85em;
+  margin: 1em 0;
+}
+th, td {
+  border: 1px solid var(--color-ink-700);
+  padding: 0.5em 0.7em;
+  text-align: left;
+  vertical-align: top;
+}
+th { background: var(--color-ink-850); color: var(--color-neon-300); font-family: var(--font-mono); font-size: 0.9em; }
+td img { max-width: 90px; border: none; }
+
+details.gm-bom, details {
+  border: 1px solid var(--color-ink-700);
+  border-radius: 10px;
+  background: var(--color-ink-900);
+  padding: 0.8em 1.2em;
+  margin: 1.5em 0;
+}
+details summary {
+  cursor: pointer;
+  color: var(--color-neon-300);
+  font-weight: 600;
+}
+
+/* Boutons de téléchargement (MakerWorld, STL…) */
+.gm-dl-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid var(--color-neon-500);
+  background: rgba(255, 107, 26, 0.1);
+  border-radius: 10px;
+  padding: 10px 16px;
+  color: var(--color-neon-300) !important;
+  text-decoration: none !important;
+  font-weight: 600;
+}
+.gm-dl-btn small { display: block; font-weight: 400; color: var(--color-ink-400); font-size: 0.8em; }
+
+.gm-pcb-link {
+  color: var(--color-neon-300);
+  background: rgba(255, 107, 26, 0.12);
+  border-radius: 5px;
+  padding: 0.1em 0.35em;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Embeds vidéo : espace réservé visible */
+.gm-embed, iframe {
+  max-width: 100%;
+  border-radius: 10px;
+  background: var(--color-ink-900);
+}
+iframe { aspect-ratio: 16 / 9; width: 100%; height: auto; min-height: 200px; display: block; }
