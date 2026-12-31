@@ -174,6 +174,15 @@ Une des nouveautés que nous avons voulu absolument ajouter ! Mais c'est quoi la
 >
 > **Déport de la carte contrôleur LCD (`Support Carte.stl`) :** Pour libérer l'espace interne nécessaire au recentrage du Raspberry Pi sur le Body V3, l'emplacement de la carte contrôleur LCD (auparavant situé au fond du châssis à côté du Pi sur le Body V2) a été supprimé et déporté directement à l'arrière du bezel grâce à une nouvelle pièce à double fonction : **`Support Carte.stl`**. Cette pièce se visse dans le bezel (vis type Phillips) pour **maintenir l'écran LCD 9,7" bien plaqué** tout en servant de **support de fixation à la carte contrôleur LCD**.
 
+![Mini OutRun – Body V3 universel](/images/mini-sega-outrun/body-v3-universel.jpg)
+*Corps principal Body V3 (universel) : support Pi recentré sur 4 plots internes, emplacements panel-mount USB/RJ45 à droite et suppression du support de carte LCD au fond.*
+
+![Mini OutRun – Body V2 ancien](/images/mini-sega-outrun/body-v2-ancien.jpg)
+*Ancien corps principal Body V2 : accès direct aux ports du Pi sur le côté droit et support de carte contrôleur LCD intégré au fond du châssis.*
+
+![Mini OutRun – Support Carte.stl](/images/mini-sega-outrun/support-carte-bezel.jpg)
+*Nouvelle pièce « Support Carte.stl » (en jaune) fixée à l'arrière du bezel : plaque la dalle LCD 9,7" et accueille la carte contrôleur vidéo.*
+
 \- Elle se compose de plusieurs parties dont le "corps" est la principale pièce, la plus grosse et la plus longue à imprimer. Il aura fallu 5 jours en 0,2 mm avec un taux de remplissage à 30% !
 
 _Le Corps ci-dessous :_
