@@ -52,11 +52,16 @@ a { color: var(--color-neon-400); text-decoration: underline; text-underline-off
 
 strong { color: var(--color-ink-100); }
 
-/* Images : contraintes comme sur le site pour garder des hauteurs
-   d'aperçu proches de la réalité (synchro de scroll). */
+/* Images : hauteur plafonnée dans l'aperçu. La synchro de scroll
+   éditeur/aperçu étant proportionnelle, des images trop hautes
+   décalent tout le reste du document (dans l'éditeur, une image
+   n'est qu'une ligne de texte). */
 img {
   max-width: 100%;
+  max-height: 300px;
   height: auto;
+  width: auto;
+  display: block;
   border-radius: 10px;
   border: 1px solid var(--color-ink-700);
   background: var(--color-ink-900);
@@ -85,6 +90,13 @@ figcaption, .gm-figure figcaption {
   margin: 2em 0;
 }
 .gm-gallery img, .gm-gallery figure { flex: 1 1 30%; max-width: 32%; margin: 0; }
+.gm-gallery img { max-height: 200px; object-fit: cover; width: 100%; }
+
+/* Tableaux BOM : vignettes petites, tableau compact */
+table td img { max-height: 60px; max-width: 90px; }
+
+/* Vidéos plafonnées aussi */
+iframe { max-height: 320px; }
 
 ul, ol { margin: 1em 0; padding-left: 1.6em; }
 ul { list-style: disc; }
