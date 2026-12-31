@@ -30,7 +30,7 @@ watermark: true
 <tr><td>Système</td><td><img src="/images/bom/radiateurs-pi.png" alt="Kit radiateurs Raspberry Pi"><strong>Kit de radiateurs</strong> pour Raspberry Pi</td><td>1 lot</td><td><a href="https://www.google.com/search?q=kit+radiateurs+raspberry+pi" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Système</td><td><img src="/images/bom/microsd-recalbox.png" alt="Carte microSD Recalbox"><strong>Carte microSD classe 10</strong> — système Recalbox</td><td>1</td><td><a href="https://www.google.com/search?q=carte+micro+sd+classe+10+raspberry" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Système</td><td><img src="/images/bom/rallonge-microsd-tf.png" alt="Rallonge microSD TF"><strong>Rallonge microSD</strong> — déporte le slot</td><td>1</td><td><a href="https://www.google.com/search?q=rallonge+extension+micro+sd+TF" target="_blank" rel="noopener">Rechercher</a></td></tr>
-<tr><td>Système</td><td><img src="/images/bom/pcb-outrun.png" alt="PCB OutRun Game Makers"><strong>5 PCB OutRun</strong> — cartes maison Game Makers (**D-SUB IN**, ampli, etc.)</td><td>5</td><td>—</td></tr>
+<tr><td>Système</td><td><img src="/images/bom/pcb-outrun.png" alt="PCB OutRun Game Makers"><a href="/projets/kit-outrun/" class="gm-pcb-link" style="color: var(--color-neon-300); text-decoration: underline; text-decoration-color: rgba(255, 107, 26, 0.5); text-underline-offset: 3px; background: rgba(255, 107, 26, 0.12); padding: 0.15em 0.4em; border-radius: 4px; font-weight: 600; transition: background 0.15s ease, color 0.15s ease;" onmouseover="this.style.background='rgba(255, 107, 26, 0.25)'" onmouseout="this.style.background='rgba(255, 107, 26, 0.12)'">5 PCB OutRun</a> — cartes maison Game Makers (**D-SUB IN**, ampli, etc.)</td><td>5</td><td>—</td></tr>
 <tr><td>Câblage</td><td><img src="/images/bom/nappes-jst.png" alt="Nappes JST"><strong>Nappes JST</strong> pour connexion PCB (longueurs variées selon l'emplacement)</td><td>—</td><td><a href="https://www.google.com/search?q=nappes+jst+connexion+pcb" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Système</td><td><img src="/images/bom/ventilateur-40x40x20.png" alt="Ventilateur 40mm"><strong>Ventilateur 40×40×10mm 5V</strong></td><td>1</td><td><a href="https://www.google.com/search?q=ventilateur+40x40x10mm+5V" target="_blank" rel="noopener">Rechercher</a></td></tr>
 <tr><td>Système</td><td><img src="/images/bom/ventilateur-60x60x25-sunon.png" alt="Ventilateur Sunon 60x60x25 12V"><strong>Ventilateur Sunon MF60251VX-1000U-A99</strong> — 60×60×25mm, 12V DC 1,56W, 5200 tr/min, 45,9 m³/h « Breeze »</td><td>1</td><td><a href="https://www.google.com/search?q=Sunon+MF60251VX+ventilateur+60x60x25+12V" target="_blank" rel="noopener">Rechercher</a></td></tr>
@@ -278,7 +278,7 @@ Les stickers des Sides sont à mettre à la fin, lorsque la borne sera terminée
 
 <h3 id="pcb">Conception de 5 PCB :</h3>
 
-Afin de faciliter la fabrication de notre mini OutRun, nous avons réalisé 5 **PCB** :
+Afin de faciliter la fabrication de notre mini OutRun, nous avons réalisé <a href="/projets/kit-outrun/" class="gm-pcb-link" style="color: var(--color-neon-300); text-decoration: underline; text-decoration-color: rgba(255, 107, 26, 0.5); text-underline-offset: 3px; background: rgba(255, 107, 26, 0.12); padding: 0.15em 0.4em; border-radius: 4px; font-weight: 600; transition: background 0.15s ease, color 0.15s ease;" onmouseover="this.style.background='rgba(255, 107, 26, 0.25)'" onmouseout="this.style.background='rgba(255, 107, 26, 0.12)'">5 PCB OutRun</a> :
 
 - **D-Pad** : pour la navigation dans les menus, elle se trouve sur le tableau de bord
 - **PCB de Contrôle** : pour les boutons A-B-X-Y-START-SELECT, qui se trouve en façade de la borne et le levier de vitesse.
@@ -337,7 +337,7 @@ Ne pas oublier que le **Raspberry Pi** est alimenté par la pcb **OMB** !
 
 <h3 id="montage-pcb">Montage des PCB et divers éléments :</h3>
 
-Le montage commence en fixant les différentes **PCB** à l'intérieur de la borne :
+Le montage commence en fixant les <a href="/projets/kit-outrun/" class="gm-pcb-link" style="color: var(--color-neon-300); text-decoration: underline; text-decoration-color: rgba(255, 107, 26, 0.5); text-underline-offset: 3px; background: rgba(255, 107, 26, 0.12); padding: 0.15em 0.4em; border-radius: 4px; font-weight: 600; transition: background 0.15s ease, color 0.15s ease;" onmouseover="this.style.background='rgba(255, 107, 26, 0.25)'" onmouseout="this.style.background='rgba(255, 107, 26, 0.12)'">5 PCB OutRun</a> à l'intérieur de la borne :
 
 ![Mini OutRun – Montage des PCB et divers éléments – photo 1](/images/mini-sega-outrun/20201130_205941-1.jpg) ![Mini OutRun – Montage des PCB et divers éléments – photo 2](/images/mini-sega-outrun/20201130_210023-1.jpg) ![Mini OutRun – Montage des PCB et divers éléments – photo 3](/images/mini-sega-outrun/IMG_20201130_205912-1.jpg)
 ![Mini OutRun – Montage des PCB et divers éléments – photo 4](/images/mini-sega-outrun/IMG_20201201_160721-1.jpg) ![Mini OutRun – Montage des PCB et divers éléments – photo 5](/images/mini-sega-outrun/IMG_20201201_160740-1.jpg)
