@@ -11,12 +11,12 @@ authors:
   - Ian57
   - eLLuiGi
 feature: /images/mini-sega-outrun/IMG_20210108_215400-1.jpg
-excerpt: "Hommage à la borne SEGA OutRun : spinner, pédales, levier de vitesse et compteurs."
+excerpt: 'Hommage à la borne SEGA OutRun : spinner, pédales, levier de vitesse et compteurs.'
 featured: false
-visible: true
 license: true
-support: true
 watermark: true
+support: true
+visible: true
 ---
 
 ![Mini OutRun](/images/mini-sega-outrun/IMG_20210108_215400.jpg)
@@ -67,7 +67,6 @@ watermark: true
 
 > **À noter :** ce projet a été réalisé et testé avec un Raspberry Pi 3 modèle B+ (châssis V2). Une **nouvelle version universelle du corps principal (Body V3)** permet désormais d'utiliser **n'importe quel modèle de Raspberry Pi (Pi 2, 3, 4, 5…)** grâce à un montage interne et des rallonges USB/RJ45 panel-mount.
 
-
 Les fichiers .STL, les stickers, etc :
 
 <p class="gm-dl"><a class="gm-dl-btn" href="https://makerworld.com/fr/models/3986343-mini-out-run#profileId-4655219" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 21 7.5v9l-9 5-9-5v-9z"/><path d="M3.5 7.5 12 12l8.5-4.5M12 12v9.5"/></svg><span>MINI OUTRUN SUR MAKERWORLD<small>Fichiers STL · stickers · profils d'impression — cliquez pour télécharger</small></span></a></p>
@@ -88,38 +87,38 @@ Nous tenons à remercier **[Art'Cab](/partenaires#artcab)** pour nous avoir four
 **Sommaire :**
 
 1. [Conception & Impression 3D](#chap-1)
-   - [Le Design](#design)
-   - [La Breeze](#breeze)
-   - [Vibrations au freinage](#vibrations)
-   - [La structure](#structure)
-   - [L'impression des différentes pièces](#impression)
-   - [Assemblage des pièces 3D](#assemblage)
-   - [Les Stickers](#stickers)
+    - [Le Design](#design)
+    - [La Breeze](#breeze)
+    - [Vibrations au freinage](#vibrations)
+    - [La structure](#structure)
+    - [L'impression des différentes pièces](#impression)
+    - [Assemblage des pièces 3D](#assemblage)
+    - [Les Stickers](#stickers)
 2. [Préparation & Finitions](#chap-2)
-   - [Montage à blanc](#montage-a-blanc)
-   - [Ponçage et préparation](#poncage)
-   - [Peinture](#peinture)
-   - [Pose des stickers](#pose-stickers)
+    - [Montage à blanc](#montage-a-blanc)
+    - [Ponçage et préparation](#poncage)
+    - [Peinture](#peinture)
+    - [Pose des stickers](#pose-stickers)
 3. [Électronique & Câblage](#chap-3)
-   - [Conception de 5 PCB](#pcb)
-   - [Schéma électrique simplifié de la borne](#schema-borne)
-   - [Schéma électrique simplifié du pédalier](#schema-pedalier)
-   - [Montage des PCB et divers éléments](#montage-pcb)
-   - [Montage et réglage du relais pour la Breeze](#relais-breeze)
-   - [L'alimentation](#alimentation)
-   - [Tests et réglage de l'alimentation](#tests-alim)
-   - [Amplificateur audio 12V PAM 8610](#ampli)
-   - [Neiman](#neiman)
+    - [Conception de 5 PCB](#pcb)
+    - [Schéma électrique simplifié de la borne](#schema-borne)
+    - [Schéma électrique simplifié du pédalier](#schema-pedalier)
+    - [Montage des PCB et divers éléments](#montage-pcb)
+    - [Montage et réglage du relais pour la Breeze](#relais-breeze)
+    - [L'alimentation](#alimentation)
+    - [Tests et réglage de l'alimentation](#tests-alim)
+    - [Amplificateur audio 12V PAM 8610](#ampli)
+    - [Neiman](#neiman)
 4. [Assemblage final & Résultat](#chap-4)
-   - [Les haut-parleurs](#haut-parleurs)
-   - [Rétroéclairage des compteurs](#retro-eclairage)
-   - [Tableau de bord](#tableau-de-bord)
-   - [Bezel](#bezel)
-   - [Topper](#topper)
-   - [Pédalier](#pedalier)
-   - [⚠️ Attention : le câble RS 232 doit être DROIT !](#cable-rs232)
-   - [Résultat](#resultat)
-   - [Vidéo réalisée lors de nos essais](#video)
+    - [Les haut-parleurs](#haut-parleurs)
+    - [Rétroéclairage des compteurs](#retro-eclairage)
+    - [Tableau de bord](#tableau-de-bord)
+    - [Bezel](#bezel)
+    - [Topper](#topper)
+    - [Pédalier](#pedalier)
+    - [⚠️ Attention : le câble RS 232 doit être DROIT !](#cable-rs232)
+    - [Résultat](#resultat)
+    - [Vidéo réalisée lors de nos essais](#video)
 
 ***
 
@@ -171,17 +170,18 @@ Une des nouveautés que nous avons voulu absolument ajouter ! Mais c'est quoi la
 > **Pourquoi cette évolution :** Sur l'ancienne version (Body V2), le Raspberry Pi se fixait directement contre la paroi droite pour que ses ports USB et RJ45 affleurent à travers les découpes extérieures. C'était pratique, mais cela imposait de modifier et d'imprimer une version différente du corps principal selon le modèle de Raspberry Pi utilisé.
 >
 > **Ce qui change sur le Body V3 :** Le support à 4 plots du Raspberry Pi est désormais recentré à l'intérieur du châssis, et la paroi droite accueille deux emplacements normalisés pour visser une **rallonge USB type mount** et une **rallonge RJ45 type mount CAT5** reliées au Pi. Le châssis devient ainsi **100 % universel** quel que soit le modèle de Raspberry Pi.
->
-> **Déport de la carte contrôleur LCD (`Support Carte.stl`) :** Pour libérer l'espace interne nécessaire au recentrage du Raspberry Pi sur le Body V3, l'emplacement de la carte contrôleur LCD (auparavant situé au fond du châssis à côté du Pi sur le Body V2) a été supprimé et déporté directement à l'arrière du bezel grâce à une nouvelle pièce à double fonction : **`Support Carte.stl`**. Cette pièce se visse dans le bezel (vis type Phillips) pour **maintenir l'écran LCD 9,7" bien plaqué** tout en servant de **support de fixation à la carte contrôleur LCD**.
 
 ![Mini OutRun – Body V3 universel](/images/mini-sega-outrun/body-v3-universel.jpg)
-*Corps principal Body V3 (universel) : support Pi recentré sur 4 plots internes, emplacements panel-mount USB/RJ45 à droite et suppression du support de carte LCD au fond.*
+
+_Corps principal Body V3 (universel) : support Pi recentré sur 4 plots internes, emplacements panel-mount USB/RJ45 à droite et suppression du support de carte LCD au fond._
 
 ![Mini OutRun – Body V2 ancien](/images/mini-sega-outrun/body-v2-ancien.jpg)
-*Ancien corps principal Body V2 : accès direct aux ports du Pi sur le côté droit et support de carte contrôleur LCD intégré au fond du châssis.*
+
+_Ancien corps principal Body V2 : accès direct aux ports du Pi sur le côté droit et support de carte contrôleur LCD intégré au fond du châssis._
 
 ![Mini OutRun – Support Carte.stl](/images/mini-sega-outrun/support-carte-bezel.jpg)
-*Nouvelle pièce « Support Carte.stl » (en jaune) fixée à l'arrière du bezel : plaque la dalle LCD 9,7" et accueille la carte contrôleur vidéo.*
+
+_Nouvelle pièce « Support Carte.stl » (en jaune) fixée à l'arrière du bezel : plaque la dalle LCD 9,7" et accueille la carte contrôleur vidéo._
 
 \- Elle se compose de plusieurs parties dont le "corps" est la principale pièce, la plus grosse et la plus longue à imprimer. Il aura fallu 5 jours en 0,2 mm avec un taux de remplissage à 30% !
 
@@ -422,9 +422,7 @@ La première étape consiste à brancher le relais sur une alimentation `5V` afi
 > **IMPORTANT : régler la tension 5V AVANT de brancher l'OMB et le Raspberry Pi. Laissez-les débranchés pendant cette étape.**
 
 - A l'aide d'un multimètre, contrôler la tension de la sortie `5V` pour atteindre au maximum `5,20v`.
-
 - L'alimentation possède une petite vis permettant d'affiner le réglage. A l'aide d'un tournevis et d'un multimètre, vous pouvez changer la tension.
-
 - Le `12V` est prédéfini, pas de réglage à faire mais ça ne vous empêche pas de contrôler la valeur de celle-ci.
 
 ***
@@ -436,14 +434,10 @@ La première étape consiste à brancher le relais sur une alimentation `5V` afi
 
 - Mettre en place le module EMI (bloc électrique).
 - Souder/fixer la phase, le neutre et la masse, puis mettre de la gaine thermo rétractable pour isoler et rendre sécuritaire cette partie.
-
 - Faire glisser la prise dans son logement et passer les vis de 3mm dans les trous, ne pas hésiter à repercer si les trous sont trop petits.
-
 - Mettre les écrous et visser raisonnablement.
-
 - Fixer ensuite l'alimentation au châssis, vous devez utiliser deux vis de diam 2,5 mm et de 10 mm de longueur environ, que vous passerez par l'arrière de la borne.
- - Positionner l'alimentation dans son logement et visser raisonnablement.
-
+- Positionner l'alimentation dans son logement et visser raisonnablement.
 - Réaliser ensuite les branchements de la phase, neutre et terre.
 
 ![Mini OutRun – L'alimentation – photo 1](/images/mini-sega-outrun/IMG_20201226_230916.jpg) ![Mini OutRun – L'alimentation – photo 2](/images/mini-sega-outrun/IMG_20201226_230925.jpg) ![Mini OutRun – L'alimentation – photo 3](/images/mini-sega-outrun/IMG_20201226_230958.jpg)
@@ -562,8 +556,6 @@ Le 3e haut-parleur qui lui sera dans le pédalier sera branché sur le bornier g
 ***
 
 <h3 id="bezel">Bezel :</h3>
-
-> **💡 Version Body V3 :** la pièce de maintien d'origine est remplacée par `Support Carte.stl` (fixée par vis type Phillips), qui maintient l'écran LCD et porte la carte contrôleur directement derrière le bezel.
 
 \- Placer le LCD 9,7 pouces dans le bezel.
 
