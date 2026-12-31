@@ -17,11 +17,11 @@ watermark: true
 ---
 Afin de faciliter la fabrication de notre [Mini OutRun](/projets/mini-sega-outrun/), nous avons réalisé 5 **PCB** :
 
-- **D-Pad** : pour la navigation dans les menus, elle se trouve sur le tableau de bord
-- **PCB de Contrôle** : pour les boutons A-B-X-Y-START-SELECT, qui se trouve en façade de la borne
-- **OutRun Master Board (OMB)** : sur laquelle toutes les autres **PCB** sont raccordées, elle se branche directement sur les ports `GPIO` d'un **Raspberry Pi** modèles 2 et 3 (connecteur `GPIO` 40 broches).
-- **D-Sub IN** : qui se fixe à l'intérieur de la borne et permet de communiquer avec les différents éléments du pédalier à l'aide d'un câble DB-9 (**RS232**) DROIT (broche à broche, surtout pas croisé).
-- **D-Sub OUT** : qui se fixe à l'intérieur du pédalier et permet de communiquer avec la borne.
+- **[D-Pad](https://oshwlab.com/edacraneo/outrun)** : pour la navigation dans les menus, elle se trouve sur le tableau de bord
+- **[PCB de Contrôle](https://oshwlab.com/edacraneo/outrun-board)** : pour les boutons A-B-X-Y-START-SELECT, qui se trouve en façade de la borne
+- **[OutRun Master Board (OMB)](https://oshwlab.com/edacraneo/outrun-pcb)** : sur laquelle toutes les autres **PCB** sont raccordées, elle se branche directement sur les ports `GPIO` d'un **Raspberry Pi** modèles 2 et 3 (connecteur `GPIO` 40 broches).
+- **[D-Sub IN](https://oshwlab.com/edacraneo/rj45)** : qui se fixe à l'intérieur de la borne et permet de communiquer avec les différents éléments du pédalier à l'aide d'un câble DB-9 (**RS232**) DROIT (broche à broche, surtout pas croisé).
+- **[D-Sub OUT](https://oshwlab.com/edacraneo/outrun-rj45-out)** : qui se fixe à l'intérieur du pédalier et permet de communiquer avec la borne.
 
 > **À noter :** ce projet a été réalisé et testé avec un Raspberry Pi 2 ou 3 — les versions supérieures (Pi 4, Pi 5…) n'ont pas été testées.
 
@@ -86,6 +86,27 @@ C'est la **PCB** principale, la **Master Board** est alimentée par du `5V` à t
 
 <h2 id="chap-5">5. Où les faire fabriquer ?</h2>
 
-Les **PCB** du kit seront présentés sur **JLCPCB** : vous pourrez les faire fabriquer vous-même en passant commande directement auprès de leur service de fabrication — aucun composant n'est fourni.
+Les **PCB** du kit sont partagées en open hardware : les 5 cartes sont disponibles sur **OSHWLab** et vous pouvez les faire fabriquer vous-même en passant commande directement auprès du service de fabrication de votre choix (**JLCPCB**, PCBWay…), aucun composant n'est fourni (câbles **JST**, etc.).
 
-<p class="gm-makerworld">BIENTÔT DISPONIBLE SUR JLCPCB !</p>
+**Les 5 cartes du kit sur OSHWLab :**
+
+1. **[OutRun Master Board (OMB)](https://oshwlab.com/edacraneo/outrun-pcb)** — Carte principale sur GPIO Raspberry Pi
+2. **[PCB de Contrôle (OutRun Controls)](https://oshwlab.com/edacraneo/outrun-board)** — Boutons A, B, X, Y, Start, Select et levier de vitesse
+3. **[OutRun D-Pad](https://oshwlab.com/edacraneo/outrun)** — Croix directionnelle de navigation sur le tableau de bord
+4. **[OutRun D-SUB IN](https://oshwlab.com/edacraneo/rj45)** — Interface interne DB-9 (RS-232) avec le pédalier, relais Breeze et audio
+5. **[OutRun D-SUB OUT](https://oshwlab.com/edacraneo/outrun-rj45-out)** — Interface logée dans le pédalier (pédales, vibrations, LEDs RGB, haut-parleur)
+
+<p class="gm-makerworld">FICHIERS DE FABRICATION DISPONIBLES SUR OSHWLAB !</p>
+
+**Comment commander les cartes sur OSHWLab / JLCPCB ?**
+
+Sur la page OSHWLab, il n'y a pas de bouton « Acheter » direct : il faut ouvrir le circuit dans l'éditeur en ligne pour envoyer les fichiers vers le fabricant (**JLCPCB**). Voici la marche à suivre en 4 étapes :
+
+1. **Ouvrir le projet :** sur la fiche OSHWLab, cliquez sur le bouton bleu **Open the Design Drawing** (ou **Open in Editor**) pour charger le circuit dans EasyEDA *(aucun compte n'est obligatoire pour exporter les fichiers)*.
+2. **Générer les fichiers de fabrication :** une fois le **PCB** affiché à l'écran, cliquez dans le menu du haut sur **Fabrication** > **PCB Fabrication File (Gerber)** (ou appuyez sur `Ctrl + G`), puis validez par **No, Generate Gerber**.
+3. **Envoyer vers JLCPCB :** dans la fenêtre qui s'ouvre, cliquez sur le bouton bleu **Order at JLCPCB**. Vos fichiers Gerber sont chargés automatiquement dans le panier.
+4. **Choisir vos options :** sélectionnez la quantité souhaitée (**5 cartes minimum** chez JLCPCB), la couleur du **PCB** (vert par défaut), et laissez l'option **PCB Assembly** désactivée si vous souhaitez souder vous-même vos composants.
+
+_💡 **Astuce douane / TVA :** au moment de payer sur JLCPCB, privilégiez la livraison **EuroPacket** (ou Global Standard Direct Line) avec TVA prépayée (IOSS) pour éviter tout frais de dossier à l'arrivée en France._
+
+**Remarque :** si un composant est en rupture chez LCSC lors de la commande SMT, vous pouvez le remplacer par un composant équivalent ou l'acheter séparément et souder manuellement.
