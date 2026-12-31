@@ -57,6 +57,6 @@ Sans eux, nous ne serions pas là :
 
 Big merci à **SEB** de **pointpointslash.com**
 
-[![pointpointslash.com](/logo/pointpointslash.png)](https://www.pointpointslash.com/)
+<p><a href="https://www.pointpointslash.com/" target="_blank" rel="noopener"><img class="gm-partner-logo" src="/logo/pointpointslash.png" alt="pointpointslash.com"></a></p>
 
 ---
