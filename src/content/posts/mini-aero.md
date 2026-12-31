@@ -164,7 +164,7 @@ Installer le **Raspberry Pi** avec des vis sur le support dédié, puis coller l
 
 <h3 id="bam-board">Montage de la BAM! Board</h3>
 
-La [BAM! Board](https://game-makers.fr/projets/bam-board/) est une **PCB** (circuit imprimé) faite par nos soins qui se branche sur les pins `GPIO` du **Raspberry Pi** et permet le câblage rapide de tous les éléments importants du bartop sans effort.
+La [BAM! Board](/projets/bam-board/) est une **PCB** (circuit imprimé) faite par nos soins qui se branche sur les pins `GPIO` du **Raspberry Pi** et permet le câblage rapide de tous les éléments importants du bartop sans effort.
 
 Si vous en avez une, l'insérer sur les pins `GPIO` du **Raspberry Pi** ! _On la voit sur les photos au-dessous du tableau._
 

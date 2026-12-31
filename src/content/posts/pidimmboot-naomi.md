@@ -348,7 +348,7 @@ sudo udevadm control --reload-rules
 Vérifiez que `/dev/input/touchscreen` existe et vous pouvez utiliser `evtest` pour vérifier que l'écran tactile fonctionne.
 
 ```
-# evtest 
+## evtest 
 No device specified, trying to scan all of /dev/input/event*
 Available devices:
 /dev/input/event0:	ADS7846 Touchscreen
